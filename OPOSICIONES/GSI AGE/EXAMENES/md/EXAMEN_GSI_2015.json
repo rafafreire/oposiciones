@@ -1,0 +1,1562 @@
+[
+    {
+        "numero": 1,
+        "pregunta": "Señale la afirmación correcta de acuerdo con la regulación que contiene el artículo 116 de la Constitución Española (CE) de los estados de alarma, excepción y sitio:",
+        "opciones": {
+            "b": "El estado de excepción será declarado por el Gobierno mediante Acuerdo de Ministros, previa autorización del Senado.",
+            "c": "El estado de alarma será declarado por la mayoría simple del Congreso de los Diputados, a propuesta exclusiva del Gobierno.",
+            "d": "La declaración de los estados de alarma, de excepción y de sitio sí modificarán el principio de responsabilidad del Gobierno y de sus agentes reconocidos en la CE y en las leyes."
+        },
+        "respuesta_correcta": null
+    },
+    {
+        "numero": 2,
+        "pregunta": "El Presidente del Tribunal Constitucional, según lo establecido en el artículo 160 de la Constitución Española será nombrado entre sus miembros por:",
+        "opciones": {
+            "a": "el Consejo General del Poder Judicial.",
+            "b": "el pleno del Tribunal Constitucional.",
+            "c": "el Presidente del Gobierno, a propuesta del pleno del Tribunal Constitucional."
+        },
+        "respuesta_correcta": null
+    },
+    {
+        "numero": 3,
+        "pregunta": "De acuerdo con el Título II de la Constitución española, será tutor del Rey menor:",
+        "opciones": {
+            "a": "El que hubiere designado el familiar más cercano al Rey difunto.",
+            "c": "El que hubieren designado las Cortes Generales.",
+            "d": "El que hubiere designado el Senado por mayoría absoluta."
+        },
+        "respuesta_correcta": null
+    },
+    {
+        "numero": 4,
+        "pregunta": "Según el artículo 113 de la Constitución Española, la moción de censura deberá ser propuesta:",
+        "opciones": {
+            "a": "al menos por 50 Diputados.",
+            "c": "por la Mesa del Congreso de los Diputados.",
+            "d": "al menos por dos grupos políticos del Congreso de los Diputados."
+        },
+        "respuesta_correcta": null
+    },
+    {
+        "numero": 5,
+        "pregunta": "El Título IV de la Constitución Española de 1978 dispone que el Gobierno:",
+        "opciones": {
+            "a": "Se compone del Presidente, los Vicepresidentes y los Secretarios de Estado.",
+            "b": "Ejerce la función ejecutiva y la legislativa de acuerdo con la Constitución y las leyes.",
+            "d": "El Presidente y los demás miembros del Gobierno son nombrados por el Rey a propuesta del Presidente del Congreso."
+        },
+        "respuesta_correcta": null
+    },
+    {
+        "numero": 6,
+        "pregunta": "Señale cuál de las siguientes funciones NO está atribuida constitucionalmente al Rey:",
+        "opciones": {
+            "a": "El mando supremo de las Fuerzas Armadas.",
+            "c": "Sancionar las leyes.",
+            "d": "Promulgar las leyes."
+        },
+        "respuesta_correcta": null
+    },
+    {
+        "numero": 7,
+        "pregunta": "En cuanto a las fuentes del derecho, las normas jurídicas contenidas en los tratados internacionales:",
+        "opciones": {
+            "a": "seran de aplicación directa en España.",
+            "b": "serán de aplicación directa y pasarán a formar parte del ordenamiento interno una vez ratificadas por España.",
+            "d": "ratificados por España y publicadas en el BOE, no son fuente del derecho."
+        },
+        "respuesta_correcta": null
+    },
+    {
+        "numero": 8,
+        "pregunta": "El artículo 86 de la Constitución Española establece un plazo de 30 días, para que los Decretos-Leyes sean sometidos a debate y votación de la totalidad del Congreso de los Diputados, durante el cual:",
+        "opciones": {
+            "b": "Los Decretos-Leyes podrán ser tramitados por las Cortes como proyectos de ley por el procedimiento común.",
+            "c": "Durante dicho plazo, no pueden ser tramitados ni como proyectos de ley ni como proposiciones de ley.",
+            "d": "Durante dicho plazo, sólo el Senado puede tramitar los Decretos-Leyes como proyectos de ley por el procedimiento de urgencia."
+        },
+        "respuesta_correcta": null
+    },
+    {
+        "numero": 9,
+        "pregunta": "La acreditación de las situaciones de violencia de género ejercida sobre las trabajadoras, según indica la Ley Orgánica 1/2004 de Medidas de Protección Integral contra la violencia de género, se produce mediante:",
+        "opciones": {
+            "a": "La orden de protección a favor de la víctima.",
+            "b": "La correspondiente denuncia presentada en Comisaría o Juzgado.",
+            "c": "La orden de alejamiento a favor de la víctima o, excepcionalmente, informe del Ministerio Fiscal que indique la existencia de indicios de violencia de género."
+        },
+        "respuesta_correcta": null
+    },
+    {
+        "numero": 10,
+        "pregunta": "Según la Ley 39/2006, de Promoción de Autonomía Personal y Atención a las personas en situación de dependencia, define el Grado II - Dependencia severa como: cuando la persona necesita ayuda para realizar varias actividades básicas de la vida diaria…",
+        "opciones": {
+            "b": "varias veces al día y, por su pérdida total de autonomía física, mental, intelectual o sensorial, necesita el apoyo indispensable y continuo de otra persona o tiene necesidades de apoyo generalizado para su autonomía personal.",
+            "c": "al menos una vez al día o tiene necesidades de apoyo intermitente o limitado para su autonomía personal.",
+            "d": "muchas veces al día y necesita el apoyo de constante de un cuidador."
+        },
+        "respuesta_correcta": null
+    },
+    {
+        "numero": 11,
+        "pregunta": "Según se establece en la Ley 59/2003, de Firma Electrónica, la cuantía de las multas para los distintos tipos de infracciones serán:",
+        "opciones": {
+            "a": "Para las muy graves de 300.001 a 600.000 euros; graves de 30.001 a 300.000 euros; leves hasta 60.000 euros.",
+            "b": "Para las muy graves de 150.001 a 600.000 euros; graves de 60.001 a 150.000 euros; leves hasta 60.000 euros.",
+            "c": "Para las muy graves de 150.001 a 300.000 euros; graves de 60.001 a 150.000 euros; leves hasta 30.000 euros."
+        },
+        "respuesta_correcta": null
+    },
+    {
+        "numero": 12,
+        "pregunta": "Según se indica en la Ley 59/2003, de firma electrónica, en cuanto al régimen de prestación de servicios de certificación:",
+        "opciones": {
+            "a": "Está sujeta a autorización previa.",
+            "c": "No podrán ser proporcionados por las Administraciones públicas, sus organismos públicos o las entidades dependientes o vinculadas a las mismas por motivo de los principios de objetividad, transparencia y no discriminación.",
+            "d": "No se realizará en régimen de libre competencia."
+        },
+        "respuesta_correcta": null
+    },
+    {
+        "numero": 13,
+        "pregunta": "A tenor de los que expresa la Ley 59/2003 en su artículo 31 relativo a infracciones, señale cuál de las siguientes sería considerada muy grave:",
+        "opciones": {
+            "a": "La falta de constitución por los prestadores que expidan certificados reconocidos de la garantía económica para afrontar el riesgo de la responsabilidad por los daños y perjuicios que pueda ocasionar el uso de los certificados que expidan.",
+            "c": "El incumplimiento de las resoluciones dictadas por el Ministerio de Ciencia y Tecnología para asegurar que el prestador de servicios de certificación se ajuste a esta Ley.",
+            "d": "La resistencia, obstrucción, excusa o negativa injustificada a la actuación inspectora de los órganos facultados en esta Ley."
+        },
+        "respuesta_correcta": null
+    },
+    {
+        "numero": 14,
+        "pregunta": "Según la Ley Orgánica 15/1999 de Protección de Datos de carácter personal, el director de la Agencia Española de Protección de Datos será nombrado, de entre quienes componen el Consejo Consultivo, por un período de:",
+        "opciones": {
+            "a": "5 años mediante Real Decreto.",
+            "b": "2 años mediante Ley.",
+            "c": "3 años mediante Orden Ministerial."
+        },
+        "respuesta_correcta": null
+    },
+    {
+        "numero": 15,
+        "pregunta": "En la ley 11/2007, el principio de neutralidad relativo a la sede electrónica, pretende garantizar:",
+        "opciones": {
+            "b": "la igualdad de los ciudadanos cuando se relacionen con las Administraciones públicas usen medios electrónicos o no.",
+            "c": "el acceso a la información sin dependencias de huso horario.",
+            "d": "el acceso a la información, sin dependencia de los idiomas naturales de usuario y Administraciones."
+        },
+        "respuesta_correcta": null
+    },
+    {
+        "numero": 16,
+        "pregunta": "Según se establece en el Real Decreto 3/2010, ¿qué órgano recogerá la información que permita elaborar un perfil general del estado de la seguridad en las Administraciones Públicas?",
+        "opciones": {
+            "a": "El Centro Criptológico Nacional.",
+            "b": "El Consejo Superior de Administración Electrónica.",
+            "d": "La Comisión Interministerial de Administración Electrónica."
+        },
+        "respuesta_correcta": null
+    },
+    {
+        "numero": 17,
+        "pregunta": "¿Cuál de los siguientes es un requisito mínimo de seguridad según el artículo 11 del Esquema Nacional de Seguridad?",
+        "opciones": {
+            "a": "Líneas de defensa.",
+            "c": "Seguridad integral.",
+            "d": "Detección ante otros sistemas de información interconectados."
+        },
+        "respuesta_correcta": null
+    },
+    {
+        "numero": 18,
+        "pregunta": "Señale qué servicio NO es ofrecido por el portal VALIDe:",
+        "opciones": {
+            "a": "Validación de certificado de sede electrónica.",
+            "b": "Realización de firma electrónica.",
+            "c": "Visualización de firma electrónica."
+        },
+        "respuesta_correcta": null
+    },
+    {
+        "numero": 19,
+        "pregunta": "El Sistema de Informacion Administrativa (SIA) es una aplicación cuya función básica es la de actuar como:",
+        "opciones": {
+            "b": "Punto de acceso a la Administración española para ciudadanos y empresas, que facilita la información administrativa sobre la actividad, la organización y el funcionamiento de las Administraciones.",
+            "c": "Portal que recoge toda la normativa del ámbito de la Administración electrónica, así como las soluciones tecnológicas que comparten las diferentes Administraciones.",
+            "d": "Portal web que permite acceder a las diferentes sedes electrónicas de la Administración General del Estado."
+        },
+        "respuesta_correcta": null
+    },
+    {
+        "numero": 20,
+        "pregunta": "Entre los sistemas de información transversales que se utilizan para facilitar la recogida global de datos sobre Recursos TIC en la Administración del Estado encontramos al sistema de información:",
+        "opciones": {
+            "a": "AWR.",
+            "b": "Acceda.",
+            "d": "EJIE."
+        },
+        "respuesta_correcta": null
+    },
+    {
+        "numero": 21,
+        "pregunta": "La potencia de un microprocesador se mide en FLOPS, unidad que indica:",
+        "opciones": {
+            "a": "El número de accesos a memoria que es capaz de realizar en un segundo.",
+            "b": "La frecuencia de la señal de reloj del microprocesador.",
+            "d": "El número de millones de instrucciones por segundo que puede procesar."
+        },
+        "respuesta_correcta": null
+    },
+    {
+        "numero": 22,
+        "pregunta": "En el ámbito de los conectores y cables USB, la extensión de USB 2.0 que posibilita a un dispositivo móvil actuar como host o anfitrión para otros dispositivos, se conoce como:",
+        "opciones": {
+            "a": "USB ONT (On-New-Transmission).",
+            "c": "USB OTG (Out-The-Ground).",
+            "d": "USB Bluetooth."
+        },
+        "respuesta_correcta": null
+    },
+    {
+        "numero": 23,
+        "pregunta": "Dentro de los Sistemas Operativos Móviles NO se encuentra:",
+        "opciones": {
+            "a": "Ubuntu Touch",
+            "b": "iOS",
+            "d": "Tizen"
+        },
+        "respuesta_correcta": null
+    },
+    {
+        "numero": 24,
+        "pregunta": "Señale la respuesta correcta sobre la planificación del Sistema Operativo:",
+        "opciones": {
+            "b": "El algoritmo de planificación SJF (primero el trabajo más corto) es una disciplina apropiativa.",
+            "c": "Una disciplina de planificación es no apropiativa si se le puede retirar la CPU a un proceso mientras está en ejecución.",
+            "d": "El algoritmo de planificación del tiempo restante más corto (SRT) es una disciplina no apropiativa."
+        },
+        "respuesta_correcta": null
+    },
+    {
+        "numero": 25,
+        "pregunta": "Señale la opción que sirve en UNIX para crear enlaces hard o duro:",
+        "opciones": {
+            "a": "ln -s",
+            "c": "link -hard",
+            "d": "hardlink"
+        },
+        "respuesta_correcta": null
+    },
+    {
+        "numero": 26,
+        "pregunta": "El formato de archivos utilizado por el sistema operativo iOS para las aplicaciones en dispositivos móviles Apple:",
+        "opciones": {
+            "b": ".app",
+            "c": ".apk",
+            "d": ".ark"
+        },
+        "respuesta_correcta": null
+    },
+    {
+        "numero": 27,
+        "pregunta": "Señale la versión de Android INCORRECTA:",
+        "opciones": {
+            "a": "Android 3.0 Honeycomb.",
+            "c": "Android 5.0 Lollipop.",
+            "d": "Android 6.0 Marshmallow."
+        },
+        "respuesta_correcta": null
+    },
+    {
+        "numero": 28,
+        "pregunta": "El comando en Linux que muestra los usuarios conectados al sistema y el tiempo de conexión es:",
+        "opciones": {
+            "a": "wall",
+            "b": "wc",
+            "c": "whereis"
+        },
+        "respuesta_correcta": null
+    },
+    {
+        "numero": 29,
+        "pregunta": "Según la definición de B. Inmon, ¿qué característica de las siguientes NO es correcta para un Data Warehouse?",
+        "opciones": {
+            "a": "Integrado.",
+            "b": "Histórico.",
+            "d": "Temático."
+        },
+        "respuesta_correcta": null
+    },
+    {
+        "numero": 30,
+        "pregunta": "1 Saganbyte se corresponde con:",
+        "opciones": {
+            "a": "1024 Brontobytes.",
+            "b": "1024 YottaBytes.",
+            "c": "1024 Jotabytes."
+        },
+        "respuesta_correcta": null
+    },
+    {
+        "numero": 31,
+        "pregunta": "Señale cuál de las siguientes sentencias se cataloga dentro del lenguaje SQL como sentencia de DCL:",
+        "opciones": {
+            "b": "CREATE",
+            "c": "DELETE",
+            "d": "SELECT"
+        },
+        "respuesta_correcta": null
+    },
+    {
+        "numero": 32,
+        "pregunta": "El conjunto de servicios que permite la interoperabilidad de aplicaciones distribuidas en una LAN se conoce como:",
+        "opciones": {
+            "a": "inyector de dependencia.",
+            "c": "framework.",
+            "d": "controller."
+        },
+        "respuesta_correcta": null
+    },
+    {
+        "numero": 33,
+        "pregunta": "El campo 'versión' de la cabecera del protocolo IPv4 puede contener:",
+        "opciones": {
+            "a": "Desde 0000 hasta 1111.",
+            "c": "4 y 6 en complemento a 1.",
+            "d": "Siempre 1111."
+        },
+        "respuesta_correcta": null
+    },
+    {
+        "numero": 34,
+        "pregunta": "Según la especificación del protocolo de encaminamiento BGP-4:",
+        "opciones": {
+            "a": "En E-BGP, los prefijos que aprende un router de un vecino no pueden ser anunciados a otro vecino mediante I-BGP.",
+            "c": "Es un protocolo que funciona sobre TCP por el puerto 169.",
+            "d": "Es un protocolo que funciona sobre UDP por el puerto 169."
+        },
+        "respuesta_correcta": null
+    },
+    {
+        "numero": 35,
+        "pregunta": "Señale qué tecnología estandarizada por el W3C permite la extracción de datos desde documentos XML:",
+        "opciones": {
+            "a": "XML MyQueryLang.",
+            "b": "XSQL Language.",
+            "c": "XML QueryDataSet."
+        },
+        "respuesta_correcta": null
+    },
+    {
+        "numero": 36,
+        "pregunta": "Entre las nuevas etiquetas semánticas del HTML5 NO se encuentra:",
+        "opciones": {
+            "a": "footer",
+            "b": "nav",
+            "c": "header"
+        },
+        "respuesta_correcta": null
+    },
+    {
+        "numero": 37,
+        "pregunta": "WURFL es:",
+        "opciones": {
+            "a": "Una aplicación web que permite comparar diferentes versiones de un mismo documento.",
+            "c": "Un motor de búsqueda que pone el foco en la rastrear personas, su actividad online y su posible posición geográfica.",
+            "d": "Un entorno para desarrollar juegos nativos o web para cada plataforma, como Play Station, Wii, PC, Mac, etc."
+        },
+        "respuesta_correcta": null
+    },
+    {
+        "numero": 38,
+        "pregunta": "En HTML5 la API de geolocalización se publica a través del objeto:",
+        "opciones": {
+            "a": "window.navigator.currentPosition",
+            "b": "window.navigation.position",
+            "c": "window.navigator.watchPosition"
+        },
+        "respuesta_correcta": null
+    },
+    {
+        "numero": 39,
+        "pregunta": "Según MAGERIT v3, ¿quiénes son participantes en la tarea PS.2 (Plan de ejecución) para llevar a cabo un Plan de Seguridad?",
+        "opciones": {
+            "a": "El equipo de proyecto, especialistas en seguridad y especialistas en áreas específicas de seguridad.",
+            "c": "El equipo de proyecto y personal especializado en la salvaguarda en cuestión.",
+            "d": "El director de proyecto y el comité de seguimiento."
+        },
+        "respuesta_correcta": null
+    },
+    {
+        "numero": 40,
+        "pregunta": "Señale qué dos activos esenciales marcan los requisitos de seguridad para todos los demás componentes del sistema según la metodología Magerit versión 3:",
+        "opciones": {
+            "a": "Información y aplicaciones.",
+            "c": "Aplicaciones e instalaciones.",
+            "d": "Información y personal."
+        },
+        "respuesta_correcta": null
+    },
+    {
+        "numero": 41,
+        "pregunta": "En el análisis algorítmico descrito en la guía de técnicas de Magerit v3, el coeficiente denominado 'grado de dependencia', es un coeficiente aplicado a las dependencias entre:",
+        "opciones": {
+            "a": "activos en el modelo cualitativo, que varía entre 0,0 (activos independientes) y 1,0 (activos con dependencia absoluta).",
+            "c": "activos en el modelo cualitativo, que varía entre 0,0 (activos con dependencia absoluta) y 1,0 (activos independientes).",
+            "d": "activos en el modelo cuantitativo, que varía entre 0,0 (activos con dependencia absoluta) y 1,0 (activos independientes)."
+        },
+        "respuesta_correcta": null
+    },
+    {
+        "numero": 42,
+        "pregunta": "Señale cuál de las siguientes respuestas NO se corresponde con una solución software de CRM (Customer Relationship Management):",
+        "opciones": {
+            "a": "Siebel CRM.",
+            "b": "SAGE CRM.",
+            "c": "Zoho CRM."
+        },
+        "respuesta_correcta": null
+    },
+    {
+        "numero": 43,
+        "pregunta": "El lenguaje Voice XML se basa en un conjunto de etiquetas y una serie de textos que se utilizarán para síntesis de voz, en concreto la etiqueta utilizada para insertar el valor de una expresión en un prompt es:",
+        "opciones": {
+            "a": "`<field>`",
+            "b": "`<vprompt>`",
+            "d": "`<param>`"
+        },
+        "respuesta_correcta": null
+    },
+    {
+        "numero": 44,
+        "pregunta": "¿Qué banda de frecuencia utilizan las etiquetas RFID HF (Alta Frecuencia)?",
+        "opciones": {
+            "a": "125 kHz - 134 kHz",
+            "c": "400 MHz - 1000 MHz",
+            "d": "2,45 GHz - 5,4 GHz"
+        },
+        "respuesta_correcta": null
+    },
+    {
+        "numero": 45,
+        "pregunta": "¿Cuál de los siguientes es un ataque que se caracteriza porque el fraude está dirigido principalmente a ejecutivos de alto nivel con objeto de obtener todo tipo de información confidencial para el acceso y control de los sistemas de información de la empresa?",
+        "opciones": {
+            "a": "Hunting",
+            "b": "Stalking",
+            "d": "Trusting"
+        },
+        "respuesta_correcta": null
+    },
+    {
+        "numero": 46,
+        "pregunta": "Señale cuál de las siguientes es una librería de código abierto para crear y manipular archivos PDF, RTF, y HTML en Java:",
+        "opciones": {
+            "a": "Json",
+            "c": "text-tomcat",
+            "d": "OpenXML"
+        },
+        "respuesta_correcta": null
+    },
+    {
+        "numero": 47,
+        "pregunta": "¿Cuál NO está considerada como una licencia de software libre?",
+        "opciones": {
+            "a": "Berkeley Database License.",
+            "b": "Intel Open Source License.",
+            "c": "Licencia de Ruby."
+        },
+        "respuesta_correcta": null
+    },
+    {
+        "numero": 48,
+        "pregunta": "Indique cuál de las siguientes licencias le obliga a distribuir el código fuente si éste se ejecuta para ofrecer servicios a través de una red de ordenadores:",
+        "opciones": {
+            "a": "GNU GPL.",
+            "c": "BSD.",
+            "d": "Creative Commons."
+        },
+        "respuesta_correcta": null
+    },
+    {
+        "numero": 49,
+        "pregunta": "¿Cuál de las siguientes herramientas NO es considerada un gestor documental?",
+        "opciones": {
+            "a": "OpenKM.",
+            "c": "Alfresco.",
+            "d": "Knowledge Tree."
+        },
+        "respuesta_correcta": null
+    },
+    {
+        "numero": 50,
+        "pregunta": "¿Qué gestor de contenido emplea PHP como lenguaje de programación?",
+        "opciones": {
+            "a": "Liferay",
+            "c": "Plone",
+            "d": "Magnolia"
+        },
+        "respuesta_correcta": null
+    },
+    {
+        "numero": 51,
+        "pregunta": "Señale la respuesta correcta en relación al modelo de ciclo de vida en espiral:",
+        "opciones": {
+            "a": "Las cuatro fases por cada ciclo son: planificación, diseño, evaluación e ingeniería.",
+            "b": "La dimensión espacial mide el grado de avance del proyecto y la angular el coste.",
+            "d": "Se adapta fácilmente al software adquirido mediante contratación."
+        },
+        "respuesta_correcta": null
+    },
+    {
+        "numero": 52,
+        "pregunta": "Indique alguna certificación en el ámbito empresarial que le cualifique profesionalmente para poder gestionar un proyecto de desarrollo:",
+        "opciones": {
+            "a": "CMP.",
+            "b": "Oracle Certified Associate, Java SE 8 Programmer Certification.",
+            "c": "Certificación ISO 9001:2008."
+        },
+        "respuesta_correcta": null
+    },
+    {
+        "numero": 53,
+        "pregunta": "En MÉTRICA v3, la elaboración de un catálogo detallado de requisitos que describa de forma precisa el sistema de información, compete a personas con perfil:",
+        "opciones": {
+            "a": "Consultor.",
+            "b": "Jefe de Proyecto.",
+            "c": "Directivo."
+        },
+        "respuesta_correcta": null
+    },
+    {
+        "numero": 54,
+        "pregunta": "¿Cuál de las siguientes NO es considerada como una metodología ágil de desarrollo software?",
+        "opciones": {
+            "a": "SCRUM.",
+            "c": "DSDM.",
+            "d": "Crystal."
+        },
+        "respuesta_correcta": null
+    },
+    {
+        "numero": 55,
+        "pregunta": "Según métrica v3, ¿cuál de las siguientes afirmaciones es correcta?",
+        "opciones": {
+            "a": "La ejecución de las pruebas unitarias se puede hacer simultáneamente con la ejecución de las pruebas del sistema.",
+            "c": "La ejecución de las pruebas de integración no se puede llevar a cabo hasta haber terminado la ejecución de las pruebas unitarias.",
+            "d": "La definición de la formación a los usuarios finales no se puede llevar a cabo hasta haber terminado la elaboración de manuales de usuario."
+        },
+        "respuesta_correcta": null
+    },
+    {
+        "numero": 56,
+        "pregunta": "Según la metodología MÉTRICA v3, el entorno tecnológico del sistema, es un producto del proceso:",
+        "opciones": {
+            "a": "Construcción del Sistema de Información.",
+            "b": "Análisis del Sistema de Información.",
+            "d": "Implantación y Aceptación del Sistema."
+        },
+        "respuesta_correcta": null
+    },
+    {
+        "numero": 57,
+        "pregunta": "¿Cuál de los siguientes roles principales NO está definido por Scrum Framework?",
+        "opciones": {
+            "a": "Scrum Team.",
+            "c": "Scrum Master.",
+            "d": "Scrum Product Owner."
+        },
+        "respuesta_correcta": null
+    },
+    {
+        "numero": 58,
+        "pregunta": "Según MÉTRICA v3, la figura de 'usuario experto' se engloba dentro del perfil:",
+        "opciones": {
+            "a": "Jefe de Proyecto.",
+            "b": "Consultor.",
+            "d": "Analista."
+        },
+        "respuesta_correcta": null
+    },
+    {
+        "numero": 59,
+        "pregunta": "Señale la respuesta correcta en relación a los diagramas de flujos de datos (DFD):",
+        "opciones": {
+            "a": "Una entidad externa se puede conectar directamente a un almacén de datos.",
+            "b": "Los almacenes permiten crear y transformar datos.",
+            "d": "Loos flujos de datos que comunican procesos pueden ser únicamente de diálogo."
+        },
+        "respuesta_correcta": null
+    },
+    {
+        "numero": 60,
+        "pregunta": "En un modelo relacional, ¿a qué hace referencia el dominio?",
+        "opciones": {
+            "a": "Cada uno de los elementos que contiene una instancia de la relación.",
+            "b": "Elemento susceptible de tomar valores.",
+            "d": "Conjunto de filas y columnas que forman una tabla."
+        },
+        "respuesta_correcta": null
+    },
+    {
+        "numero": 61,
+        "pregunta": "¿Cuál de las siguientes operaciones del álgebra relacional es una operación unitaria?",
+        "opciones": {
+            "b": "Diferencia de conjuntos.",
+            "c": "Producto cartesiano.",
+            "d": "Unión."
+        },
+        "respuesta_correcta": null
+    },
+    {
+        "numero": 62,
+        "pregunta": "Para importar un fichero en una tabla de una base de datos (BD) relacional, el administrador de BD decide eliminar la clave primaria existente. De entre las siguientes reglas de Codd que definen el modelo relacional, ¿cuál es la que posibilita esta acción?",
+        "opciones": {
+            "a": "Regla 2: Regla de Acceso Garantizado.",
+            "b": "Regla 8: Independencia Física de los Datos.",
+            "d": "Regla 11: Independencia de la Distribución."
+        },
+        "respuesta_correcta": null
+    },
+    {
+        "numero": 63,
+        "pregunta": "En el contexto de las bases de datos que siguen el modelo relacional, una superclave es:",
+        "opciones": {
+            "a": "Una clave candidata mínima, es decir, una clave candidata formada por un solo atributo.",
+            "b": "Una clave candidata siempre.",
+            "c": "Una clave primaria combinada con un identificador único generado por el gestor de base de datos, con el fin de reforzar la integridad y seguridad de la información."
+        },
+        "respuesta_correcta": null
+    },
+    {
+        "numero": 64,
+        "pregunta": "En relación con el diseño físico de base de datos, señale la respuesta INCORRECTA:",
+        "opciones": {
+            "a": "Si el fichero se va a actualizar mucho (inserción/eliminación) debemos reducir al mínimo el número de índices del fichero.",
+            "b": "Una estructura común de índices en muchos sistemas gestores de BD son los B-Trees.",
+            "d": "Para cada atributo (no de ordenación) que se use mucho en operaciones de selección o reunión, debemos crear un índice SECUNDARIO."
+        },
+        "respuesta_correcta": null
+    },
+    {
+        "numero": 65,
+        "pregunta": "Existen multitud de tipos abstractos de datos que permiten almacenar información. Indique cuál de los siguientes tiene por definición almacenar una colección no ordenada de elementos distintos y todos del mismo tipo:",
+        "opciones": {
+            "a": "TAD Lista.",
+            "b": "TAD Árbol.",
+            "c": "TAD Bolsa."
+        },
+        "respuesta_correcta": null
+    },
+    {
+        "numero": 66,
+        "pregunta": "Dado un árbol binario, cuyo recorrido en pre-orden es \"Redhat, Debian, Fedora, Mandriva, Archilinux\", ¿cuál de las siguientes opciones podría ser un recorrido en in-orden?",
+        "opciones": {
+            "a": "Fedora, Archilinux, Debian, Mandriva, Redhat.",
+            "b": "Fedora, Debian, Archilinux, Mandriva, Redhat.",
+            "d": "Debian, Mandriva, Fedora, Archilinux, Redhat."
+        },
+        "respuesta_correcta": null
+    },
+    {
+        "numero": 67,
+        "pregunta": "El algoritmo de grafos que resuelve el problema de encontrar los caminos más cortos a partir de un origen dado al resto de los vértices de un grafo pesado se denomina:",
+        "opciones": {
+            "a": "Algoritmo de Prim.",
+            "b": "Algoritmo de Kruskal.",
+            "d": "Algoritmo de Floyd-Warshall."
+        },
+        "respuesta_correcta": null
+    },
+    {
+        "numero": 68,
+        "pregunta": "Indique qué es xAPI:",
+        "opciones": {
+            "a": "Es un API que permite desarrollar plugins para los navegadores web.",
+            "b": "Es un API de JAVA que permite operar con ficheros XML.",
+            "d": "Es una librería en JavaScript que permite realizar desarrollos con el conocido patrón modelo-vista-controlador."
+        },
+        "respuesta_correcta": null
+    },
+    {
+        "numero": 69,
+        "pregunta": "En relación a UTF-8, señale la afirmación correcta:",
+        "opciones": {
+            "a": "Siempre utiliza un solo byte (8 bits) para cada carácter UNICODE.",
+            "b": "Sólo puede representar los caracteres del idioma inglés.",
+            "c": "Una cadena de texto en UTF-8 siempre ocupa más que en ASCII."
+        },
+        "respuesta_correcta": null
+    },
+    {
+        "numero": 70,
+        "pregunta": "¿Cuál de los siguientes es un framework de pruebas para JavaScript?",
+        "opciones": {
+            "a": "ScriptTester.",
+            "b": "Jspector.",
+            "c": "JavaTester."
+        },
+        "respuesta_correcta": null
+    },
+    {
+        "numero": 71,
+        "pregunta": "El método utilizado en el mantenimiento de software consistente en el examen y modificación de un sistema para reconstruirlo de una nueva forma es:",
+        "opciones": {
+            "a": "Ingeniería inversa.",
+            "b": "Reestructuración software.",
+            "d": "Transformación de programas."
+        },
+        "respuesta_correcta": null
+    },
+    {
+        "numero": 72,
+        "pregunta": "En cuál de la siguiente lista de opciones todos los elementos forman parte del paquete PrimitiveTypes de UML 2.5:",
+        "opciones": {
+            "a": "Tiny, Boolean, String, Unlimited Natural, Real",
+            "b": "Integer, Boolean, String, Float, Unreal",
+            "d": "Integer, Array, String, Float, Real"
+        },
+        "respuesta_correcta": null
+    },
+    {
+        "numero": 73,
+        "pregunta": "En MÉTRICA v3, indique la tarea englobada dentro de la actividad DSI 4 'Diseño de Clases':",
+        "opciones": {
+            "a": "Identificación de Clases Asociadas a un Caso de Uso.",
+            "b": "Diseño de Módulos del Sistema.",
+            "c": "Análisis de Consistencia de las Especificaciones de Diseño."
+        },
+        "respuesta_correcta": null
+    },
+    {
+        "numero": 74,
+        "pregunta": "El patrón de diseño Fachada (Facade) es del tipo:",
+        "opciones": {
+            "b": "De comportamiento.",
+            "c": "De prototipado.",
+            "d": "Creacional."
+        },
+        "respuesta_correcta": null
+    },
+    {
+        "numero": 75,
+        "pregunta": "Señale cuál de los siguientes se corresponde con un patrón de diseño, usado en la arquitectura Java EE que se emplea para localizar de forma transparente y uniforme los componentes de negocio, abstrayendo la utilización de JNDI y ocultando la complejidad de la creación del contexto inicial:",
+        "opciones": {
+            "a": "Service Activator.",
+            "c": "Intercepting Filter.",
+            "d": "Front Controller."
+        },
+        "respuesta_correcta": null
+    },
+    {
+        "numero": 76,
+        "pregunta": "En UML, los diagramas que resaltan la ordenación temporal de los mensajes que se intercambian los objetos, se denominan:",
+        "opciones": {
+            "b": "Diagramas de colaboración.",
+            "c": "Diagramas de componentes.",
+            "d": "Diagrama de actividades."
+        },
+        "respuesta_correcta": null
+    },
+    {
+        "numero": 77,
+        "pregunta": "Cuál de los siguientes NO es un patrón de diseño de comportamiento:",
+        "opciones": {
+            "a": "Interpreter.",
+            "b": "Mediator.",
+            "d": "Iterator."
+        },
+        "respuesta_correcta": null
+    },
+    {
+        "numero": 78,
+        "pregunta": "El motor de JavaScript desarrollado en Java por Oracle, integrado con el JDK versión 8 se llama:",
+        "opciones": {
+            "a": "Rhino.",
+            "c": "Bootstrap.",
+            "d": "Backbone JS."
+        },
+        "respuesta_correcta": null
+    },
+    {
+        "numero": 79,
+        "pregunta": "En ASP.NET MVC ¿cuál de los siguientes es un nombre de controlador válido?",
+        "opciones": {
+            "a": "Servicios.",
+            "c": "ServiciosActionListener.",
+            "d": "Cualquiera de los tres es válido. Basta con que esté en la carpeta de controllers."
+        },
+        "respuesta_correcta": null
+    },
+    {
+        "numero": 80,
+        "pregunta": "Señale la respuesta INCORRECTA en relación a la tecnología LINQ to DataSet:",
+        "opciones": {
+            "b": "Facilita y acelera las consultas en datos almacenados en caché en un objeto DataSet.",
+            "c": "LINQ proviene de Language-Integrated Query.",
+            "d": "Es una innovación introducida en Visual Studio 2008 y .NET Framework versión 3.5."
+        },
+        "respuesta_correcta": null
+    },
+    {
+        "numero": 81,
+        "pregunta": "La suite de herramientas de desarrollo para el diseño multidispositivo puesta a disposición de los desarrolladores web por Google, se denomina:",
+        "opciones": {
+            "a": "Chrome DevTools.",
+            "c": "Java Web Start.",
+            "d": "Material Design."
+        },
+        "respuesta_correcta": null
+    },
+    {
+        "numero": 82,
+        "pregunta": "Si quiero desarrollar un sitio web con un diseño adaptativo (responsive web design) con un framework elegiría:",
+        "opciones": {
+            "a": "Python.",
+            "b": "Euphoria 3.0.",
+            "c": "Groovy."
+        },
+        "respuesta_correcta": null
+    },
+    {
+        "numero": 83,
+        "pregunta": "¿Cuál de los siguientes es un framework RESTful que fomenta el diseño web multidispositivo incluyendo dispositivos móviles?",
+        "opciones": {
+            "a": "iBATIS",
+            "b": "Batik",
+            "d": "Apache JAMES"
+        },
+        "respuesta_correcta": null
+    },
+    {
+        "numero": 84,
+        "pregunta": "¿Qué tecnología impide la ejecución de los applets de Java en el navegador Chrome en sus últimas versiones?",
+        "opciones": {
+            "a": "XQAPI",
+            "b": "PPAPI",
+            "c": "CRAPI"
+        },
+        "respuesta_correcta": null
+    },
+    {
+        "numero": 85,
+        "pregunta": "Señale cuál de las siguientes respuestas corresponde con un framework de desarrollo específico para implementación de la lógica de negocio en una aplicación web multicapa:",
+        "opciones": {
+            "a": "Qbates",
+            "b": "Mybatis",
+            "d": "JSF"
+        },
+        "respuesta_correcta": null
+    },
+    {
+        "numero": 86,
+        "pregunta": "En relación a Java y JavaScript indique la respuesta FALSA:",
+        "opciones": {
+            "a": "JavaScript es un lenguaje de programación posterior a Java.",
+            "c": "JavaScript es un lenguaje interpretado, y Java es compilado.",
+            "d": "JavaScript es estándar, Java no."
+        },
+        "respuesta_correcta": null
+    },
+    {
+        "numero": 87,
+        "pregunta": "En un modelo cliente-servidor de comunicaciones, ¿qué entendemos por JSON?",
+        "opciones": {
+            "b": "Java Object Notation: es un formato ligero de intercambio de datos. Leerlo y escribirlo es simple para humanos, mientras que para las máquinas es simple interpretarlo y generarlo.",
+            "c": "JavaScript Open Notation: es un formato ligero de intercambio de datos. Leerlo y escribirlo es simple para humanos, mientras que para las máquinas es simple interpretarlo y generarlo.",
+            "d": "Java Open Notation: es un formato ligero de intercambio de datos. Leerlo y escribirlo es simple para humanos, mientras que para las máquinas es simple interpretarlo y generarlo."
+        },
+        "respuesta_correcta": null
+    },
+    {
+        "numero": 88,
+        "pregunta": "En JavaScript, ¿cómo se forma la sentencia correcta para eliminar una cookie llamada '_userxmd'?",
+        "opciones": {
+            "b": "document.cookie =",
+            "c": "document.cookie._userxmd.delete()",
+            "d": "document.cookie.delete(_userxmd)"
+        },
+        "respuesta_correcta": null
+    },
+    {
+        "numero": 89,
+        "pregunta": "Indique cuál de los siguientes es un valor JSON válido:",
+        "opciones": {
+            "a": "hola'",
+            "c": "nombre:juan",
+            "d": "nombre:\"juan\""
+        },
+        "respuesta_correcta": null
+    },
+    {
+        "numero": 90,
+        "pregunta": "¿Cuál es la etiqueta de comienzo de un fichero PHP?",
+        "opciones": {
+            "a": "`<php`",
+            "c": "`<@`",
+            "d": "`<!`"
+        },
+        "respuesta_correcta": null
+    },
+    {
+        "numero": 91,
+        "pregunta": "El atributo de la etiqueta <jsp:useBean> encargado de especificar el ámbito o alcance que tendrá el bean es:",
+        "opciones": {
+            "a": "request",
+            "c": "class",
+            "d": "session"
+        },
+        "respuesta_correcta": null
+    },
+    {
+        "numero": 92,
+        "pregunta": "Recientemente se ha publicado la norma de calidad ISO 9000:2015. Al igual que la ISO 9000:2008 se basa en principios. Indique de los siguientes cuál NO es un principio de la ISO 9000:2015:",
+        "opciones": {
+            "a": "Enfoque al cliente.",
+            "b": "Liderazgo.",
+            "c": "Gestión de las relaciones."
+        },
+        "respuesta_correcta": null
+    },
+    {
+        "numero": 93,
+        "pregunta": "Señale la respuesta FALSA relativa a SQuaRE (Software Product Quality Requirements and Evaluation):",
+        "opciones": {
+            "a": "Permite la evaluación de la calidad del software.",
+            "b": "Su certificación es complementaria a ISO/IEC 15504-SPICE.",
+            "c": "Así se conoce a las normas de la familia ISO/IEC 25000."
+        },
+        "respuesta_correcta": null
+    },
+    {
+        "numero": 94,
+        "pregunta": "El modelo CMMI v1.3 en su representación por etapas establece:",
+        "opciones": {
+            "a": "4 niveles de capacidad que son: Incompleto, Realizado, Gestionado y Definido.",
+            "b": "4 niveles de madurez que son: Inicial, Realizado, Gestionado cualitativamente y en optimización.",
+            "d": "5 niveles de capacidad que son: Incompleto, Realizado, Definido, Gestionado cualitativamente y en optimización."
+        },
+        "respuesta_correcta": null
+    },
+    {
+        "numero": 95,
+        "pregunta": "Dentro de la especificación WAI-ARIA 1.0, ¿cuál de las siguientes opciones es un valor válido para el atributo role?",
+        "opciones": {
+            "a": "paragraph",
+            "b": "rowtitle",
+            "d": "anchor"
+        },
+        "respuesta_correcta": null
+    },
+    {
+        "numero": 96,
+        "pregunta": "De entre las siguientes, ¿qué herramienta sirve para evaluar la accesibilidad de una Web?",
+        "opciones": {
+            "a": "IndieUI: Independent User Interface.",
+            "c": "WAI-ARIA: Web Accessibility Initiative - Accessible Rich Internet Applications Suite.",
+            "d": "UAAG: User Agent Accessibility Guidelines."
+        },
+        "respuesta_correcta": null
+    },
+    {
+        "numero": 97,
+        "pregunta": "¿Quién desarrolló inicialmente la base de datos NoSQL Cassandra?",
+        "opciones": {
+            "a": "Apache.",
+            "c": "Apple.",
+            "d": "Twitter."
+        },
+        "respuesta_correcta": null
+    },
+    {
+        "numero": 98,
+        "pregunta": "Cuál de las siguientes afirmaciones sobre MongoDB es CORRECTA:",
+        "opciones": {
+            "a": "Permite el uso de instrucciones SQL.",
+            "b": "El equivalente en MongoDB a una tabla de un RDBMS se denomina Documento.",
+            "d": "Soporta transacciones sobre múltiples documentos."
+        },
+        "respuesta_correcta": null
+    },
+    {
+        "numero": 99,
+        "pregunta": "En relación al diseño de un Data Warehouse (DW), señale Ia respuesta incorecta:",
+        "opciones": {
+            "a": "Slicing: selecciona una dimensión en particular de un cubo determinado, cuyo resultado es un nuevo 'sub-cubo'.",
+            "b": "Rolling up: permite subir de nivel en la jerarquia, es lo contrario al drilling-down.",
+            "c": "Drilling down: es la navegación que permite ir de los datos resumidos a los datos detallados."
+        },
+        "respuesta_correcta": null
+    },
+    {
+        "numero": 100,
+        "pregunta": "¿Cuál es un framework Java inspirado en la tecnología Map-Reduce, que utiliza HDFS para el almacenamiento y está diseñado para escribir trabajos que procesan enormes cantidades de datos y que da muy buenos resultados en aplicaciones Big Data?",
+        "opciones": {
+            "a": "MongoDB.",
+            "b": "Pig Latin.",
+            "d": "Apache Cassandra."
+        },
+        "respuesta_correcta": null
+    },
+    {
+        "numero": 101,
+        "pregunta": "En AJAX, el objeto usado para recibir información del servidor web es:",
+        "opciones": {
+            "a": "XMLRequestObject",
+            "b": "AJAXRequest",
+            "c": "JSONRequest"
+        },
+        "respuesta_correcta": null
+    },
+    {
+        "numero": 102,
+        "pregunta": "La norma internacional cuyo objetivo es crear un estándar sobre pruebas de software que recoja y estandarice vocabulario, procesos, técnicas de documentación, etc del ciclo de vida de las pruebas es:",
+        "opciones": {
+            "a": "ISO/IEC 25000",
+            "b": "ISO/IEC 829",
+            "d": "ISO/IEC 9126"
+        },
+        "respuesta_correcta": null
+    },
+    {
+        "numero": 103,
+        "pregunta": "La ley cuya finalidad es reducir el acoplamiento en un sistema de información es la:",
+        "opciones": {
+            "a": "Ley de Amper.",
+            "c": "Ley de Moore.",
+            "d": "Ley de Hooke."
+        },
+        "respuesta_correcta": null
+    },
+    {
+        "numero": 104,
+        "pregunta": "Indique el producto de Microsoft que permite la administración de Ia configuración del cumplimiento y la administración integral de activos de servidores, equipos de escritorio, portátiles y dispositivos móviles:",
+        "opciones": {
+            "a": "System Center Data Protection Manager.",
+            "b": "System Center App Controller.",
+            "d": "System Center Orchestrator."
+        },
+        "respuesta_correcta": null
+    },
+    {
+        "numero": 105,
+        "pregunta": "Señale cuál de las siguientes respuestas se corresponde con el administrador de paquetes para sistemas RedHat y Fedora, entre otros:",
+        "opciones": {
+            "a": "dpkg",
+            "b": "apt-get",
+            "d": "zypper"
+        },
+        "respuesta_correcta": null
+    },
+    {
+        "numero": 106,
+        "pregunta": "Un archivo \".ocx\" es un:",
+        "opciones": {
+            "a": "archivo de almacenamiento flash.",
+            "c": "tipo de librerías de enlace dinámico compilado exclusivo de arquitecturas de 64 bits.",
+            "d": "archivo que contiene imágenes procedentes de una digitalización."
+        },
+        "respuesta_correcta": null
+    },
+    {
+        "numero": 107,
+        "pregunta": "¿A qué perfil profesional relacionado con las Tecnologías de Información le corresponde la gestión de las Directivas de Grupo (GPO) en el Directorio Activo de Microsoft Windows Server?",
+        "opciones": {
+            "a": "Administrador de Base de Datos.",
+            "b": "Analista Programador.",
+            "d": "Jefe de Proyecto."
+        },
+        "respuesta_correcta": null
+    },
+    {
+        "numero": 108,
+        "pregunta": "En el ámbito de las bases de datos Oracle, ANALYZE:",
+        "opciones": {
+            "b": "Es una herramienta de la base de datos con la que se realiza el análisis del modelo de datos.",
+            "c": "Es una herramienta de la base de datos con la que se realiza el diseño del modelo de datos.",
+            "d": "Es una vista ordinaria."
+        },
+        "respuesta_correcta": null
+    },
+    {
+        "numero": 109,
+        "pregunta": "Según el estándar IEEE 1219 para el mantenimiento del software, un cambio de tecnología pertenecería a un tipo de mantenimiento:",
+        "opciones": {
+            "a": "Preventivo.",
+            "b": "Correctivo.",
+            "c": "Perfectivo."
+        },
+        "respuesta_correcta": null
+    },
+    {
+        "numero": 110,
+        "pregunta": "¿Cuál es la fuente principal para calcular los tiempos estimados de recuperación de las actividades (RTO)?",
+        "opciones": {
+            "a": "Plan de Respuesta ante incidentes.",
+            "b": "Pruebas de stress.",
+            "c": "Plan de Comunicación de crisis."
+        },
+        "respuesta_correcta": null
+    },
+    {
+        "numero": 111,
+        "pregunta": "¿Cuál es el orden correcto de los niveles de prioridad del mensaje de la librería log4j de Apache Software Foundation?",
+        "opciones": {
+            "a": "ERROR, FATAL, INFO, WARN, DEBUG Y TRACE.",
+            "b": "ERROR, FATAL, INFO, WARN, TRACE y DEBUG.",
+            "d": "FATAL, ERROR, WARN, INFO, TRACE Y DEBUG."
+        },
+        "respuesta_correcta": null
+    },
+    {
+        "numero": 112,
+        "pregunta": "Señale la manera correcta de comentar una línea de código en un job JCL:",
+        "opciones": {
+            "a": "/*",
+            "c": "#",
+            "d": "//"
+        },
+        "respuesta_correcta": null
+    },
+    {
+        "numero": 113,
+        "pregunta": "Indique la afirmación correcta sobre la configuración de almacenamiento RAID 3:",
+        "opciones": {
+            "b": "Es la configuración más utilizada en la práctica.",
+            "c": "Distribuye los datos a nivel de bloque.",
+            "d": "Implementa el mirroring o espejo de discos."
+        },
+        "respuesta_correcta": null
+    },
+    {
+        "numero": 114,
+        "pregunta": "¿Cuál de las siguientes herramientas NO se emplea para realizar pruebas de carga?",
+        "opciones": {
+            "a": "Loadrunner.",
+            "b": "Jmeter.",
+            "c": "Webserver Stress Tool."
+        },
+        "respuesta_correcta": null
+    },
+    {
+        "numero": 115,
+        "pregunta": "En JCL (Job Control Language), el parámetro de la sentencia EXEC que especifica la cantidad de memoria que puede utilizar el paso se llama:",
+        "opciones": {
+            "b": "MEM.",
+            "c": "PERFORM.",
+            "d": "DYNAMNBR."
+        },
+        "respuesta_correcta": null
+    },
+    {
+        "numero": 116,
+        "pregunta": "El EtherType del protocolo FCoE (Fibre Channel Over Ethernet) es:",
+        "opciones": {
+            "b": "0x86DD",
+            "c": "0x0806",
+            "d": "0x809B"
+        },
+        "respuesta_correcta": null
+    },
+    {
+        "numero": 117,
+        "pregunta": "¿Cuál es la tercera ventana de funcionamiento para la fibra óptica?",
+        "opciones": {
+            "a": "850 nm",
+            "b": "1310 nm",
+            "c": "1480 nm"
+        },
+        "respuesta_correcta": null
+    },
+    {
+        "numero": 118,
+        "pregunta": "La velocidad de transmisión del cable de pares trenzados CAT6 empleado en el cableado de redes locales, es de:",
+        "opciones": {
+            "a": "Hasta 56 Mbps.",
+            "b": "Hasta 100 Mbps.",
+            "d": "Hasta 10 Gbps."
+        },
+        "respuesta_correcta": null
+    },
+    {
+        "numero": 119,
+        "pregunta": "El oid correspondiente a la mib-2 (o MIB-II) es:",
+        "opciones": {
+            "a": "1.3.6.1.1.1",
+            "c": "1.3.6.1.3.1",
+            "d": "1.3.6.1.4.1"
+        },
+        "respuesta_correcta": null
+    },
+    {
+        "numero": 120,
+        "pregunta": "¿Cuál de las siguientes herramientas podría usarse en una red con sistemas UNIX si queremos acceder a recursos comunes, asegurando que la lista de usuarios y grupos esté disponible en todas las máquinas clientes?",
+        "opciones": {
+            "a": "SRM",
+            "b": "UGMS",
+            "c": "RNUM"
+        },
+        "respuesta_correcta": null
+    },
+    {
+        "numero": 121,
+        "pregunta": "TCP Wrappers es un sistema que permite controlar el acceso a:",
+        "opciones": {
+            "b": "los servidores de una máquina UNIX. En concreto, permite filtrar conexiones no deseadas y permitir conexiones legítimas a un nivel muy bajo de la capa OSI por lo que podemos prescindir del uso de cortafuegos.",
+            "c": "cada servicio que está corriendo en una máquina UNIX. Para ello es necesario tener instalado el GUI o entorno gráfico que nos permite configurar cada una de las reglas.",
+            "d": "cada servicio que está corriendo en una máquina UNIX de manera remota. Es utilizado por los auditores de seguridad cuando se pretende interceptar paquetes TCP en una red. Se acompaña del uso de algún lenguaje de alto nivel como JAVA para su configuración."
+        },
+        "respuesta_correcta": null
+    },
+    {
+        "numero": 122,
+        "pregunta": "¿Cuál de los siguientes NO es un tipo de registro DNS válido?",
+        "opciones": {
+            "a": "MX",
+            "b": "SOA",
+            "c": "PTR"
+        },
+        "respuesta_correcta": null
+    },
+    {
+        "numero": 123,
+        "pregunta": "¿Cuál de las siguientes respuestas se corresponde con el número de puerto tcp 'bien conocido' para poder usar servicio de correo saliente POP3 sobre SSL (pop3s)?",
+        "opciones": {
+            "a": "295",
+            "c": "445",
+            "d": "725"
+        },
+        "respuesta_correcta": null
+    },
+    {
+        "numero": 124,
+        "pregunta": "La RFC 1918 regula los rangos de direcciones reservadas para redes privadas, según dicho RFC ¿cuál de los siguientes rangos sería INCORRECTO considerarlo como red privada?",
+        "opciones": {
+            "a": "10.0.0.0 a 10.255.255.255",
+            "b": "192.168.0.0 a 192.168.255.255",
+            "d": "172.16.0.0 a 172.31.255.255"
+        },
+        "respuesta_correcta": null
+    },
+    {
+        "numero": 125,
+        "pregunta": "¿Cuál de las siguientes NO sería una dirección válida IPv6?",
+        "opciones": {
+            "a": "FFED::BA98:3210:4562",
+            "b": "3FFE:FFFF::8:800:20C4:0",
+            "d": "3FFE:FFFF:0:CD30::/64"
+        },
+        "respuesta_correcta": null
+    },
+    {
+        "numero": 126,
+        "pregunta": "¿Qué protocolo utiliza traceroute para obtener la ruta que se sigue desde nuestro equipo hasta otro en Internet?",
+        "opciones": {
+            "a": "Ping",
+            "c": "PPP",
+            "d": "BGP"
+        },
+        "respuesta_correcta": null
+    },
+    {
+        "numero": 127,
+        "pregunta": "En el protocolo SNMP, los valores de comunidad por defecto son:",
+        "opciones": {
+            "a": "Para lectura 'Rmib' y para escritura 'Wmib'.",
+            "b": "Para lectura 'Rmib' y para escritura 'Writemib'.",
+            "d": "Para lectura 'rmis' y para escritura 'wmis'."
+        },
+        "respuesta_correcta": null
+    },
+    {
+        "numero": 128,
+        "pregunta": "El intervalo o la latencia de tiempo entre la última transacción de datos confirmada antes del error y los datos más recientes recuperados después del error se denomina:",
+        "opciones": {
+            "a": "Objetivo de tiempo de recuperación (RTO).",
+            "c": "Objetivo de nivel de recuperación (RLO).",
+            "d": "Objetivo de datos de recuperación (RDO)."
+        },
+        "respuesta_correcta": null
+    },
+    {
+        "numero": 129,
+        "pregunta": "El concepto de Green CPD está muy avanzado y se está convirtiendo en un referente. Una de las técnicas utilizadas es el Free Cooling. ¿En qué consiste?",
+        "opciones": {
+            "a": "Utilizar software libre en el control de la climatización.",
+            "b": "Utilizar temperaturas bajo cero para la climatización.",
+            "c": "Se trata del pasillo frío."
+        },
+        "respuesta_correcta": null
+    },
+    {
+        "numero": 130,
+        "pregunta": "La tecnología Frame Relay implementa mecanismos de notificación de saturación. ¿A qué se corresponde la representada por las siglas FECN?",
+        "opciones": {
+            "a": "Notificación de saturación fuera de banda.",
+            "b": "Notificación de la saturación explícita hacia atrás.",
+            "c": "En esta tecnología no se implementan estos mecanismos."
+        },
+        "respuesta_correcta": null
+    },
+    {
+        "numero": 131,
+        "pregunta": "¿Cuál de las siguientes afirmaciones es INCORRECTA cuando nos referimos a la tecnología NFC?",
+        "opciones": {
+            "a": "Trabaja en una banda que no requiere licencia para su uso.",
+            "b": "Es una tecnología inalámbrica.",
+            "d": "Su funcionamiento se basa en los campos electromagnéticos."
+        },
+        "respuesta_correcta": null
+    },
+    {
+        "numero": 132,
+        "pregunta": "El conjunto de protocolos estándares adoptados por el Internet Architecture Board (IAB), para proporcionar seguridad al correo electrónico sobre Internet se denomina:",
+        "opciones": {
+            "b": "CMS",
+            "c": "PGP",
+            "d": "S/MIME"
+        },
+        "respuesta_correcta": null
+    },
+    {
+        "numero": 133,
+        "pregunta": "Respecto al protocolo OCSP, es FALSO que:",
+        "opciones": {
+            "a": "Los mensajes OCSP son codificados en ASN.1.",
+            "b": "Está definido en el RFC 2560.",
+            "d": "Puede usar SMTP como mecanismo de transporte."
+        },
+        "respuesta_correcta": null
+    },
+    {
+        "numero": 134,
+        "pregunta": "¿Cómo se podrían mitigar los ataques XSS (Cross-Site Scripting) a una aplicación web?",
+        "opciones": {
+            "a": "Mediante el uso de certificados electrónicos.",
+            "c": "Mediante la creación de reglas que permite un cortafuegos tradicional.",
+            "d": "Mediante la configuración de listas de control de accesos (ACL)."
+        },
+        "respuesta_correcta": null
+    },
+    {
+        "numero": 135,
+        "pregunta": "¿Qué es la esteganografía?",
+        "opciones": {
+            "a": "Es equivalente al cifrado, especialmente en imágenes digitales, audio, ficheros y video digital.",
+            "b": "Es un tipo de troyano.",
+            "c": "Actualmente no se utiliza para el envío de información."
+        },
+        "respuesta_correcta": null
+    },
+    {
+        "numero": 136,
+        "pregunta": "¿Cuáles de los siguientes sistemas de criptografía pueden encontrarse dentro de la criptografía simétrica?",
+        "opciones": {
+            "a": "De métodos y de funciones.",
+            "c": "De ocultamiento y de resumen.",
+            "d": "De funciones y de flujo."
+        },
+        "respuesta_correcta": null
+    },
+    {
+        "numero": 137,
+        "pregunta": "El software que puede ejecutarse con máximos privilegios en el sistema infectado y que modifica el funcionamiento normal del S.O o de otras aplicaciones para ocultar su actividad, es denominado:",
+        "opciones": {
+            "a": "Spyware.",
+            "b": "Eavesdropping.",
+            "c": "Troyano."
+        },
+        "respuesta_correcta": null
+    },
+    {
+        "numero": 138,
+        "pregunta": "Cuál de los siguientes NO es una forma básica de funcionamiento o modo de operación con los bloques de mensajes en los algoritmos simétricos de cifrado:",
+        "opciones": {
+            "a": "Cipher Block Chainning (CBC).",
+            "b": "Cipher FeedBack (CFB).",
+            "c": "Output FeedBack (OFB)."
+        },
+        "respuesta_correcta": null
+    },
+    {
+        "numero": 139,
+        "pregunta": "Un protocolo para la conexión entre sistemas autónomos es:",
+        "opciones": {
+            "a": "ELP4 (Exterior linking protocol).",
+            "b": "SGP2 (Standalone gateway protocol).",
+            "d": "SLP2 (Standalone linking protocol)."
+        },
+        "respuesta_correcta": null
+    },
+    {
+        "numero": 140,
+        "pregunta": "Señale cuál de los siguientes es un lenguaje de consulta sobre grafos RDF en la web semántica:",
+        "opciones": {
+            "a": "RDFQL",
+            "b": "SWL",
+            "d": "SQLWS"
+        },
+        "respuesta_correcta": null
+    },
+    {
+        "numero": 141,
+        "pregunta": "La web semántica utiliza mecanismos que ayudan a convertir la web en una infraestructura global en la que es posible compartir, y reutilizar datos y documentos entre diferentes tipos de usuarios. Indicar el INCORRECTO:",
+        "opciones": {
+            "a": "OWL",
+            "b": "SPARQL",
+            "c": "RDF"
+        },
+        "respuesta_correcta": null
+    },
+    {
+        "numero": 142,
+        "pregunta": "¿Qué es una \"zona NGA blanca\"?",
+        "opciones": {
+            "a": "Zona en la que existe una sola red de nueva generación (NGA).",
+            "b": "Zona en la que ya existe más de una NGA o van a desplegarse en los próximos 3 años.",
+            "c": "Zona en la que ya existe o va a desplegarse una sola NGA en los próximos 3 años."
+        },
+        "respuesta_correcta": null
+    },
+    {
+        "numero": 143,
+        "pregunta": "El estándar del ADSL2+ (ADSL2 Plus) es:",
+        "opciones": {
+            "a": "ITU G.993.3",
+            "b": "ITU G.992.4",
+            "d": "ITU G.993.6"
+        },
+        "respuesta_correcta": null
+    },
+    {
+        "numero": 144,
+        "pregunta": "¿Cuál de los siguientes NO es un método válido de petición SIP según la especificación RFC 3261?",
+        "opciones": {
+            "b": "OPTIONS",
+            "c": "INVITE",
+            "d": "REGISTER"
+        },
+        "respuesta_correcta": null
+    },
+    {
+        "numero": 145,
+        "pregunta": "Asterisk es:",
+        "opciones": {
+            "a": "Una antena parabólica de tipo Cassegrain que se caracteriza por llevar un segundo reflector cerca de su foco, el cual refleja la onda radiada desde el dispositivo radiante hacia el reflector en las antenas transmisoras.",
+            "b": "La evolución del protocolo de autenticación Kerberos para sistemas en la nube.",
+            "c": "Un algoritmo de búsqueda creado y utilizado por Google."
+        },
+        "respuesta_correcta": null
+    },
+    {
+        "numero": 146,
+        "pregunta": "La especificación del Institute of Electrical and Electronics Engineers (IEEE) para acceso inalámbrico de banda ancha móvil o MBWA, es la:",
+        "opciones": {
+            "a": "IEEE 802.19",
+            "c": "IEEE 802.21",
+            "d": "IEEE 802.22"
+        },
+        "respuesta_correcta": null
+    },
+    {
+        "numero": 147,
+        "pregunta": "¿A partir de qué generación empieza la telefonia móvil digital?",
+        "opciones": {
+            "a": "OG IMTS (lmproved Mobile Telephone System).",
+            "b": "IG TACS (Total Access Communication System).",
+            "d": "3G GPRS (Generat Packet Radio Service)."
+        },
+        "respuesta_correcta": null
+    },
+    {
+        "numero": 148,
+        "pregunta": "¿Qué modulación usa el estándar HSPA+?",
+        "opciones": {
+            "a": "BPSK",
+            "c": "ADPCM",
+            "d": "FSK"
+        },
+        "respuesta_correcta": null
+    },
+    {
+        "numero": 149,
+        "pregunta": "¿Cuál es la velocidad nominal de transmisión para los sistemas High Speed Circuit Switched Data (HSCSD)?",
+        "opciones": {
+            "a": "157,6 Kbit/s",
+            "c": "33,4 Kbit/s",
+            "d": "384,6 Kbit/s"
+        },
+        "respuesta_correcta": null
+    },
+    {
+        "numero": 150,
+        "pregunta": "Señale qué estándar wifi del IEEE está especialmente diseñado para uso en redes que permitan la comunicación en entornos entre vehículos:",
+        "opciones": {
+            "a": "802.11Qay",
+            "b": "802.11n",
+            "d": "802.11ve"
+        },
+        "respuesta_correcta": null
+    },
+    {
+        "numero": 151,
+        "pregunta": "WPS (Wifi Protected Setup) define los mecanismos a través de los que los diferentes dispositivos de la red obtienen las credenciales (SSID y PSK), necesarias para iniciar el proceso de autenticación. ¿Cuál de las siguientes configuraciones WPS para el intercambio de credenciales es FALSA?",
+        "opciones": {
+            "b": "PBC",
+            "c": "NFC",
+            "d": "USB"
+        },
+        "respuesta_correcta": null
+    },
+    {
+        "numero": 152,
+        "pregunta": "En relación con el estándar 802.11ac señale la opción INCORRECTA:",
+        "opciones": {
+            "a": "puede funcionar con 80 MHz o incluso 160 MHz.",
+            "b": "se conoce como WIFI 5G o WiFi Gigabit, y es una mejora del IEEE 802.11n.",
+            "d": "los componentes utilizados consumen menos energía que los utilizados en el estándar 802.11n."
+        },
+        "respuesta_correcta": null
+    },
+    {
+        "numero": 153,
+        "pregunta": "El estándar utilizado para la transmisión de la señal de televisión en la red de televisión digital terrestre es:",
+        "opciones": {
+            "a": "PAL B/G",
+            "c": "DVB-C",
+            "d": "DOCSIS 3.0"
+        },
+        "respuesta_correcta": null
+    },
+    {
+        "numero": 154,
+        "pregunta": "Es una herramienta para virtualizar un equipo:",
+        "opciones": {
+            "a": "Jaikoz.",
+            "b": "Websphere.",
+            "c": "Toad."
+        },
+        "respuesta_correcta": null
+    },
+    {
+        "numero": 155,
+        "pregunta": "¿Qué término NO aparece el RFC 3775 \"Mobility Support in IPv6\"?",
+        "opciones": {
+            "a": "Correspondent node.",
+            "b": "L3 handover.",
+            "c": "Home agent."
+        },
+        "respuesta_correcta": null
+    },
+    {
+        "numero": 156,
+        "pregunta": "Señale la respuesta FALSA sobre los códigos QR:",
+        "opciones": {
+            "a": "Es un tipo de código de barras bidimensional.",
+            "c": "Fue estandarizado internacionalmente por ISO con el ISO/IEC18004.",
+            "d": "Se identifica por su forma cuadrada y por los tres cuadros ubicados en las esquinas superiores e inferior izquierda."
+        },
+        "respuesta_correcta": null
+    }
+]
