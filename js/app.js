@@ -4,7 +4,15 @@ let audioAvailable=new Set(),topicFilter='all';const audioHrefFor=n=>new URL(`as
 function state(){try{return {...fresh(),...JSON.parse(localStorage.getItem(KEY)||'{}')}}catch{return fresh()}}
 function persist(s){localStorage.setItem(KEY,JSON.stringify(s));renderStats()}
 function view(name){document.querySelectorAll('.view').forEach(x=>x.classList.remove('active-view'));$(`#view-${name}`).classList.add('active-view');document.querySelectorAll('.nav-item').forEach(x=>x.classList.toggle('active',x.dataset.view===name));if(name==='fallos')renderReview();if(name==='audios')refreshAudioLibrary();window.scrollTo({top:0,behavior:'smooth'})}
-document.querySelectorAll('[data-view]').forEach(x=>x.addEventListener('click',()=>view(x.dataset.view)));document.querySelector('#opposition-switch')?.addEventListener('change',e=>{if(e.target.value==='gva'&&CONFIG.exams===false)window.location.href='index.html';if(e.target.value==='age')window.location.href='age.html';if(e.target.value==='admin-age')window.location.href='admin-age.html';if(e.target.value==='gsi-age')window.location.href='gsi-age.html';if(e.target.value==='admin-gva')window.location.href='admin-gva.html'});document.querySelectorAll('[data-go]').forEach(x=>x.addEventListener('click',()=>view(x.dataset.go)));
+document.querySelectorAll('[data-view]').forEach(x=>x.addEventListener('click',()=>view(x.dataset.view)));document.querySelector('#opposition-switch')?.addEventListener('change',e=>{if(e.target.value==='gva'&&CONFIG.exams===false)window.location.href='index.html';if(e.target.value==='age')window.location.href='age.html';if(e.target.value==='admin-age')window.location.href='admin-age.html';if(e.target.value==='gsi-age')window.location.href='gsi-age.html';if(e.target.value==='admin-gva')window.location.href='admin-gva.html'});
+const gvaOppositionSwitch = document.querySelector('#opposition-switch');
+if (gvaOppositionSwitch && ![...gvaOppositionSwitch.options].some(option => option.value === 'admin-gva')) {
+  const adminOption = document.createElement('option');
+  adminOption.value = 'admin-gva';
+  adminOption.textContent = 'Administrativo GVA';
+  gvaOppositionSwitch.append(adminOption);
+}
+document.querySelectorAll('[data-go]').forEach(x=>x.addEventListener('click',()=>view(x.dataset.go)));
 function sourceList(t){return [['Bases · Anexo IV (DOGV)',DOGV],...t.src.map(k=>S[k]),...(t.extra||[])]}
 function topicStudy(s,n){return {status:s.done.includes(n)?'done':'pending',rating:0,read:false,testAttempts:0,...(s.topicProgress?.[n]||{}),status:s.topicProgress?.[n]?.status||(s.done.includes(n)?'done':'pending')}}function renderStats(){const s=state(),completed=topics.filter(t=>topicStudy(s,t.n).status==='done').length;$('#topics-done').textContent=completed;$('#topic-progress').style.width=`${completed/topics.length*100}%`;
 $('#answered-count').textContent=s.stats.answered;$('#correct-count').textContent=s.stats.correct;$('#missed-count').textContent=s.wrong.length;$('#error-badge').textContent=s.wrong.length;
@@ -143,21 +151,11 @@ function renderReview(){const area=$('#review-area'),s=state();renderAttemptHist
 document.querySelectorAll('[data-review]').forEach(b=>b.addEventListener('click',()=>{const q=state().wrong.find(x=>x.id===b.dataset.review),choice=Number(b.dataset.answer),ok=choice===q.correct;document.querySelectorAll(`[data-review="${q.id}"]`).forEach((x,i)=>{x.disabled=true;if(i===q.correct)x.classList.add('correct');else if(i===choice)x.classList.add('incorrect')});if(ok){const st=state();st.wrong=st.wrong.filter(x=>x.id!==q.id);persist(st);$(`#review-${q.id}`).innerHTML='<p class="feedback good">¡Bien! Pregunta repasada y retirada de pendientes.</p>';setTimeout(renderReview,900)}else $(`#review-${q.id}`).innerHTML='<p class="feedback bad">Todavía no. Revisa la explicación y vuelve a intentarlo en otro repaso.</p>'}))}
 renderTopics();renderStats();if(CONFIG.audios!==false)refreshAudioLibrary();openTopicFromHash();
 
-const gvaOppositionSwitch = document.querySelector('#opposition-switch');
 if (gvaOppositionSwitch && ![...gvaOppositionSwitch.options].some(option => option.value === 'admin-age')) {
   const administrativeOption = document.createElement('option');
   administrativeOption.value = 'admin-age';
   administrativeOption.textContent = 'Administrativo AGE';
   gvaOppositionSwitch.append(administrativeOption);
-}
-gvaOppositionSwitch?.addEventListener('change', event => {
-  if (event.target.value === 'admin-gva') window.location.href = 'admin-gva.html';
-});
-if (gvaOppositionSwitch && ![...gvaOppositionSwitch.options].some(option => option.value === 'admin-gva')) {
-  const adminOption = document.createElement('option');
-  adminOption.value = 'admin-gva';
-  adminOption.textContent = 'Administrativo GVA';
-  gvaOppositionSwitch.append(adminOption);
 }
 if (gvaOppositionSwitch && ![...gvaOppositionSwitch.options].some(option => option.value === 'valencia')) {
   const valenciaOption = document.createElement('option');
