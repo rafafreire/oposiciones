@@ -1,6 +1,6 @@
 # OpoGVA · Auxiliar administrativo C2-01
 
-Aplicación web estática para estudiar varias oposiciones administrativas e informáticas. Incluye la convocatoria 70/26 de la Generalitat Valenciana, cuerpos de la Administración General del Estado y el Ayuntamiento de València.
+Aplicación web estática para estudiar varias oposiciones administrativas e informáticas. Incluye la convocatoria 70/26 de Auxiliar y la 58/26 de Administrativo de la Generalitat Valenciana, cuerpos de la Administración General del Estado y el Ayuntamiento de València.
 
 ## Uso
 
@@ -8,10 +8,11 @@ Abre `index.html` en el navegador. No requiere instalación. El avance se guarda
 
 ## Incluye
 
-- Selector entre las oposiciones GVA, Auxiliar AGE, Administrativo AGE, Ayuntamiento de València y Gestión de Sistemas e Informática AGE, con progreso separado para cada una.
+- Selector entre Auxiliar y Administrativo GVA, Auxiliar AGE, Administrativo AGE, Ayuntamiento de València y Gestión de Sistemas e Informática AGE, con progreso separado para cada una.
 - Preparación del Cuerpo General Administrativo AGE (C1), ingreso libre, con el programa de 45 temas de la convocatoria 2026 y progreso independiente.
 - Temario archivado de la convocatoria 2025, cuestionarios oficiales modelos A y B en JSON, plantillas provisionales en JSON y PDF.
 - Los 24 temas del Anexo IV de GVA, agrupados en parte general y especial.
+- Los 35 temas de Administrativo GVA (convocatoria 58/26), con apuntes completos cargados desde los Markdown de `OPOSICIONES/ADMIN GVA/TEMARIO`, progreso independiente y dos preguntas de práctica por tema.
 - Temario AGE para los 28 temas, con visor de lectura y apuntes locales de los bloques I y II.
 - Programa oficial GSI AGE de ingreso libre (OEP 2025), con 57 temas en cuatro bloques, doce cuestionarios históricos en JSON y plantillas INAP de 2008, 2011, 2013, 2018, 2019, 2022 y 2024.
 - Temario del Ayuntamiento de València con 21 temas completos en los bloques I y II.
@@ -30,6 +31,7 @@ Las preguntas de práctica son material didáctico, no preguntas oficiales. Los 
 
 - [Orden 9/2026, convocatoria 70/26, DOGV núm. 10331 (PDF)](https://dogv.gva.es/datos/2026/03/27/pdf/2026_8071_es.pdf)
 - [Ficha oficial de la convocatoria en la Sede GVA](https://sede.gva.es/es/detall-ocupacio-publica?id_emp=110135)
+- [Ficha oficial de Administrativo GVA, convocatoria 58/26](https://sede.gva.es/es/detall-ocupacio-publica?id_emp=110206&id_info=info_basica)
 - [Convocatoria AGE 2025 en el BOE (Anexo I)](https://boe.es/buscar/doc.php?id=BOE-A-2025-26262)
 - [Convocatoria 2026 para Administrativo AGE en el BOE (Anexo III)](https://boe.es/buscar/doc.php?id=BOE-A-2026-24839)
 - [Cuerpo General Administrativo AGE en el INAP](https://www.inap.es/es/seleccion/procesos-selectivos-de-cuerposescalas-generales/cuerpo-general-administrativo-de-la-administracion-del-estado)
@@ -44,6 +46,6 @@ El repositorio incluye un flujo de GitHub Actions que publica la aplicación al 
 2. En el repositorio, abre **Settings → Pages** y selecciona **GitHub Actions** como origen de publicación.
 3. Cuando termine el flujo **Publicar OpoGVA en GitHub Pages** en la pestaña **Actions**, usa la URL que muestra **Settings → Pages** para abrir la app desde cualquier dispositivo.
 
-El flujo publica las pantallas, los datos integrados, los PDF de exámenes necesarios y los apuntes de AGE, GSI AGE y València. Los MP3 son opcionales: consulta [GENERAR_AUDIO_MP3.md](./GENERAR_AUDIO_MP3.md) para generarlos. Si el repositorio es público, el sitio y su contenido también serán accesibles públicamente.
+El flujo publica las pantallas, los datos integrados, los PDF de exámenes necesarios y los apuntes de ADMIN GVA, AGE, GSI AGE y València. El paquete de apuntes de ADMIN GVA se regenera desde los Markdown con `python scripts/generate_admin_materials.py`. Los MP3 son opcionales: consulta [GENERAR_AUDIO_MP3.md](./GENERAR_AUDIO_MP3.md) para generarlos. Si el repositorio es público, el sitio y su contenido también serán accesibles públicamente.
 
 El progreso se guarda en el almacenamiento local del navegador. Se conserva en cada dispositivo, pero no se sincroniza entre ellos.

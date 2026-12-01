@@ -298,10 +298,18 @@ $gsi('#opposition-switch-gsi').addEventListener('change', event => {
     age: 'age.html',
     'admin-age': 'admin-age.html',
     valencia: 'valencia.html',
-    'gsi-age': 'gsi-age.html'
+    'gsi-age': 'gsi-age.html',
+    'admin-gva': 'admin-gva.html'
   };
   window.location.href = destinations[event.target.value];
 });
+const gsiOppositionSwitch = document.querySelector('#opposition-switch-gsi');
+if (gsiOppositionSwitch && ![...gsiOppositionSwitch.options].some(option => option.value === 'admin-gva')) {
+  const adminOption = document.createElement('option');
+  adminOption.value = 'admin-gva';
+  adminOption.textContent = 'Administrativo GVA';
+  gsiOppositionSwitch.append(adminOption);
+}
 $gsi('#gsi-start-test').addEventListener('click', gsiStartTest);
 
 gsiRenderTopics();
