@@ -280,15 +280,80 @@ function openTopicQuestions(number) {
     const format=popup.document.querySelector('#question-export-format').value;
     const scope=popup.document.querySelector('#question-export-scope').value;
     const status=popup.document.querySelector('#question-export-status');
-    const exportTask=popup.opener?.exportQuestionBank?.(format,scope,number,status);
-    if(exportTask?.finally){exportButton.disabled=true;exportTask.finally(()=>{exportButton.disabled=false;});}
+    const exportTask=CONFIG.localTopicQuestions
+      ? popup.opener?.exportLocalTopicQuestionBank?.(format,scope,number,status)
+      : popup.opener?.exportQuestionBank?.(format,scope,number,status);
+    if(exportTask?.finally){
+      exportButton.disabled=true;
+      exportTask.catch(error=>{
+        console.error('No se pudieron exportar las preguntas.',error);
+        if(status)status.textContent=error.message;
+      }).finally(()=>{exportButton.disabled=false;});
+    }else if(status)status.textContent='No se pudo iniciar la exportación.';
   });
 
   if(CONFIG.localTopicQuestions){
     const questions=topic?.qs||[];
     const status=popup.document.querySelector('#status'),container=popup.document.querySelector('#questions');
     status.textContent=`${questions.length} preguntas de repaso · banco local ADMIN GVA`;
-    container.innerHTML=questions.length?questions.map((question,index)=>`<article class="question"><div class="meta">ADMIN GVA · Tema ${String(number).padStart(2,'0')} · Pregunta ${index+1}</div><h2>${escape(question.q)}</h2><ul class="options">${question.opts.map((option,optionIndex)=>`<li><span class="letter">${String.fromCharCode(65+optionIndex)}</span>${escape(option)}</li>`).join('')}</ul><details class="answer"><summary>Ver respuesta y explicación</summary><p><strong>Respuesta correcta: ${String.fromCharCode(65+question.correct)}</strong></p><p>${escape(question.why)}</p></details></article>`).join(''):'<p class="empty">Todavía no hay preguntas de repaso para este tema.</p>';
+    container.innerHTML=questions.length?questions.map((question,index)=>{
+      const questionText=`${question.q} ${question.why||''}`;
+      const articleMatch=questionText.match(/art(?:ículo)?\.?\s*(\d+(?:\.\d+)*)/i);
+      const sourceLabels=(topic?.src||[]).map(key=>S[key]?.[0]).filter(Boolean);
+      const lawMatch=questionText.match(/(?:Constitución(?: Española)?|Estatut d['’]Autonomia|(?:Ley|Ley Orgánica|Real Decreto Legislativo)\s+\d{1,4}\/\d{4}|LO\s+\d+\/\d{4})/i);
+      const law=lawMatch?.[0]||sourceLabels[0]||'Normativa del tema';
+      const reference=articleMatch
+        ? `<button type="button" class="study-reference" data-study-article="${number}" data-reference="${escape(`${law} artículo ${articleMatch[1]}`)}" aria-haspopup="true"><strong>Artículo para estudiar:</strong> ${escape(`${law} · Artículo ${articleMatch[1]}`)}<small>Pulsa para leerlo</small></button>`
+        : '';
+      return `<article class="question"><div class="meta">ADMIN GVA · Tema ${String(number).padStart(2,'0')} · Pregunta ${index+1}</div><h2>${escape(question.q)}</h2><ul class="options">${question.opts.map((option,optionIndex)=>`<li><span class="letter">${String.fromCharCode(65+optionIndex)}</span>${escape(option)}</li>`).join('')}</ul>${reference}<details class="answer"><summary>Ver respuesta y explicación</summary><p><strong>Respuesta correcta: ${String.fromCharCode(65+question.correct)}</strong></p><p>${escape(question.why)}</p></details></article>`;
+    }).join(''):'<p class="empty">Todavía no hay preguntas de repaso para este tema.</p>';
+    const tooltip=popup.document.createElement('aside');
+    tooltip.className='article-tooltip';
+    tooltip.setAttribute('role','tooltip');
+    tooltip.hidden=true;
+    popup.document.body.appendChild(tooltip);
+    let hideTimer,activeButton;
+    const hideTooltip=force=>{
+      if(!force&&activeButton?.dataset.pinned==='true')return;
+      hideTimer=popup.setTimeout(()=>{
+        tooltip.hidden=true;
+        activeButton?.setAttribute('aria-expanded','false');
+      },160);
+    };
+    const showTooltip=button=>{
+      activeButton=button;
+      popup.clearTimeout(hideTimer);
+      let text='';
+      try{text=popup.opener?.getStudyArticleText?.(number,button.dataset.reference)||''}
+      catch(error){
+        console.error('No se pudo cargar el artículo para estudiar.',error);
+        text='No se pudo cargar el texto del artículo. Comprueba que los apuntes están disponibles.';
+      }
+      const escapedText=escape(text||'No se ha encontrado el texto literal de este artículo en los apuntes de ninguno de los temas.');
+      const paragraphs=escapedText.split(/\n{2,}/).map(part=>`<p>${part.replace(/(^|\n)#{1,6}\s+/g,'$1').replace(/\*\*(.+?)\*\*/g,'<strong>$1</strong>').replace(/\n/g,'<br>')}</p>`).join('');
+      tooltip.innerHTML=`<strong>${escape(button.dataset.reference)}</strong>${paragraphs}`;
+      tooltip.hidden=false;
+      const rect=button.getBoundingClientRect(),width=Math.min(480,popup.innerWidth-24);
+      tooltip.style.width=`${width}px`;
+      tooltip.style.left=`${Math.max(12,Math.min(rect.left,popup.innerWidth-width-12))}px`;
+      tooltip.style.top=`${Math.max(12,Math.min(rect.bottom+8,popup.innerHeight-tooltip.offsetHeight-12))}px`;
+      button.setAttribute('aria-expanded','true');
+    };
+    container.querySelectorAll('[data-study-article]').forEach(button=>{
+      button.dataset.pinned='false';
+      button.addEventListener('mouseenter',()=>{button.dataset.pinned='false';showTooltip(button)});
+      button.addEventListener('focus',()=>showTooltip(button));
+      button.addEventListener('mouseleave',()=>hideTooltip(false));
+      button.addEventListener('blur',()=>hideTooltip(false));
+      button.addEventListener('click',()=>{
+        button.dataset.pinned=button.dataset.pinned==='true'?'false':'true';
+        if(button.dataset.pinned==='true')showTooltip(button);
+        else hideTooltip(true);
+      });
+    });
+    tooltip.addEventListener('mouseenter',()=>popup.clearTimeout(hideTimer));
+    tooltip.addEventListener('mouseleave',()=>hideTooltip(false));
+    popup.document.addEventListener('keydown',event=>{if(event.key==='Escape')hideTooltip(true)});
     return;
   }
   fetch(new URL('OPOSICIONES/AUX ADM GVA/EXAMENES/banco_agrupado_por_temario.json', location.href), {cache:'no-store'})
@@ -377,6 +442,43 @@ function exportQuestionText(value) {
   return String(value ?? '').replace(/\[\[HIGHLIGHT\]\]|\[\[\/HIGHLIGHT\]\]/g,'').replace(/\[\[EXAM-REF:[^\]]+\]\]/g,'').trim();
 }
 
+function exportLocalTopicQuestionBank(format,scope='topic',topicNumber=null,statusNode=null) {
+  const selectedTopics=scope==='topic'
+    ? topics.filter(topic=>Number(topic.n)===Number(topicNumber))
+    : topics;
+  const records=selectedTopics.flatMap(topic=>(topic.qs||[]).map((question,index)=>({topic,question,index})));
+  const topicInfo=selectedTopics[0];
+  const title=scope==='topic'&&topicInfo
+    ? `Tema ${String(topicInfo.n).padStart(2,'0')} — ${exportQuestionText(topicInfo.title)}`
+    : 'Banco de preguntas — Administrativo GVA';
+  const filename=scope==='topic'
+    ? `OpoGVA-admin-tema-${String(topicNumber).padStart(2,'0')}-preguntas`
+    : 'OpoGVA-admin-preguntas-temario';
+  const plain=exportQuestionText;
+  const markdown=[`# ${title}`,'',`${records.length} preguntas de repaso del banco local ADMIN GVA.`,''];
+  const text=[title.toUpperCase(),'',`${records.length} preguntas de repaso del banco local ADMIN GVA.`,''];
+  const htmlQuestions=[];
+  records.forEach(({topic,question,index})=>{
+    const heading=`Tema ${String(topic.n).padStart(2,'0')} · Pregunta ${index+1}`;
+    const options=(question.opts||[]).map((option,optionIndex)=>[String.fromCharCode(65+optionIndex),plain(option)]);
+    markdown.push(`## ${heading}`,'',plain(question.q),'',...options.map(([letter,option])=>`- **${letter}:** ${option}`),'',`**Respuesta correcta:** ${String.fromCharCode(65+question.correct)}`,'',`**Explicación:** ${plain(question.why)}`,'');
+    text.push('',heading,plain(question.q),...options.map(([letter,option])=>`${letter}) ${option}`),'',`Respuesta correcta: ${String.fromCharCode(65+question.correct)}`,`Explicación: ${plain(question.why)}`,'-'.repeat(72));
+    htmlQuestions.push(`<article><h2>${escapeHtml(heading)}</h2><p>${escapeHtml(question.q)}</p><ul>${options.map(([letter,option])=>`<li><strong>${letter}.</strong> ${escapeHtml(option)}</li>`).join('')}</ul><p><strong>Respuesta correcta:</strong> ${String.fromCharCode(65+question.correct)}</p><p><strong>Explicación:</strong> ${escapeHtml(question.why)}</p></article>`);
+  });
+
+  if(statusNode)statusNode.textContent='Preparando preguntas...';
+  let content,mime,extension;
+  if(format==='md'){content=markdown.join('\n');mime='text/markdown;charset=utf-8';extension='md'}
+  else if(format==='txt'){content='\uFEFF'+text.join('\n');mime='text/plain;charset=utf-8';extension='txt'}
+  else if(format==='doc'){
+    content=`\uFEFF<!doctype html><html lang="es"><head><meta charset="utf-8"><title>${escapeHtml(title)}</title><style>body{font:11pt/1.5 Arial,sans-serif;color:#222}h1{font-size:20pt}article{margin:18px 0 25px;page-break-inside:avoid}li{margin:4px 0}</style></head><body><h1>${escapeHtml(title)}</h1>${htmlQuestions.join('')}</body></html>`;
+    mime='application/msword;charset=utf-8';extension='doc';
+  }else throw new Error('Formato de exportación no válido.');
+  downloadQuestionFile(`${filename}.${extension}`,content,mime);
+  if(statusNode)statusNode.textContent=`${records.length} preguntas preparadas.`;
+  return Promise.resolve();
+}
+
 function exportQuestionBank(format, scope='all', topicNumber=null, statusNode=null) {
   const status=statusNode||document.querySelector('#question-export-status');
   let printWindow=null;
@@ -438,6 +540,7 @@ function downloadQuestionFile(filename,content,type) {
 }
 
 window.exportQuestionBank=exportQuestionBank;
+window.exportLocalTopicQuestionBank=exportLocalTopicQuestionBank;
 
 
 

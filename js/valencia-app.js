@@ -59,6 +59,7 @@ let valenciaTest = [];
 let valenciaIndex = 0;
 let valenciaSession = { right: 0, wrong: 0 };
 let valenciaTopicCache = new Map();
+let valenciaMarkdownCache = new Map();
 
 function valenciaState() {
   try {
@@ -150,7 +151,10 @@ function valenciaRenderTopics() {
         <label>Progreso<select data-vlc-status="${topic.n}"><option value="pending" ${progress.status === 'pending' ? 'selected' : ''}>Pendiente</option><option value="progress" ${progress.status === 'progress' ? 'selected' : ''}>En curso</option><option value="done" ${progress.status === 'done' ? 'selected' : ''}>Estudiado</option></select></label>
         <label>Autoevaluación<select data-vlc-rating="${topic.n}"><option value="0" ${!progress.rating ? 'selected' : ''}>Sin valorar</option>${[1, 2, 3, 4, 5].map(rating => `<option value="${rating}" ${progress.rating === rating ? 'selected' : ''}>${rating} · ${['', 'Inicial', 'Básico', 'En progreso', 'Buen dominio', 'Lo domino'][rating]}</option>`).join('')}</select></label>
       </div>
-      <button type="button" class="secondary-button" data-vlc-open="${topic.n}">Abrir tema completo ↗</button>
+      <div class="topic-card-actions">
+        <button type="button" class="secondary-button" data-vlc-open="${topic.n}">Abrir tema completo ↗</button>
+        <button type="button" class="secondary-button" data-vlc-open-questions="${topic.n}" ${valenciaQuestions.length ? '' : 'disabled'}>Preguntas${valenciaQuestions.length ? ` · ${valenciaQuestions.filter(question => question.topicNumber === topic.n).length}` : ''} ↗</button>
+      </div>
     </article>`;
   }).join('');
 
@@ -169,6 +173,7 @@ function valenciaRenderTopics() {
     valenciaRenderTopics();
   }));
   document.querySelectorAll('[data-vlc-open]').forEach(button => button.addEventListener('click', () => valenciaOpenTopic(Number(button.dataset.vlcOpen))));
+  document.querySelectorAll('[data-vlc-open-questions]').forEach(button => button.addEventListener('click', () => valenciaOpenTopicQuestions(Number(button.dataset.vlcOpenQuestions))));
 }
 
 function valenciaInlineMarkdown(text) {
@@ -294,18 +299,96 @@ function valenciaRenderArticleCards(html) {
   }).join('');
 }
 
-async function valenciaLoadTopic(number) {
-  if (valenciaTopicCache.has(number)) return valenciaTopicCache.get(number);
+async function valenciaLoadTopicMarkdown(number) {
+  if (valenciaMarkdownCache.has(number)) return valenciaMarkdownCache.get(number);
   const block = number <= 10 ? 'BLOQUE I' : 'BLOQUE II';
   const file = `OPOSICIONES/AUX ADM AYUNT VALENCIA/TEMARIO/${block}/TEMA ${String(number).padStart(2, '0')}.md`;
   const response = await fetch(new URL(file, location.href), { cache: 'no-cache' });
   if (!response.ok) throw new Error(`No se pudo cargar el Tema ${number}: HTTP ${response.status}`);
   const markdown = await response.text();
+  valenciaMarkdownCache.set(number, markdown);
+  return markdown;
+}
+
+async function valenciaLoadTopic(number) {
+  if (valenciaTopicCache.has(number)) return valenciaTopicCache.get(number);
+  const markdown = await valenciaLoadTopicMarkdown(number);
   const cleanMarkdown = markdown.replace(/^# Tema \d+:[^\r\n]*\r?\n+/, '');
   const html = valenciaRenderArticleCards(valenciaMarkdownToHtml(cleanMarkdown));
   valenciaTopicCache.set(number, html);
   return html;
 }
+
+function valenciaQuestionArticleReference(question) {
+  const prompt = String(question.q || '');
+  const text = `${prompt} ${question.why || ''}`;
+  const article = text.match(/\b(?:art(?:í|i)culo|arts?\.?)\s*(\d+(?:\.\d+)*)/i);
+  if (!article) return '';
+  const law = prompt.match(/Constitución(?: Española)?|Ley Orgánica\s+\d{1,4}\/\d{4}|Ley\s+\d{1,4}\/\d{4}|Real Decreto(?: Legislativo)?\s+\d{1,4}\/\d{4}|Estatuto de Autonomía(?: de la Comunidad Valenciana)?|Reglamento Municipal de Participación Ciudadana|Reglamento Orgánico(?: Municipal)?/i);
+  const fallbackLaws = {
+    1: 'Constitución Española',
+    2: 'Constitución Española',
+    4: 'Estatuto de Autonomía de la Comunidad Valenciana',
+    6: 'Ley 39/2015',
+    7: 'Ley 39/2015',
+    8: 'Ley 39/2015',
+    10: 'Ley 40/2015'
+  };
+  const lawName = law?.[0] || fallbackLaws[question.topicNumber];
+  return lawName ? `${lawName} · Artículo ${article[1]}` : `Artículo ${article[1]}`;
+}
+
+function valenciaNormalizeText(text) {
+  return String(text || '').toLocaleLowerCase('es').normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+}
+
+window.getValenciaStudyArticleText = async function(topicNumbers, reference) {
+  const article = String(reference || '').match(/art(?:í|i)culo\.?\s*(\d+(?:\.\d+)*)/i);
+  if (!article) return '';
+  const lawName = String(reference).split(/\s*[·–-]\s*art/i)[0].trim();
+  const lawNumber = lawName.match(/\d{1,4}\/\d{4}/);
+  const normalizedLaw = valenciaNormalizeText(lawName);
+  const requested = article[1];
+  const numbers = [...new Set((Array.isArray(topicNumbers) ? topicNumbers : [topicNumbers])
+    .map(Number).filter(number => Number.isInteger(number) && number >= 1 && number <= valenciaTopics.length))];
+
+  for (const number of numbers) {
+    const markdown = await valenciaLoadTopicMarkdown(number);
+    const sections = markdown.split(/(?=^##\s+)/m);
+    const matchingSections = sections.filter(section => {
+      const heading = valenciaNormalizeText((section.match(/^##\s+(.+)$/m) || ['', ''])[1]);
+      if (lawNumber) return heading.includes(valenciaNormalizeText(lawNumber[0]));
+      if (normalizedLaw.includes('constituci')) return heading.includes('constituci');
+      if (normalizedLaw.includes('estatuto')) return heading.includes('estatuto') || heading.includes('autonomia');
+      if (normalizedLaw.includes('reglamento')) return heading.includes('reglamento') || heading.includes('participacion');
+      return heading.includes(normalizedLaw);
+    });
+
+    for (const section of matchingSections) {
+      const lines = section.split(/\r?\n/);
+      let target = requested;
+      const findArticle = numberText => lines.findIndex(line => {
+        const match = line.match(/^#{3,6}\s*Art(?:í|i)culo\.?\s*(\d+(?:\.\d+)*)\b/i);
+        return match && match[1] === numberText;
+      });
+      let start = findArticle(target);
+      while (start < 0 && target.includes('.')) {
+        target = target.slice(0, target.lastIndexOf('.'));
+        start = findArticle(target);
+      }
+      if (start < 0) continue;
+      let end = lines.findIndex((line, index) => index > start && (
+        /^#{3,6}\s*Art(?:í|i)culo\.?\s*\d+/i.test(line) || /^##\s+/.test(line)
+      ));
+      if (end < 0) end = lines.length;
+      return lines.slice(start, end)
+        .join('\n')
+        .replace(/^#{3,6}\s*Art(?:í|i)culo\.?\s*\d+(?:\.\d+)*\s*/im, '')
+        .trim();
+    }
+  }
+  return '';
+};
 
 function valenciaReaderPage(topic, content) {
   const speechScript = new URL('js/topic-reader-speech.js', location.href).href;
@@ -335,6 +418,183 @@ function valenciaOpenTopic(number) {
     reader.document.close();
   });
 }
+
+function valenciaOpenTopicQuestions(topicNumber, returnWindow = window) {
+  const topic = valenciaTopics.find(item => item.n === topicNumber);
+  if (!topic) return;
+  const popup = window.open('', '_blank');
+  if (!popup) {
+    alert('El navegador ha bloqueado la ventana. Permite las ventanas emergentes para ver las preguntas.');
+    return;
+  }
+
+  popup.document.open();
+  popup.document.write(`<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Preguntas · València · Tema ${String(topicNumber).padStart(2, '0')}</title><style>
+    *{box-sizing:border-box}body{margin:0;background:#f5f7f2;color:#263328;font:15px/1.65 system-ui,-apple-system,"Segoe UI",sans-serif}.bar{position:sticky;top:0;z-index:10;background:#fff;border-bottom:1px solid #e5ebe3;padding:10px max(18px,calc((100vw - 900px)/2));display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;color:#55705a;font-size:12px}.bar button{border:1px solid #dce8da;background:#f5f8f3;color:#286342;border-radius:7px;padding:8px 11px;font-weight:600;cursor:pointer}.bar button:disabled{opacity:.55;cursor:wait}.tools{display:flex;align-items:end;gap:9px;flex-wrap:wrap}.tools label{display:grid;gap:4px;color:#6d7b6e;font-size:10px}.tools select,.tools button{min-height:36px;border:1px solid #dce8da;border-radius:7px;background:#f5f8f3;color:#286342;padding:7px 10px;font:600 11px system-ui}.tools button{cursor:pointer}.tools button:disabled{opacity:.55;cursor:wait}main{max-width:900px;margin:30px auto;padding:0 18px 50px}.eyebrow{color:#718071;font-size:10px;font-weight:700;letter-spacing:1px;text-transform:uppercase}h1{font-size:30px;line-height:1.2;margin:6px 0}header p{color:#718071}.question{background:#fff;border:1px solid #e5ebe3;border-radius:12px;padding:20px;margin:12px 0}.meta{font-size:10px;color:#718071;letter-spacing:.5px}.question h2{font-size:16px;line-height:1.5;margin:10px 0 14px}.options{list-style:none;padding:0;margin:0;display:grid;gap:7px}.options li{padding:10px 12px;border:1px solid #e7ebe4;border-radius:8px}.letter{display:inline-grid;place-items:center;width:22px;height:22px;margin-right:7px;border-radius:6px;background:#f0f5ee;color:#34764d;font-weight:700;font-size:11px}.answer{margin-top:12px;border-top:1px solid #eff1ec;padding-top:10px}.answer summary{cursor:pointer;color:#286342;font-size:12px;font-weight:700}.answer p{font-size:13px;color:#566256}.empty{padding:16px;background:#fff5ee;border-radius:9px;color:#805b34}.study-reference{display:block;width:100%;margin-top:12px;padding:10px 12px;border:1px solid #dce8da;border-left:3px solid #78a47b;border-radius:7px;background:#f1f6ef;color:#405943;text-align:left;font:inherit;cursor:pointer}.study-reference strong{display:block;color:#286342;font-size:10px;text-transform:uppercase;letter-spacing:.45px}.study-reference small{display:block;margin-top:4px;color:#708572;font-size:10px}.article-tooltip{position:fixed;z-index:20;max-width:calc(100vw - 24px);max-height:min(60vh,520px);overflow:auto;padding:14px 16px;border:1px solid #cbdcc9;border-radius:10px;background:#fff;box-shadow:0 10px 32px #2633282b;color:#334336;font-size:13px;line-height:1.65}.article-tooltip[hidden]{display:none}.article-tooltip strong{display:block;margin-bottom:8px;color:#286342;font-size:12px}.article-tooltip p{margin:7px 0}#export-status{min-height:17px;font-size:10px}@media(max-width:600px){.bar{padding:10px 12px}.tools{width:100%}main{margin:20px auto;padding:0 12px 35px}h1{font-size:24px}.question{padding:15px}}
+  </style></head><body><div class="bar"><span>OpoGVA · Preguntas del temario</span><div class="tools"><label>Contenido<select id="scope"><option value="topic">Este tema</option><option value="all">Todo el banco</option></select></label><label>Formato<select id="format"><option value="md">Markdown (.md)</option><option value="doc">Word (.doc)</option><option value="txt">Texto (.txt)</option></select></label><button type="button" id="export" disabled>Exportar</button></div><button type="button" id="back">Volver al tema</button></div><main><header><p class="eyebrow">${valenciaEscape(topic.block)} · Tema ${String(topicNumber).padStart(2, '0')}</p><h1>${valenciaEscape(topic.title)}</h1><p id="status">Cargando las preguntas clasificadas automáticamente…</p><p id="export-status" aria-live="polite"></p></header><div id="questions"></div></main></body></html>`);
+  popup.document.close();
+  popup.document.querySelector('#back').addEventListener('click', () => {
+    if (!returnWindow.closed) returnWindow.focus();
+    popup.close();
+  });
+  const exportButton = popup.document.querySelector('#export');
+  exportButton.addEventListener('click', async () => {
+    try {
+      exportButton.disabled = true;
+      await popup.opener.exportValenciaQuestionBank(
+        popup.document.querySelector('#format').value,
+        popup.document.querySelector('#scope').value,
+        topicNumber,
+        popup.document.querySelector('#export-status')
+      );
+    } catch (error) {
+      console.error('No se pudieron exportar las preguntas de València.', error);
+      popup.document.querySelector('#export-status').textContent = error.message;
+    } finally {
+      exportButton.disabled = false;
+    }
+  });
+
+  const questions = valenciaQuestions.filter(question => question.topicNumber === topicNumber);
+  const unclassified = valenciaQuestions.filter(question => question.topicNumber === null).length;
+  popup.document.querySelector('#status').textContent = `${questions.length} preguntas asignadas a este tema · ${unclassified} de ${valenciaQuestions.length} preguntas siguen sin clasificar`;
+  const container = popup.document.querySelector('#questions');
+  if (!questions.length) {
+    container.innerHTML = '<p class="empty">No se han encontrado preguntas para este tema. La clasificación automática puede dejar preguntas sin asignar.</p>';
+    exportButton.disabled = false;
+    return;
+  }
+
+  container.innerHTML = questions.map(question => {
+    const options = question.opts.map((option, index) => `<li><span class="letter">${String.fromCharCode(65 + index)}</span>${valenciaEscape(option)}</li>`).join('');
+    const answer = String.fromCharCode(65 + question.correct);
+    const reference = question.studyReference
+      ? `<button type="button" class="study-reference" data-study-article="${valenciaEscape(question.studyReference)}" data-topic-number="${question.topicNumber}" aria-haspopup="true"><strong>Artículo para estudiar:</strong> ${valenciaEscape(question.studyReference)}<small>Pulsa para consultar los apuntes</small></button>`
+      : '';
+    return `<article class="question"><div class="meta">Examen Ayuntamiento de València 2025 · Pregunta ${valenciaEscape(question.number)}</div><h2>${valenciaEscape(question.q)}</h2><ul class="options">${options}</ul>${reference}<details class="answer"><summary>Ver respuesta y explicación</summary><p><strong>Respuesta correcta: ${answer}</strong></p><p>${valenciaEscape(question.why)}</p></details></article>`;
+  }).join('');
+
+  exportButton.disabled = false;
+  const tooltip = popup.document.createElement('aside');
+  tooltip.className = 'article-tooltip';
+  tooltip.setAttribute('role', 'tooltip');
+  tooltip.hidden = true;
+  popup.document.body.append(tooltip);
+  let hideTimer;
+  let activeButton;
+  const hideTooltip = force => {
+    if (!force && activeButton?.dataset.pinned === 'true') return;
+    popup.clearTimeout(hideTimer);
+    hideTimer = popup.setTimeout(() => {
+      tooltip.hidden = true;
+      activeButton?.setAttribute('aria-expanded', 'false');
+    }, 140);
+  };
+  const showTooltip = async button => {
+    activeButton = button;
+    popup.clearTimeout(hideTimer);
+    tooltip.replaceChildren();
+    const title = popup.document.createElement('strong');
+    title.textContent = button.dataset.studyArticle;
+    const message = popup.document.createElement('p');
+    message.textContent = 'Cargando el texto desde los apuntes…';
+    tooltip.append(title, message);
+    tooltip.hidden = false;
+    try {
+      const text = await popup.opener.getValenciaStudyArticleText(
+        [Number(button.dataset.topicNumber)],
+        button.dataset.studyArticle
+      );
+      if (activeButton !== button || popup.closed) return;
+      message.textContent = text || 'No se encontró el texto literal de este artículo en los apuntes de este tema. Consulta la normativa oficial.';
+    } catch (error) {
+      console.error('No se pudo cargar el artículo para estudiar.', error);
+      if (activeButton === button) message.textContent = 'No se pudo cargar el texto del artículo. Comprueba que los apuntes estén disponibles.';
+    }
+    if (activeButton !== button || popup.closed) return;
+    const rect = button.getBoundingClientRect();
+    const width = Math.min(480, popup.innerWidth - 24);
+    tooltip.style.width = `${width}px`;
+    tooltip.style.left = `${Math.max(12, Math.min(rect.left, popup.innerWidth - width - 12))}px`;
+    tooltip.style.top = `${Math.max(12, Math.min(rect.bottom + 8, popup.innerHeight - tooltip.offsetHeight - 12))}px`;
+    button.setAttribute('aria-expanded', 'true');
+  };
+  container.querySelectorAll('[data-study-article]').forEach(button => {
+    button.dataset.pinned = 'false';
+    button.addEventListener('mouseenter', () => showTooltip(button));
+    button.addEventListener('focus', () => showTooltip(button));
+    button.addEventListener('mouseleave', () => hideTooltip(false));
+    button.addEventListener('blur', () => hideTooltip(false));
+    button.addEventListener('click', () => {
+      button.dataset.pinned = button.dataset.pinned === 'true' ? 'false' : 'true';
+      if (button.dataset.pinned === 'true') showTooltip(button);
+      else hideTooltip(true);
+    });
+  });
+  tooltip.addEventListener('mouseenter', () => popup.clearTimeout(hideTimer));
+  tooltip.addEventListener('mouseleave', () => hideTooltip(false));
+  popup.document.addEventListener('keydown', event => {
+    if (event.key === 'Escape') hideTooltip(true);
+  });
+}
+
+async function exportValenciaQuestionBank(format, scope, topicNumber, statusNode) {
+  if (statusNode) statusNode.textContent = 'Preparando preguntas…';
+  const records = scope === 'topic'
+    ? valenciaQuestions.filter(question => question.topicNumber === topicNumber)
+    : valenciaQuestions;
+  const topic = valenciaTopics.find(item => item.n === topicNumber);
+  const title = scope === 'topic' && topic
+    ? `Preguntas Auxiliar Administrativo València · Tema ${String(topicNumber).padStart(2, '0')} — ${topic.title}`
+    : 'Banco de preguntas Auxiliar Administrativo · Ayuntamiento de València';
+  const filename = scope === 'topic'
+    ? `OpoValencia-tema-${String(topicNumber).padStart(2, '0')}-preguntas`
+    : 'OpoValencia-preguntas-examen-2025';
+  const unclassified = scope === 'all' ? records.filter(question => question.topicNumber === null).length : 0;
+  const summary = `${records.length} preguntas${unclassified ? `; ${unclassified} sin clasificar por tema` : ''}.`;
+  const answerFor = question => String.fromCharCode(65 + question.correct);
+  const markdown = [`# ${title}`, '', summary, ''];
+  const plain = [title, '', summary, ''];
+  const html = [];
+  records.forEach(question => {
+    const heading = `Pregunta ${question.number} · Examen 2025`;
+    const options = question.opts.map((option, index) => [String.fromCharCode(65 + index), option]);
+    markdown.push(`## ${heading}`, '', question.q, '', ...options.map(([letter, option]) => `- **${letter}:** ${option}`), '', `**Respuesta correcta:** ${answerFor(question)}`, '', `**Explicación:** ${question.why}`, '', `**Artículo para estudiar:** ${question.studyReference || 'Sin referencia de artículo'}`, '');
+    plain.push('', heading, question.q, ...options.map(([letter, option]) => `${letter}) ${option}`), '', `Respuesta correcta: ${answerFor(question)}`, `Explicación: ${question.why}`, `Artículo para estudiar: ${question.studyReference || 'Sin referencia de artículo'}`, '-'.repeat(72));
+    html.push(`<article><h2>${valenciaEscape(heading)}</h2><p>${valenciaEscape(question.q)}</p><ul>${options.map(([letter, option]) => `<li><strong>${letter}.</strong> ${valenciaEscape(option)}</li>`).join('')}</ul><p><strong>Respuesta correcta:</strong> ${answerFor(question)}</p><p><strong>Explicación:</strong> ${valenciaEscape(question.why)}</p><p><strong>Artículo para estudiar:</strong> ${valenciaEscape(question.studyReference || 'Sin referencia de artículo')}</p></article>`);
+  });
+
+  let content;
+  let mime;
+  let extension;
+  if (format === 'md') {
+    content = markdown.join('\n');
+    mime = 'text/markdown;charset=utf-8';
+    extension = 'md';
+  } else if (format === 'txt') {
+    content = `\uFEFF${plain.join('\n')}`;
+    mime = 'text/plain;charset=utf-8';
+    extension = 'txt';
+  } else if (format === 'doc') {
+    content = `\uFEFF<!doctype html><html lang="es"><head><meta charset="utf-8"><title>${valenciaEscape(title)}</title><style>body{font:11pt/1.5 Arial,sans-serif;color:#222}article{margin:18px 0 25px;page-break-inside:avoid}li{margin:4px 0}</style></head><body><h1>${valenciaEscape(title)}</h1><p>${valenciaEscape(summary)}</p>${html.join('')}</body></html>`;
+    mime = 'application/msword;charset=utf-8';
+    extension = 'doc';
+  } else {
+    throw new Error('Formato de exportación no válido.');
+  }
+  const url = URL.createObjectURL(new Blob([content], { type: mime }));
+  const link = document.createElement('a');
+  link.href = url;
+  link.download = `${filename}.${extension}`;
+  document.body.append(link);
+  link.click();
+  link.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 60000);
+  if (statusNode) statusNode.textContent = `${records.length} preguntas preparadas.`;
+}
+
+window.openValenciaTopicQuestions = valenciaOpenTopicQuestions;
+window.exportValenciaQuestionBank = exportValenciaQuestionBank;
 
 function valenciaRenderReview() {
   const wrong = valenciaState().wrong;
@@ -433,20 +693,27 @@ async function valenciaLoadQuestionBank() {
     if (!item.pregunta || options.length < 2 || !options.some(([key]) => key === correctKey)) {
       throw new Error(`La pregunta ${item.numero} tiene opciones o respuesta incorrectas en el JSON.`);
     }
-    return {
+    const topicNumber = Number.isInteger(item.tema_numero) && item.tema_numero >= 1 && item.tema_numero <= valenciaTopics.length
+      ? item.tema_numero
+      : null;
+    const question = {
       id: `valencia-2025-${item.numero}`,
       number: item.numero,
       q: item.pregunta.replace(/^T\d+(?:\+\d+)*\s*[-–:]?\s*/i, '').trim(),
       opts: options.map(([, text]) => text),
       correct: options.findIndex(([key]) => key === correctKey),
-      why: item.explicacion || 'Consulta el PDF original y las bases de la convocatoria.'
+      why: item.explicacion || 'Consulta el PDF original y las bases de la convocatoria.',
+      topicNumber
     };
+    question.studyReference = valenciaQuestionArticleReference(question);
+    return question;
   });
   $vlc('#vlc-test-size').querySelector('[value="all"]').textContent = `Cuestionario completo · ${valenciaQuestions.length}`;
   $vlc('#vlc-start-test').disabled = false;
   $vlc('#vlc-start-test').textContent = 'Comenzar test →';
   $vlc('#vlc-start-full-exam').disabled = false;
   $vlc('#vlc-exam-status').textContent = `${valenciaQuestions.length} preguntas cargadas; todas incluyen una respuesta indicada y una explicación.`;
+  valenciaRenderTopics();
 }
 
 $vlc('#vlc-start-test').addEventListener('click', valenciaBeginTest);

@@ -11,7 +11,8 @@
                 "c": "Cualesquiera organismos públicos, entidades de derecho privado, y las Universidades Publicas."
             },
             "respuesta_correcta": "B",
-            "explicacion": "La respuesta correcta es la opción (B), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (B), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 10
         },
         {
             "numero": 2,
@@ -22,7 +23,8 @@
                 "c": "Renunciar a derechos."
             },
             "respuesta_correcta": "C",
-            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 6
         },
         {
             "numero": 3,
@@ -55,7 +57,8 @@
                 "c": "Las Administraciones Públicas deberán establecer modelos normalizados de uso obligatorio que permitan la presentación masiva de solicitudes, estos modelos podrán descargarse en las correspondientes sedes electrónicas."
             },
             "respuesta_correcta": "B",
-            "explicacion": "La respuesta correcta es la opción (B), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (B), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 7
         },
         {
             "numero": 6,
@@ -66,7 +69,8 @@
                 "c": "En los casos de prescripción, renuncia del derecho, caducidad del procedimiento o desistimiento de la solicitud, así como de desaparición sobrevenida del objeto del procedimiento, se dictará resolución que consistirá en la declaración de la circunstancia que concurra en cada caso, con indicación de los hechos producidos y las normas aplicables."
             },
             "respuesta_correcta": "C",
-            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 7
         },
         {
             "numero": 7,
@@ -77,7 +81,8 @@
                 "c": "Ninguna es correcta."
             },
             "respuesta_correcta": "C",
-            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 6
         },
         {
             "numero": 8,
@@ -88,7 +93,8 @@
                 "c": "Conocer las circunstancias del caso concreto y la conveniencia o no de iniciar el procedimiento."
             },
             "respuesta_correcta": "C",
-            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 7
         },
         {
             "numero": 9,
@@ -99,7 +105,8 @@
                 "c": "La propia iniciativa como forma de iniciación del procedimiento de oficio"
             },
             "respuesta_correcta": "C",
-            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 7
         },
         {
             "numero": 10,
@@ -110,7 +117,8 @@
                 "c": "El órgano competente podrá pronunciarse sobre las mismas, poniéndolo antes de manifiesto a aquéllos por un plazo no superior a quince días, para que formulen las alegaciones que estimen pertinentes y aporten, en su caso, los medios de prueba"
             },
             "respuesta_correcta": "C",
-            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 6
         },
         {
             "numero": 11,
@@ -121,7 +129,8 @@
                 "c": "Desde el día en que la lesión efectivamente se produjo."
             },
             "respuesta_correcta": "C",
-            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 7
         },
         {
             "numero": 12,
@@ -132,7 +141,8 @@
                 "c": "Ninguna es correcta"
             },
             "respuesta_correcta": "C",
-            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 6
         },
         {
             "numero": 13,
@@ -143,7 +153,8 @@
                 "c": "Quince días naturales desde la puesta a disposición de la notificación sin que acceda a su contenido."
             },
             "respuesta_correcta": "A",
-            "explicacion": "La respuesta correcta es la opción (A), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (A), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 7
         },
         {
             "numero": 14,
@@ -165,7 +176,8 @@
                 "c": "No suspenderán la tramitación del mismo, salvo la recusación"
             },
             "respuesta_correcta": "C",
-            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 8
         },
         {
             "numero": 16,
@@ -176,7 +188,8 @@
                 "c": "Los actos que resuelvan procedimientos de revisión de oficio de disposiciones o actos administrativos, recursos administrativos y procedimientos de arbitraje y los que declaren su inadmisión."
             },
             "respuesta_correcta": "C",
-            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 8
         },
         {
             "numero": 17,
@@ -187,7 +200,8 @@
                 "c": "Si se trata de resoluciones, el titular de la competencia debe autorizar una relación de las que haya dictado de forma verbal, con expresión de su contenido."
             },
             "respuesta_correcta": "C",
-            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 8
         },
         {
             "numero": 18,
@@ -198,7 +212,8 @@
                 "c": "Por el órgano administrativo competente para resolver, únicamente de oficio y de forma motivada."
             },
             "respuesta_correcta": "A",
-            "explicacion": "La respuesta correcta es la opción (A), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (A), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 7
         },
         {
             "numero": 19,
@@ -209,7 +224,8 @@
                 "c": "Desde el día en el que las Administraciones Publicas hayan ejercido su facultad de comprobación, control e inspección."
             },
             "respuesta_correcta": "A",
-            "explicacion": "La respuesta correcta es la opción (A), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (A), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 7
         },
         {
             "numero": 20,
@@ -220,7 +236,8 @@
                 "c": "No superior a quince días."
             },
             "respuesta_correcta": "C",
-            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 7
         },
         {
             "numero": 21,
@@ -231,7 +248,8 @@
                 "c": "Serán resueltos en veinte días, salvo que reste menos para su tramitación ordinaria. TEST AUXILIAR ADMINISTRATIVO 4"
             },
             "respuesta_correcta": "A",
-            "explicacion": "La respuesta correcta es la opción (A), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (A), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 7
         },
         {
             "numero": 22,
@@ -242,7 +260,8 @@
                 "c": "Existan razones de interés público o la falta de complejidad del procedimiento así lo aconsejen."
             },
             "respuesta_correcta": "C",
-            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 7
         },
         {
             "numero": 23,
@@ -253,7 +272,8 @@
                 "c": "a y b son correctas"
             },
             "respuesta_correcta": "C",
-            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 6
         },
         {
             "numero": 24,
@@ -264,7 +284,8 @@
                 "c": "Aquellos que sean constitutivos de infracción penal o se dicten como consecuencia de ésta."
             },
             "respuesta_correcta": "C",
-            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 8
         },
         {
             "numero": 25,
@@ -275,7 +296,8 @@
                 "c": "El transcurso del plazo máximo legal para resolver un procedimiento y notificar la resolución no se podrá suspender."
             },
             "respuesta_correcta": "C",
-            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 6
         },
         {
             "numero": 26,
@@ -286,7 +308,8 @@
                 "c": "en ningún caso"
             },
             "respuesta_correcta": "C",
-            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 7
         },
         {
             "numero": 27,
@@ -297,7 +320,8 @@
                 "c": "La Administración está obligada a dictar resolución expresa y a notificarla en todos los procedimientos cualquiera que sea su forma de iniciación, incluso en los casos de prescripción, renuncia del derecho, caducidad del procedimiento o desistimiento de la solicitud, así como de desaparición sobrevenida del objeto del procedimiento."
             },
             "respuesta_correcta": "C",
-            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 6
         },
         {
             "numero": 28,
@@ -308,7 +332,8 @@
                 "c": "Habrá lugar a la ejecución subsidiaria cuando se trate de actos que por no ser personalísimos puedan ser realizados por sujeto distinto del obligado."
             },
             "respuesta_correcta": "B",
-            "explicacion": "La respuesta correcta es la opción (B), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (B), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 8
         },
         {
             "numero": 29,
@@ -319,7 +344,8 @@
                 "c": "Los procedimientos de naturaleza sancionadora de podrán iniciar de oficio o a instancia de los interesados."
             },
             "respuesta_correcta": "B",
-            "explicacion": "La respuesta correcta es la opción (B), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (B), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 6
         },
         {
             "numero": 30,
@@ -330,7 +356,8 @@
                 "c": "En los supuestos en los que el procedimiento se hubiera paralizado por causa imputable al interesado, se interrumpirá el cómputo del plazo para resolver pero no para notificar la resolución."
             },
             "respuesta_correcta": "A",
-            "explicacion": "La respuesta correcta es la opción (A), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (A), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 8
         },
         {
             "numero": 31,
@@ -341,7 +368,8 @@
                 "c": "Si el plazo se fija en meses o años, si en el mes de vencimiento no hubiera día equivalente a aquel en que comienza el cómputo, se entenderá que el plazo expira el siguiente día hábil"
             },
             "respuesta_correcta": "C",
-            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 7
         },
         {
             "numero": 32,
@@ -352,7 +380,8 @@
                 "c": "Ninguna respuesta es correcta."
             },
             "respuesta_correcta": "C",
-            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 8
         },
         {
             "numero": 33,
@@ -363,7 +392,8 @@
                 "c": "cuando el acto tenga por destinatario a una pluralidad indeterminada de personas"
             },
             "respuesta_correcta": "B",
-            "explicacion": "La respuesta correcta es la opción (B), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (B), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 7
         },
         {
             "numero": 34,
@@ -374,7 +404,8 @@
                 "c": "En cualquier caso"
             },
             "respuesta_correcta": "B",
-            "explicacion": "La respuesta correcta es la opción (B), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (B), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 7
         },
         {
             "numero": 35,
@@ -385,7 +416,8 @@
                 "c": "Personas físicas."
             },
             "respuesta_correcta": "C",
-            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 6
         },
         {
             "numero": 36,
@@ -396,7 +428,8 @@
                 "c": "La presentación de una denuncia confiere la condición de interesado en el procedimiento."
             },
             "respuesta_correcta": "C",
-            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 7
         },
         {
             "numero": 37,
@@ -407,7 +440,8 @@
                 "c": "El órgano competente para iniciar el procedimiento considere que, de acuerdo con lo previsto en su normativa reguladora, existen elementos de juicio suficiente para calificar la infracción como leve."
             },
             "respuesta_correcta": "C",
-            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 7
         },
         {
             "numero": 38,
@@ -418,7 +452,8 @@
                 "c": "Las resoluciones que declaren la caducidad en los procedimientos iniciados a solicitud del interesado."
             },
             "respuesta_correcta": "C",
-            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 8
         },
         {
             "numero": 39,
@@ -429,7 +464,8 @@
                 "c": "Los que resuelvan los recursos de alzada interpuestos contra la desestimación por silencio administrativo de una solicitud por el transcurso del plazo en los procedimientos de concesión de becas. TEST AUXILIAR ADMINISTRATIVO 7"
             },
             "respuesta_correcta": "C",
-            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 7
         },
         {
             "numero": 40,
@@ -440,7 +476,8 @@
                 "c": "acceder y a obtener copia de los documentos contenidos en los procedimientos en los que tenga la condición de interesado"
             },
             "respuesta_correcta": "C",
-            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 6
         },
         {
             "numero": 41,
@@ -451,7 +488,8 @@
                 "c": "La realización de actuaciones administrativas fuera del tiempo establecido para ellas sólo implicará la anulabilidad del acto cuando así lo imponga la naturaleza del término o plazo."
             },
             "respuesta_correcta": "C",
-            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 8
         },
         {
             "numero": 42,
@@ -462,7 +500,8 @@
                 "c": "Cuando el denunciante haya participado en la comisión de una infracción de esta naturaleza y existan otros infractores, el órgano competente para resolver el procedimiento podrá eximir al denunciante del pago de la multa que le correspondería u otro tipo de sanción de carácter no pecuniario, cuando sea el primero en aportar elementos de prueba que permitan iniciar el procedimiento o comprobar la infracción, siempre y cuando en el momento de aportarse aquellos no se disponga de elementos suficientes para ordenar la misma y se repare el perjuicio causado."
             },
             "respuesta_correcta": "B",
-            "explicacion": "La respuesta correcta es la opción (B), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (B), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 7
         },
         {
             "numero": 43,
@@ -473,7 +512,8 @@
                 "c": "Los actos nulos o anulables que, sin embargo, contengan los elementos constitutivos de otro distinto, producirán los efectos de este."
             },
             "respuesta_correcta": "C",
-            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 8
         },
         {
             "numero": 44,
@@ -484,7 +524,8 @@
                 "c": "Los que tengan un contenido imposible."
             },
             "respuesta_correcta": "B",
-            "explicacion": "La respuesta correcta es la opción (B), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (B), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 8
         },
         {
             "numero": 45,
@@ -495,7 +536,8 @@
                 "c": "El sábado es un día hábil a efectos administrativos"
             },
             "respuesta_correcta": "A",
-            "explicacion": "La respuesta correcta es la opción (A), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (A), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 7
         },
         {
             "numero": 46,
@@ -506,7 +548,8 @@
                 "c": "Adicionalmente a lo establecido en el párrafo a, y de manera facultativa, las Administraciones podrán establecer otras formas de notificación complementarias a través de los restantes medios de difusión que excluirán la obligación de publicar en el correspondiente Diario oficial"
             },
             "respuesta_correcta": "A",
-            "explicacion": "La respuesta correcta es la opción (A), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (A), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 7
         },
         {
             "numero": 47,
@@ -517,7 +560,8 @@
                 "c": "todas son correctas"
             },
             "respuesta_correcta": "C",
-            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 7
         },
         {
             "numero": 48,
@@ -528,7 +572,8 @@
                 "c": "Todas las respuestas son correctas"
             },
             "respuesta_correcta": "C",
-            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 7
         },
         {
             "numero": 49,
@@ -539,7 +584,8 @@
                 "c": "Las notificaciones serán válidas siempre que permitan tener constancia de su envío o puesta a disposición, de la recepción o acceso por el interesado o su representante, de sus fechas u horas, del contenido íntegro, y de la identidad fidedigna del remitente y destinatario de la misma."
             },
             "respuesta_correcta": "C",
-            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 7
         },
         {
             "numero": 50,
@@ -550,7 +596,8 @@
                 "c": "Los interesados."
             },
             "respuesta_correcta": "C",
-            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 7
         },
         {
             "numero": 51,
@@ -583,7 +630,8 @@
                 "c": "En los procedimientos iniciados de oficio desde la comunicación del inicio a los interesados."
             },
             "respuesta_correcta": "A",
-            "explicacion": "La respuesta correcta es la opción (A), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (A), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 6
         },
         {
             "numero": 54,
@@ -594,7 +642,8 @@
                 "c": "Todas las respuestas son correctas"
             },
             "respuesta_correcta": "C",
-            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 7
         },
         {
             "numero": 55,
@@ -616,7 +665,8 @@
                 "c": "La resolución que se dicte no requerirá ser motivada"
             },
             "respuesta_correcta": "B",
-            "explicacion": "La respuesta correcta es la opción (B), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (B), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 6
         },
         {
             "numero": 57,
@@ -638,7 +688,8 @@
                 "c": "No tendrá otro efecto que la pérdida de su derecho al referido trámite"
             },
             "respuesta_correcta": "C",
-            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 6
         },
         {
             "numero": 59,
@@ -649,7 +700,8 @@
                 "c": "Si antes del vencimiento del plazo los interesados manifiestan su decisión de no efectuar alegaciones ni aportar nuevos documentos o justificaciones"
             },
             "respuesta_correcta": "C",
-            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 7
         },
         {
             "numero": 60,
@@ -660,7 +712,8 @@
                 "c": "Por resolución de un órgano adecuado por razón de la materia"
             },
             "respuesta_correcta": "B",
-            "explicacion": "La respuesta correcta es la opción (B), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (B), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 7
         },
         {
             "numero": 61,
@@ -693,7 +746,8 @@
                 "c": "La adopción de medidas provisionales puede llevase a cabo tanto de oficio como a instancia de parte."
             },
             "respuesta_correcta": "C",
-            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 6
         },
         {
             "numero": 64,
@@ -704,7 +758,8 @@
                 "c": "Cada Administración Pública podrá publicar los días en el que permanecerán abiertas las oficinas que prestarán asistencia para la presentación electrónica de documentos"
             },
             "respuesta_correcta": "A",
-            "explicacion": "La respuesta correcta es la opción (A), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (A), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 6
         },
         {
             "numero": 65,
@@ -715,7 +770,8 @@
                 "c": "Los organismos públicos vinculados o dependientes de cada Administración podrán disponer de su propio registro electrónico plenamente interoperable e interconectado con el Registro Electrónico General de la Administración de la que depende, organismo público o entidad vinculado o dependiente a éstos."
             },
             "respuesta_correcta": "B",
-            "explicacion": "La respuesta correcta es la opción (B), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (B), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 6
         },
         {
             "numero": 66,
@@ -726,7 +782,8 @@
                 "c": "Las disposiciones de creación de los registros electrónicos se publicarán en el diario oficial correspondiente y su texto íntegro deberá estar disponible para consulta en la sede electrónica de acceso al registro"
             },
             "respuesta_correcta": "B",
-            "explicacion": "La respuesta correcta es la opción (B), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (B), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 6
         },
         {
             "numero": 67,
@@ -737,7 +794,8 @@
                 "c": "Las entidades sin personalidad jurídica"
             },
             "respuesta_correcta": "C",
-            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 6
         },
         {
             "numero": 68,
@@ -748,7 +806,8 @@
                 "c": "No impedirá a los interesados interponer los recursos procedentes contra la resolución definitiva del procedimiento"
             },
             "respuesta_correcta": "C",
-            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 6
         },
         {
             "numero": 69,
@@ -759,7 +818,8 @@
                 "c": "Determinará la imposibilidad de continuar con el ejercicio del derecho o actividad afectada desde el momento en que se tenga constancia de tales hechos"
             },
             "respuesta_correcta": "C",
-            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 6
         },
         {
             "numero": 70,
@@ -770,7 +830,8 @@
                 "c": "En los procedimientos tramitados por las Administraciones de las Comunidades Autónomas y de las Entidades Locales, el uso de la lengua se ajustará a lo previsto en la legislación autonómica correspondiente."
             },
             "respuesta_correcta": "C",
-            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 6
         },
         {
             "numero": 71,
@@ -781,7 +842,8 @@
                 "c": "En los procedimientos en que se haya abierto un trámite de prueba art. 95"
             },
             "respuesta_correcta": "B",
-            "explicacion": "La respuesta correcta es la opción (B), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (B), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 7
         },
         {
             "numero": 72,
@@ -792,7 +854,8 @@
                 "c": "En los procedimientos relativos a derechos fundamentales"
             },
             "respuesta_correcta": "B",
-            "explicacion": "La respuesta correcta es la opción (B), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (B), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 7
         },
         {
             "numero": 73,
@@ -803,7 +866,8 @@
                 "c": "Salvo cuando se trate de un informe preceptivo, en cuyo caso se podrá suspender el transcurso del plazo máximo legal para resolver el procedimiento en los términos establecidos por esta ley"
             },
             "respuesta_correcta": "C",
-            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 6
         },
         {
             "numero": 74,
@@ -814,7 +878,8 @@
                 "c": "En el plazo de diez días, salvo que una disposición o el cumplimiento del resto de los plazos del procedimiento permita o exija otro plazo mayor o menor"
             },
             "respuesta_correcta": "C",
-            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 6
         },
         {
             "numero": 75,
@@ -825,7 +890,8 @@
                 "c": "Los informes serán emitidos preferentemente a través de medios electrónicos"
             },
             "respuesta_correcta": "B",
-            "explicacion": "La respuesta correcta es la opción (B), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (B), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 6
         },
         {
             "numero": 76,
@@ -836,7 +902,8 @@
                 "c": "Que en ningún caso podrá ser superior a veinte días"
             },
             "respuesta_correcta": "B",
-            "explicacion": "La respuesta correcta es la opción (B), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (B), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 6
         },
         {
             "numero": 77,
@@ -847,7 +914,8 @@
                 "c": "No requerirán de firma electrónica, los documentos electrónicos emitidos por las Administraciones Públicas que se publiquen con carácter meramente informativo, así como aquellos que no formen parte de un expediente administrativo. En todo caso, será necesario identificar el origen de estos documentos."
             },
             "respuesta_correcta": "C",
-            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 8
         },
         {
             "numero": 78,
@@ -858,7 +926,8 @@
                 "c": "Todas las respuestas son correctas."
             },
             "respuesta_correcta": "C",
-            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 6
         },
         {
             "numero": 79,
@@ -869,7 +938,8 @@
                 "c": "Cuando no figuren en el procedimiento ni sean tenidos en cuenta en la resolución otros hechos ni otras alegaciones y pruebas que las aducidas por el interesado"
             },
             "respuesta_correcta": "C",
-            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 7
         },
         {
             "numero": 80,
@@ -880,7 +950,8 @@
                 "c": "Los hechos que se planteen en el procedimiento que afecten a una pluralidad de interesados"
             },
             "respuesta_correcta": "C",
-            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 6
         },
         {
             "numero": 81,
@@ -891,7 +962,8 @@
                 "c": "Serán fácilmente accesibles a los interesados"
             },
             "respuesta_correcta": "C",
-            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 6
         },
         {
             "numero": 82,
@@ -902,7 +974,8 @@
                 "c": "Seguir los precedentes administrativos, llevando a cabo las actuaciones seguidas en casos similares"
             },
             "respuesta_correcta": "A",
-            "explicacion": "La respuesta correcta es la opción (A), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (A), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 7
         },
         {
             "numero": 83,
@@ -913,7 +986,8 @@
                 "c": "La petición no vincula al órgano competente para iniciar el procedimiento, si bien deberá comunicar al órgano que la hubiera formulado los motivos por los que, en su caso, no procede la iniciación"
             },
             "respuesta_correcta": "C",
-            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 6
         },
         {
             "numero": 84,
@@ -924,7 +998,8 @@
                 "c": "Será el titular de la unidad administrativa quien establezca el orden entre los expedientes, una vez ponderada la importancia de los asuntos a que cada uno se refiere"
             },
             "respuesta_correcta": "B",
-            "explicacion": "La respuesta correcta es la opción (B), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (B), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 6
         },
         {
             "numero": 85,
@@ -935,7 +1010,8 @@
                 "c": "En procedimientos de convalidación de estudios TEST AUXILIAR ADMINISTRATIVO 14"
             },
             "respuesta_correcta": "B",
-            "explicacion": "La respuesta correcta es la opción (B), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (B), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 7
         },
         {
             "numero": 86,
@@ -946,7 +1022,8 @@
                 "c": "Por quien vaya actuar como órgano instructor"
             },
             "respuesta_correcta": "A",
-            "explicacion": "La respuesta correcta es la opción (A), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (A), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 6
         },
         {
             "numero": 87,
@@ -957,7 +1034,8 @@
                 "c": "Podrá acarrear responsabilidades penales, civiles o administrativas"
             },
             "respuesta_correcta": "C",
-            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 6
         },
         {
             "numero": 88,
@@ -968,7 +1046,8 @@
                 "c": "Deberán estar recogidos de forma sintética y clara en la correspondiente declaración responsable"
             },
             "respuesta_correcta": "B",
-            "explicacion": "La respuesta correcta es la opción (B), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (B), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 6
         },
         {
             "numero": 89,
@@ -979,7 +1058,8 @@
                 "c": "Se impulsarán a instancia de parte"
             },
             "respuesta_correcta": "B",
-            "explicacion": "La respuesta correcta es la opción (B), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (B), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 6
         },
         {
             "numero": 90,
@@ -990,7 +1070,8 @@
                 "c": "La identificación del órgano sancionador"
             },
             "respuesta_correcta": "A",
-            "explicacion": "La respuesta correcta es la opción (A), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (A), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 6
         },
         {
             "numero": 91,
@@ -1001,7 +1082,8 @@
                 "c": "Transcurridos tres meses, se producirá la caducidad del mismo"
             },
             "respuesta_correcta": "C",
-            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 6
         },
         {
             "numero": 92,
@@ -1012,7 +1094,8 @@
                 "c": "Entre 5 y 10 días antes de aquel en que la práctica de la prueba vaya a tener lugar"
             },
             "respuesta_correcta": "A",
-            "explicacion": "La respuesta correcta es la opción (A), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (A), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 6
         },
         {
             "numero": 93,
@@ -1023,7 +1106,8 @@
                 "c": "No versen sobre materias no susceptibles de transacción"
             },
             "respuesta_correcta": "C",
-            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 7
         },
         {
             "numero": 94,
@@ -1034,7 +1118,8 @@
                 "c": "Se realizarán de oficio por el órgano que tramite el procedimiento, sin perjuicio del derecho de los interesados a proponer aquellas actuaciones que requieran su intervención o constituyan trámites legal o reglamentariamente establecidos"
             },
             "respuesta_correcta": "C",
-            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 7
         },
         {
             "numero": 95,
@@ -1045,7 +1130,8 @@
                 "c": "En los supuestos en los que el procedimiento se hubiera paralizado por causa imputable al interesado, se interrumpirá el cómputo del plazo para resolver y notificar la resolución."
             },
             "respuesta_correcta": "C",
-            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 7
         },
         {
             "numero": 96,
@@ -1056,7 +1142,8 @@
                 "c": "Deberán incorporar las firmas electrónicas que correspondan de acuerdo con lo previsto en la normativa aplicable."
             },
             "respuesta_correcta": "B",
-            "explicacion": "La respuesta correcta es la opción (B), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (B), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 6
         },
         {
             "numero": 97,
@@ -1067,7 +1154,8 @@
                 "c": "La Administración está obligada a dictar resolución expresa y a notificarla en todos los procedimientos, incluso en los supuestos de terminación por pacto o convenio, así como en los procedimientos relativos al ejercicio de derechos sometidos únicamente al deber de declaración responsable o comunicación a la Administración"
             },
             "respuesta_correcta": "C",
-            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 6
         },
         {
             "numero": 98,
@@ -1078,7 +1166,8 @@
                 "c": "Simplificación administrativa. TEST AUXILIAR ADMINISTRATIVO 16"
             },
             "respuesta_correcta": "C",
-            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 7
         },
         {
             "numero": 99,
@@ -1089,7 +1178,8 @@
                 "c": "Simplificación administrativa."
             },
             "respuesta_correcta": "C",
-            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 7
         },
         {
             "numero": 100,
@@ -1100,7 +1190,8 @@
                 "c": "Los actos administrativos producidos por silencio administrativo producen efectos desde el vencimiento del plazo máximo en el que debe dictarse y notificarse la resolución expresa sin que esta se haya producido, y su existencia puede ser acreditada por cualquier medio de prueba admitido en Derecho, incluido el certificado acreditativo del silencio producido, que se expedirá de oficio por el órgano competente para resolver en el plazo de diez días desde que expire el plazo máximo para resolver el procedimiento."
             },
             "respuesta_correcta": "A",
-            "explicacion": "La respuesta correcta es la opción (A), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (A), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 7
         },
         {
             "numero": 101,
@@ -1111,7 +1202,8 @@
                 "c": "Decidirá todas las cuestiones derivadas del mismo, aunque no necesariamente deberá decidir sobre todas las cuestiones planteadas por los interesados"
             },
             "respuesta_correcta": "A",
-            "explicacion": "La respuesta correcta es la opción (A), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (A), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 6
         },
         {
             "numero": 102,
@@ -1122,7 +1214,8 @@
                 "c": "Podrán presentarse dentro de un plazo posterior al inicio de la actividad cuando la legislación correspondiente lo prevea expresamente"
             },
             "respuesta_correcta": "C",
-            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 6
         },
         {
             "numero": 103,
@@ -1133,7 +1226,8 @@
                 "c": "10 días naturales desde la recepción de la solicitud en el registro electrónico de la Administración u Organismo competente"
             },
             "respuesta_correcta": "B",
-            "explicacion": "La respuesta correcta es la opción (B), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (B), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 6
         },
         {
             "numero": 104,
@@ -1144,7 +1238,8 @@
                 "c": "Los días declarados hábiles"
             },
             "respuesta_correcta": "C",
-            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 6
         },
         {
             "numero": 105,
@@ -1155,7 +1250,8 @@
                 "c": "Sólo en el caso de que el procedimiento se hubiera iniciado de oficio TEST AUXILIAR ADMINISTRATIVO 17"
             },
             "respuesta_correcta": "A",
-            "explicacion": "La respuesta correcta es la opción (A), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (A), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 6
         },
         {
             "numero": 106,
@@ -1166,7 +1262,8 @@
                 "c": "La resolución del procedimiento podrá o no dictarse electrónicamente, pero se notificará en todo caso a través de la sede electrónica del órgano que la dictó"
             },
             "respuesta_correcta": "A",
-            "explicacion": "La respuesta correcta es la opción (A), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (A), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 6
         },
         {
             "numero": 107,
@@ -1177,7 +1274,8 @@
                 "c": "En las oficinas de asistencia en materia de registros de cualquier país de la Unión Europea."
             },
             "respuesta_correcta": "C",
-            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 6
         },
         {
             "numero": 108,
@@ -1188,7 +1286,8 @@
                 "c": "Interrumpirán el plazo de prescripción"
             },
             "respuesta_correcta": "A",
-            "explicacion": "La respuesta correcta es la opción (A), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (A), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 6
         },
         {
             "numero": 109,
@@ -1199,7 +1298,8 @@
                 "c": "En los procedimientos en que la Administración ejercite potestades sancionadoras o, en general, de intervención, susceptibles de producir efectos desfavorables o de gravamen, se producirá la caducidad"
             },
             "respuesta_correcta": "A",
-            "explicacion": "La respuesta correcta es la opción (A), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (A), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 7
         },
         {
             "numero": 110,
@@ -1210,7 +1310,8 @@
                 "c": "La resolución, el desistimiento, la renuncia al derecho en que se funde la solicitud, y la declaración de caducidad, cuando tal declaración de caducidad no esté prohibida por el Ordenamiento Jurídico"
             },
             "respuesta_correcta": "A",
-            "explicacion": "La respuesta correcta es la opción (A), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (A), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 7
         },
         {
             "numero": 111,
@@ -1221,7 +1322,8 @@
                 "c": "La eficacia quedará demorada cuando así lo exija el contenido del acto o que este supeditada a su notificación, publicación o aprobación superior."
             },
             "respuesta_correcta": "C",
-            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 8
         },
         {
             "numero": 112,
@@ -1232,7 +1334,8 @@
                 "c": "La subsanación de la presentación presencial de solicitudes por los sujetos obligados a hacerlo electrónicamente sólo podrá hacerse por medios electrónicos. TEST AUXILIAR ADMINISTRATIVO 18"
             },
             "respuesta_correcta": "C",
-            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 6
         },
         {
             "numero": 113,
@@ -1243,7 +1346,8 @@
                 "c": "La emitida por un órgano administrativo jerárquicamente subordinado al competente para la iniciación del procedimiento"
             },
             "respuesta_correcta": "B",
-            "explicacion": "La respuesta correcta es la opción (B), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (B), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 7
         },
         {
             "numero": 114,
@@ -1254,7 +1358,8 @@
                 "c": "quienes ejerzan una actividad profesional para la que no se requiera colegiación obligatoria"
             },
             "respuesta_correcta": "C",
-            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 6
         },
         {
             "numero": 115,
@@ -1265,7 +1370,8 @@
                 "c": "Hechos, razones y petición en que se concrete la solicitud."
             },
             "respuesta_correcta": "B",
-            "explicacion": "La respuesta correcta es la opción (B), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (B), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 7
         },
         {
             "numero": 116,
@@ -1276,7 +1382,8 @@
                 "c": "Diez días."
             },
             "respuesta_correcta": "C",
-            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 7
         },
         {
             "numero": 117,
@@ -1287,7 +1394,8 @@
                 "c": "Los interesados podrán, en cualquier momento del procedimiento anterior al trámite de audiencia, aducir alegaciones, que serán tenidas en cuenta en la redacción de la propuesta de resolución."
             },
             "respuesta_correcta": "C",
-            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 7
         },
         {
             "numero": 118,
@@ -1298,7 +1406,8 @@
                 "c": "No inferior a quince días, ni superior a treinta."
             },
             "respuesta_correcta": "B",
-            "explicacion": "La respuesta correcta es la opción (B), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (B), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 7
         },
         {
             "numero": 119,
@@ -1309,7 +1418,8 @@
                 "c": "3 meses."
             },
             "respuesta_correcta": "B",
-            "explicacion": "La respuesta correcta es la opción (B), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (B), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 7
         },
         {
             "numero": 120,
@@ -1320,7 +1430,8 @@
                 "c": "Cuando las indemnizaciones reclamadas sean de cuantía superior a 50.000 euros. TEST AUXILIAR ADMINISTRATIVO 19"
             },
             "respuesta_correcta": "B",
-            "explicacion": "La respuesta correcta es la opción (B), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (B), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 7
         },
         {
             "numero": 121,
@@ -1331,7 +1442,8 @@
                 "c": "5 días."
             },
             "respuesta_correcta": "C",
-            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 7
         },
         {
             "numero": 122,
@@ -1342,7 +1454,8 @@
                 "c": "Podrá determinar la obligación del interesado de restituir la situación jurídica al momento previo al reconocimiento o al ejercicio del derecho o al inicio de la actividad correspondiente"
             },
             "respuesta_correcta": "C",
-            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 6
         },
         {
             "numero": 123,
@@ -1353,7 +1466,8 @@
                 "c": "La declaración responsable"
             },
             "respuesta_correcta": "C",
-            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 6
         },
         {
             "numero": 124,
@@ -1364,7 +1478,8 @@
                 "c": "El interesado una vez terminado la instrucción del procedimiento."
             },
             "respuesta_correcta": "A",
-            "explicacion": "La respuesta correcta es la opción (A), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (A), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 6
         },
         {
             "numero": 125,
@@ -1375,7 +1490,8 @@
                 "c": "La comparecencia de las personas en las oficinas públicas será obligatoria cuando este previsto por norma con rango legal."
             },
             "respuesta_correcta": "C",
-            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 7
         },
         {
             "numero": 126,
@@ -1386,7 +1502,8 @@
                 "c": "Todas son correctas."
             },
             "respuesta_correcta": "C",
-            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 7
         },
         {
             "numero": 127,
@@ -1397,7 +1514,8 @@
                 "c": "No cabe recurso TEST AUXILIAR ADMINISTRATIVO 20"
             },
             "respuesta_correcta": "C",
-            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 7
         },
         {
             "numero": 128,
@@ -1408,7 +1526,8 @@
                 "c": "Ninguna respuesta es correcta."
             },
             "respuesta_correcta": "C",
-            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 7
         },
         {
             "numero": 129,
@@ -1419,7 +1538,8 @@
                 "c": "Por denuncia"
             },
             "respuesta_correcta": "B",
-            "explicacion": "La respuesta correcta es la opción (B), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (B), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 6
         },
         {
             "numero": 130,
@@ -1430,7 +1550,8 @@
                 "c": "Contra el acuerdo de acumulación no procederá recurso alguno."
             },
             "respuesta_correcta": "C",
-            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 7
         },
         {
             "numero": 131,
@@ -1441,7 +1562,8 @@
                 "c": "Si los documentos, expedientes o partes de los mismos debieran surtir efectos en el territorio de una Comunidad Autónoma donde sea cooficial esa misma lengua distinta del castellano, la Administración Pública instructora deberá traducirlos al castellano"
             },
             "respuesta_correcta": "B",
-            "explicacion": "La respuesta correcta es la opción (B), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (B), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 6
         },
         {
             "numero": 132,
@@ -1474,7 +1596,8 @@
                 "c": "Los plazos expresados por horas se contarán de hora en hora y de minuto en minuto desde la hora y minuto en que tenga lugar la notificación o publicación del acto de que se trate y no podrán tener una duración superior a veinticuatro horas, en cuyo caso se expresarán en días."
             },
             "respuesta_correcta": "C",
-            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 7
         },
         {
             "numero": 135,
@@ -1485,7 +1608,8 @@
                 "c": "El medio elegido por la persona física para comunicarse con las Administraciones Públicas deberá mantenerse a lo largo de todo el procedimiento."
             },
             "respuesta_correcta": "A",
-            "explicacion": "La respuesta correcta es la opción (A), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (A), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 7
         },
         {
             "numero": 136,
@@ -1540,7 +1664,8 @@
                 "c": "la Ley 39/2015, del Procedimiento Administrativo Común, establece quiénes son los obligados a relacionarse por medios electrónicos con la Administración en su art. 14"
             },
             "respuesta_correcta": "A",
-            "explicacion": "La respuesta correcta es la opción (A), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (A), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 6
         },
         {
             "numero": 141,
@@ -1551,7 +1676,8 @@
                 "c": "Los actos de las Administraciones Públicas sujetos al Derecho Administrativo se presumirán válidos y producirán efectos desde el día siguiente a la fecha en que se dicten, salvo que en ellos se disponga otra cosa"
             },
             "respuesta_correcta": "C",
-            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 6
         },
         {
             "numero": 142,
@@ -1562,7 +1688,8 @@
                 "c": "La expedición de copias auténticas de documentos públicos notariales, registrales y judiciales, así como de los diarios oficiales, se regirá por la ley 39/2015"
             },
             "respuesta_correcta": "C",
-            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 6
         },
         {
             "numero": 143,
@@ -1573,7 +1700,8 @@
                 "c": "La Administración podrá convalidar los actos nulos y los anulables, subsanando los vicios de que adolezcan."
             },
             "respuesta_correcta": "C",
-            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 8
         },
         {
             "numero": 144,
@@ -1584,7 +1712,8 @@
                 "c": "A los solos efectos de entender cumplida la obligación de notificar dentro del plazo máximo de duración de los procedimientos, será suficiente la notificación que contenga, cuando menos, el texto íntegro de la resolución, así como el intento de notificación debidamente acreditado."
             },
             "respuesta_correcta": "C",
-            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 7
         },
         {
             "numero": 145,
@@ -1595,7 +1724,8 @@
                 "c": "Procedimiento de apremio."
             },
             "respuesta_correcta": "C",
-            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 8
         },
         {
             "numero": 146,
@@ -1606,7 +1736,8 @@
                 "c": "La administración actuante podrá consultar o recabar documentos que ya se encuentren en poder de la Administración actuante o hayan sido elaborados por cualquier otra Administración, salvo cuando la aportación del documento se exigiera en el marco del ejercicio de potestades sancionadoras o de inspección, en cuyo caso el interesado podrá oponerse a ello."
             },
             "respuesta_correcta": "C",
-            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 6
         },
         {
             "numero": 147,
@@ -1617,7 +1748,8 @@
                 "c": "La administración actuante podrá consultar o recabar documentos que ya se encuentren en poder de la Administración actuante o hayan sido elaborados por cualquier otra Administración, salvo cuando la aportación del documento se exigiera en el marco del ejercicio de potestades sancionadoras o de inspección, en cuyo caso el interesado podrá oponerse a ello."
             },
             "respuesta_correcta": "C",
-            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 6
         },
         {
             "numero": 148,
@@ -1628,7 +1760,8 @@
                 "c": "La administración actuante podrá consultar o recabar documentos que ya se encuentren en poder de la Administración actuante o hayan sido elaborados por cualquier otra Administración siempre que el interesado manifieste su consentimiento a ello"
             },
             "respuesta_correcta": "A",
-            "explicacion": "La respuesta correcta es la opción (A), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (A), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 6
         },
         {
             "numero": 149,
@@ -1639,7 +1772,8 @@
                 "c": "Son anulables los actos de la Administración que incurran en cualquier infracción del ordenamiento jurídico, salvo la desviación de poder."
             },
             "respuesta_correcta": "B",
-            "explicacion": "La respuesta correcta es la opción (B), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (B), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 8
         },
         {
             "numero": 150,
@@ -1650,7 +1784,8 @@
                 "c": "Las personas"
             },
             "respuesta_correcta": "C",
-            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 6
         },
         {
             "numero": 151,
@@ -1661,7 +1796,8 @@
                 "c": "No necesita ser motivada"
             },
             "respuesta_correcta": "A",
-            "explicacion": "La respuesta correcta es la opción (A), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (A), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 8
         },
         {
             "numero": 152,
@@ -1672,7 +1808,8 @@
                 "c": "Mayor de 21 años que se encuentre en el domicilio y haga constar su identidad."
             },
             "respuesta_correcta": "B",
-            "explicacion": "La respuesta correcta es la opción (B), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (B), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 7
         },
         {
             "numero": 153,
@@ -1683,7 +1820,8 @@
                 "c": "Al Ayuntamiento"
             },
             "respuesta_correcta": "A",
-            "explicacion": "La respuesta correcta es la opción (A), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (A), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 12
         },
         {
             "numero": 154,
@@ -1738,7 +1876,8 @@
                 "c": "A la persona titular de la Secretaría del Pleno."
             },
             "respuesta_correcta": "A",
-            "explicacion": "La respuesta correcta es la opción (A), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (A), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 11
         },
         {
             "numero": 159,
@@ -1771,7 +1910,8 @@
                 "c": "Del número de miembros de la Junta de Gobierno Local, excluida la Alcaldía."
             },
             "respuesta_correcta": "C",
-            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 13
         },
         {
             "numero": 162,
@@ -1815,7 +1955,8 @@
                 "c": "Teniente de alcalde, concejal delegado, director general y coordinador general."
             },
             "respuesta_correcta": "B",
-            "explicacion": "La respuesta correcta es la opción (B), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (B), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 3
         },
         {
             "numero": 166,
@@ -1848,7 +1989,8 @@
                 "c": "Los tenientes y las tenientas de alcalde integrantes de la Junta de Gobierno Local."
             },
             "respuesta_correcta": "C",
-            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 13
         },
         {
             "numero": 169,
@@ -1859,7 +2001,8 @@
                 "c": "Al Pleno."
             },
             "respuesta_correcta": "A",
-            "explicacion": "La respuesta correcta es la opción (A), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (A), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 13
         },
         {
             "numero": 170,
@@ -1870,7 +2013,8 @@
                 "c": "Los secretarios o secretarias encagados de dar apoyo al equipo de gobierno. TEST AUXILIAR ADMINISTRATIVO 26"
             },
             "respuesta_correcta": "C",
-            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 3
         },
         {
             "numero": 171,
@@ -1881,7 +2025,8 @@
                 "c": "Resoluciones."
             },
             "respuesta_correcta": "C",
-            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 3
         },
         {
             "numero": 172,
@@ -1925,7 +2070,8 @@
                 "c": "Veinticuatro horas de antelación."
             },
             "respuesta_correcta": "C",
-            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 13
         },
         {
             "numero": 176,
@@ -1947,7 +2093,8 @@
                 "c": "Uno o más departamentos municipales."
             },
             "respuesta_correcta": "A",
-            "explicacion": "La respuesta correcta es la opción (A), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (A), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 3
         },
         {
             "numero": 178,
@@ -1980,7 +2127,8 @@
                 "c": "De tres quintas partes"
             },
             "respuesta_correcta": "B",
-            "explicacion": "La respuesta correcta es la opción (B), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (B), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 14
         },
         {
             "numero": 181,
@@ -1991,7 +2139,8 @@
                 "c": "La Entidades Locales de la Comunitat Valenciana"
             },
             "respuesta_correcta": "A",
-            "explicacion": "La respuesta correcta es la opción (A), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (A), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 16
         },
         {
             "numero": 182,
@@ -2002,7 +2151,8 @@
                 "c": "Excedencia de funciones"
             },
             "respuesta_correcta": "B",
-            "explicacion": "La respuesta correcta es la opción (B), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (B), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 16
         },
         {
             "numero": 183,
@@ -2024,7 +2174,8 @@
                 "c": "Fundamentalmente en tributos propios y de participación en la UE."
             },
             "respuesta_correcta": "A",
-            "explicacion": "La respuesta correcta es la opción (A), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (A), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 19
         },
         {
             "numero": 185,
@@ -2046,7 +2197,8 @@
                 "c": "Al Servicio Presupuestario."
             },
             "respuesta_correcta": "B",
-            "explicacion": "La respuesta correcta es la opción (B), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (B), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 13
         },
         {
             "numero": 187,
@@ -2145,7 +2297,8 @@
                 "c": "A la Junta de Gobierno Local."
             },
             "respuesta_correcta": "C",
-            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 13
         },
         {
             "numero": 196,
@@ -2244,7 +2397,8 @@
                 "c": "Cuando sea mayor de 14 años y esté emancipado."
             },
             "respuesta_correcta": "B",
-            "explicacion": "La respuesta correcta es la opción (B), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (B), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 3
         },
         {
             "numero": 205,
@@ -2255,7 +2409,8 @@
                 "c": "Las Sociedades Mercantiles"
             },
             "respuesta_correcta": "C",
-            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 3
         },
         {
             "numero": 206,
@@ -2288,7 +2443,8 @@
                 "c": "La ausencia de toda discriminación, directa o indirecta, por razón de sexo, y, especialmente, las derivadas de la maternidad, la asunción de obligaciones familiares y el estado civil."
             },
             "respuesta_correcta": "C",
-            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente)."
+            "explicacion": "La respuesta correcta es la opción (C), de conformidad con la normativa aplicable (Ley 39/2015 del Procedimiento Administrativo Común de las Administraciones Públicas y normativa local correspondiente).",
+            "tema_numero": 20
         }
     ]
 }
