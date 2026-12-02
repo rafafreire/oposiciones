@@ -21,6 +21,7 @@
         <button class="nav-item active" data-view="inicio"><span>⌂</span> Resumen</button>
         <button class="nav-item" data-view="temario"><span>▤</span> Temario</button>
         <button class="nav-item" data-view="test"><span>☷</span> Hacer test</button>
+        <button class="nav-item" data-view="examenes"><span>▣</span> Exámenes oficiales</button>
         <button class="nav-item" data-view="fallos"><span>↻</span> Repasar fallos <b class="error-badge" id="error-badge">0</b></button>
       </nav>
       <div class="sidebar-bottom"><div class="streak-icon">✦</div><div><strong>Estudia a tu ritmo</strong><p>Tu avance se guarda en este dispositivo.</p></div></div>
@@ -65,7 +66,7 @@
       </section>
       <section id="view-fallos" class="view"><div class="page-heading"><p class="eyebrow">REPETICIÓN INTELIGENTE</p><h1>Repaso de <em>fallos.</em></h1><p class="subtitle">Vuelve a responder las preguntas falladas. Un acierto las marca como repasadas.</p></div><div id="review-area"></div></section>
       <section id="view-audios" class="view"></section>
-      <section id="view-examenes" class="view"><div id="exam-area"></div><div id="exam-source"></div><div id="exam-year"></div><div id="exam-size"></div><button id="start-exam" type="button"></button></section>
+      <section id="view-examenes" class="view"><div class="page-heading"><p class="eyebrow">CUESTIONARIOS OFICIALES · ADMIN GVA</p><h1>Exámenes <em>anteriores.</em></h1><p class="subtitle">Practica con los cuestionarios oficiales disponibles de 2019, 2022, 2023 y 2025.</p></div><div class="test-setup panel"><div class="test-field"><label for="exam-year">Examen</label><select id="exam-year"></select></div><div class="test-field"><label for="exam-size">Preguntas</label><select id="exam-size"><option value="all">Todas las disponibles</option><option value="20">20 preguntas</option><option value="10">10 preguntas</option></select></div><button class="primary-button" id="start-exam" type="button">Comenzar examen →</button></div><div id="exam-source" class="exam-source"></div><div id="exam-area"></div></section>
     </main>
   </div>
 </body>

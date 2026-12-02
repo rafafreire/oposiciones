@@ -159,4 +159,14 @@ const topics = [
     Q('¿Qué debe hacerse con un borrador creado con una herramienta de IA?', ['Revisarlo y validarlo', 'Publicarlo automáticamente', 'Considerarlo correcto sin comprobarlo'], 0, 'El uso responsable requiere revisar y validar el resultado generado.')
   ]}
 ];
-window.oppositionConfig = { progressKey: 'opogva-progress-admin-gva-v1', exams: false, audios: false, readerLabel: 'ADMINISTRATIVO · GVA' };
+window.oppositionConfig = {
+  progressKey: 'opogva-progress-admin-gva-v1',
+  exams: true,
+  audios: false,
+  readerLabel: 'ADMINISTRATIVO · GVA',
+  examYears: ['2019', '2022', '2023', '2025'],
+  examDirectory: 'OPOSICIONES/ADMIN GVA/EXAMENES',
+  examQuestionDirectory: 'OPOSICIONES/ADMIN GVA/EXAMENES/JSON',
+  examPrefix: 'EXAMEN_ADMGVA_',
+  localTopicQuestions: true
+};

@@ -77,8 +77,10 @@ function openTopicWindow(n){
  flushLaw();flushArticle();return outside.join('')
 }function markdownToHtml(source){const escape=s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');const inline=s=>escape(s).replace(/\[\[HIGHLIGHT\]\](.+?)\[\[\/HIGHLIGHT\]\]/g,'<mark class="exam-highlight">$1</mark>').replace(/\[([^\]]+)\]\((https?:\/\/[^\s)]+)\)/g,'<a href="$2" target="_blank" rel="noopener">$1</a>').replace(/\*\*(.+?)\*\*/g,'<strong>$1</strong>').replace(/\*(.+?)\*/g,'<em>$1</em>').replace(/`([^`]+)`/g,'<code>$1</code>');const lines=source.replace(/\r/g,'').split('\n'),out=[];let para=[],list='';const flush=()=>{if(para.length){out.push(`<p>${inline(para.join(' '))}</p>`);para=[]}if(list){out.push(`</${list}>`);list=''}};for(const line of lines){const trim=line.trim();if(!trim){if(list!=='ol')flush();continue}const exam=trim.match(/^\[\[EXAM-REF:(.+)\]\]$/);if(exam){flush();const refs=exam[1].split('|').map(item=>{const [year,questions]=item.split(':');return `<span class="exam-reference-pill">${escape(year)} ${escape(questions)}</span>`}).join('');const badge=`<span class="exam-reference-inline"><span class="exam-reference-label">Preguntado en</span>${refs}</span>`;if(out.length&&/^<h[23]>/i.test(out[out.length-1]))out[out.length-1]=out[out.length-1].replace('</h3>',badge+'</h3>');else out.push(badge);continue}const h=trim.match(/^(#{1,6})\s+(.+)$/);if(h){flush();const n=h[1].length;out.push(`<h${n}>${inline(h[2])}</h${n}>`);continue}if(/^(-{3,}|_{3,})$/.test(trim)){flush();out.push('<hr>');continue}const li=trim.match(/^[-*]\s+(.+)$/),oi=trim.match(/^\d+[.)]\s+(.+)$/);if(li||oi){para.length&&flush();const type=li?'ul':'ol';if(list!==type){if(list)out.push(`</${list}>`);list=type;out.push(`<${list}>`)}out.push(`<li>${inline((li||oi)[1])}</li>`);continue}if(list)flush();para.push(trim)}flush();return out.join('')}
 document.querySelectorAll('[data-filter]').forEach(b=>b.addEventListener('click',()=>{document.querySelectorAll('[data-filter]').forEach(x=>x.classList.toggle('active',x===b));renderTopics(b.dataset.filter)}));document.querySelector('#refresh-audios')?.addEventListener('click',refreshAudioLibrary);
-const examOptions=CONFIG.exams===false?'':`<optgroup label="Exámenes oficiales anteriores"><option value="exam-all">Todos los exámenes · preguntas de 2018, 2021, 2022 y 2023</option><option value="exam-2023">Examen completo · 2023</option><option value="exam-2022">Examen completo · 2022</option><option value="exam-2021">Examen completo · 2021</option><option value="exam-2018">Examen completo · 2018</option></optgroup>`;
+const availableExamYears=CONFIG.examYears||['2018','2021','2022','2023'];
+const examOptions=CONFIG.exams===false?'':`<optgroup label="Exámenes oficiales anteriores"><option value="exam-all">Todos los exámenes · ${availableExamYears.join(', ')}</option>${[...availableExamYears].reverse().map(year=>`<option value="exam-${year}">Examen completo · ${year}</option>`).join('')}</optgroup>`;
 $('#test-topic').insertAdjacentHTML('beforeend',`${examOptions}<optgroup label="Tests por tema">${topics.map(t=>`<option value="${t.n}">Tema ${String(t.n).padStart(2,'0')} · ${t.title}</option>`).join('')}</optgroup>`);
+if($('#exam-year'))$('#exam-year').innerHTML=`<option value="all">Todos los exámenes</option>${[...availableExamYears].reverse().map(year=>`<option value="${year}">Examen ${year}</option>`).join('')}`;
 $('#test-topic').addEventListener('change',()=>{const isExam=$('#test-topic').value.startsWith('exam-');$('#test-size').disabled=isExam;if(isExam)$('#test-size').value='all'});
 let questions=[],idx=0,session={right:0,wrong:0},activeTestAttemptId=null;
 const MAX_TEST_HISTORY=20;
@@ -104,13 +106,30 @@ function finishTestAttempt(){
 }
 
 function beginTest(){const pick=$('#test-topic').value;if(pick.startsWith('exam-'))return beginPastExam(pick.slice(5),'#quiz-area',$('#test-size').value,'#quiz-source');let pool=topics.filter(t=>pick==='all'||t.n===Number(pick)).flatMap(t=>t.qs.map((q,i)=>({id:`${t.n}-${i}`,n:t.n,title:t.title,q:q.q,opts:q.opts,correct:q.correct,why:q.why,source:sourceList(t)[0]})));pool.sort(()=>Math.random()-.5);const size=$('#test-size').value;questions=pool.slice(0,size==='all'?pool.length:Number(size));idx=0;session={right:0,wrong:0};$('#exam-area').innerHTML='';$('#exam-source').innerHTML='';$('#quiz-source').innerHTML='';const scope=pick==='all'?'Todos los temas':`Tema ${pick}`;startTestAttempt('Test',scope,questions.map(q=>q.n));renderQuestion()}
-const examPdf={2018:'EXAMEN_AUXADMGVA_2018_L.pdf',2021:'EXAMEN_AUXADMGVA_2021_L.pdf',2022:'EXAMEN_AUXADMGVA_2022_L.pdf',2023:'EXAMEN_AUXADMGVA_2023_L.pdf'};
+const examPdf=CONFIG.examYears
+ ?Object.fromEntries(CONFIG.examYears.map(year=>[year,`${CONFIG.examPrefix}${year}.pdf`]))
+ :{2018:'EXAMEN_AUXADMGVA_2018_L.pdf',2021:'EXAMEN_AUXADMGVA_2021_L.pdf',2022:'EXAMEN_AUXADMGVA_2022_L.pdf',2023:'EXAMEN_AUXADMGVA_2023_L.pdf'};
 function questionReferences(q){const topic=q.topicNumber?`<a class="material-link" href="#tema-${String(q.topicNumber).padStart(2,'0')}" data-topic-link="${q.topicNumber}">Consultar Tema ${String(q.topicNumber).padStart(2,'0')} en el temario</a>`:'';const official=q.officialSource?`<a class="material-link" href="${q.officialSource}" target="_blank" rel="noopener">Abrir norma oficial \u2197</a>`:'';return `<div class="answer-references">${topic}${official}</div>`}
-function beginPastExam(year=$('#exam-year').value,target='#exam-area',sizeValue=$('#exam-size').value,sourceSelector='#exam-source'){
+async function beginPastExam(year=$('#exam-year').value,target='#exam-area',sizeValue=$('#exam-size').value,sourceSelector='#exam-source'){
  const years=String(year)==='all'?Object.keys(examPdf):[String(year)],letters=['A','B','C','D'];
- const pool=years.flatMap(examYear=>(window.pastExams?.[examYear]||[]).filter(x=>x.options).map(x=>{
+ let recordsByYear;
+ try{
+  recordsByYear=await Promise.all(years.map(async examYear=>{
+   if(!CONFIG.examYears)return window.pastExams?.[examYear]||[];
+  const path=`${CONFIG.examQuestionDirectory||CONFIG.examDirectory}/${CONFIG.examPrefix}${examYear}.json`;
+   const response=await fetch(new URL(path,location.href),{cache:'no-store'});
+   if(!response.ok)throw new Error(`No se pudo cargar el examen ${examYear}`);
+   const records=await response.json();
+   return records.map(item=>({number:item.numero,question:item.pregunta||item.enunciado,options:item.opciones,correct:item.respuesta_correcta,explanation:item.explicacion}));
+  }));
+ }catch(error){
+  $(target).innerHTML=`<div class="panel">No se pudieron cargar los exámenes oficiales: ${escapeHtml(error.message)}</div>`;
+  return;
+ }
+ const pool=years.flatMap((examYear,yearIndex)=>(recordsByYear[yearIndex]||[]).filter(x=>x.options).map(x=>{
   const answer=String(x.correct).toUpperCase(),correct=letters.indexOf(answer),optionMap=Object.fromEntries(Object.entries(x.options).map(([key,value])=>[key.toUpperCase(),value])),opts=letters.map(key=>optionMap[key]).filter(value=>typeof value==='string');
-  return {id:`exam-${examYear}-${x.number}`,n:x.number,year:examYear,number:x.number,q:x.question,opts,correct:correct>=0?correct:null,topicNumber:x.topicNumber||null,officialSource:x.officialSource||null,why:x.explanation||(correct>=0?`La plantilla de respuestas de este examen señala la opción ${answer}.`:'Este examen no incluye la respuesta correcta en la plantilla; esta pregunta no se puntuará.'),source:[`PDF del examen ${examYear}`,`OPOSICIONES/AUX ADM GVA/EXAMENES/${examPdf[examYear]}`]}
+  const sourcePath=`${CONFIG.examDirectory||'OPOSICIONES/AUX ADM GVA/EXAMENES'}/${examPdf[examYear]}`;
+  return {id:`exam-${examYear}-${x.number}`,n:x.number,year:examYear,number:x.number,q:x.question,opts,correct:correct>=0?correct:null,topicNumber:x.topicNumber||null,officialSource:x.officialSource||null,why:x.explanation||(correct>=0?`La plantilla de respuestas de este examen señala la opción ${answer}.`:'Este examen no incluye la respuesta correcta en la plantilla; esta pregunta no se puntuará.'),source:[`PDF del examen ${examYear}`,encodeURI(sourcePath)]}
  }).filter(x=>x.opts.length===4));
  questions=pool.slice(0,sizeValue==='all'?pool.length:Number(sizeValue));idx=0;session={right:0,wrong:0};
  const other=target==='#exam-area'?'#quiz-area':'#exam-area';$(other).innerHTML='';$(target).innerHTML='';$(target==='#exam-area'?'#quiz-source':'#exam-source').innerHTML='';
@@ -265,6 +284,13 @@ function openTopicQuestions(number) {
     if(exportTask?.finally){exportButton.disabled=true;exportTask.finally(()=>{exportButton.disabled=false;});}
   });
 
+  if(CONFIG.localTopicQuestions){
+    const questions=topic?.qs||[];
+    const status=popup.document.querySelector('#status'),container=popup.document.querySelector('#questions');
+    status.textContent=`${questions.length} preguntas de repaso · banco local ADMIN GVA`;
+    container.innerHTML=questions.length?questions.map((question,index)=>`<article class="question"><div class="meta">ADMIN GVA · Tema ${String(number).padStart(2,'0')} · Pregunta ${index+1}</div><h2>${escape(question.q)}</h2><ul class="options">${question.opts.map((option,optionIndex)=>`<li><span class="letter">${String.fromCharCode(65+optionIndex)}</span>${escape(option)}</li>`).join('')}</ul><details class="answer"><summary>Ver respuesta y explicación</summary><p><strong>Respuesta correcta: ${String.fromCharCode(65+question.correct)}</strong></p><p>${escape(question.why)}</p></details></article>`).join(''):'<p class="empty">Todavía no hay preguntas de repaso para este tema.</p>';
+    return;
+  }
   fetch(new URL('OPOSICIONES/AUX ADM GVA/EXAMENES/banco_agrupado_por_temario.json', location.href), {cache:'no-store'})
     .then(response => { if (!response.ok) throw new Error('No se pudo cargar el banco'); return response.json(); })
     .then(bank => {

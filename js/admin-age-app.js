@@ -46,29 +46,60 @@
     $('#admin-topic-list').innerHTML = blocks.map(block => `<section class="admin-topic-block"><h2>${escapeHtml(block.name)}</h2>${block.topics.map(topic => {
       const p = progress(value, topic.n), number = String(topic.n).padStart(2, '0');
       const officialSource = selectedSyllabusYear === '2025' ? 'https://boe.es/buscar/doc.php?id=BOE-A-2025-26262' : BOE;
-      return `<details class="topic-card admin-study-card"><summary><span class="topic-number">${number}</span><span class="topic-title"><small>${escapeHtml(block.name)}</small><strong>${escapeHtml(topic.title)}</strong></span><span class="topic-state ${p.status === 'done' ? 'is-done' : ''}">${p.status === 'done' ? 'Estudiado' : p.status === 'progress' ? 'En curso' : 'Pendiente'}</span></summary><div class="topic-body"><p>${escapeHtml(topic.scope)}</p><div class="admin-study-controls"><label>Progreso <select data-admin-status="${topic.n}"><option value="pending" ${p.status === 'pending' ? 'selected' : ''}>Pendiente</option><option value="progress" ${p.status === 'progress' ? 'selected' : ''}>En curso</option><option value="done" ${p.status === 'done' ? 'selected' : ''}>Estudiado</option></select></label><label>Dominio <select data-admin-rating="${topic.n}"><option value="0" ${!p.rating ? 'selected' : ''}>Sin valorar</option>${[1,2,3,4,5].map(rating => `<option value="${rating}" ${Number(p.rating) === rating ? 'selected' : ''}>${rating} · ${['','Inicial','Básico','En progreso','Buen dominio','Lo domino'][rating]}</option>`).join('')}</select></label><label class="study-check"><input type="checkbox" data-admin-read="${topic.n}" ${p.read ? 'checked' : ''}><span>He repasado el contenido</span></label></div><label class="admin-notes-label">Mis notas<textarea data-admin-notes="${topic.n}" rows="3" placeholder="Añade aquí tus apuntes o dudas…">${escapeHtml(p.notes || '')}</textarea></label><div class="source-links"><strong>Fuente oficial</strong><a href="${officialSource}" target="_blank" rel="noopener">Programa · BOE ${selectedSyllabusYear} ↗</a></div></div></details>`;
+      return `<details class="topic-card admin-study-card"><summary><span class="topic-number">${number}</span><span class="topic-title"><small>${escapeHtml(block.name)}</small><strong>${escapeHtml(topic.title)}</strong></span><span class="topic-state ${p.status === 'done' ? 'is-done' : ''}">${p.status === 'done' ? 'Estudiado' : p.status === 'progress' ? 'En curso' : 'Pendiente'}</span></summary><div class="topic-body"><p>${escapeHtml(topic.scope)}</p><div class="admin-study-controls"><label>Progreso <select data-admin-status="${topic.n}"><option value="pending" ${p.status === 'pending' ? 'selected' : ''}>Pendiente</option><option value="progress" ${p.status === 'progress' ? 'selected' : ''}>En curso</option><option value="done" ${p.status === 'done' ? 'selected' : ''}>Estudiado</option></select></label><label>Autoevaluación <select data-admin-rating="${topic.n}"><option value="0" ${!p.rating ? 'selected' : ''}>Sin valorar</option>${[1,2,3,4,5].map(rating => `<option value="${rating}" ${Number(p.rating) === rating ? 'selected' : ''}>${rating} · ${['','Inicial','Básico','En progreso','Buen dominio','Lo domino'][rating]}</option>`).join('')}</select></label><label class="study-check"><input type="checkbox" data-admin-read="${topic.n}" ${p.read ? 'checked' : ''}><span>He leído el tema</span></label><label class="study-check"><input type="checkbox" data-admin-complete="${topic.n}" ${p.status === 'done' ? 'checked' : ''}><span>Temario completado</span></label></div><div class="age-topic-actions"><button type="button" class="secondary-button" data-admin-aid="outline" data-topic="${topic.n}">Esquema ↗</button><button type="button" class="secondary-button" data-admin-aid="summary" data-topic="${topic.n}">Resumen ↗</button><button type="button" class="secondary-button" data-admin-aid="questions" data-topic="${topic.n}">Preguntas ↗</button>${topic.n === 1 ? '<a class="secondary-button" href="ilustraciones-constitucion.html" target="_blank" rel="noopener">Ilustraciones ↗</a>' : ''}<button type="button" class="secondary-button" data-admin-aid="full" data-topic="${topic.n}">Tema completo ↗</button></div><label class="admin-notes-label">Mis notas<textarea data-admin-notes="${topic.n}" rows="3" placeholder="Añade aquí tus apuntes o dudas…">${escapeHtml(p.notes || '')}</textarea></label><div class="source-links"><strong>Fuente oficial</strong><a href="${officialSource}" target="_blank" rel="noopener">Programa · BOE ${selectedSyllabusYear} ↗</a></div></div></details>`;
     }).join('')}</section>`).join('');
-    $('#admin-topic-list').querySelectorAll('[data-admin-status], [data-admin-rating], [data-admin-read], [data-admin-notes]').forEach(control => {
+    $('#admin-topic-list').querySelectorAll('[data-admin-status], [data-admin-rating], [data-admin-read], [data-admin-complete], [data-admin-notes]').forEach(control => {
       const eventName = control.matches('textarea') ? 'input' : 'change';
       control.addEventListener(eventName, () => {
-        const updated = state(), number = control.dataset.adminStatus || control.dataset.adminRating || control.dataset.adminRead || control.dataset.adminNotes;
+        const updated = state(), number = control.dataset.adminStatus || control.dataset.adminRating || control.dataset.adminRead || control.dataset.adminComplete || control.dataset.adminNotes;
         const current = progress(updated, number);
         updated.progress[number] = {
           ...current,
           ...(control.dataset.adminStatus ? { status: control.value } : {}),
           ...(control.dataset.adminRating ? { rating: Number(control.value) } : {}),
           ...(control.dataset.adminRead ? { read: control.checked } : {}),
+          ...(control.dataset.adminComplete ? { status: control.checked ? 'done' : 'progress' } : {}),
           ...(control.dataset.adminNotes ? { notes: control.value } : {})
         };
         save(updated);
-        if (control.dataset.adminStatus) {
+        if (control.dataset.adminStatus || control.dataset.adminComplete) {
           const card = control.closest('details');
           const label = card.querySelector('.topic-state');
-          label.textContent = control.value === 'done' ? 'Estudiado' : control.value === 'progress' ? 'En curso' : 'Pendiente';
-          label.classList.toggle('is-done', control.value === 'done');
+          const status = control.dataset.adminStatus ? control.value : updated.progress[number].status;
+          label.textContent = status === 'done' ? 'Estudiado' : status === 'progress' ? 'En curso' : 'Pendiente';
+          label.classList.toggle('is-done', status === 'done');
+          const complete = card.querySelector(`[data-admin-complete="${number}"]`);
+          if (complete) complete.checked = status === 'done';
+          const progressSelect = card.querySelector(`[data-admin-status="${number}"]`);
+          if (progressSelect) progressSelect.value = status;
         }
         renderStats();
       });
+    });
+    $('#admin-topic-list').querySelectorAll('[data-admin-aid]').forEach(button => button.addEventListener('click', () => {
+      openTopicAid(Number(button.dataset.topic), button.dataset.adminAid);
+    }));
+  }
+
+  function openTopicAid(number, kind) {
+    const topic = topics.find(item => item.n === number);
+    if (!topic) return;
+    const popup = window.open('about:blank', '_blank');
+    if (!popup) return;
+    const headings = topic.scope.split(/;\s*/).filter(Boolean);
+    const title = kind === 'outline' ? `Esquema · ${topic.title}` : kind === 'summary' ? `Resumen · ${topic.title}` : kind === 'questions' ? `Preguntas · ${topic.title}` : `Tema ${String(number).padStart(2, '0')} · ${topic.title}`;
+    const body = kind === 'outline'
+      ? `<ol>${headings.map(item => `<li>${escapeHtml(item)}</li>`).join('')}</ol>`
+      : `<p>${escapeHtml(topic.scope)}</p>`;
+    const questionNote = kind === 'questions'
+      ? '<p>El banco de 2025 contiene preguntas oficiales organizadas por parte y supuesto, pero no asignadas a temas. Puedes practicarlo sin atribuir preguntas a un tema incorrectamente.</p><button id="open-practice" type="button">Abrir cuestionario oficial ↗</button>'
+      : '';
+    popup.document.open();
+    popup.document.write(`<!doctype html><html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${escapeHtml(title)}</title><style>body{max-width:820px;margin:32px auto;padding:0 18px;color:#263328;font:16px/1.7 system-ui;background:#f5f7f2}main{background:white;padding:24px;border:1px solid #e5ebe3;border-radius:8px}h1{font-size:23px;color:#245c43}button,a{display:inline-block;margin:8px 8px 0 0;padding:9px 12px;border:1px solid #dce8da;border-radius:6px;background:#f5f8f3;color:#286342;font:600 13px system-ui;text-decoration:none;cursor:pointer}</style><main><p>${escapeHtml(topic.block)} · Tema ${String(number).padStart(2, '0')}</p><h1>${escapeHtml(title)}</h1>${body}<p>Alcance del programa oficial; no sustituye unos apuntes desarrollados.</p><a href="${selectedSyllabusYear === '2025' ? 'https://boe.es/buscar/doc.php?id=BOE-A-2025-26262' : BOE}" target="_blank" rel="noopener">Programa oficial ↗</a>${questionNote}</main></html>`);
+    popup.document.close();
+    if (kind === 'questions') popup.document.querySelector('#open-practice')?.addEventListener('click', () => {
+      popup.opener?.document.querySelector('[data-admin-view="examenes"]')?.click();
+      popup.opener?.document.querySelector('#admin-exam-start')?.click();
     });
   }
 
@@ -138,6 +169,19 @@
     reservaSupuestoII: 'Reserva · supuesto II'
   };
   const modelPdf = model => `OPOSICIONES/ADMIN%20AGE/EXAMENES/ADVO_2025_${model}.pdf`;
+  const examArchive = [
+    ['Examen 2018 · Modelo A', 'Examen_ADMAGE_2018A.pdf'], ['Examen 2018 · Modelo B', 'Examen_ADMAGE_2018B.pdf'],
+    ['Examen 2019', 'Ejercicio_ADMAGE_2019.pdf'], ['Examen 2022', 'Examen_ADMAGE_2022.pdf'], ['Examen 2022 · ampliación', 'Examen_ADMAGE_2022_Ext.pdf'],
+    ['Examen 2024 · Modelo A', 'Examen_ADMAGE_2024A.pdf'], ['Examen 2024 · Modelo B', 'Examen_ADMAGE_2024B.pdf'],
+    ['Examen 2025 · Modelo A', 'ADVO_2025_A.pdf'], ['Examen 2025 · Modelo B', 'ADVO_2025_B.pdf'],
+    ['Plantilla 2010', 'Plantilla_ADMAGE_2010.pdf'], ['Plantilla 2015 · Modelo B', 'Plantilla_ADMAGE_2015B.pdf'],
+    ['Plantilla 2018 · Modelo A', 'Plantilla_ADMAGE_2018A.pdf'], ['Plantilla 2018 · Modelo B', 'Plantilla_ADMAGE_2018B.pdf'],
+    ['Plantilla 2020', 'Plantilla_ADMAGE_2020.pdf'], ['Plantilla 2022', 'Plantilla_ADMAGE_2022.pdf'],
+    ['Plantilla 2022 · ampliación', 'Plantilla_ADMAGE_2022_Ext.pdf'], ['Plantilla 2024 · Modelo A', 'Plantilla_ADMAGE_2024A.pdf'],
+    ['Plantilla 2024 · Modelo B', 'Plantilla_ADMAGE_2024B.pdf'], ['Plantilla 2025 · Modelo A', 'ADVO_2025_A_respuestas_provisionales.pdf'],
+    ['Plantilla 2025 · Modelo B', 'ADVO_2025_B_respuestas_provisionales.pdf']
+  ];
+  $('#admin-exam-archive').innerHTML = `<strong>Archivo de cuestionarios y plantillas</strong>${examArchive.map(([title, filename]) => `<a href="OPOSICIONES/ADMIN%20AGE/EXAMENES/${encodeURIComponent(filename).replace(/%2F/g, '/')}">${escapeHtml(title)} ↗</a>`).join('')}`;
 
   async function loadExamBank() {
     try {
