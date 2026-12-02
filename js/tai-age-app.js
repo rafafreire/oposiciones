@@ -20,6 +20,12 @@
     const answer = String(rawAnswer || '').trim().toUpperCase();
     const correct = ['A', 'B', 'C', 'D'].includes(answer) ? answer.charCodeAt(0) - 65 : null;
     const topicNumber = Number(record.tema_numero);
+    const questionText = `${record.pregunta || record.enunciado || ''} ${record.explicacion || record.texto_respuesta_correcta || ''}`;
+    const articleMatch = questionText.match(/(?:art(?:ículo)?\.?\s*)(\d+(?:\.\d+)*)/i);
+    const lawMatch = questionText.match(/(?:Ley|Ley Orgánica|Real Decreto Legislativo|Reglamento)\s+(?:Orgánica\s+)?(?:n(?:ú|u)mero\s+)?(?:\d{1,4}\/\d{4})/i);
+    const studyReference = articleMatch
+      ? `${lawMatch ? `${lawMatch[0]} · ` : 'Constitución Española · '}Artículo ${articleMatch[1]}`
+      : '';
     return {
       id: `tai-official-${year}-${record.numero ?? record.id ?? index}`,
       q: record.pregunta || record.enunciado || 'Enunciado no disponible',
@@ -30,6 +36,8 @@
       topicTitle: record.seccion || `Convocatoria ${year}`,
       source: officialExamPath(year),
       year,
+      questionNumber: record.numero ?? null,
+      studyReference,
       annulled: answer === 'ANULADA' || record.anulada === true || record.respuesta_correcta == null
     };
   }
@@ -55,6 +63,186 @@
       return [];
     })));
     return banks.flat();
+  }
+
+  const taiStudyArticleCache = new Map();
+
+  window.getTaiStudyArticleText = async function(topicNumber, reference) {
+    const topic = topics.find(item => item.n === Number(topicNumber));
+    if (!topic) return '';
+    let markdown = taiStudyArticleCache.get(topicNumber);
+    if (!markdown) {
+      const response = await fetch(topic.path, { cache: 'no-store' });
+      if (!response.ok) throw new Error(`No se pudo cargar el tema ${topicNumber}`);
+      markdown = await response.text();
+      taiStudyArticleCache.set(topicNumber, markdown);
+    }
+
+    const articleMatch = String(reference || '').match(/art(?:ículo)?\.?\s*(\d+(?:\.\d+)*)/i);
+    if (!articleMatch) return '';
+    const requested = articleMatch[1];
+    const lines = markdown.split(/\r?\n/);
+    const start = lines.findIndex(line => {
+      const match = line.match(/^Art(?:ículo)?\.?\s*(\d+(?:\.\d+)*)\b/i);
+      return match && match[1] === requested;
+    });
+    if (start < 0) return '';
+
+    let end = lines.findIndex((line, index) =>
+      index > start && /^Art(?:ículo)?\.?\s*\d+(?:\.\d+)*\b/i.test(line)
+    );
+    if (end < 0) end = lines.findIndex((line, index) =>
+      index > start && /^(?:Elegir cuántas|Hacer test|Configurar|Escuchar|Subir|CE$|LO\s)/i.test(line)
+    );
+    if (end < 0) end = Math.min(lines.length, start + 30);
+
+    return lines.slice(start, end)
+      .join('\n')
+      .replace(/^Art(?:ículo)?\.?\s*\d+(?:\.\d+)*\s*/i, '')
+      .replace(/^(?:Elegir cuántas.*|Hacer test.*|Configurar.*|Escuchar.*|Subir.*)$/gim, '')
+      .replace(/\n{3,}/g, '\n\n')
+      .trim();
+  };
+
+  async function refreshTopicQuestionCounts() {
+    try {
+      const bank = await loadAllOfficialBanks();
+      document.querySelectorAll('[data-tai-practice-count]').forEach(element => {
+        const topicNumber = Number(element.dataset.taiPracticeCount);
+        const count = bank.filter(question => question.topicNumber === topicNumber).length;
+        element.textContent = count ? `Preguntas · ${count} ↗` : 'Preguntas ↗';
+      });
+      document.querySelectorAll('#tai-test-topic option[value^="topic-"]').forEach(option => {
+        const topicNumber = Number(option.value.slice(6));
+        const count = bank.filter(question => question.topicNumber === topicNumber).length;
+        const label = option.textContent.replace(/ · \d+ oficiales$/, '');
+        option.textContent = `${label}${count ? ` · ${count} oficiales` : ''}`;
+      });
+      document.querySelectorAll('#tai-test-topic option[value^="block-"]').forEach(option => {
+        const blockId = option.value.slice(6);
+        const topicNumbers = new Set(topics.filter(topic => topic.blockId === blockId).map(topic => topic.n));
+        const count = bank.filter(question => topicNumbers.has(question.topicNumber)).length;
+        option.textContent = `${option.textContent.replace(/ · \d+ oficiales$/, '')}${count ? ` · ${count} oficiales` : ''}`;
+      });
+    } catch (error) {
+      console.error('No se pudieron recopilar las preguntas por tema.', error);
+    }
+  }
+
+  async function openTopicOfficialQuestions(topicNumber) {
+    const topic = topics.find(item => item.n === topicNumber);
+    const popup = window.open('', '_blank');
+    if (!popup) {
+      alert('El navegador ha bloqueado la ventana. Permite las ventanas emergentes para ver las preguntas.');
+      return;
+    }
+
+    popup.document.open();
+    popup.document.write(`<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Preguntas · Tema ${String(topicNumber).padStart(2, '0')}</title><style>
+      *{box-sizing:border-box}body{margin:0;background:#f5f7f2;color:#263328;font:15px/1.65 system-ui,-apple-system,"Segoe UI",sans-serif}.bar{position:sticky;top:0;z-index:10;background:#fff;border-bottom:1px solid #e5ebe3;padding:10px max(18px,calc((100vw - 900px)/2));display:flex;justify-content:flex-end;gap:12px}.bar button{border:1px solid #dce8da;background:#f5f8f3;color:#286342;border-radius:7px;padding:8px 11px;font-weight:600;cursor:pointer}main{max-width:900px;margin:30px auto;padding:0 18px 50px}.eyebrow{color:#718071;font-size:10px;font-weight:700;letter-spacing:1px;text-transform:uppercase}h1{font-size:30px;line-height:1.2;margin:6px 0}header p:last-child{color:#718071}.question{background:#fff;border:1px solid #e5ebe3;border-radius:12px;padding:20px;margin:12px 0}.meta{font-size:10px;color:#718071;letter-spacing:.5px}.question h2{font-size:16px;line-height:1.5;margin:10px 0 14px}.options{list-style:none;padding:0;margin:0;display:grid;gap:7px}.options li{padding:10px 12px;border:1px solid #e7ebe4;border-radius:8px}.letter{display:inline-grid;place-items:center;width:22px;height:22px;margin-right:7px;border-radius:6px;background:#f0f5ee;color:#34764d;font-weight:700;font-size:11px}.answer{margin-top:12px;border-top:1px solid #eff1ec;padding-top:10px}.answer summary{cursor:pointer;color:#286342;font-size:12px;font-weight:700}.answer p{margin:8px 0 0;font-size:13px;color:#566256}.empty{padding:16px;background:#fff5ee;border-radius:9px;color:#805b34}.study-reference{display:block;width:100%;margin-top:12px;padding:10px 12px;border:1px solid #dce8da;border-left:3px solid #78a47b;border-radius:7px;background:#f1f6ef;color:#405943;text-align:left;font:inherit;cursor:pointer}.study-reference strong{display:block;color:#286342;font-size:10px;text-transform:uppercase;letter-spacing:.45px}.study-reference small{display:block;margin-top:4px;color:#708572;font-size:10px}.study-reference:hover{background:#e9f2e8}.article-tooltip{position:fixed;z-index:20;max-width:calc(100vw - 24px);max-height:min(60vh,520px);overflow:auto;padding:14px 16px;border:1px solid #cbdcc9;border-radius:10px;background:#fff;box-shadow:0 10px 32px #2633282b;color:#334336;font-size:13px;line-height:1.65}.article-tooltip[hidden]{display:none}.article-tooltip>strong{display:block;margin-bottom:8px;color:#286342;font-size:12px}.article-tooltip p{margin:7px 0}@media(max-width:600px){.bar{padding:10px 12px}main{margin:20px auto;padding:0 12px 35px}h1{font-size:24px}.question{padding:15px}}
+    </style></head><body><div class="bar"><button type="button" id="close-topic-questions">Cerrar y volver al temario</button></div><main><header><p class="eyebrow">BLOQUE ${escapeHtml(topic?.blockId || '')} · Tema ${String(topicNumber).padStart(2, '0')}</p><h1>${escapeHtml(topic?.title || `Tema ${topicNumber}`)}</h1><p id="status">Recopilando preguntas oficiales de todos los exámenes...</p></header><div id="questions"></div></main></body></html>`);
+    popup.document.close();
+    popup.document.querySelector('#close-topic-questions')?.addEventListener('click', () => popup.close());
+
+    try {
+      const bank = await loadAllOfficialBanks();
+      const questions = bank.filter(question => question.topicNumber === topicNumber);
+      const status = popup.document.querySelector('#status');
+      const container = popup.document.querySelector('#questions');
+      if (!status || !container) return;
+      status.textContent = `${questions.length} pregunta${questions.length === 1 ? '' : 's'} oficial${questions.length === 1 ? '' : 'es'} de todos los exámenes disponibles`;
+      if (!questions.length) {
+        container.innerHTML = '<p class="empty">Todavía no hay preguntas oficiales asignadas a este tema.</p>';
+        return;
+      }
+      container.innerHTML = questions
+        .sort((first, second) => Number(first.year) - Number(second.year))
+        .map((question, index) => {
+          const options = question.opts.map((option, optionIndex) => `<li><span class="letter">${String.fromCharCode(65 + optionIndex)}</span>${escapeHtml(option)}</li>`).join('');
+          const answerLetter = question.correct === null ? 'Anulada' : String.fromCharCode(65 + question.correct);
+          const explanation = question.why ? `<p>${escapeHtml(question.why)}</p>` : '';
+          const originalNumber = question.questionNumber ? ` · Pregunta ${escapeHtml(question.questionNumber)}` : '';
+          const studyReference = question.studyReference
+            ? `<button type="button" class="study-reference" data-tai-study-article="${escapeHtml(question.studyReference)}" aria-haspopup="true"><strong>Artículo para estudiar:</strong>${escapeHtml(question.studyReference)}<small>Pulsar para leerlo</small></button>`
+            : '';
+          return `<article class="question"><div class="meta">EXAMEN OFICIAL ${escapeHtml(question.year)}${originalNumber}</div><h2>${escapeHtml(question.q)}</h2><ul class="options">${options}</ul>${studyReference}<details class="answer"><summary>Ver solución ↗</summary><p><strong>Respuesta correcta: ${escapeHtml(answerLetter)}</strong></p>${explanation}</details></article>`;
+        }).join('');
+
+      const tooltip = popup.document.createElement('aside');
+      tooltip.className = 'article-tooltip';
+      tooltip.setAttribute('role', 'tooltip');
+      tooltip.hidden = true;
+      popup.document.body.appendChild(tooltip);
+
+      let hideTimer;
+      let activeButton = null;
+      const hideTooltip = () => {
+        popup.clearTimeout(hideTimer);
+        hideTimer = popup.setTimeout(() => {
+          tooltip.hidden = true;
+          activeButton?.setAttribute('aria-expanded', 'false');
+        }, 120);
+      };
+      const showTooltip = async button => {
+        activeButton = button;
+        popup.clearTimeout(hideTimer);
+        tooltip.hidden = false;
+        tooltip.replaceChildren();
+        const title = popup.document.createElement('strong');
+        title.textContent = button.dataset.taiStudyArticle;
+        tooltip.appendChild(title);
+        const loading = popup.document.createElement('p');
+        loading.textContent = 'Cargando el texto del artículo…';
+        tooltip.appendChild(loading);
+
+        try {
+          const text = await popup.opener?.getTaiStudyArticleText?.(topicNumber, button.dataset.taiStudyArticle) || '';
+          loading.remove();
+          if (!text) {
+            const empty = popup.document.createElement('p');
+            empty.textContent = 'No se ha encontrado el texto literal de este artículo en el tema.';
+            tooltip.appendChild(empty);
+          } else {
+            text.split(/\n{2,}/).forEach(part => {
+              const paragraph = popup.document.createElement('p');
+              paragraph.textContent = part.trim();
+              tooltip.appendChild(paragraph);
+            });
+          }
+        } catch {
+          loading.remove();
+          const error = popup.document.createElement('p');
+          error.textContent = 'No se pudo cargar el texto del artículo.';
+          tooltip.appendChild(error);
+        }
+
+        const rect = button.getBoundingClientRect();
+        const width = Math.min(480, popup.innerWidth - 24);
+        tooltip.style.width = `${width}px`;
+        tooltip.style.left = `${Math.max(12, Math.min(rect.left, popup.innerWidth - width - 12))}px`;
+        tooltip.style.top = `${Math.max(12, Math.min(rect.bottom + 8, popup.innerHeight - tooltip.offsetHeight - 12))}px`;
+        button.setAttribute('aria-expanded', 'true');
+      };
+
+      container.querySelectorAll('[data-tai-study-article]').forEach(button => {
+        button.addEventListener('mouseenter', () => showTooltip(button));
+        button.addEventListener('mouseleave', hideTooltip);
+        button.addEventListener('focus', () => showTooltip(button));
+        button.addEventListener('blur', hideTooltip);
+        button.addEventListener('click', () => showTooltip(button));
+      });
+      tooltip.addEventListener('mouseenter', () => popup.clearTimeout(hideTimer));
+      tooltip.addEventListener('mouseleave', hideTooltip);
+      popup.document.addEventListener('keydown', event => {
+        if (event.key === 'Escape') hideTooltip();
+      });
+    } catch (error) {
+      console.error('No se pudieron abrir las preguntas oficiales del tema.', error);
+      const status = popup.document.querySelector('#status');
+      const container = popup.document.querySelector('#questions');
+      if (status) status.textContent = 'No se pudieron cargar las preguntas.';
+      if (container) container.innerHTML = '<p class="empty">Comprueba que los archivos JSON están disponibles y vuelve a intentarlo desde un servidor web.</p>';
+    }
   }
 
   function escapeHtml(value) {
@@ -235,7 +423,7 @@
           <div class="study-controls"><label>Progreso<select data-tai-status="${topic.n}"><option value="pending" ${progress.status === 'pending' ? 'selected' : ''}>Pendiente</option><option value="progress" ${progress.status === 'progress' ? 'selected' : ''}>En curso</option><option value="done" ${progress.status === 'done' ? 'selected' : ''}>Estudiado</option></select></label>
           <label>Autoevaluación<select data-tai-rating="${topic.n}"><option value="0" ${!progress.rating ? 'selected' : ''}>Sin valorar</option>${[1, 2, 3, 4, 5].map(rating => `<option value="${rating}" ${Number(progress.rating) === rating ? 'selected' : ''}>${rating} · ${['', 'Inicial', 'Básico', 'En progreso', 'Buen dominio', 'Lo domino'][rating]}</option>`).join('')}</select></label></div>
           <div class="gva-study-checks"><label class="study-check"><input type="checkbox" data-tai-read="${topic.n}" ${progress.read ? 'checked' : ''}><span>He leído el tema</span></label><label class="study-check"><input type="checkbox" data-tai-complete="${topic.n}" ${progress.status === 'done' ? 'checked' : ''}><span>Temario completado</span></label></div>
-          <div class="gva-topic-actions"><button type="button" class="secondary-button" data-tai-outline="${topic.n}">Esquema ↗</button><button type="button" class="secondary-button" data-tai-summary="${topic.n}">Resumen ↗</button><button type="button" class="secondary-button" data-tai-practice="${topic.n}">Preguntas ↗</button>${topic.n === 1 ? '<a class="secondary-button" href="ilustraciones-constitucion.html" target="_blank" rel="noopener">Ilustraciones ↗</a>' : ''}<a class="secondary-button" href="${url}" target="_blank" rel="noopener">Tema completo ↗</a></div>
+          <div class="gva-topic-actions"><button type="button" class="secondary-button" data-tai-outline="${topic.n}">Esquema ↗</button><button type="button" class="secondary-button" data-tai-summary="${topic.n}">Resumen ↗</button><button type="button" class="secondary-button" data-tai-practice="${topic.n}" data-tai-practice-count="${topic.n}">Preguntas ↗</button>${topic.n === 1 ? '<a class="secondary-button" href="ilustraciones-constitucion.html" target="_blank" rel="noopener">Ilustraciones ↗</a>' : ''}<a class="secondary-button" href="${url}" target="_blank" rel="noopener">Tema completo ↗</a></div>
         </div>
       </details>`;
     }).join('');
@@ -261,10 +449,9 @@
       if (topic) openTopicStudyPage(topic, button.dataset.taiOutline ? 'outline' : 'summary');
     }));
     $('#tai-topic-list').querySelectorAll('[data-tai-practice]').forEach(button => button.addEventListener('click', () => {
-      showView('test');
-      $('#tai-test-topic').value = `topic-${button.dataset.taiPractice}`;
-      startTest();
+        openTopicOfficialQuestions(Number(button.dataset.taiPractice));
     }));
+    refreshTopicQuestionCounts();
   }
 
   function renderAudioList() {
@@ -296,6 +483,7 @@
     $('#tai-test-topic').innerHTML = '<option value="all-official">Banco oficial completo · todos los años</option><option value="all">Preguntas didácticas por tema · 34 preguntas</option>'
       + `<optgroup label="Exámenes oficiales">${DATA.exams.map(exam => `<option value="year-${exam.year}">Convocatoria ${exam.year}</option>`).join('')}</optgroup>`
       + DATA.blocks.map(block => `<optgroup label="Bloque ${escapeHtml(block.id)} · ${escapeHtml(block.title)}"><option value="block-${escapeHtml(block.id)}">Todo el bloque · ${block.topics.length} preguntas</option>${block.topics.map(topic => `<option value="topic-${topic.n}">Tema ${String(topic.n).padStart(2, '0')} · ${escapeHtml(topic.title)}</option>`).join('')}</optgroup>`).join('');
+    refreshTopicQuestionCounts();
   }
 
   function shuffle(items) {
@@ -327,7 +515,15 @@
         const topicNumber = Number(selection.slice(6));
         const official = (await loadAllOfficialBanks()).filter(item => item.topicNumber === topicNumber);
         pool = official.length ? official : pool.filter(item => item.topicNumber === topicNumber);
-      } else if (selection.startsWith('block-')) pool = pool.filter(item => topics.find(topic => topic.n === item.topicNumber)?.blockId === selection.slice(6));
+      } else if (selection.startsWith('block-')) {
+        const blockId = selection.slice(6);
+        const official = (await loadAllOfficialBanks()).filter(item =>
+          topics.find(topic => topic.n === item.topicNumber)?.blockId === blockId
+        );
+        pool = official.length ? official : pool.filter(item =>
+          topics.find(topic => topic.n === item.topicNumber)?.blockId === blockId
+        );
+      }
     }
     if (!pool.length) {
       $('#tai-quiz-source').innerHTML = '<span>No se pudieron cargar preguntas oficiales</span>';

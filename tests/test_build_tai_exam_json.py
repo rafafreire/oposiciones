@@ -1,5 +1,6 @@
 import sys
 import unittest
+import json
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
@@ -15,6 +16,18 @@ from build_tai_exam_json import (
 
 
 class BuildTaiExamJsonTests(unittest.TestCase):
+    def test_all_tai_exam_json_files_have_topic_assignments(self):
+        root = Path(__file__).resolve().parents[1]
+        directory = root / "OPOSICIONES" / "TAI AGE" / "EXAMENES" / "JSON"
+        for year in (2018, 2019, 2022, 2024, 2025):
+            path = directory / f"EXAMEN_TAIAGE_{year}.json"
+            data = json.loads(path.read_text(encoding="utf-8"))
+            questions = data if isinstance(data, list) else data.get("preguntas", [])
+            self.assertTrue(questions, f"El examen {year} no contiene preguntas.")
+            assigned = [question for question in questions if question.get("tema_numero") is not None]
+            self.assertEqual(len(assigned), len(questions), f"Hay preguntas sin tema en el examen {year}.")
+            self.assertTrue(all(1 <= question["tema_numero"] <= 34 for question in assigned))
+
     def test_parses_question_sections_and_keeps_original_number(self):
         text = """PRIMERA PARTE
 1. Enunciado inicial:

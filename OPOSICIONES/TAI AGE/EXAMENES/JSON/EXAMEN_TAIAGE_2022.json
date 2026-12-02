@@ -29,7 +29,8 @@
       },
       "respuesta_correcta": "d",
       "texto_respuesta_correcta": "El Presidente del Gobierno y, en su caso, por los Ministros competentes.",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 3
     },
     {
       "id": "primera_parte_2",
@@ -46,7 +47,8 @@
       },
       "respuesta_correcta": "d",
       "texto_respuesta_correcta": "En el Capítulo V del Título I.",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 8
     },
     {
       "id": "primera_parte_3",
@@ -63,7 +65,8 @@
       },
       "respuesta_correcta": "a",
       "texto_respuesta_correcta": "La provincia.",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 1
     },
     {
       "id": "primera_parte_4",
@@ -80,7 +83,8 @@
       },
       "respuesta_correcta": "c",
       "texto_respuesta_correcta": "El Ministro de la Presidencia.",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 3
     },
     {
       "id": "primera_parte_5",
@@ -97,7 +101,8 @@
       },
       "respuesta_correcta": "d",
       "texto_respuesta_correcta": "La constitución de las nuevas Cortes Generales.",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 2
     },
     {
       "id": "primera_parte_6",
@@ -114,7 +119,8 @@
       },
       "respuesta_correcta": "d",
       "texto_respuesta_correcta": "Tres meses, transcurrido el cual, la reclamación se entenderá desestimada.",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 1
     },
     {
       "id": "primera_parte_7",
@@ -131,7 +137,8 @@
       },
       "respuesta_correcta": "a",
       "texto_respuesta_correcta": "Participación de los jóvenes en políticas públicas.",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 1
     },
     {
       "id": "primera_parte_8",
@@ -148,7 +155,8 @@
       },
       "respuesta_correcta": "d",
       "texto_respuesta_correcta": "En los Registros de Personal correspondientes.",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 25
     },
     {
       "id": "primera_parte_9",
@@ -165,7 +173,8 @@
       },
       "respuesta_correcta": "d",
       "texto_respuesta_correcta": "Todas las respuestas anteriores son correctas.",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 5
     },
     {
       "id": "primera_parte_10",
@@ -182,7 +191,8 @@
       },
       "respuesta_correcta": "c",
       "texto_respuesta_correcta": "Medidas de fomento, especialmente dirigidas a las pequeñas y las medianas empresas.",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 5
     },
     {
       "id": "primera_parte_11",
@@ -199,7 +209,8 @@
       },
       "respuesta_correcta": "a",
       "texto_respuesta_correcta": "Dos años cuando el solicitante no haya cumplido los cinco años de edad.",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 1
     },
     {
       "id": "primera_parte_12",
@@ -216,7 +227,8 @@
       },
       "respuesta_correcta": "a",
       "texto_respuesta_correcta": "No será superior a 5 años.",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 1
     },
     {
       "id": "primera_parte_13",
@@ -233,7 +245,8 @@
       },
       "respuesta_correcta": "d",
       "texto_respuesta_correcta": "Derecho a la igualdad y a la no discriminación en el entorno digital.",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 24
     },
     {
       "id": "primera_parte_14",
@@ -250,7 +263,8 @@
       },
       "respuesta_correcta": "a",
       "texto_respuesta_correcta": "10 días.",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 7
     },
     {
       "id": "primera_parte_15",
@@ -267,7 +281,8 @@
       },
       "respuesta_correcta": "d",
       "texto_respuesta_correcta": "Criptografía.",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 1
     },
     {
       "id": "primera_parte_16",
@@ -284,7 +299,8 @@
       },
       "respuesta_correcta": "d",
       "texto_respuesta_correcta": "Los intercambios de información se podrán implementar a través de servicios web.",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 13
     },
     {
       "id": "primera_parte_17",
@@ -301,7 +317,8 @@
       },
       "respuesta_correcta": "b",
       "texto_respuesta_correcta": "ELENA, Simulador de Técnicas de Cibervigilancia.",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 1
     },
     {
       "id": "primera_parte_18",
@@ -318,7 +335,8 @@
       },
       "respuesta_correcta": "b",
       "texto_respuesta_correcta": "CIRCAB poderosa herramienta de trabajo en grupo para intercambio de información y trabajo colaborativo.",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 1
     },
     {
       "id": "primera_parte_19",
@@ -335,7 +353,8 @@
       },
       "respuesta_correcta": "b",
       "texto_respuesta_correcta": "Alto comisionado de las Cortes Generales.",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 2
     },
     {
       "id": "primera_parte_20",
@@ -352,7 +371,8 @@
       },
       "respuesta_correcta": "a",
       "texto_respuesta_correcta": "Unas pautas de accesibilidad de contenidos web promovidas por el W3C.",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 20
     },
     {
       "id": "primera_parte_21",
@@ -369,7 +389,8 @@
       },
       "respuesta_correcta": "d",
       "texto_respuesta_correcta": "Lightning",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 1
     },
     {
       "id": "primera_parte_22",
@@ -386,7 +407,8 @@
       },
       "respuesta_correcta": "a",
       "texto_respuesta_correcta": "Sentencia DELETE sirve para borrar en forma sencilla distintos objetos como por ejemplo base de datos, tablas o índices.",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 1
     },
     {
       "id": "primera_parte_23",
@@ -403,7 +425,8 @@
       },
       "respuesta_correcta": "b",
       "texto_respuesta_correcta": "Pod, Service, Volume, Namespace.",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 27
     },
     {
       "id": "primera_parte_24",
@@ -420,7 +443,8 @@
       },
       "respuesta_correcta": "b",
       "texto_respuesta_correcta": "La CPU.",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 10
     },
     {
       "id": "primera_parte_25",
@@ -437,7 +461,8 @@
       },
       "respuesta_correcta": "a",
       "texto_respuesta_correcta": "La microprogramación es una característica esencial.",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 1
     },
     {
       "id": "primera_parte_26",
@@ -454,7 +479,8 @@
       },
       "respuesta_correcta": "d",
       "texto_respuesta_correcta": "Un RAID 4 distribuye la información a nivel de bloques con dos discos de paridad dedicados.",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 11
     },
     {
       "id": "primera_parte_27",
@@ -471,7 +497,8 @@
       },
       "respuesta_correcta": "a",
       "texto_respuesta_correcta": "SATA",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 11
     },
     {
       "id": "primera_parte_28",
@@ -488,7 +515,8 @@
       },
       "respuesta_correcta": "a",
       "texto_respuesta_correcta": "USB Type-C es lo mismo que USB 3.1",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 1
     },
     {
       "id": "primera_parte_29",
@@ -505,7 +533,8 @@
       },
       "respuesta_correcta": "c",
       "texto_respuesta_correcta": "Algoritmo de Dijkstra.",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 12
     },
     {
       "id": "primera_parte_30",
@@ -522,7 +551,8 @@
       },
       "respuesta_correcta": "d",
       "texto_respuesta_correcta": "PDF/I proporciona especificaciones para crear, ver e imprimir páginas finales listas para imprimir o listas para la prensa.",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 8
     },
     {
       "id": "primera_parte_31",
@@ -539,7 +569,8 @@
       },
       "respuesta_correcta": "d",
       "texto_respuesta_correcta": "macOS Ventura",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 1
     },
     {
       "id": "primera_parte_32",
@@ -556,7 +587,8 @@
       },
       "respuesta_correcta": "c",
       "texto_respuesta_correcta": "En Windows de 64 bits se admiten llamadas a procedimientos remotos (RPC) entre procesos de 64 y 32 bits solo en el mismo equipo.",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 13
     },
     {
       "id": "primera_parte_33",
@@ -573,7 +605,8 @@
       },
       "respuesta_correcta": "a",
       "texto_respuesta_correcta": "Atomicidad, Consistencia, Aislamiento y Durabilidad.",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 19
     },
     {
       "id": "primera_parte_34",
@@ -590,7 +623,8 @@
       },
       "respuesta_correcta": "b",
       "texto_respuesta_correcta": "El conjunto de tipos de datos debe ser fijo, consiguiendo así mayor eficiencia en las búsquedas.",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 14
     },
     {
       "id": "primera_parte_35",
@@ -607,7 +641,8 @@
       },
       "respuesta_correcta": "b",
       "texto_respuesta_correcta": "Es una característica de SQL Server que proporciona la capacidad de ejecutar scripts de Python y R con datos relacionales.",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 14
     },
     {
       "id": "primera_parte_36",
@@ -624,7 +659,8 @@
       },
       "respuesta_correcta": "c",
       "texto_respuesta_correcta": "La entidad es aquel objeto, real o abstracto, acerca del cual se desea almacenar información en la base de datos.",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 1
     },
     {
       "id": "primera_parte_37",
@@ -641,7 +677,8 @@
       },
       "respuesta_correcta": null,
       "texto_respuesta_correcta": null,
-      "anulada": true
+      "anulada": true,
+      "tema_numero": 1
     },
     {
       "id": "primera_parte_38",
@@ -658,7 +695,8 @@
       },
       "respuesta_correcta": "c",
       "texto_respuesta_correcta": "Un transpilador es un programa que hace de intérprete y de compilador al mismo tiempo.",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 17
     },
     {
       "id": "primera_parte_39",
@@ -675,7 +713,8 @@
       },
       "respuesta_correcta": "c",
       "texto_respuesta_correcta": "Funciones sobrecargadas.",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 1
     },
     {
       "id": "primera_parte_40",
@@ -692,7 +731,8 @@
       },
       "respuesta_correcta": "a",
       "texto_respuesta_correcta": "Un array o vector es un tipo de dato estructurado que permite almacenar un conjunto de datos homogéneo donde cada elemento se almacena de forma consecutiva en memoria.",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 1
     },
     {
       "id": "primera_parte_41",
@@ -709,7 +749,8 @@
       },
       "respuesta_correcta": "b",
       "texto_respuesta_correcta": "Los drivers tipo 3 utilizan un protocolo de red y middleware para comunicarse con un servidor.",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 14
     },
     {
       "id": "primera_parte_42",
@@ -726,7 +767,8 @@
       },
       "respuesta_correcta": "b",
       "texto_respuesta_correcta": "Lecturas hundidas.",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 14
     },
     {
       "id": "primera_parte_43",
@@ -743,7 +785,8 @@
       },
       "respuesta_correcta": "b",
       "texto_respuesta_correcta": "DELETE",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 1
     },
     {
       "id": "primera_parte_44",
@@ -760,7 +803,8 @@
       },
       "respuesta_correcta": "b",
       "texto_respuesta_correcta": "GRASP",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 1
     },
     {
       "id": "primera_parte_45",
@@ -777,7 +821,8 @@
       },
       "respuesta_correcta": null,
       "texto_respuesta_correcta": null,
-      "anulada": true
+      "anulada": true,
+      "tema_numero": 19
     },
     {
       "id": "primera_parte_46",
@@ -794,7 +839,8 @@
       },
       "respuesta_correcta": "a",
       "texto_respuesta_correcta": "Diagrama de Interacción.",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 11
     },
     {
       "id": "primera_parte_47",
@@ -811,7 +857,8 @@
       },
       "respuesta_correcta": "d",
       "texto_respuesta_correcta": "Mockete",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 1
     },
     {
       "id": "primera_parte_48",
@@ -828,7 +875,8 @@
       },
       "respuesta_correcta": "b",
       "texto_respuesta_correcta": ".NET es un proyecto de código abierto.",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 20
     },
     {
       "id": "primera_parte_49",
@@ -845,7 +893,8 @@
       },
       "respuesta_correcta": "d",
       "texto_respuesta_correcta": "Podrá contener miembros como: métodos. eventos y delegados.",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 20
     },
     {
       "id": "primera_parte_50",
@@ -862,7 +911,8 @@
       },
       "respuesta_correcta": null,
       "texto_respuesta_correcta": null,
-      "anulada": true
+      "anulada": true,
+      "tema_numero": 21
     },
     {
       "id": "primera_parte_51",
@@ -879,7 +929,8 @@
       },
       "respuesta_correcta": "c",
       "texto_respuesta_correcta": "WS-SecureConversation",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 1
     },
     {
       "id": "primera_parte_52",
@@ -896,7 +947,8 @@
       },
       "respuesta_correcta": "a",
       "texto_respuesta_correcta": "Es un método alternativo al descubrimiento de servicios Web.",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 1
     },
     {
       "id": "primera_parte_53",
@@ -913,7 +965,8 @@
       },
       "respuesta_correcta": "c",
       "texto_respuesta_correcta": "Gecko",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 1
     },
     {
       "id": "primera_parte_54",
@@ -930,7 +983,8 @@
       },
       "respuesta_correcta": "c",
       "texto_respuesta_correcta": "XOP Package",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 22
     },
     {
       "id": "primera_parte_55",
@@ -947,7 +1001,8 @@
       },
       "respuesta_correcta": "d",
       "texto_respuesta_correcta": "JDBC",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 1
     },
     {
       "id": "primera_parte_56",
@@ -964,7 +1019,8 @@
       },
       "respuesta_correcta": "b",
       "texto_respuesta_correcta": "S-SDLC (Secure Software Development Liability Control).",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 1
     },
     {
       "id": "primera_parte_57",
@@ -981,7 +1037,8 @@
       },
       "respuesta_correcta": "d",
       "texto_respuesta_correcta": "La operabilidad.",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 1
     },
     {
       "id": "primera_parte_58",
@@ -998,7 +1055,8 @@
       },
       "respuesta_correcta": "d",
       "texto_respuesta_correcta": "Pruebas de integración.",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 1
     },
     {
       "id": "primera_parte_59",
@@ -1015,7 +1073,8 @@
       },
       "respuesta_correcta": "d",
       "texto_respuesta_correcta": "Equipo de Proyecto.",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 13
     },
     {
       "id": "primera_parte_60",
@@ -1032,7 +1091,8 @@
       },
       "respuesta_correcta": "a",
       "texto_respuesta_correcta": "JMeter",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 24
     },
     {
       "id": "primera_parte_61",
@@ -1049,7 +1109,8 @@
       },
       "respuesta_correcta": "c",
       "texto_respuesta_correcta": "Es el núcleo del procesador.",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 13
     },
     {
       "id": "primera_parte_62",
@@ -1066,7 +1127,8 @@
       },
       "respuesta_correcta": "d",
       "texto_respuesta_correcta": "El proceso init se refiere al proceso de arranque de un usuario.",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 9
     },
     {
       "id": "primera_parte_63",
@@ -1083,7 +1145,8 @@
       },
       "respuesta_correcta": "b",
       "texto_respuesta_correcta": "Requiere aumentar la inversión en hardware específico para la virtualización.",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 26
     },
     {
       "id": "primera_parte_64",
@@ -1100,7 +1163,8 @@
       },
       "respuesta_correcta": "b",
       "texto_respuesta_correcta": "Partiendo de una copia de backup completa, realiza una copia de todos los datos modificados desde que se hizo ese backup completo.",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 26
     },
     {
       "id": "primera_parte_65",
@@ -1117,7 +1181,8 @@
       },
       "respuesta_correcta": "d",
       "texto_respuesta_correcta": "metadata",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 27
     },
     {
       "id": "primera_parte_66",
@@ -1134,7 +1199,8 @@
       },
       "respuesta_correcta": "c",
       "texto_respuesta_correcta": "Outlook",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 27
     },
     {
       "id": "primera_parte_67",
@@ -1151,7 +1217,8 @@
       },
       "respuesta_correcta": "d",
       "texto_respuesta_correcta": "CMIP",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 1
     },
     {
       "id": "primera_parte_68",
@@ -1168,7 +1235,8 @@
       },
       "respuesta_correcta": "b",
       "texto_respuesta_correcta": "GET BULK",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 1
     },
     {
       "id": "primera_parte_69",
@@ -1185,7 +1253,8 @@
       },
       "respuesta_correcta": "a",
       "texto_respuesta_correcta": "Un algoritmo de firma.",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 1
     },
     {
       "id": "primera_parte_70",
@@ -1202,7 +1271,8 @@
       },
       "respuesta_correcta": "d",
       "texto_respuesta_correcta": "El formato PAdES (Propietario Avanzado) es el formato propio utilizado por Microsoft Office, si bien existe una implementación abierta que se aplica en Open Office.",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 6
     },
     {
       "id": "primera_parte_71",
@@ -1219,7 +1289,8 @@
       },
       "respuesta_correcta": "a",
       "texto_respuesta_correcta": "Enrutadores (Routers).",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 28
     },
     {
       "id": "primera_parte_72",
@@ -1236,7 +1307,8 @@
       },
       "respuesta_correcta": "c",
       "texto_respuesta_correcta": "Ofrece un núcleo conductor menor que el de la fibra tradicional.",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 30
     },
     {
       "id": "primera_parte_73",
@@ -1253,7 +1325,8 @@
       },
       "respuesta_correcta": "c",
       "texto_respuesta_correcta": "FF00::/8",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 1
     },
     {
       "id": "primera_parte_74",
@@ -1270,7 +1343,8 @@
       },
       "respuesta_correcta": "c",
       "texto_respuesta_correcta": "Un servicio confirmado utiliza las 4 primitivas de comunicación entre capas: Request, Indication, Response, Confirm.",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 25
     },
     {
       "id": "primera_parte_75",
@@ -1287,7 +1361,8 @@
       },
       "respuesta_correcta": "b",
       "texto_respuesta_correcta": "ITU",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 1
     },
     {
       "id": "primera_parte_76",
@@ -1304,7 +1379,8 @@
       },
       "respuesta_correcta": "a",
       "texto_respuesta_correcta": "La clave pública del certificado del sitio web, para que el navegador descifre los mensajes enviados por ese sitio web.",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 1
     },
     {
       "id": "primera_parte_77",
@@ -1321,7 +1397,8 @@
       },
       "respuesta_correcta": "d",
       "texto_respuesta_correcta": "Una página web que gestiona el acceso de los usuarios a una red, generalmente inalámbrica.",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 1
     },
     {
       "id": "primera_parte_78",
@@ -1338,7 +1415,8 @@
       },
       "respuesta_correcta": "d",
       "texto_respuesta_correcta": "KSEC 1.1",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 1
     },
     {
       "id": "primera_parte_79",
@@ -1355,7 +1433,8 @@
       },
       "respuesta_correcta": "b",
       "texto_respuesta_correcta": "Acceso múltiple con detección de portadora y detección de colisiones.",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 25
     },
     {
       "id": "primera_parte_80",
@@ -1372,7 +1451,8 @@
       },
       "respuesta_correcta": null,
       "texto_respuesta_correcta": null,
-      "anulada": true
+      "anulada": true,
+      "tema_numero": 28
     },
     {
       "id": "primera_parte_reserva_1",
@@ -1389,7 +1469,8 @@
       },
       "respuesta_correcta": "c",
       "texto_respuesta_correcta": "Small Office, Home Office.",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 1
     },
     {
       "id": "primera_parte_reserva_2",
@@ -1406,7 +1487,8 @@
       },
       "respuesta_correcta": "b",
       "texto_respuesta_correcta": "PenPoint OS",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 13
     },
     {
       "id": "primera_parte_reserva_3",
@@ -1423,7 +1505,8 @@
       },
       "respuesta_correcta": "c",
       "texto_respuesta_correcta": "Revoscaler",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 14
     },
     {
       "id": "primera_parte_reserva_4",
@@ -1440,7 +1523,8 @@
       },
       "respuesta_correcta": "a",
       "texto_respuesta_correcta": "GO",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 22
     },
     {
       "id": "primera_parte_reserva_5",
@@ -1457,7 +1541,8 @@
       },
       "respuesta_correcta": "d",
       "texto_respuesta_correcta": "PIN, PBC, NFC, USB",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 1
     },
     {
       "id": "supuesto_i_1",
@@ -1475,7 +1560,8 @@
       "respuesta_correcta": "c",
       "texto_respuesta_correcta": "‘0..N’ en el recuadro “SR>T” y ‘1’ en el recuadro “T>SR”.",
       "anulada": false,
-      "contexto_supuesto": "Se va a desarrollar un sistema que permitirá a una persona (interesado) otorgar permiso a otra (representante) para que actúe en su nombre ante la Administración en un determinado trámite. Incluye un frontal web (Punto de Acceso General), un proceso de tramitación de peticiones de representación con notificaciones PUSH y recabado de consentimientos, y un módulo de gestión para el personal funcionario de atención al público con validación mediante Cl@ve PIN."
+      "contexto_supuesto": "Se va a desarrollar un sistema que permitirá a una persona (interesado) otorgar permiso a otra (representante) para que actúe en su nombre ante la Administración en un determinado trámite. Incluye un frontal web (Punto de Acceso General), un proceso de tramitación de peticiones de representación con notificaciones PUSH y recabado de consentimientos, y un módulo de gestión para el personal funcionario de atención al público con validación mediante Cl@ve PIN.",
+      "tema_numero": 18
     },
     {
       "id": "supuesto_i_2",
@@ -1493,7 +1579,8 @@
       "respuesta_correcta": "a",
       "texto_respuesta_correcta": "Se usará el modificador \"public\".",
       "anulada": false,
-      "contexto_supuesto": "Se va a desarrollar un sistema que permitirá a una persona (interesado) otorgar permiso a otra (representante) para que actúe en su nombre ante la Administración en un determinado trámite. Incluye un frontal web (Punto de Acceso General), un proceso de tramitación de peticiones de representación con notificaciones PUSH y recabado de consentimientos, y un módulo de gestión para el personal funcionario de atención al público con validación mediante Cl@ve PIN."
+      "contexto_supuesto": "Se va a desarrollar un sistema que permitirá a una persona (interesado) otorgar permiso a otra (representante) para que actúe en su nombre ante la Administración en un determinado trámite. Incluye un frontal web (Punto de Acceso General), un proceso de tramitación de peticiones de representación con notificaciones PUSH y recabado de consentimientos, y un módulo de gestión para el personal funcionario de atención al público con validación mediante Cl@ve PIN.",
+      "tema_numero": 20
     },
     {
       "id": "supuesto_i_3",
@@ -1511,7 +1598,8 @@
       "respuesta_correcta": "d",
       "texto_respuesta_correcta": "Set",
       "anulada": false,
-      "contexto_supuesto": "Se va a desarrollar un sistema que permitirá a una persona (interesado) otorgar permiso a otra (representante) para que actúe en su nombre ante la Administración en un determinado trámite. Incluye un frontal web (Punto de Acceso General), un proceso de tramitación de peticiones de representación con notificaciones PUSH y recabado de consentimientos, y un módulo de gestión para el personal funcionario de atención al público con validación mediante Cl@ve PIN."
+      "contexto_supuesto": "Se va a desarrollar un sistema que permitirá a una persona (interesado) otorgar permiso a otra (representante) para que actúe en su nombre ante la Administración en un determinado trámite. Incluye un frontal web (Punto de Acceso General), un proceso de tramitación de peticiones de representación con notificaciones PUSH y recabado de consentimientos, y un módulo de gestión para el personal funcionario de atención al público con validación mediante Cl@ve PIN.",
+      "tema_numero": 20
     },
     {
       "id": "supuesto_i_4",
@@ -1529,7 +1617,8 @@
       "respuesta_correcta": "c",
       "texto_respuesta_correcta": "CREATE TABLE Usuario (idUsuario bigint PRIMARY KEY , nombre varchar(255));",
       "anulada": false,
-      "contexto_supuesto": "Se va a desarrollar un sistema que permitirá a una persona (interesado) otorgar permiso a otra (representante) para que actúe en su nombre ante la Administración en un determinado trámite. Incluye un frontal web (Punto de Acceso General), un proceso de tramitación de peticiones de representación con notificaciones PUSH y recabado de consentimientos, y un módulo de gestión para el personal funcionario de atención al público con validación mediante Cl@ve PIN."
+      "contexto_supuesto": "Se va a desarrollar un sistema que permitirá a una persona (interesado) otorgar permiso a otra (representante) para que actúe en su nombre ante la Administración en un determinado trámite. Incluye un frontal web (Punto de Acceso General), un proceso de tramitación de peticiones de representación con notificaciones PUSH y recabado de consentimientos, y un módulo de gestión para el personal funcionario de atención al público con validación mediante Cl@ve PIN.",
+      "tema_numero": 18
     },
     {
       "id": "supuesto_i_5",
@@ -1547,7 +1636,8 @@
       "respuesta_correcta": "b",
       "texto_respuesta_correcta": "PL/SQL",
       "anulada": false,
-      "contexto_supuesto": "Se va a desarrollar un sistema que permitirá a una persona (interesado) otorgar permiso a otra (representante) para que actúe en su nombre ante la Administración en un determinado trámite. Incluye un frontal web (Punto de Acceso General), un proceso de tramitación de peticiones de representación con notificaciones PUSH y recabado de consentimientos, y un módulo de gestión para el personal funcionario de atención al público con validación mediante Cl@ve PIN."
+      "contexto_supuesto": "Se va a desarrollar un sistema que permitirá a una persona (interesado) otorgar permiso a otra (representante) para que actúe en su nombre ante la Administración en un determinado trámite. Incluye un frontal web (Punto de Acceso General), un proceso de tramitación de peticiones de representación con notificaciones PUSH y recabado de consentimientos, y un módulo de gestión para el personal funcionario de atención al público con validación mediante Cl@ve PIN.",
+      "tema_numero": 14
     },
     {
       "id": "supuesto_i_6",
@@ -1565,7 +1655,8 @@
       "respuesta_correcta": "a",
       "texto_respuesta_correcta": "Adaptador (Adapter)",
       "anulada": false,
-      "contexto_supuesto": "Se va a desarrollar un sistema que permitirá a una persona (interesado) otorgar permiso a otra (representante) para que actúe en su nombre ante la Administración en un determinado trámite. Incluye un frontal web (Punto de Acceso General), un proceso de tramitación de peticiones de representación con notificaciones PUSH y recabado de consentimientos, y un módulo de gestión para el personal funcionario de atención al público con validación mediante Cl@ve PIN."
+      "contexto_supuesto": "Se va a desarrollar un sistema que permitirá a una persona (interesado) otorgar permiso a otra (representante) para que actúe en su nombre ante la Administración en un determinado trámite. Incluye un frontal web (Punto de Acceso General), un proceso de tramitación de peticiones de representación con notificaciones PUSH y recabado de consentimientos, y un módulo de gestión para el personal funcionario de atención al público con validación mediante Cl@ve PIN.",
+      "tema_numero": 18
     },
     {
       "id": "supuesto_i_7",
@@ -1583,7 +1674,8 @@
       "respuesta_correcta": "a",
       "texto_respuesta_correcta": "2.5",
       "anulada": false,
-      "contexto_supuesto": "Se va a desarrollar un sistema que permitirá a una persona (interesado) otorgar permiso a otra (representante) para que actúe en su nombre ante la Administración en un determinado trámite. Incluye un frontal web (Punto de Acceso General), un proceso de tramitación de peticiones de representación con notificaciones PUSH y recabado de consentimientos, y un módulo de gestión para el personal funcionario de atención al público con validación mediante Cl@ve PIN."
+      "contexto_supuesto": "Se va a desarrollar un sistema que permitirá a una persona (interesado) otorgar permiso a otra (representante) para que actúe en su nombre ante la Administración en un determinado trámite. Incluye un frontal web (Punto de Acceso General), un proceso de tramitación de peticiones de representación con notificaciones PUSH y recabado de consentimientos, y un módulo de gestión para el personal funcionario de atención al público con validación mediante Cl@ve PIN.",
+      "tema_numero": 19
     },
     {
       "id": "supuesto_i_8",
@@ -1601,7 +1693,8 @@
       "respuesta_correcta": "b",
       "texto_respuesta_correcta": "Describe cómo un sistema de software se divide en componentes y muestra las dependencias entre ellos.",
       "anulada": false,
-      "contexto_supuesto": "Se va a desarrollar un sistema que permitirá a una persona (interesado) otorgar permiso a otra (representante) para que actúe en su nombre ante la Administración en un determinado trámite. Incluye un frontal web (Punto de Acceso General), un proceso de tramitación de peticiones de representación con notificaciones PUSH y recabado de consentimientos, y un módulo de gestión para el personal funcionario de atención al público con validación mediante Cl@ve PIN."
+      "contexto_supuesto": "Se va a desarrollar un sistema que permitirá a una persona (interesado) otorgar permiso a otra (representante) para que actúe en su nombre ante la Administración en un determinado trámite. Incluye un frontal web (Punto de Acceso General), un proceso de tramitación de peticiones de representación con notificaciones PUSH y recabado de consentimientos, y un módulo de gestión para el personal funcionario de atención al público con validación mediante Cl@ve PIN.",
+      "tema_numero": 18
     },
     {
       "id": "supuesto_i_9",
@@ -1619,7 +1712,8 @@
       "respuesta_correcta": "a",
       "texto_respuesta_correcta": ".NET MAUI",
       "anulada": false,
-      "contexto_supuesto": "Se va a desarrollar un sistema que permitirá a una persona (interesado) otorgar permiso a otra (representante) para que actúe en su nombre ante la Administración en un determinado trámite. Incluye un frontal web (Punto de Acceso General), un proceso de tramitación de peticiones de representación con notificaciones PUSH y recabado de consentimientos, y un módulo de gestión para el personal funcionario de atención al público con validación mediante Cl@ve PIN."
+      "contexto_supuesto": "Se va a desarrollar un sistema que permitirá a una persona (interesado) otorgar permiso a otra (representante) para que actúe en su nombre ante la Administración en un determinado trámite. Incluye un frontal web (Punto de Acceso General), un proceso de tramitación de peticiones de representación con notificaciones PUSH y recabado de consentimientos, y un módulo de gestión para el personal funcionario de atención al público con validación mediante Cl@ve PIN.",
+      "tema_numero": 20
     },
     {
       "id": "supuesto_i_10",
@@ -1637,7 +1731,8 @@
       "respuesta_correcta": "d",
       "texto_respuesta_correcta": "Real Decreto 1112/2018, de 7 de septiembre.",
       "anulada": false,
-      "contexto_supuesto": "Se va a desarrollar un sistema que permitirá a una persona (interesado) otorgar permiso a otra (representante) para que actúe en su nombre ante la Administración en un determinado trámite. Incluye un frontal web (Punto de Acceso General), un proceso de tramitación de peticiones de representación con notificaciones PUSH y recabado de consentimientos, y un módulo de gestión para el personal funcionario de atención al público con validación mediante Cl@ve PIN."
+      "contexto_supuesto": "Se va a desarrollar un sistema que permitirá a una persona (interesado) otorgar permiso a otra (representante) para que actúe en su nombre ante la Administración en un determinado trámite. Incluye un frontal web (Punto de Acceso General), un proceso de tramitación de peticiones de representación con notificaciones PUSH y recabado de consentimientos, y un módulo de gestión para el personal funcionario de atención al público con validación mediante Cl@ve PIN.",
+      "tema_numero": 18
     },
     {
       "id": "supuesto_i_11",
@@ -1655,7 +1750,8 @@
       "respuesta_correcta": "b",
       "texto_respuesta_correcta": "javax.naming y javax.sql",
       "anulada": false,
-      "contexto_supuesto": "Se va a desarrollar un sistema que permitirá a una persona (interesado) otorgar permiso a otra (representante) para que actúe en su nombre ante la Administración en un determinado trámite. Incluye un frontal web (Punto de Acceso General), un proceso de tramitación de peticiones de representación con notificaciones PUSH y recabado de consentimientos, y un módulo de gestión para el personal funcionario de atención al público con validación mediante Cl@ve PIN."
+      "contexto_supuesto": "Se va a desarrollar un sistema que permitirá a una persona (interesado) otorgar permiso a otra (representante) para que actúe en su nombre ante la Administración en un determinado trámite. Incluye un frontal web (Punto de Acceso General), un proceso de tramitación de peticiones de representación con notificaciones PUSH y recabado de consentimientos, y un módulo de gestión para el personal funcionario de atención al público con validación mediante Cl@ve PIN.",
+      "tema_numero": 20
     },
     {
       "id": "supuesto_i_12",
@@ -1673,7 +1769,8 @@
       "respuesta_correcta": "c",
       "texto_respuesta_correcta": "Microprofile",
       "anulada": false,
-      "contexto_supuesto": "Se va a desarrollar un sistema que permitirá a una persona (interesado) otorgar permiso a otra (representante) para que actúe en su nombre ante la Administración en un determinado trámite. Incluye un frontal web (Punto de Acceso General), un proceso de tramitación de peticiones de representación con notificaciones PUSH y recabado de consentimientos, y un módulo de gestión para el personal funcionario de atención al público con validación mediante Cl@ve PIN."
+      "contexto_supuesto": "Se va a desarrollar un sistema que permitirá a una persona (interesado) otorgar permiso a otra (representante) para que actúe en su nombre ante la Administración en un determinado trámite. Incluye un frontal web (Punto de Acceso General), un proceso de tramitación de peticiones de representación con notificaciones PUSH y recabado de consentimientos, y un módulo de gestión para el personal funcionario de atención al público con validación mediante Cl@ve PIN.",
+      "tema_numero": 18
     },
     {
       "id": "supuesto_i_13",
@@ -1691,7 +1788,8 @@
       "respuesta_correcta": "b",
       "texto_respuesta_correcta": "Automatizar la ejecución de pruebas en el navegador.",
       "anulada": false,
-      "contexto_supuesto": "Se va a desarrollar un sistema que permitirá a una persona (interesado) otorgar permiso a otra (representante) para que actúe en su nombre ante la Administración en un determinado trámite. Incluye un frontal web (Punto de Acceso General), un proceso de tramitación de peticiones de representación con notificaciones PUSH y recabado de consentimientos, y un módulo de gestión para el personal funcionario de atención al público con validación mediante Cl@ve PIN."
+      "contexto_supuesto": "Se va a desarrollar un sistema que permitirá a una persona (interesado) otorgar permiso a otra (representante) para que actúe en su nombre ante la Administración en un determinado trámite. Incluye un frontal web (Punto de Acceso General), un proceso de tramitación de peticiones de representación con notificaciones PUSH y recabado de consentimientos, y un módulo de gestión para el personal funcionario de atención al público con validación mediante Cl@ve PIN.",
+      "tema_numero": 18
     },
     {
       "id": "supuesto_i_14",
@@ -1709,7 +1807,8 @@
       "respuesta_correcta": "a",
       "texto_respuesta_correcta": "SonarQube",
       "anulada": false,
-      "contexto_supuesto": "Se va a desarrollar un sistema que permitirá a una persona (interesado) otorgar permiso a otra (representante) para que actúe en su nombre ante la Administración en un determinado trámite. Incluye un frontal web (Punto de Acceso General), un proceso de tramitación de peticiones de representación con notificaciones PUSH y recabado de consentimientos, y un módulo de gestión para el personal funcionario de atención al público con validación mediante Cl@ve PIN."
+      "contexto_supuesto": "Se va a desarrollar un sistema que permitirá a una persona (interesado) otorgar permiso a otra (representante) para que actúe en su nombre ante la Administración en un determinado trámite. Incluye un frontal web (Punto de Acceso General), un proceso de tramitación de peticiones de representación con notificaciones PUSH y recabado de consentimientos, y un módulo de gestión para el personal funcionario de atención al público con validación mediante Cl@ve PIN.",
+      "tema_numero": 11
     },
     {
       "id": "supuesto_i_15",
@@ -1727,7 +1826,8 @@
       "respuesta_correcta": null,
       "texto_respuesta_correcta": null,
       "anulada": true,
-      "contexto_supuesto": "Se va a desarrollar un sistema que permitirá a una persona (interesado) otorgar permiso a otra (representante) para que actúe en su nombre ante la Administración en un determinado trámite. Incluye un frontal web (Punto de Acceso General), un proceso de tramitación de peticiones de representación con notificaciones PUSH y recabado de consentimientos, y un módulo de gestión para el personal funcionario de atención al público con validación mediante Cl@ve PIN."
+      "contexto_supuesto": "Se va a desarrollar un sistema que permitirá a una persona (interesado) otorgar permiso a otra (representante) para que actúe en su nombre ante la Administración en un determinado trámite. Incluye un frontal web (Punto de Acceso General), un proceso de tramitación de peticiones de representación con notificaciones PUSH y recabado de consentimientos, y un módulo de gestión para el personal funcionario de atención al público con validación mediante Cl@ve PIN.",
+      "tema_numero": 18
     },
     {
       "id": "supuesto_i_16",
@@ -1745,7 +1845,8 @@
       "respuesta_correcta": "b",
       "texto_respuesta_correcta": "Mobile push",
       "anulada": false,
-      "contexto_supuesto": "Se va a desarrollar un sistema que permitirá a una persona (interesado) otorgar permiso a otra (representante) para que actúe en su nombre ante la Administración en un determinado trámite. Incluye un frontal web (Punto de Acceso General), un proceso de tramitación de peticiones de representación con notificaciones PUSH y recabado de consentimientos, y un módulo de gestión para el personal funcionario de atención al público con validación mediante Cl@ve PIN."
+      "contexto_supuesto": "Se va a desarrollar un sistema que permitirá a una persona (interesado) otorgar permiso a otra (representante) para que actúe en su nombre ante la Administración en un determinado trámite. Incluye un frontal web (Punto de Acceso General), un proceso de tramitación de peticiones de representación con notificaciones PUSH y recabado de consentimientos, y un módulo de gestión para el personal funcionario de atención al público con validación mediante Cl@ve PIN.",
+      "tema_numero": 18
     },
     {
       "id": "supuesto_i_17",
@@ -1763,7 +1864,8 @@
       "respuesta_correcta": "d",
       "texto_respuesta_correcta": "CSS",
       "anulada": false,
-      "contexto_supuesto": "Se va a desarrollar un sistema que permitirá a una persona (interesado) otorgar permiso a otra (representante) para que actúe en su nombre ante la Administración en un determinado trámite. Incluye un frontal web (Punto de Acceso General), un proceso de tramitación de peticiones de representación con notificaciones PUSH y recabado de consentimientos, y un módulo de gestión para el personal funcionario de atención al público con validación mediante Cl@ve PIN."
+      "contexto_supuesto": "Se va a desarrollar un sistema que permitirá a una persona (interesado) otorgar permiso a otra (representante) para que actúe en su nombre ante la Administración en un determinado trámite. Incluye un frontal web (Punto de Acceso General), un proceso de tramitación de peticiones de representación con notificaciones PUSH y recabado de consentimientos, y un módulo de gestión para el personal funcionario de atención al público con validación mediante Cl@ve PIN.",
+      "tema_numero": 22
     },
     {
       "id": "supuesto_i_18",
@@ -1781,7 +1883,8 @@
       "respuesta_correcta": "c",
       "texto_respuesta_correcta": "Material Design",
       "anulada": false,
-      "contexto_supuesto": "Se va a desarrollar un sistema que permitirá a una persona (interesado) otorgar permiso a otra (representante) para que actúe en su nombre ante la Administración en un determinado trámite. Incluye un frontal web (Punto de Acceso General), un proceso de tramitación de peticiones de representación con notificaciones PUSH y recabado de consentimientos, y un módulo de gestión para el personal funcionario de atención al público con validación mediante Cl@ve PIN."
+      "contexto_supuesto": "Se va a desarrollar un sistema que permitirá a una persona (interesado) otorgar permiso a otra (representante) para que actúe en su nombre ante la Administración en un determinado trámite. Incluye un frontal web (Punto de Acceso General), un proceso de tramitación de peticiones de representación con notificaciones PUSH y recabado de consentimientos, y un módulo de gestión para el personal funcionario de atención al público con validación mediante Cl@ve PIN.",
+      "tema_numero": 18
     },
     {
       "id": "supuesto_i_19",
@@ -1799,7 +1902,8 @@
       "respuesta_correcta": "a",
       "texto_respuesta_correcta": "Cross Site Request Forgery",
       "anulada": false,
-      "contexto_supuesto": "Se va a desarrollar un sistema que permitirá a una persona (interesado) otorgar permiso a otra (representante) para que actúe en su nombre ante la Administración en un determinado trámite. Incluye un frontal web (Punto de Acceso General), un proceso de tramitación de peticiones de representación con notificaciones PUSH y recabado de consentimientos, y un módulo de gestión para el personal funcionario de atención al público con validación mediante Cl@ve PIN."
+      "contexto_supuesto": "Se va a desarrollar un sistema que permitirá a una persona (interesado) otorgar permiso a otra (representante) para que actúe en su nombre ante la Administración en un determinado trámite. Incluye un frontal web (Punto de Acceso General), un proceso de tramitación de peticiones de representación con notificaciones PUSH y recabado de consentimientos, y un módulo de gestión para el personal funcionario de atención al público con validación mediante Cl@ve PIN.",
+      "tema_numero": 22
     },
     {
       "id": "supuesto_i_20",
@@ -1817,7 +1921,8 @@
       "respuesta_correcta": "a",
       "texto_respuesta_correcta": "Jenkins",
       "anulada": false,
-      "contexto_supuesto": "Se va a desarrollar un sistema que permitirá a una persona (interesado) otorgar permiso a otra (representante) para que actúe en su nombre ante la Administración en un determinado trámite. Incluye un frontal web (Punto de Acceso General), un proceso de tramitación de peticiones de representación con notificaciones PUSH y recabado de consentimientos, y un módulo de gestión para el personal funcionario de atención al público con validación mediante Cl@ve PIN."
+      "contexto_supuesto": "Se va a desarrollar un sistema que permitirá a una persona (interesado) otorgar permiso a otra (representante) para que actúe en su nombre ante la Administración en un determinado trámite. Incluye un frontal web (Punto de Acceso General), un proceso de tramitación de peticiones de representación con notificaciones PUSH y recabado de consentimientos, y un módulo de gestión para el personal funcionario de atención al público con validación mediante Cl@ve PIN.",
+      "tema_numero": 18
     },
     {
       "id": "supuesto_i_reserva_1",
@@ -1835,7 +1940,8 @@
       "respuesta_correcta": null,
       "texto_respuesta_correcta": null,
       "anulada": true,
-      "contexto_supuesto": "Se va a desarrollar un sistema que permitirá a una persona (interesado) otorgar permiso a otra (representante) para que actúe en su nombre ante la Administración en un determinado trámite. Incluye un frontal web (Punto de Acceso General), un proceso de tramitación de peticiones de representación con notificaciones PUSH y recabado de consentimientos, y un módulo de gestión para el personal funcionario de atención al público con validación mediante Cl@ve PIN."
+      "contexto_supuesto": "Se va a desarrollar un sistema que permitirá a una persona (interesado) otorgar permiso a otra (representante) para que actúe en su nombre ante la Administración en un determinado trámite. Incluye un frontal web (Punto de Acceso General), un proceso de tramitación de peticiones de representación con notificaciones PUSH y recabado de consentimientos, y un módulo de gestión para el personal funcionario de atención al público con validación mediante Cl@ve PIN.",
+      "tema_numero": 18
     },
     {
       "id": "supuesto_i_reserva_2",
@@ -1853,7 +1959,8 @@
       "respuesta_correcta": "b",
       "texto_respuesta_correcta": "SameSite",
       "anulada": false,
-      "contexto_supuesto": "Se va a desarrollar un sistema que permitirá a una persona (interesado) otorgar permiso a otra (representante) para que actúe en su nombre ante la Administración en un determinado trámite. Incluye un frontal web (Punto de Acceso General), un proceso de tramitación de peticiones de representación con notificaciones PUSH y recabado de consentimientos, y un módulo de gestión para el personal funcionario de atención al público con validación mediante Cl@ve PIN."
+      "contexto_supuesto": "Se va a desarrollar un sistema que permitirá a una persona (interesado) otorgar permiso a otra (representante) para que actúe en su nombre ante la Administración en un determinado trámite. Incluye un frontal web (Punto de Acceso General), un proceso de tramitación de peticiones de representación con notificaciones PUSH y recabado de consentimientos, y un módulo de gestión para el personal funcionario de atención al público con validación mediante Cl@ve PIN.",
+      "tema_numero": 32
     },
     {
       "id": "supuesto_i_reserva_3",
@@ -1871,7 +1978,8 @@
       "respuesta_correcta": "a",
       "texto_respuesta_correcta": "$_SESSION",
       "anulada": false,
-      "contexto_supuesto": "Se va a desarrollar un sistema que permitirá a una persona (interesado) otorgar permiso a otra (representante) para que actúe en su nombre ante la Administración en un determinado trámite. Incluye un frontal web (Punto de Acceso General), un proceso de tramitación de peticiones de representación con notificaciones PUSH y recabado de consentimientos, y un módulo de gestión para el personal funcionario de atención al público con validación mediante Cl@ve PIN."
+      "contexto_supuesto": "Se va a desarrollar un sistema que permitirá a una persona (interesado) otorgar permiso a otra (representante) para que actúe en su nombre ante la Administración en un determinado trámite. Incluye un frontal web (Punto de Acceso General), un proceso de tramitación de peticiones de representación con notificaciones PUSH y recabado de consentimientos, y un módulo de gestión para el personal funcionario de atención al público con validación mediante Cl@ve PIN.",
+      "tema_numero": 22
     },
     {
       "id": "supuesto_i_reserva_4",
@@ -1889,7 +1997,8 @@
       "respuesta_correcta": "c",
       "texto_respuesta_correcta": "Bootstrap",
       "anulada": false,
-      "contexto_supuesto": "Se va a desarrollar un sistema que permitirá a una persona (interesado) otorgar permiso a otra (representante) para que actúe en su nombre ante la Administración en un determinado trámite. Incluye un frontal web (Punto de Acceso General), un proceso de tramitación de peticiones de representación con notificaciones PUSH y recabado de consentimientos, y un módulo de gestión para el personal funcionario de atención al público con validación mediante Cl@ve PIN."
+      "contexto_supuesto": "Se va a desarrollar un sistema que permitirá a una persona (interesado) otorgar permiso a otra (representante) para que actúe en su nombre ante la Administración en un determinado trámite. Incluye un frontal web (Punto de Acceso General), un proceso de tramitación de peticiones de representación con notificaciones PUSH y recabado de consentimientos, y un módulo de gestión para el personal funcionario de atención al público con validación mediante Cl@ve PIN.",
+      "tema_numero": 18
     },
     {
       "id": "supuesto_i_reserva_5",
@@ -1907,7 +2016,8 @@
       "respuesta_correcta": "a",
       "texto_respuesta_correcta": "JSON.parse()",
       "anulada": false,
-      "contexto_supuesto": "Se va a desarrollar un sistema que permitirá a una persona (interesado) otorgar permiso a otra (representante) para que actúe en su nombre ante la Administración en un determinado trámite. Incluye un frontal web (Punto de Acceso General), un proceso de tramitación de peticiones de representación con notificaciones PUSH y recabado de consentimientos, y un módulo de gestión para el personal funcionario de atención al público con validación mediante Cl@ve PIN."
+      "contexto_supuesto": "Se va a desarrollar un sistema que permitirá a una persona (interesado) otorgar permiso a otra (representante) para que actúe en su nombre ante la Administración en un determinado trámite. Incluye un frontal web (Punto de Acceso General), un proceso de tramitación de peticiones de representación con notificaciones PUSH y recabado de consentimientos, y un módulo de gestión para el personal funcionario de atención al público con validación mediante Cl@ve PIN.",
+      "tema_numero": 18
     },
     {
       "id": "supuesto_ii_1",
@@ -1925,7 +2035,8 @@
       "respuesta_correcta": "b",
       "texto_respuesta_correcta": "ipconfig /flushdns",
       "anulada": false,
-      "contexto_supuesto": "Segmentación de la red inicial 10.20.30.0/24 (Modelo A) en cuatro subredes mediante un clúster de Firewalls (Modelo B): Primera Subred para PCs de Usuario (Windows 10), Segunda Subred para Bases de Datos (Linux RedHat RHEL7.4), Tercera Subred para Aplicaciones (Linux RedHat RHEL7.4) y Cuarta Subred como DMZ (Linux RedHat RHEL7.4)."
+      "contexto_supuesto": "Segmentación de la red inicial 10.20.30.0/24 (Modelo A) en cuatro subredes mediante un clúster de Firewalls (Modelo B): Primera Subred para PCs de Usuario (Windows 10), Segunda Subred para Bases de Datos (Linux RedHat RHEL7.4), Tercera Subred para Aplicaciones (Linux RedHat RHEL7.4) y Cuarta Subred como DMZ (Linux RedHat RHEL7.4).",
+      "tema_numero": 32
     },
     {
       "id": "supuesto_ii_2",
@@ -1943,7 +2054,8 @@
       "respuesta_correcta": "a",
       "texto_respuesta_correcta": "net user Infocentro",
       "anulada": false,
-      "contexto_supuesto": "Segmentación de la red inicial 10.20.30.0/24 (Modelo A) en cuatro subredes mediante un clúster de Firewalls (Modelo B): Primera Subred para PCs de Usuario (Windows 10), Segunda Subred para Bases de Datos (Linux RedHat RHEL7.4), Tercera Subred para Aplicaciones (Linux RedHat RHEL7.4) y Cuarta Subred como DMZ (Linux RedHat RHEL7.4)."
+      "contexto_supuesto": "Segmentación de la red inicial 10.20.30.0/24 (Modelo A) en cuatro subredes mediante un clúster de Firewalls (Modelo B): Primera Subred para PCs de Usuario (Windows 10), Segunda Subred para Bases de Datos (Linux RedHat RHEL7.4), Tercera Subred para Aplicaciones (Linux RedHat RHEL7.4) y Cuarta Subred como DMZ (Linux RedHat RHEL7.4).",
+      "tema_numero": 18
     },
     {
       "id": "supuesto_ii_3",
@@ -1961,7 +2073,8 @@
       "respuesta_correcta": "c",
       "texto_respuesta_correcta": "Es un método de virtualización de almacenamiento que permite asignar el espacio de almacenamiento de una manera flexible bajo demanda.",
       "anulada": false,
-      "contexto_supuesto": "Segmentación de la red inicial 10.20.30.0/24 (Modelo A) en cuatro subredes mediante un clúster de Firewalls (Modelo B): Primera Subred para PCs de Usuario (Windows 10), Segunda Subred para Bases de Datos (Linux RedHat RHEL7.4), Tercera Subred para Aplicaciones (Linux RedHat RHEL7.4) y Cuarta Subred como DMZ (Linux RedHat RHEL7.4)."
+      "contexto_supuesto": "Segmentación de la red inicial 10.20.30.0/24 (Modelo A) en cuatro subredes mediante un clúster de Firewalls (Modelo B): Primera Subred para PCs de Usuario (Windows 10), Segunda Subred para Bases de Datos (Linux RedHat RHEL7.4), Tercera Subred para Aplicaciones (Linux RedHat RHEL7.4) y Cuarta Subred como DMZ (Linux RedHat RHEL7.4).",
+      "tema_numero": 11
     },
     {
       "id": "supuesto_ii_4",
@@ -1979,7 +2092,8 @@
       "respuesta_correcta": "a",
       "texto_respuesta_correcta": "Check_MK",
       "anulada": false,
-      "contexto_supuesto": "Segmentación de la red inicial 10.20.30.0/24 (Modelo A) en cuatro subredes mediante un clúster de Firewalls (Modelo B): Primera Subred para PCs de Usuario (Windows 10), Segunda Subred para Bases de Datos (Linux RedHat RHEL7.4), Tercera Subred para Aplicaciones (Linux RedHat RHEL7.4) y Cuarta Subred como DMZ (Linux RedHat RHEL7.4)."
+      "contexto_supuesto": "Segmentación de la red inicial 10.20.30.0/24 (Modelo A) en cuatro subredes mediante un clúster de Firewalls (Modelo B): Primera Subred para PCs de Usuario (Windows 10), Segunda Subred para Bases de Datos (Linux RedHat RHEL7.4), Tercera Subred para Aplicaciones (Linux RedHat RHEL7.4) y Cuarta Subred como DMZ (Linux RedHat RHEL7.4).",
+      "tema_numero": 18
     },
     {
       "id": "supuesto_ii_5",
@@ -1997,7 +2111,8 @@
       "respuesta_correcta": "b",
       "texto_respuesta_correcta": "255.255.255.192",
       "anulada": false,
-      "contexto_supuesto": "Segmentación de la red inicial 10.20.30.0/24 (Modelo A) en cuatro subredes mediante un clúster de Firewalls (Modelo B): Primera Subred para PCs de Usuario (Windows 10), Segunda Subred para Bases de Datos (Linux RedHat RHEL7.4), Tercera Subred para Aplicaciones (Linux RedHat RHEL7.4) y Cuarta Subred como DMZ (Linux RedHat RHEL7.4)."
+      "contexto_supuesto": "Segmentación de la red inicial 10.20.30.0/24 (Modelo A) en cuatro subredes mediante un clúster de Firewalls (Modelo B): Primera Subred para PCs de Usuario (Windows 10), Segunda Subred para Bases de Datos (Linux RedHat RHEL7.4), Tercera Subred para Aplicaciones (Linux RedHat RHEL7.4) y Cuarta Subred como DMZ (Linux RedHat RHEL7.4).",
+      "tema_numero": 18
     },
     {
       "id": "supuesto_ii_6",
@@ -2015,7 +2130,8 @@
       "respuesta_correcta": "b",
       "texto_respuesta_correcta": "arp -d",
       "anulada": false,
-      "contexto_supuesto": "Segmentación de la red inicial 10.20.30.0/24 (Modelo A) en cuatro subredes mediante un clúster de Firewalls (Modelo B): Primera Subred para PCs de Usuario (Windows 10), Segunda Subred para Bases de Datos (Linux RedHat RHEL7.4), Tercera Subred para Aplicaciones (Linux RedHat RHEL7.4) y Cuarta Subred como DMZ (Linux RedHat RHEL7.4)."
+      "contexto_supuesto": "Segmentación de la red inicial 10.20.30.0/24 (Modelo A) en cuatro subredes mediante un clúster de Firewalls (Modelo B): Primera Subred para PCs de Usuario (Windows 10), Segunda Subred para Bases de Datos (Linux RedHat RHEL7.4), Tercera Subred para Aplicaciones (Linux RedHat RHEL7.4) y Cuarta Subred como DMZ (Linux RedHat RHEL7.4).",
+      "tema_numero": 31
     },
     {
       "id": "supuesto_ii_7",
@@ -2033,7 +2149,8 @@
       "respuesta_correcta": "c",
       "texto_respuesta_correcta": "10.20.30.0 y 10.20.30.63",
       "anulada": false,
-      "contexto_supuesto": "Segmentación de la red inicial 10.20.30.0/24 (Modelo A) en cuatro subredes mediante un clúster de Firewalls (Modelo B): Primera Subred para PCs de Usuario (Windows 10), Segunda Subred para Bases de Datos (Linux RedHat RHEL7.4), Tercera Subred para Aplicaciones (Linux RedHat RHEL7.4) y Cuarta Subred como DMZ (Linux RedHat RHEL7.4)."
+      "contexto_supuesto": "Segmentación de la red inicial 10.20.30.0/24 (Modelo A) en cuatro subredes mediante un clúster de Firewalls (Modelo B): Primera Subred para PCs de Usuario (Windows 10), Segunda Subred para Bases de Datos (Linux RedHat RHEL7.4), Tercera Subred para Aplicaciones (Linux RedHat RHEL7.4) y Cuarta Subred como DMZ (Linux RedHat RHEL7.4).",
+      "tema_numero": 18
     },
     {
       "id": "supuesto_ii_8",
@@ -2051,7 +2168,8 @@
       "respuesta_correcta": "d",
       "texto_respuesta_correcta": "SQUID",
       "anulada": false,
-      "contexto_supuesto": "Segmentación de la red inicial 10.20.30.0/24 (Modelo A) en cuatro subredes mediante un clúster de Firewalls (Modelo B): Primera Subred para PCs de Usuario (Windows 10), Segunda Subred para Bases de Datos (Linux RedHat RHEL7.4), Tercera Subred para Aplicaciones (Linux RedHat RHEL7.4) y Cuarta Subred como DMZ (Linux RedHat RHEL7.4)."
+      "contexto_supuesto": "Segmentación de la red inicial 10.20.30.0/24 (Modelo A) en cuatro subredes mediante un clúster de Firewalls (Modelo B): Primera Subred para PCs de Usuario (Windows 10), Segunda Subred para Bases de Datos (Linux RedHat RHEL7.4), Tercera Subred para Aplicaciones (Linux RedHat RHEL7.4) y Cuarta Subred como DMZ (Linux RedHat RHEL7.4).",
+      "tema_numero": 32
     },
     {
       "id": "supuesto_ii_9",
@@ -2069,7 +2187,8 @@
       "respuesta_correcta": "c",
       "texto_respuesta_correcta": "Doble factor de autenticación.",
       "anulada": false,
-      "contexto_supuesto": "Segmentación de la red inicial 10.20.30.0/24 (Modelo A) en cuatro subredes mediante un clúster de Firewalls (Modelo B): Primera Subred para PCs de Usuario (Windows 10), Segunda Subred para Bases de Datos (Linux RedHat RHEL7.4), Tercera Subred para Aplicaciones (Linux RedHat RHEL7.4) y Cuarta Subred como DMZ (Linux RedHat RHEL7.4)."
+      "contexto_supuesto": "Segmentación de la red inicial 10.20.30.0/24 (Modelo A) en cuatro subredes mediante un clúster de Firewalls (Modelo B): Primera Subred para PCs de Usuario (Windows 10), Segunda Subred para Bases de Datos (Linux RedHat RHEL7.4), Tercera Subred para Aplicaciones (Linux RedHat RHEL7.4) y Cuarta Subred como DMZ (Linux RedHat RHEL7.4).",
+      "tema_numero": 18
     },
     {
       "id": "supuesto_ii_10",
@@ -2087,7 +2206,8 @@
       "respuesta_correcta": "c",
       "texto_respuesta_correcta": "POP:995 / SMTP:465 / IMAP:993",
       "anulada": false,
-      "contexto_supuesto": "Segmentación de la red inicial 10.20.30.0/24 (Modelo A) en cuatro subredes mediante un clúster de Firewalls (Modelo B): Primera Subred para PCs de Usuario (Windows 10), Segunda Subred para Bases de Datos (Linux RedHat RHEL7.4), Tercera Subred para Aplicaciones (Linux RedHat RHEL7.4) y Cuarta Subred como DMZ (Linux RedHat RHEL7.4)."
+      "contexto_supuesto": "Segmentación de la red inicial 10.20.30.0/24 (Modelo A) en cuatro subredes mediante un clúster de Firewalls (Modelo B): Primera Subred para PCs de Usuario (Windows 10), Segunda Subred para Bases de Datos (Linux RedHat RHEL7.4), Tercera Subred para Aplicaciones (Linux RedHat RHEL7.4) y Cuarta Subred como DMZ (Linux RedHat RHEL7.4).",
+      "tema_numero": 27
     },
     {
       "id": "supuesto_ii_11",
@@ -2105,7 +2225,8 @@
       "respuesta_correcta": "c",
       "texto_respuesta_correcta": "SHA384",
       "anulada": false,
-      "contexto_supuesto": "Segmentación de la red inicial 10.20.30.0/24 (Modelo A) en cuatro subredes mediante un clúster de Firewalls (Modelo B): Primera Subred para PCs de Usuario (Windows 10), Segunda Subred para Bases de Datos (Linux RedHat RHEL7.4), Tercera Subred para Aplicaciones (Linux RedHat RHEL7.4) y Cuarta Subred como DMZ (Linux RedHat RHEL7.4)."
+      "contexto_supuesto": "Segmentación de la red inicial 10.20.30.0/24 (Modelo A) en cuatro subredes mediante un clúster de Firewalls (Modelo B): Primera Subred para PCs de Usuario (Windows 10), Segunda Subred para Bases de Datos (Linux RedHat RHEL7.4), Tercera Subred para Aplicaciones (Linux RedHat RHEL7.4) y Cuarta Subred como DMZ (Linux RedHat RHEL7.4).",
+      "tema_numero": 6
     },
     {
       "id": "supuesto_ii_12",
@@ -2123,7 +2244,8 @@
       "respuesta_correcta": "d",
       "texto_respuesta_correcta": "802.11be",
       "anulada": false,
-      "contexto_supuesto": "Segmentación de la red inicial 10.20.30.0/24 (Modelo A) en cuatro subredes mediante un clúster de Firewalls (Modelo B): Primera Subred para PCs de Usuario (Windows 10), Segunda Subred para Bases de Datos (Linux RedHat RHEL7.4), Tercera Subred para Aplicaciones (Linux RedHat RHEL7.4) y Cuarta Subred como DMZ (Linux RedHat RHEL7.4)."
+      "contexto_supuesto": "Segmentación de la red inicial 10.20.30.0/24 (Modelo A) en cuatro subredes mediante un clúster de Firewalls (Modelo B): Primera Subred para PCs de Usuario (Windows 10), Segunda Subred para Bases de Datos (Linux RedHat RHEL7.4), Tercera Subred para Aplicaciones (Linux RedHat RHEL7.4) y Cuarta Subred como DMZ (Linux RedHat RHEL7.4).",
+      "tema_numero": 28
     },
     {
       "id": "supuesto_ii_13",
@@ -2141,7 +2263,8 @@
       "respuesta_correcta": "d",
       "texto_respuesta_correcta": "Puerto 22 tanto para SSH como SCP.",
       "anulada": false,
-      "contexto_supuesto": "Segmentación de la red inicial 10.20.30.0/24 (Modelo A) en cuatro subredes mediante un clúster de Firewalls (Modelo B): Primera Subred para PCs de Usuario (Windows 10), Segunda Subred para Bases de Datos (Linux RedHat RHEL7.4), Tercera Subred para Aplicaciones (Linux RedHat RHEL7.4) y Cuarta Subred como DMZ (Linux RedHat RHEL7.4)."
+      "contexto_supuesto": "Segmentación de la red inicial 10.20.30.0/24 (Modelo A) en cuatro subredes mediante un clúster de Firewalls (Modelo B): Primera Subred para PCs de Usuario (Windows 10), Segunda Subred para Bases de Datos (Linux RedHat RHEL7.4), Tercera Subred para Aplicaciones (Linux RedHat RHEL7.4) y Cuarta Subred como DMZ (Linux RedHat RHEL7.4).",
+      "tema_numero": 18
     },
     {
       "id": "supuesto_ii_14",
@@ -2159,7 +2282,8 @@
       "respuesta_correcta": "b",
       "texto_respuesta_correcta": "IISRESET",
       "anulada": false,
-      "contexto_supuesto": "Segmentación de la red inicial 10.20.30.0/24 (Modelo A) en cuatro subredes mediante un clúster de Firewalls (Modelo B): Primera Subred para PCs de Usuario (Windows 10), Segunda Subred para Bases de Datos (Linux RedHat RHEL7.4), Tercera Subred para Aplicaciones (Linux RedHat RHEL7.4) y Cuarta Subred como DMZ (Linux RedHat RHEL7.4)."
+      "contexto_supuesto": "Segmentación de la red inicial 10.20.30.0/24 (Modelo A) en cuatro subredes mediante un clúster de Firewalls (Modelo B): Primera Subred para PCs de Usuario (Windows 10), Segunda Subred para Bases de Datos (Linux RedHat RHEL7.4), Tercera Subred para Aplicaciones (Linux RedHat RHEL7.4) y Cuarta Subred como DMZ (Linux RedHat RHEL7.4).",
+      "tema_numero": 18
     },
     {
       "id": "supuesto_ii_15",
@@ -2177,7 +2301,8 @@
       "respuesta_correcta": "c",
       "texto_respuesta_correcta": "tcpdump -i eth1 -w fichero.out",
       "anulada": false,
-      "contexto_supuesto": "Segmentación de la red inicial 10.20.30.0/24 (Modelo A) en cuatro subredes mediante un clúster de Firewalls (Modelo B): Primera Subred para PCs de Usuario (Windows 10), Segunda Subred para Bases de Datos (Linux RedHat RHEL7.4), Tercera Subred para Aplicaciones (Linux RedHat RHEL7.4) y Cuarta Subred como DMZ (Linux RedHat RHEL7.4)."
+      "contexto_supuesto": "Segmentación de la red inicial 10.20.30.0/24 (Modelo A) en cuatro subredes mediante un clúster de Firewalls (Modelo B): Primera Subred para PCs de Usuario (Windows 10), Segunda Subred para Bases de Datos (Linux RedHat RHEL7.4), Tercera Subred para Aplicaciones (Linux RedHat RHEL7.4) y Cuarta Subred como DMZ (Linux RedHat RHEL7.4).",
+      "tema_numero": 12
     },
     {
       "id": "supuesto_ii_16",
@@ -2195,7 +2320,8 @@
       "respuesta_correcta": "c",
       "texto_respuesta_correcta": "VirtualHost",
       "anulada": false,
-      "contexto_supuesto": "Segmentación de la red inicial 10.20.30.0/24 (Modelo A) en cuatro subredes mediante un clúster de Firewalls (Modelo B): Primera Subred para PCs de Usuario (Windows 10), Segunda Subred para Bases de Datos (Linux RedHat RHEL7.4), Tercera Subred para Aplicaciones (Linux RedHat RHEL7.4) y Cuarta Subred como DMZ (Linux RedHat RHEL7.4)."
+      "contexto_supuesto": "Segmentación de la red inicial 10.20.30.0/24 (Modelo A) en cuatro subredes mediante un clúster de Firewalls (Modelo B): Primera Subred para PCs de Usuario (Windows 10), Segunda Subred para Bases de Datos (Linux RedHat RHEL7.4), Tercera Subred para Aplicaciones (Linux RedHat RHEL7.4) y Cuarta Subred como DMZ (Linux RedHat RHEL7.4).",
+      "tema_numero": 18
     },
     {
       "id": "supuesto_ii_17",
@@ -2213,7 +2339,8 @@
       "respuesta_correcta": "b",
       "texto_respuesta_correcta": "tagged",
       "anulada": false,
-      "contexto_supuesto": "Segmentación de la red inicial 10.20.30.0/24 (Modelo A) en cuatro subredes mediante un clúster de Firewalls (Modelo B): Primera Subred para PCs de Usuario (Windows 10), Segunda Subred para Bases de Datos (Linux RedHat RHEL7.4), Tercera Subred para Aplicaciones (Linux RedHat RHEL7.4) y Cuarta Subred como DMZ (Linux RedHat RHEL7.4)."
+      "contexto_supuesto": "Segmentación de la red inicial 10.20.30.0/24 (Modelo A) en cuatro subredes mediante un clúster de Firewalls (Modelo B): Primera Subred para PCs de Usuario (Windows 10), Segunda Subred para Bases de Datos (Linux RedHat RHEL7.4), Tercera Subred para Aplicaciones (Linux RedHat RHEL7.4) y Cuarta Subred como DMZ (Linux RedHat RHEL7.4).",
+      "tema_numero": 28
     },
     {
       "id": "supuesto_ii_18",
@@ -2231,7 +2358,8 @@
       "respuesta_correcta": "c",
       "texto_respuesta_correcta": "ADA",
       "anulada": false,
-      "contexto_supuesto": "Segmentación de la red inicial 10.20.30.0/24 (Modelo A) en cuatro subredes mediante un clúster de Firewalls (Modelo B): Primera Subred para PCs de Usuario (Windows 10), Segunda Subred para Bases de Datos (Linux RedHat RHEL7.4), Tercera Subred para Aplicaciones (Linux RedHat RHEL7.4) y Cuarta Subred como DMZ (Linux RedHat RHEL7.4)."
+      "contexto_supuesto": "Segmentación de la red inicial 10.20.30.0/24 (Modelo A) en cuatro subredes mediante un clúster de Firewalls (Modelo B): Primera Subred para PCs de Usuario (Windows 10), Segunda Subred para Bases de Datos (Linux RedHat RHEL7.4), Tercera Subred para Aplicaciones (Linux RedHat RHEL7.4) y Cuarta Subred como DMZ (Linux RedHat RHEL7.4).",
+      "tema_numero": 11
     },
     {
       "id": "supuesto_ii_19",
@@ -2249,7 +2377,8 @@
       "respuesta_correcta": "b",
       "texto_respuesta_correcta": "WAF - Web Application Firewall",
       "anulada": false,
-      "contexto_supuesto": "Segmentación de la red inicial 10.20.30.0/24 (Modelo A) en cuatro subredes mediante un clúster de Firewalls (Modelo B): Primera Subred para PCs de Usuario (Windows 10), Segunda Subred para Bases de Datos (Linux RedHat RHEL7.4), Tercera Subred para Aplicaciones (Linux RedHat RHEL7.4) y Cuarta Subred como DMZ (Linux RedHat RHEL7.4)."
+      "contexto_supuesto": "Segmentación de la red inicial 10.20.30.0/24 (Modelo A) en cuatro subredes mediante un clúster de Firewalls (Modelo B): Primera Subred para PCs de Usuario (Windows 10), Segunda Subred para Bases de Datos (Linux RedHat RHEL7.4), Tercera Subred para Aplicaciones (Linux RedHat RHEL7.4) y Cuarta Subred como DMZ (Linux RedHat RHEL7.4).",
+      "tema_numero": 33
     },
     {
       "id": "supuesto_ii_20",
@@ -2267,7 +2396,8 @@
       "respuesta_correcta": "c",
       "texto_respuesta_correcta": "route print",
       "anulada": false,
-      "contexto_supuesto": "Segmentación de la red inicial 10.20.30.0/24 (Modelo A) en cuatro subredes mediante un clúster de Firewalls (Modelo B): Primera Subred para PCs de Usuario (Windows 10), Segunda Subred para Bases de Datos (Linux RedHat RHEL7.4), Tercera Subred para Aplicaciones (Linux RedHat RHEL7.4) y Cuarta Subred como DMZ (Linux RedHat RHEL7.4)."
+      "contexto_supuesto": "Segmentación de la red inicial 10.20.30.0/24 (Modelo A) en cuatro subredes mediante un clúster de Firewalls (Modelo B): Primera Subred para PCs de Usuario (Windows 10), Segunda Subred para Bases de Datos (Linux RedHat RHEL7.4), Tercera Subred para Aplicaciones (Linux RedHat RHEL7.4) y Cuarta Subred como DMZ (Linux RedHat RHEL7.4).",
+      "tema_numero": 18
     },
     {
       "id": "supuesto_ii_reserva_1",
@@ -2285,7 +2415,8 @@
       "respuesta_correcta": "c",
       "texto_respuesta_correcta": "gpresult",
       "anulada": false,
-      "contexto_supuesto": "Segmentación de la red inicial 10.20.30.0/24 (Modelo A) en cuatro subredes mediante un clúster de Firewalls (Modelo B): Primera Subred para PCs de Usuario (Windows 10), Segunda Subred para Bases de Datos (Linux RedHat RHEL7.4), Tercera Subred para Aplicaciones (Linux RedHat RHEL7.4) y Cuarta Subred como DMZ (Linux RedHat RHEL7.4)."
+      "contexto_supuesto": "Segmentación de la red inicial 10.20.30.0/24 (Modelo A) en cuatro subredes mediante un clúster de Firewalls (Modelo B): Primera Subred para PCs de Usuario (Windows 10), Segunda Subred para Bases de Datos (Linux RedHat RHEL7.4), Tercera Subred para Aplicaciones (Linux RedHat RHEL7.4) y Cuarta Subred como DMZ (Linux RedHat RHEL7.4).",
+      "tema_numero": 13
     },
     {
       "id": "supuesto_ii_reserva_2",
@@ -2303,7 +2434,8 @@
       "respuesta_correcta": "b",
       "texto_respuesta_correcta": "RFC 2637",
       "anulada": false,
-      "contexto_supuesto": "Segmentación de la red inicial 10.20.30.0/24 (Modelo A) en cuatro subredes mediante un clúster de Firewalls (Modelo B): Primera Subred para PCs de Usuario (Windows 10), Segunda Subred para Bases de Datos (Linux RedHat RHEL7.4), Tercera Subred para Aplicaciones (Linux RedHat RHEL7.4) y Cuarta Subred como DMZ (Linux RedHat RHEL7.4)."
+      "contexto_supuesto": "Segmentación de la red inicial 10.20.30.0/24 (Modelo A) en cuatro subredes mediante un clúster de Firewalls (Modelo B): Primera Subred para PCs de Usuario (Windows 10), Segunda Subred para Bases de Datos (Linux RedHat RHEL7.4), Tercera Subred para Aplicaciones (Linux RedHat RHEL7.4) y Cuarta Subred como DMZ (Linux RedHat RHEL7.4).",
+      "tema_numero": 18
     },
     {
       "id": "supuesto_ii_reserva_3",
@@ -2321,7 +2453,8 @@
       "respuesta_correcta": "d",
       "texto_respuesta_correcta": "Se subdivide en dos tipos: Tipo 3 y Tipo 4.",
       "anulada": false,
-      "contexto_supuesto": "Segmentación de la red inicial 10.20.30.0/24 (Modelo A) en cuatro subredes mediante un clúster de Firewalls (Modelo B): Primera Subred para PCs de Usuario (Windows 10), Segunda Subred para Bases de Datos (Linux RedHat RHEL7.4), Tercera Subred para Aplicaciones (Linux RedHat RHEL7.4) y Cuarta Subred como DMZ (Linux RedHat RHEL7.4)."
+      "contexto_supuesto": "Segmentación de la red inicial 10.20.30.0/24 (Modelo A) en cuatro subredes mediante un clúster de Firewalls (Modelo B): Primera Subred para PCs de Usuario (Windows 10), Segunda Subred para Bases de Datos (Linux RedHat RHEL7.4), Tercera Subred para Aplicaciones (Linux RedHat RHEL7.4) y Cuarta Subred como DMZ (Linux RedHat RHEL7.4).",
+      "tema_numero": 18
     },
     {
       "id": "supuesto_ii_reserva_4",
@@ -2339,7 +2472,8 @@
       "respuesta_correcta": "a",
       "texto_respuesta_correcta": "RMAN",
       "anulada": false,
-      "contexto_supuesto": "Segmentación de la red inicial 10.20.30.0/24 (Modelo A) en cuatro subredes mediante un clúster de Firewalls (Modelo B): Primera Subred para PCs de Usuario (Windows 10), Segunda Subred para Bases de Datos (Linux RedHat RHEL7.4), Tercera Subred para Aplicaciones (Linux RedHat RHEL7.4) y Cuarta Subred como DMZ (Linux RedHat RHEL7.4)."
+      "contexto_supuesto": "Segmentación de la red inicial 10.20.30.0/24 (Modelo A) en cuatro subredes mediante un clúster de Firewalls (Modelo B): Primera Subred para PCs de Usuario (Windows 10), Segunda Subred para Bases de Datos (Linux RedHat RHEL7.4), Tercera Subred para Aplicaciones (Linux RedHat RHEL7.4) y Cuarta Subred como DMZ (Linux RedHat RHEL7.4).",
+      "tema_numero": 14
     },
     {
       "id": "supuesto_ii_reserva_5",
@@ -2357,7 +2491,8 @@
       "respuesta_correcta": "b",
       "texto_respuesta_correcta": "10.20.30.190",
       "anulada": false,
-      "contexto_supuesto": "Segmentación de la red inicial 10.20.30.0/24 (Modelo A) en cuatro subredes mediante un clúster de Firewalls (Modelo B): Primera Subred para PCs de Usuario (Windows 10), Segunda Subred para Bases de Datos (Linux RedHat RHEL7.4), Tercera Subred para Aplicaciones (Linux RedHat RHEL7.4) y Cuarta Subred como DMZ (Linux RedHat RHEL7.4)."
+      "contexto_supuesto": "Segmentación de la red inicial 10.20.30.0/24 (Modelo A) en cuatro subredes mediante un clúster de Firewalls (Modelo B): Primera Subred para PCs de Usuario (Windows 10), Segunda Subred para Bases de Datos (Linux RedHat RHEL7.4), Tercera Subred para Aplicaciones (Linux RedHat RHEL7.4) y Cuarta Subred como DMZ (Linux RedHat RHEL7.4).",
+      "tema_numero": 31
     }
   ]
 }

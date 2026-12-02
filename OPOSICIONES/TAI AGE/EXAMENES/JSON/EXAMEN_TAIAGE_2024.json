@@ -30,7 +30,8 @@
       },
       "respuesta_correcta": "b",
       "texto_respuesta_correcta": "Derecho a la propiedad privada.",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 1
     },
     {
       "id": "primera_parte_2",
@@ -47,7 +48,8 @@
       },
       "respuesta_correcta": "c",
       "texto_respuesta_correcta": "Una ley orgánica regulará la institución del Defensor del Pueblo.",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 1
     },
     {
       "id": "primera_parte_3",
@@ -64,7 +66,8 @@
       },
       "respuesta_correcta": "a",
       "texto_respuesta_correcta": "Convocar a referéndum en los casos previstos en la Constitución, previa autorización de las Cortes Generales.",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 1
     },
     {
       "id": "primera_parte_4",
@@ -81,7 +84,8 @@
       },
       "respuesta_correcta": "d",
       "texto_respuesta_correcta": "Cualquier español mayor de edad que se encuentre en el pleno disfrute de sus derechos civiles y políticos.",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 2
     },
     {
       "id": "primera_parte_5",
@@ -98,7 +102,8 @@
       },
       "respuesta_correcta": "c",
       "texto_respuesta_correcta": "Sala de lo Penal del Tribunal Supremo.",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 2
     },
     {
       "id": "primera_parte_6",
@@ -115,7 +120,8 @@
       },
       "respuesta_correcta": "a",
       "texto_respuesta_correcta": "Recibir peticiones individuales y colectivas, siempre por escrito, quedando prohibida la presentación directa por manifestaciones ciudadanas.",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 1
     },
     {
       "id": "primera_parte_7",
@@ -132,7 +138,8 @@
       },
       "respuesta_correcta": "a",
       "texto_respuesta_correcta": "9 años y se renovarán por terceras partes cada 3.",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 1
     },
     {
       "id": "primera_parte_8",
@@ -149,7 +156,8 @@
       },
       "respuesta_correcta": "a",
       "texto_respuesta_correcta": "Ley 50/1997, de 27 de noviembre.",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 3
     },
     {
       "id": "primera_parte_9",
@@ -166,7 +174,8 @@
       },
       "respuesta_correcta": "d",
       "texto_respuesta_correcta": "El Congreso de los Diputados puede exigir la responsabilidad política del Gobierno mediante la adopción por mayoría absoluta de la moción de censura.",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 3
     },
     {
       "id": "primera_parte_10",
@@ -183,7 +192,8 @@
       },
       "respuesta_correcta": "a",
       "texto_respuesta_correcta": "Conocer el estado de la tramitación.",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 1
     },
     {
       "id": "primera_parte_11",
@@ -200,7 +210,8 @@
       },
       "respuesta_correcta": "d",
       "texto_respuesta_correcta": "Permitirá también el acceso a servicios de firma electrónica, en particular, a servicios de firma de documentos electrónicos mediante certificados electrónicos centralizados.",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 6
     },
     {
       "id": "primera_parte_12",
@@ -217,7 +228,8 @@
       },
       "respuesta_correcta": "c",
       "texto_respuesta_correcta": "Deberá dirigirse al titular del órgano administrativo o entidad que posea la información.",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 1
     },
     {
       "id": "primera_parte_13",
@@ -234,7 +246,8 @@
       },
       "respuesta_correcta": "c",
       "texto_respuesta_correcta": "No podrá ser superior a cinco años.",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 1
     },
     {
       "id": "primera_parte_14",
@@ -251,7 +264,8 @@
       },
       "respuesta_correcta": "b",
       "texto_respuesta_correcta": "Los formatos estructurados de las facturas electrónicas permitirán su visualización y emisión en las distintas lenguas oficiales existentes, con la finalidad de garantizar los derechos de los usuarios.",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 13
     },
     {
       "id": "primera_parte_15",
@@ -268,7 +282,8 @@
       },
       "respuesta_correcta": "c",
       "texto_respuesta_correcta": "Minimización de datos.",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 7
     },
     {
       "id": "primera_parte_16",
@@ -285,7 +300,8 @@
       },
       "respuesta_correcta": "b",
       "texto_respuesta_correcta": "Cuando los interesados en un procedimiento sean desconocidos, se ignore el lugar de la notificación o bien, intentada ésta, no se hubiese podido practicar, la notificación se hará por medio de un anuncio publicado en el BOE.",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 9
     },
     {
       "id": "primera_parte_17",
@@ -302,7 +318,8 @@
       },
       "respuesta_correcta": "c",
       "texto_respuesta_correcta": "Normativa reguladora del Registro al que se acceda a través de la sede electrónica.",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 9
     },
     {
       "id": "primera_parte_18",
@@ -319,7 +336,8 @@
       },
       "respuesta_correcta": "d",
       "texto_respuesta_correcta": "Utiliza un sistema de intercambio de mensajes conforme al estándar SAML 2.0.",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 1
     },
     {
       "id": "primera_parte_19",
@@ -336,7 +354,8 @@
       },
       "respuesta_correcta": "b",
       "texto_respuesta_correcta": "Una clasificación para las computadoras con arquitectura paralela atendiendo al flujo de datos e instrucciones en un sistema.",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 15
     },
     {
       "id": "primera_parte_20",
@@ -353,7 +372,8 @@
       },
       "respuesta_correcta": "c",
       "texto_respuesta_correcta": "ACCEDA",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 1
     },
     {
       "id": "primera_parte_21",
@@ -370,7 +390,8 @@
       },
       "respuesta_correcta": "d",
       "texto_respuesta_correcta": "M.2",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 1
     },
     {
       "id": "primera_parte_22",
@@ -387,7 +408,8 @@
       },
       "respuesta_correcta": null,
       "texto_respuesta_correcta": null,
-      "anulada": true
+      "anulada": true,
+      "tema_numero": 11
     },
     {
       "id": "primera_parte_23",
@@ -404,7 +426,8 @@
       },
       "respuesta_correcta": "c",
       "texto_respuesta_correcta": "Los nodos pueden tener 2, 3 o 4 hijos (2-nodo, 3-nodo o 4-nodo).",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 12
     },
     {
       "id": "primera_parte_24",
@@ -421,7 +444,8 @@
       },
       "respuesta_correcta": "d",
       "texto_respuesta_correcta": "Se pude implementar usando una estructura dinámica.",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 12
     },
     {
       "id": "primera_parte_25",
@@ -438,7 +462,8 @@
       },
       "respuesta_correcta": "d",
       "texto_respuesta_correcta": "En JAVA, una estructura de datos (interface) debe implementar todas las operaciones definidas en su TAD (class).",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 1
     },
     {
       "id": "primera_parte_26",
@@ -455,7 +480,8 @@
       },
       "respuesta_correcta": "b",
       "texto_respuesta_correcta": "Controlar los procesos, la memoria y la administración de dispositivos.",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 13
     },
     {
       "id": "primera_parte_27",
@@ -472,7 +498,8 @@
       },
       "respuesta_correcta": "d",
       "texto_respuesta_correcta": "No permite la reutilización de código, no pudiendo usar bibliotecas de otros desarrolladores.",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 1
     },
     {
       "id": "primera_parte_28",
@@ -489,7 +516,8 @@
       },
       "respuesta_correcta": "b",
       "texto_respuesta_correcta": "Un atributo que referencia la clave primaria de otra tabla.",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 14
     },
     {
       "id": "primera_parte_29",
@@ -506,7 +534,8 @@
       },
       "respuesta_correcta": "c",
       "texto_respuesta_correcta": "Matisse.",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 1
     },
     {
       "id": "primera_parte_30",
@@ -523,7 +552,8 @@
       },
       "respuesta_correcta": "c",
       "texto_respuesta_correcta": "Un lenguaje de consulta de datos.",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 1
     },
     {
       "id": "primera_parte_31",
@@ -540,7 +570,8 @@
       },
       "respuesta_correcta": "b",
       "texto_respuesta_correcta": "Cardinalidad.",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 16
     },
     {
       "id": "primera_parte_32",
@@ -557,7 +588,8 @@
       },
       "respuesta_correcta": "c",
       "texto_respuesta_correcta": "Una entidad está en 2FN si está en 1FN y todos los atributos que no forman parte de las claves candidatas tienen dependencia funcional completa respecto de éstas.",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 5
     },
     {
       "id": "primera_parte_33",
@@ -574,7 +606,8 @@
       },
       "respuesta_correcta": "a",
       "texto_respuesta_correcta": "Asociación.",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 13
     },
     {
       "id": "primera_parte_34",
@@ -591,7 +624,8 @@
       },
       "respuesta_correcta": "c",
       "texto_respuesta_correcta": "Not (a==c) and (c>b)",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 1
     },
     {
       "id": "primera_parte_35",
@@ -608,7 +642,8 @@
       },
       "respuesta_correcta": "c",
       "texto_respuesta_correcta": "Los parámetros por referencia se pueden emplear como parámetros de entrada/salida.",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 8
     },
     {
       "id": "primera_parte_36",
@@ -625,7 +660,8 @@
       },
       "respuesta_correcta": "d",
       "texto_respuesta_correcta": "Este programa es un bucle infinito.",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 11
     },
     {
       "id": "primera_parte_37",
@@ -642,7 +678,8 @@
       },
       "respuesta_correcta": "d",
       "texto_respuesta_correcta": "El comando SELECT es un comando DML.",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 1
     },
     {
       "id": "primera_parte_38",
@@ -659,7 +696,8 @@
       },
       "respuesta_correcta": "c",
       "texto_respuesta_correcta": "Se utiliza para eliminar la estructura de una tabla junto con cualquier dato almacenado en ella.",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 1
     },
     {
       "id": "primera_parte_39",
@@ -676,7 +714,8 @@
       },
       "respuesta_correcta": "d",
       "texto_respuesta_correcta": "Un error durante la ejecución de cualquier trigger no cancela automáticamente la operación que lo disparó, la cancelación hay que programarla.",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 18
     },
     {
       "id": "primera_parte_40",
@@ -693,7 +732,8 @@
       },
       "respuesta_correcta": "a",
       "texto_respuesta_correcta": "Implica que la subclase hereda las propiedades, el comportamiento y las relaciones de la superclase, a la vez que puede añadir sus propias propiedades, relaciones y comportamiento.",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 11
     },
     {
       "id": "primera_parte_41",
@@ -710,7 +750,8 @@
       },
       "respuesta_correcta": "d",
       "texto_respuesta_correcta": "Muestra únicamente el modelado estático de un sistema software, que puede utilizarse en las diferentes fases de su ciclo de desarrollo.",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 11
     },
     {
       "id": "primera_parte_42",
@@ -727,7 +768,8 @@
       },
       "respuesta_correcta": "d",
       "texto_respuesta_correcta": "Se recomienda su uso cuando se quiere añadir responsabilidades a objetos concretos de manera dinámica y transparente y sin afectar a otros objetos.",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 12
     },
     {
       "id": "primera_parte_43",
@@ -744,7 +786,8 @@
       },
       "respuesta_correcta": "a",
       "texto_respuesta_correcta": ".NET MAUI es un marco multiplataforma para crear aplicaciones móviles y de escritorio nativas con C# y XAML.",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 20
     },
     {
       "id": "primera_parte_44",
@@ -761,7 +804,8 @@
       },
       "respuesta_correcta": "a",
       "texto_respuesta_correcta": "Razor es la sintaxis de plantillas utilizada en ASP.NET Core para crear vistas dinámicas en aplicaciones web.",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 20
     },
     {
       "id": "primera_parte_45",
@@ -778,7 +822,8 @@
       },
       "respuesta_correcta": "c",
       "texto_respuesta_correcta": "Normalmente, una entidad representa una tabla en una base de datos relacional y cada instancia de la entidad corresponde a una fila de esa tabla.",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 14
     },
     {
       "id": "primera_parte_46",
@@ -795,7 +840,8 @@
       },
       "respuesta_correcta": "c",
       "texto_respuesta_correcta": "Escalabilidad: la capacidad computacional y de procesamiento puede escalarse hacia arriba según sea necesario cuando se añaden máquinas adicionales.",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 4
     },
     {
       "id": "primera_parte_47",
@@ -812,7 +858,8 @@
       },
       "respuesta_correcta": "a",
       "texto_respuesta_correcta": "En la arquitectura REST, el servicio no almacena información sobre el estado del cliente entre peticiones.",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 21
     },
     {
       "id": "primera_parte_48",
@@ -829,7 +876,8 @@
       },
       "respuesta_correcta": "d",
       "texto_respuesta_correcta": "En XHTML es obligatoria la presencia del elemento <head>.",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 22
     },
     {
       "id": "primera_parte_49",
@@ -846,7 +894,8 @@
       },
       "respuesta_correcta": "b",
       "texto_respuesta_correcta": "onmouseover.",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 22
     },
     {
       "id": "primera_parte_50",
@@ -863,7 +912,8 @@
       },
       "respuesta_correcta": "b",
       "texto_respuesta_correcta": "Recibidas las solicitudes de información accesible y quejas, la entidad obligada deberá responder a la persona interesada en el plazo de veinte días hábiles.",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 1
     },
     {
       "id": "primera_parte_51",
@@ -880,7 +930,8 @@
       },
       "respuesta_correcta": null,
       "texto_respuesta_correcta": null,
-      "anulada": true
+      "anulada": true,
+      "tema_numero": 13
     },
     {
       "id": "primera_parte_52",
@@ -897,7 +948,8 @@
       },
       "respuesta_correcta": "d",
       "texto_respuesta_correcta": "Son un conjunto de normas que deben cumplir las herramientas de autor para ser accesibles y generar contenidos también accesibles.",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 1
     },
     {
       "id": "primera_parte_53",
@@ -914,7 +966,8 @@
       },
       "respuesta_correcta": "b",
       "texto_respuesta_correcta": "GitLab, GitHub y Apache Subversion.",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 24
     },
     {
       "id": "primera_parte_54",
@@ -931,7 +984,8 @@
       },
       "respuesta_correcta": "b",
       "texto_respuesta_correcta": "Pruebas de integración.",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 1
     },
     {
       "id": "primera_parte_55",
@@ -948,7 +1002,8 @@
       },
       "respuesta_correcta": "d",
       "texto_respuesta_correcta": "Hilos.",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 13
     },
     {
       "id": "primera_parte_56",
@@ -965,7 +1020,8 @@
       },
       "respuesta_correcta": "a",
       "texto_respuesta_correcta": "Examina todos los archivos de sistema protegidos y reemplaza los archivos dañados con una copia en caché.",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 13
     },
     {
       "id": "primera_parte_57",
@@ -982,7 +1038,8 @@
       },
       "respuesta_correcta": "c",
       "texto_respuesta_correcta": "9.000 bytes.",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 11
     },
     {
       "id": "primera_parte_58",
@@ -999,7 +1056,8 @@
       },
       "respuesta_correcta": "c",
       "texto_respuesta_correcta": "ARP.",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 31
     },
     {
       "id": "primera_parte_59",
@@ -1016,7 +1074,8 @@
       },
       "respuesta_correcta": "a",
       "texto_respuesta_correcta": "Estrella.",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 1
     },
     {
       "id": "primera_parte_60",
@@ -1033,7 +1092,8 @@
       },
       "respuesta_correcta": "a",
       "texto_respuesta_correcta": "Conservar 3 copias de los datos, en 2 medios diferentes con 1 copia almacenada en un lugar externo a la organización.",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 13
     },
     {
       "id": "primera_parte_61",
@@ -1050,7 +1110,8 @@
       },
       "respuesta_correcta": "c",
       "texto_respuesta_correcta": "NAS es un dispositivo de almacenamiento compartido basado en archivos.",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 1
     },
     {
       "id": "primera_parte_62",
@@ -1067,7 +1128,8 @@
       },
       "respuesta_correcta": "c",
       "texto_respuesta_correcta": "Los backups pueden almacenarse en localizaciones y medios distintos.",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 26
     },
     {
       "id": "primera_parte_63",
@@ -1084,7 +1146,8 @@
       },
       "respuesta_correcta": "a",
       "texto_respuesta_correcta": "Permite visualizar los correos directamente en el servidor sin descargarlos.",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 27
     },
     {
       "id": "primera_parte_64",
@@ -1101,7 +1164,8 @@
       },
       "respuesta_correcta": "a",
       "texto_respuesta_correcta": "Docker, Containerd y Podman.",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 27
     },
     {
       "id": "primera_parte_65",
@@ -1118,7 +1182,8 @@
       },
       "respuesta_correcta": "d",
       "texto_respuesta_correcta": "El último estándar de PoE activo es el IEEE 802.3at.",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 34
     },
     {
       "id": "primera_parte_66",
@@ -1135,7 +1200,8 @@
       },
       "respuesta_correcta": "a",
       "texto_respuesta_correcta": "Redes inalámbricas.",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 1
     },
     {
       "id": "primera_parte_67",
@@ -1152,7 +1218,8 @@
       },
       "respuesta_correcta": "c",
       "texto_respuesta_correcta": "LUCIA.",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 1
     },
     {
       "id": "primera_parte_68",
@@ -1169,7 +1236,8 @@
       },
       "respuesta_correcta": "a",
       "texto_respuesta_correcta": "Es apropiado para firmar ficheros grandes, especialmente si la firma contiene el documento original.",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 6
     },
     {
       "id": "primera_parte_69",
@@ -1186,7 +1254,8 @@
       },
       "respuesta_correcta": "d",
       "texto_respuesta_correcta": "El barrido (\"escaneo\") de puertos es un ataque que trata de obtener información básica acerca de qué servicios se ofrecen en un determinado sistema, así como otros detalles técnicos del mismo.",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 13
     },
     {
       "id": "primera_parte_70",
@@ -1203,7 +1272,8 @@
       },
       "respuesta_correcta": null,
       "texto_respuesta_correcta": null,
-      "anulada": true
+      "anulada": true,
+      "tema_numero": 34
     },
     {
       "id": "primera_parte_71",
@@ -1220,7 +1290,8 @@
       },
       "respuesta_correcta": "b",
       "texto_respuesta_correcta": "Bluetooth LE.",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 1
     },
     {
       "id": "primera_parte_72",
@@ -1237,7 +1308,8 @@
       },
       "respuesta_correcta": "b",
       "texto_respuesta_correcta": "La versión actual del estándar OSI es la ISO/IEC 7498-1:1994.",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 31
     },
     {
       "id": "primera_parte_73",
@@ -1254,7 +1326,8 @@
       },
       "respuesta_correcta": "d",
       "texto_respuesta_correcta": "ICMP es un protocolo de la capa de Internet.",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 31
     },
     {
       "id": "primera_parte_74",
@@ -1271,7 +1344,8 @@
       },
       "respuesta_correcta": "b",
       "texto_respuesta_correcta": "Las direcciones 192.168.123.71 y 192.168.123.133 con máscara de subred 255.255.255.192 se encuentran en la misma red.",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 31
     },
     {
       "id": "primera_parte_75",
@@ -1288,7 +1362,8 @@
       },
       "respuesta_correcta": "b",
       "texto_respuesta_correcta": "403",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 32
     },
     {
       "id": "primera_parte_76",
@@ -1305,7 +1380,8 @@
       },
       "respuesta_correcta": "a",
       "texto_respuesta_correcta": "Es un organismo creador de estándares en Internet.",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 32
     },
     {
       "id": "primera_parte_77",
@@ -1322,7 +1398,8 @@
       },
       "respuesta_correcta": "a",
       "texto_respuesta_correcta": "El tipo ASCII es adecuado para transferir archivos de texto plano.",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 1
     },
     {
       "id": "primera_parte_78",
@@ -1339,7 +1416,8 @@
       },
       "respuesta_correcta": "c",
       "texto_respuesta_correcta": "Vishing.",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 28
     },
     {
       "id": "primera_parte_79",
@@ -1356,7 +1434,8 @@
       },
       "respuesta_correcta": "d",
       "texto_respuesta_correcta": "Honeypot.",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 8
     },
     {
       "id": "primera_parte_80",
@@ -1373,7 +1452,8 @@
       },
       "respuesta_correcta": "b",
       "texto_respuesta_correcta": "EMMA.",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 11
     },
     {
       "id": "primera_parte_reserva_1",
@@ -1390,7 +1470,8 @@
       },
       "respuesta_correcta": "c",
       "texto_respuesta_correcta": "WQHD - 2560 x 1440 píxeles.",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 11
     },
     {
       "id": "primera_parte_reserva_2",
@@ -1407,7 +1488,8 @@
       },
       "respuesta_correcta": "a",
       "texto_respuesta_correcta": "IPS (In-Plane Switching).",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 28
     },
     {
       "id": "primera_parte_reserva_3",
@@ -1424,7 +1506,8 @@
       },
       "respuesta_correcta": "a",
       "texto_respuesta_correcta": "802.1w.",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 31
     },
     {
       "id": "primera_parte_reserva_4",
@@ -1441,7 +1524,8 @@
       },
       "respuesta_correcta": "a",
       "texto_respuesta_correcta": "Q",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 22
     },
     {
       "id": "primera_parte_reserva_5",
@@ -1458,7 +1542,8 @@
       },
       "respuesta_correcta": "c",
       "texto_respuesta_correcta": "SwiftUI es un framework que facilita la creación de aplicaciones para cualquier dispositivo Apple.",
-      "anulada": false
+      "anulada": false,
+      "tema_numero": 13
     },
     {
       "id": "supuesto_i_1",
@@ -1476,7 +1561,8 @@
       "respuesta_correcta": "c",
       "texto_respuesta_correcta": "<input type=\"email\" id=\"email\" name=\"email\" maxlength=\"100\">",
       "anulada": false,
-      "contexto_supuesto": "Sistema de información para la concesión de becas a personas opositoras. Modelo de datos con tablas Interesado, SolicitudBeca, FicheroAdjunto, CuerpoBecado y Estado. Frontend web con JavaScript, HTML5 y CSS3 para firma/presentación de solicitudes, subsanaciones y alegaciones y descarga de listados; backend en .NET o Java para aplicación de gestión de empleados públicos, gestor documental y servicios del Catálogo de Servicios de Administración Digital; control de versiones con Git y GitHub."
+      "contexto_supuesto": "Sistema de información para la concesión de becas a personas opositoras. Modelo de datos con tablas Interesado, SolicitudBeca, FicheroAdjunto, CuerpoBecado y Estado. Frontend web con JavaScript, HTML5 y CSS3 para firma/presentación de solicitudes, subsanaciones y alegaciones y descarga de listados; backend en .NET o Java para aplicación de gestión de empleados públicos, gestor documental y servicios del Catálogo de Servicios de Administración Digital; control de versiones con Git y GitHub.",
+      "tema_numero": 22
     },
     {
       "id": "supuesto_i_2",
@@ -1494,7 +1580,8 @@
       "respuesta_correcta": "c",
       "texto_respuesta_correcta": "Entity Framework en .NET e Hibernate en Java.",
       "anulada": false,
-      "contexto_supuesto": "Sistema de información para la concesión de becas a personas opositoras. Modelo de datos con tablas Interesado, SolicitudBeca, FicheroAdjunto, CuerpoBecado y Estado. Frontend web con JavaScript, HTML5 y CSS3 para firma/presentación de solicitudes, subsanaciones y alegaciones y descarga de listados; backend en .NET o Java para aplicación de gestión de empleados públicos, gestor documental y servicios del Catálogo de Servicios de Administración Digital; control de versiones con Git y GitHub."
+      "contexto_supuesto": "Sistema de información para la concesión de becas a personas opositoras. Modelo de datos con tablas Interesado, SolicitudBeca, FicheroAdjunto, CuerpoBecado y Estado. Frontend web con JavaScript, HTML5 y CSS3 para firma/presentación de solicitudes, subsanaciones y alegaciones y descarga de listados; backend en .NET o Java para aplicación de gestión de empleados públicos, gestor documental y servicios del Catálogo de Servicios de Administración Digital; control de versiones con Git y GitHub.",
+      "tema_numero": 20
     },
     {
       "id": "supuesto_i_3",
@@ -1512,7 +1599,8 @@
       "respuesta_correcta": "d",
       "texto_respuesta_correcta": "INSERT INTO CuerpoBecado (Codigo, Denominacion) VALUES ('TAI', 'Técnico Auxiliar de Informática');",
       "anulada": false,
-      "contexto_supuesto": "Sistema de información para la concesión de becas a personas opositoras. Modelo de datos con tablas Interesado, SolicitudBeca, FicheroAdjunto, CuerpoBecado y Estado. Frontend web con JavaScript, HTML5 y CSS3 para firma/presentación de solicitudes, subsanaciones y alegaciones y descarga de listados; backend en .NET o Java para aplicación de gestión de empleados públicos, gestor documental y servicios del Catálogo de Servicios de Administración Digital; control de versiones con Git y GitHub."
+      "contexto_supuesto": "Sistema de información para la concesión de becas a personas opositoras. Modelo de datos con tablas Interesado, SolicitudBeca, FicheroAdjunto, CuerpoBecado y Estado. Frontend web con JavaScript, HTML5 y CSS3 para firma/presentación de solicitudes, subsanaciones y alegaciones y descarga de listados; backend en .NET o Java para aplicación de gestión de empleados públicos, gestor documental y servicios del Catálogo de Servicios de Administración Digital; control de versiones con Git y GitHub.",
+      "tema_numero": 18
     },
     {
       "id": "supuesto_i_4",
@@ -1530,7 +1618,8 @@
       "respuesta_correcta": "a",
       "texto_respuesta_correcta": "Un registro de SolicitudBeca puede tener N registros de FicheroAdjunto.",
       "anulada": false,
-      "contexto_supuesto": "Sistema de información para la concesión de becas a personas opositoras. Modelo de datos con tablas Interesado, SolicitudBeca, FicheroAdjunto, CuerpoBecado y Estado. Frontend web con JavaScript, HTML5 y CSS3 para firma/presentación de solicitudes, subsanaciones y alegaciones y descarga de listados; backend en .NET o Java para aplicación de gestión de empleados públicos, gestor documental y servicios del Catálogo de Servicios de Administración Digital; control de versiones con Git y GitHub."
+      "contexto_supuesto": "Sistema de información para la concesión de becas a personas opositoras. Modelo de datos con tablas Interesado, SolicitudBeca, FicheroAdjunto, CuerpoBecado y Estado. Frontend web con JavaScript, HTML5 y CSS3 para firma/presentación de solicitudes, subsanaciones y alegaciones y descarga de listados; backend en .NET o Java para aplicación de gestión de empleados públicos, gestor documental y servicios del Catálogo de Servicios de Administración Digital; control de versiones con Git y GitHub.",
+      "tema_numero": 12
     },
     {
       "id": "supuesto_i_5",
@@ -1548,7 +1637,8 @@
       "respuesta_correcta": "a",
       "texto_respuesta_correcta": "QualWeb.",
       "anulada": false,
-      "contexto_supuesto": "Sistema de información para la concesión de becas a personas opositoras. Modelo de datos con tablas Interesado, SolicitudBeca, FicheroAdjunto, CuerpoBecado y Estado. Frontend web con JavaScript, HTML5 y CSS3 para firma/presentación de solicitudes, subsanaciones y alegaciones y descarga de listados; backend en .NET o Java para aplicación de gestión de empleados públicos, gestor documental y servicios del Catálogo de Servicios de Administración Digital; control de versiones con Git y GitHub."
+      "contexto_supuesto": "Sistema de información para la concesión de becas a personas opositoras. Modelo de datos con tablas Interesado, SolicitudBeca, FicheroAdjunto, CuerpoBecado y Estado. Frontend web con JavaScript, HTML5 y CSS3 para firma/presentación de solicitudes, subsanaciones y alegaciones y descarga de listados; backend en .NET o Java para aplicación de gestión de empleados públicos, gestor documental y servicios del Catálogo de Servicios de Administración Digital; control de versiones con Git y GitHub.",
+      "tema_numero": 23
     },
     {
       "id": "supuesto_i_6",
@@ -1566,7 +1656,8 @@
       "respuesta_correcta": "d",
       "texto_respuesta_correcta": "Server Side Rendering.",
       "anulada": false,
-      "contexto_supuesto": "Sistema de información para la concesión de becas a personas opositoras. Modelo de datos con tablas Interesado, SolicitudBeca, FicheroAdjunto, CuerpoBecado y Estado. Frontend web con JavaScript, HTML5 y CSS3 para firma/presentación de solicitudes, subsanaciones y alegaciones y descarga de listados; backend en .NET o Java para aplicación de gestión de empleados públicos, gestor documental y servicios del Catálogo de Servicios de Administración Digital; control de versiones con Git y GitHub."
+      "contexto_supuesto": "Sistema de información para la concesión de becas a personas opositoras. Modelo de datos con tablas Interesado, SolicitudBeca, FicheroAdjunto, CuerpoBecado y Estado. Frontend web con JavaScript, HTML5 y CSS3 para firma/presentación de solicitudes, subsanaciones y alegaciones y descarga de listados; backend en .NET o Java para aplicación de gestión de empleados públicos, gestor documental y servicios del Catálogo de Servicios de Administración Digital; control de versiones con Git y GitHub.",
+      "tema_numero": 8
     },
     {
       "id": "supuesto_i_7",
@@ -1584,7 +1675,8 @@
       "respuesta_correcta": "c",
       "texto_respuesta_correcta": "Diagrama de secuencia.",
       "anulada": false,
-      "contexto_supuesto": "Sistema de información para la concesión de becas a personas opositoras. Modelo de datos con tablas Interesado, SolicitudBeca, FicheroAdjunto, CuerpoBecado y Estado. Frontend web con JavaScript, HTML5 y CSS3 para firma/presentación de solicitudes, subsanaciones y alegaciones y descarga de listados; backend en .NET o Java para aplicación de gestión de empleados públicos, gestor documental y servicios del Catálogo de Servicios de Administración Digital; control de versiones con Git y GitHub."
+      "contexto_supuesto": "Sistema de información para la concesión de becas a personas opositoras. Modelo de datos con tablas Interesado, SolicitudBeca, FicheroAdjunto, CuerpoBecado y Estado. Frontend web con JavaScript, HTML5 y CSS3 para firma/presentación de solicitudes, subsanaciones y alegaciones y descarga de listados; backend en .NET o Java para aplicación de gestión de empleados públicos, gestor documental y servicios del Catálogo de Servicios de Administración Digital; control de versiones con Git y GitHub.",
+      "tema_numero": 11
     },
     {
       "id": "supuesto_i_8",
@@ -1602,7 +1694,8 @@
       "respuesta_correcta": "d",
       "texto_respuesta_correcta": "Apache CXF.",
       "anulada": false,
-      "contexto_supuesto": "Sistema de información para la concesión de becas a personas opositoras. Modelo de datos con tablas Interesado, SolicitudBeca, FicheroAdjunto, CuerpoBecado y Estado. Frontend web con JavaScript, HTML5 y CSS3 para firma/presentación de solicitudes, subsanaciones y alegaciones y descarga de listados; backend en .NET o Java para aplicación de gestión de empleados públicos, gestor documental y servicios del Catálogo de Servicios de Administración Digital; control de versiones con Git y GitHub."
+      "contexto_supuesto": "Sistema de información para la concesión de becas a personas opositoras. Modelo de datos con tablas Interesado, SolicitudBeca, FicheroAdjunto, CuerpoBecado y Estado. Frontend web con JavaScript, HTML5 y CSS3 para firma/presentación de solicitudes, subsanaciones y alegaciones y descarga de listados; backend en .NET o Java para aplicación de gestión de empleados públicos, gestor documental y servicios del Catálogo de Servicios de Administración Digital; control de versiones con Git y GitHub.",
+      "tema_numero": 18
     },
     {
       "id": "supuesto_i_9",
@@ -1620,7 +1713,8 @@
       "respuesta_correcta": "a",
       "texto_respuesta_correcta": "JAXB.",
       "anulada": false,
-      "contexto_supuesto": "Sistema de información para la concesión de becas a personas opositoras. Modelo de datos con tablas Interesado, SolicitudBeca, FicheroAdjunto, CuerpoBecado y Estado. Frontend web con JavaScript, HTML5 y CSS3 para firma/presentación de solicitudes, subsanaciones y alegaciones y descarga de listados; backend en .NET o Java para aplicación de gestión de empleados públicos, gestor documental y servicios del Catálogo de Servicios de Administración Digital; control de versiones con Git y GitHub."
+      "contexto_supuesto": "Sistema de información para la concesión de becas a personas opositoras. Modelo de datos con tablas Interesado, SolicitudBeca, FicheroAdjunto, CuerpoBecado y Estado. Frontend web con JavaScript, HTML5 y CSS3 para firma/presentación de solicitudes, subsanaciones y alegaciones y descarga de listados; backend en .NET o Java para aplicación de gestión de empleados públicos, gestor documental y servicios del Catálogo de Servicios de Administración Digital; control de versiones con Git y GitHub.",
+      "tema_numero": 18
     },
     {
       "id": "supuesto_i_10",
@@ -1638,7 +1732,8 @@
       "respuesta_correcta": "d",
       "texto_respuesta_correcta": "Mercurial.",
       "anulada": false,
-      "contexto_supuesto": "Sistema de información para la concesión de becas a personas opositoras. Modelo de datos con tablas Interesado, SolicitudBeca, FicheroAdjunto, CuerpoBecado y Estado. Frontend web con JavaScript, HTML5 y CSS3 para firma/presentación de solicitudes, subsanaciones y alegaciones y descarga de listados; backend en .NET o Java para aplicación de gestión de empleados públicos, gestor documental y servicios del Catálogo de Servicios de Administración Digital; control de versiones con Git y GitHub."
+      "contexto_supuesto": "Sistema de información para la concesión de becas a personas opositoras. Modelo de datos con tablas Interesado, SolicitudBeca, FicheroAdjunto, CuerpoBecado y Estado. Frontend web con JavaScript, HTML5 y CSS3 para firma/presentación de solicitudes, subsanaciones y alegaciones y descarga de listados; backend en .NET o Java para aplicación de gestión de empleados públicos, gestor documental y servicios del Catálogo de Servicios de Administración Digital; control de versiones con Git y GitHub.",
+      "tema_numero": 18
     },
     {
       "id": "supuesto_i_11",
@@ -1656,7 +1751,8 @@
       "respuesta_correcta": "a",
       "texto_respuesta_correcta": "LocalDateTime.",
       "anulada": false,
-      "contexto_supuesto": "Sistema de información para la concesión de becas a personas opositoras. Modelo de datos con tablas Interesado, SolicitudBeca, FicheroAdjunto, CuerpoBecado y Estado. Frontend web con JavaScript, HTML5 y CSS3 para firma/presentación de solicitudes, subsanaciones y alegaciones y descarga de listados; backend en .NET o Java para aplicación de gestión de empleados públicos, gestor documental y servicios del Catálogo de Servicios de Administración Digital; control de versiones con Git y GitHub."
+      "contexto_supuesto": "Sistema de información para la concesión de becas a personas opositoras. Modelo de datos con tablas Interesado, SolicitudBeca, FicheroAdjunto, CuerpoBecado y Estado. Frontend web con JavaScript, HTML5 y CSS3 para firma/presentación de solicitudes, subsanaciones y alegaciones y descarga de listados; backend en .NET o Java para aplicación de gestión de empleados públicos, gestor documental y servicios del Catálogo de Servicios de Administración Digital; control de versiones con Git y GitHub.",
+      "tema_numero": 20
     },
     {
       "id": "supuesto_i_12",
@@ -1674,7 +1770,8 @@
       "respuesta_correcta": "b",
       "texto_respuesta_correcta": "REST.",
       "anulada": false,
-      "contexto_supuesto": "Sistema de información para la concesión de becas a personas opositoras. Modelo de datos con tablas Interesado, SolicitudBeca, FicheroAdjunto, CuerpoBecado y Estado. Frontend web con JavaScript, HTML5 y CSS3 para firma/presentación de solicitudes, subsanaciones y alegaciones y descarga de listados; backend en .NET o Java para aplicación de gestión de empleados públicos, gestor documental y servicios del Catálogo de Servicios de Administración Digital; control de versiones con Git y GitHub."
+      "contexto_supuesto": "Sistema de información para la concesión de becas a personas opositoras. Modelo de datos con tablas Interesado, SolicitudBeca, FicheroAdjunto, CuerpoBecado y Estado. Frontend web con JavaScript, HTML5 y CSS3 para firma/presentación de solicitudes, subsanaciones y alegaciones y descarga de listados; backend en .NET o Java para aplicación de gestión de empleados públicos, gestor documental y servicios del Catálogo de Servicios de Administración Digital; control de versiones con Git y GitHub.",
+      "tema_numero": 18
     },
     {
       "id": "supuesto_i_13",
@@ -1692,7 +1789,8 @@
       "respuesta_correcta": "a",
       "texto_respuesta_correcta": "CREATE TABLE Subsanacion (IdSubsanacion bigint, IdSolicitudBeca bigint, TextoFundamento varchar(2000));",
       "anulada": false,
-      "contexto_supuesto": "Sistema de información para la concesión de becas a personas opositoras. Modelo de datos con tablas Interesado, SolicitudBeca, FicheroAdjunto, CuerpoBecado y Estado. Frontend web con JavaScript, HTML5 y CSS3 para firma/presentación de solicitudes, subsanaciones y alegaciones y descarga de listados; backend en .NET o Java para aplicación de gestión de empleados públicos, gestor documental y servicios del Catálogo de Servicios de Administración Digital; control de versiones con Git y GitHub."
+      "contexto_supuesto": "Sistema de información para la concesión de becas a personas opositoras. Modelo de datos con tablas Interesado, SolicitudBeca, FicheroAdjunto, CuerpoBecado y Estado. Frontend web con JavaScript, HTML5 y CSS3 para firma/presentación de solicitudes, subsanaciones y alegaciones y descarga de listados; backend en .NET o Java para aplicación de gestión de empleados públicos, gestor documental y servicios del Catálogo de Servicios de Administración Digital; control de versiones con Git y GitHub.",
+      "tema_numero": 18
     },
     {
       "id": "supuesto_i_14",
@@ -1710,7 +1808,8 @@
       "respuesta_correcta": "d",
       "texto_respuesta_correcta": "Repeatable read.",
       "anulada": false,
-      "contexto_supuesto": "Sistema de información para la concesión de becas a personas opositoras. Modelo de datos con tablas Interesado, SolicitudBeca, FicheroAdjunto, CuerpoBecado y Estado. Frontend web con JavaScript, HTML5 y CSS3 para firma/presentación de solicitudes, subsanaciones y alegaciones y descarga de listados; backend en .NET o Java para aplicación de gestión de empleados públicos, gestor documental y servicios del Catálogo de Servicios de Administración Digital; control de versiones con Git y GitHub."
+      "contexto_supuesto": "Sistema de información para la concesión de becas a personas opositoras. Modelo de datos con tablas Interesado, SolicitudBeca, FicheroAdjunto, CuerpoBecado y Estado. Frontend web con JavaScript, HTML5 y CSS3 para firma/presentación de solicitudes, subsanaciones y alegaciones y descarga de listados; backend en .NET o Java para aplicación de gestión de empleados públicos, gestor documental y servicios del Catálogo de Servicios de Administración Digital; control de versiones con Git y GitHub.",
+      "tema_numero": 14
     },
     {
       "id": "supuesto_i_15",
@@ -1728,7 +1827,8 @@
       "respuesta_correcta": "a",
       "texto_respuesta_correcta": "WS-Security.",
       "anulada": false,
-      "contexto_supuesto": "Sistema de información para la concesión de becas a personas opositoras. Modelo de datos con tablas Interesado, SolicitudBeca, FicheroAdjunto, CuerpoBecado y Estado. Frontend web con JavaScript, HTML5 y CSS3 para firma/presentación de solicitudes, subsanaciones y alegaciones y descarga de listados; backend en .NET o Java para aplicación de gestión de empleados públicos, gestor documental y servicios del Catálogo de Servicios de Administración Digital; control de versiones con Git y GitHub."
+      "contexto_supuesto": "Sistema de información para la concesión de becas a personas opositoras. Modelo de datos con tablas Interesado, SolicitudBeca, FicheroAdjunto, CuerpoBecado y Estado. Frontend web con JavaScript, HTML5 y CSS3 para firma/presentación de solicitudes, subsanaciones y alegaciones y descarga de listados; backend en .NET o Java para aplicación de gestión de empleados públicos, gestor documental y servicios del Catálogo de Servicios de Administración Digital; control de versiones con Git y GitHub.",
+      "tema_numero": 18
     },
     {
       "id": "supuesto_i_16",
@@ -1746,7 +1846,8 @@
       "respuesta_correcta": "a",
       "texto_respuesta_correcta": "dotnet add package iText.",
       "anulada": false,
-      "contexto_supuesto": "Sistema de información para la concesión de becas a personas opositoras. Modelo de datos con tablas Interesado, SolicitudBeca, FicheroAdjunto, CuerpoBecado y Estado. Frontend web con JavaScript, HTML5 y CSS3 para firma/presentación de solicitudes, subsanaciones y alegaciones y descarga de listados; backend en .NET o Java para aplicación de gestión de empleados públicos, gestor documental y servicios del Catálogo de Servicios de Administración Digital; control de versiones con Git y GitHub."
+      "contexto_supuesto": "Sistema de información para la concesión de becas a personas opositoras. Modelo de datos con tablas Interesado, SolicitudBeca, FicheroAdjunto, CuerpoBecado y Estado. Frontend web con JavaScript, HTML5 y CSS3 para firma/presentación de solicitudes, subsanaciones y alegaciones y descarga de listados; backend en .NET o Java para aplicación de gestión de empleados públicos, gestor documental y servicios del Catálogo de Servicios de Administración Digital; control de versiones con Git y GitHub.",
+      "tema_numero": 20
     },
     {
       "id": "supuesto_i_17",
@@ -1764,7 +1865,8 @@
       "respuesta_correcta": "c",
       "texto_respuesta_correcta": "Introducir elementos redundantes.",
       "anulada": false,
-      "contexto_supuesto": "Sistema de información para la concesión de becas a personas opositoras. Modelo de datos con tablas Interesado, SolicitudBeca, FicheroAdjunto, CuerpoBecado y Estado. Frontend web con JavaScript, HTML5 y CSS3 para firma/presentación de solicitudes, subsanaciones y alegaciones y descarga de listados; backend en .NET o Java para aplicación de gestión de empleados públicos, gestor documental y servicios del Catálogo de Servicios de Administración Digital; control de versiones con Git y GitHub."
+      "contexto_supuesto": "Sistema de información para la concesión de becas a personas opositoras. Modelo de datos con tablas Interesado, SolicitudBeca, FicheroAdjunto, CuerpoBecado y Estado. Frontend web con JavaScript, HTML5 y CSS3 para firma/presentación de solicitudes, subsanaciones y alegaciones y descarga de listados; backend en .NET o Java para aplicación de gestión de empleados públicos, gestor documental y servicios del Catálogo de Servicios de Administración Digital; control de versiones con Git y GitHub.",
+      "tema_numero": 14
     },
     {
       "id": "supuesto_i_18",
@@ -1782,7 +1884,8 @@
       "respuesta_correcta": "b",
       "texto_respuesta_correcta": "En la Sprint Retrospective.",
       "anulada": false,
-      "contexto_supuesto": "Sistema de información para la concesión de becas a personas opositoras. Modelo de datos con tablas Interesado, SolicitudBeca, FicheroAdjunto, CuerpoBecado y Estado. Frontend web con JavaScript, HTML5 y CSS3 para firma/presentación de solicitudes, subsanaciones y alegaciones y descarga de listados; backend en .NET o Java para aplicación de gestión de empleados públicos, gestor documental y servicios del Catálogo de Servicios de Administración Digital; control de versiones con Git y GitHub."
+      "contexto_supuesto": "Sistema de información para la concesión de becas a personas opositoras. Modelo de datos con tablas Interesado, SolicitudBeca, FicheroAdjunto, CuerpoBecado y Estado. Frontend web con JavaScript, HTML5 y CSS3 para firma/presentación de solicitudes, subsanaciones y alegaciones y descarga de listados; backend en .NET o Java para aplicación de gestión de empleados públicos, gestor documental y servicios del Catálogo de Servicios de Administración Digital; control de versiones con Git y GitHub.",
+      "tema_numero": 24
     },
     {
       "id": "supuesto_i_19",
@@ -1800,7 +1903,8 @@
       "respuesta_correcta": "d",
       "texto_respuesta_correcta": "Servicio, Proveedor de servicios, Consumidor de servicios y Registro de servicios.",
       "anulada": false,
-      "contexto_supuesto": "Sistema de información para la concesión de becas a personas opositoras. Modelo de datos con tablas Interesado, SolicitudBeca, FicheroAdjunto, CuerpoBecado y Estado. Frontend web con JavaScript, HTML5 y CSS3 para firma/presentación de solicitudes, subsanaciones y alegaciones y descarga de listados; backend en .NET o Java para aplicación de gestión de empleados públicos, gestor documental y servicios del Catálogo de Servicios de Administración Digital; control de versiones con Git y GitHub."
+      "contexto_supuesto": "Sistema de información para la concesión de becas a personas opositoras. Modelo de datos con tablas Interesado, SolicitudBeca, FicheroAdjunto, CuerpoBecado y Estado. Frontend web con JavaScript, HTML5 y CSS3 para firma/presentación de solicitudes, subsanaciones y alegaciones y descarga de listados; backend en .NET o Java para aplicación de gestión de empleados públicos, gestor documental y servicios del Catálogo de Servicios de Administración Digital; control de versiones con Git y GitHub.",
+      "tema_numero": 25
     },
     {
       "id": "supuesto_i_20",
@@ -1818,7 +1922,8 @@
       "respuesta_correcta": "a",
       "texto_respuesta_correcta": "int? Telefono",
       "anulada": false,
-      "contexto_supuesto": "Sistema de información para la concesión de becas a personas opositoras. Modelo de datos con tablas Interesado, SolicitudBeca, FicheroAdjunto, CuerpoBecado y Estado. Frontend web con JavaScript, HTML5 y CSS3 para firma/presentación de solicitudes, subsanaciones y alegaciones y descarga de listados; backend en .NET o Java para aplicación de gestión de empleados públicos, gestor documental y servicios del Catálogo de Servicios de Administración Digital; control de versiones con Git y GitHub."
+      "contexto_supuesto": "Sistema de información para la concesión de becas a personas opositoras. Modelo de datos con tablas Interesado, SolicitudBeca, FicheroAdjunto, CuerpoBecado y Estado. Frontend web con JavaScript, HTML5 y CSS3 para firma/presentación de solicitudes, subsanaciones y alegaciones y descarga de listados; backend en .NET o Java para aplicación de gestión de empleados públicos, gestor documental y servicios del Catálogo de Servicios de Administración Digital; control de versiones con Git y GitHub.",
+      "tema_numero": 20
     },
     {
       "id": "supuesto_i_reserva_1",
@@ -1836,7 +1941,8 @@
       "respuesta_correcta": "b",
       "texto_respuesta_correcta": "0-1-1.",
       "anulada": false,
-      "contexto_supuesto": "Sistema de información para la concesión de becas a personas opositoras. Modelo de datos con tablas Interesado, SolicitudBeca, FicheroAdjunto, CuerpoBecado y Estado. Frontend web con JavaScript, HTML5 y CSS3 para firma/presentación de solicitudes, subsanaciones y alegaciones y descarga de listados; backend en .NET o Java para aplicación de gestión de empleados públicos, gestor documental y servicios del Catálogo de Servicios de Administración Digital; control de versiones con Git y GitHub."
+      "contexto_supuesto": "Sistema de información para la concesión de becas a personas opositoras. Modelo de datos con tablas Interesado, SolicitudBeca, FicheroAdjunto, CuerpoBecado y Estado. Frontend web con JavaScript, HTML5 y CSS3 para firma/presentación de solicitudes, subsanaciones y alegaciones y descarga de listados; backend en .NET o Java para aplicación de gestión de empleados públicos, gestor documental y servicios del Catálogo de Servicios de Administración Digital; control de versiones con Git y GitHub.",
+      "tema_numero": 18
     },
     {
       "id": "supuesto_i_reserva_2",
@@ -1854,7 +1960,8 @@
       "respuesta_correcta": "a",
       "texto_respuesta_correcta": "aria-live.",
       "anulada": false,
-      "contexto_supuesto": "Sistema de información para la concesión de becas a personas opositoras. Modelo de datos con tablas Interesado, SolicitudBeca, FicheroAdjunto, CuerpoBecado y Estado. Frontend web con JavaScript, HTML5 y CSS3 para firma/presentación de solicitudes, subsanaciones y alegaciones y descarga de listados; backend en .NET o Java para aplicación de gestión de empleados públicos, gestor documental y servicios del Catálogo de Servicios de Administración Digital; control de versiones con Git y GitHub."
+      "contexto_supuesto": "Sistema de información para la concesión de becas a personas opositoras. Modelo de datos con tablas Interesado, SolicitudBeca, FicheroAdjunto, CuerpoBecado y Estado. Frontend web con JavaScript, HTML5 y CSS3 para firma/presentación de solicitudes, subsanaciones y alegaciones y descarga de listados; backend en .NET o Java para aplicación de gestión de empleados públicos, gestor documental y servicios del Catálogo de Servicios de Administración Digital; control de versiones con Git y GitHub.",
+      "tema_numero": 11
     },
     {
       "id": "supuesto_i_reserva_3",
@@ -1872,7 +1979,8 @@
       "respuesta_correcta": "c",
       "texto_respuesta_correcta": "SELECT * FROM FicheroAdjunto WHERE Denominacion NOT LIKE '%.pdf' AND IdSolicitudBeca = (SELECT IdSolicitudBeca FROM SolicitudBeca WHERE AñoConvocatoria = 2024 AND IdInteresado = (SELECT IdInteresado FROM Interesado WHERE Documentoldentidad = '00000000T'))",
       "anulada": false,
-      "contexto_supuesto": "Sistema de información para la concesión de becas a personas opositoras. Modelo de datos con tablas Interesado, SolicitudBeca, FicheroAdjunto, CuerpoBecado y Estado. Frontend web con JavaScript, HTML5 y CSS3 para firma/presentación de solicitudes, subsanaciones y alegaciones y descarga de listados; backend en .NET o Java para aplicación de gestión de empleados públicos, gestor documental y servicios del Catálogo de Servicios de Administración Digital; control de versiones con Git y GitHub."
+      "contexto_supuesto": "Sistema de información para la concesión de becas a personas opositoras. Modelo de datos con tablas Interesado, SolicitudBeca, FicheroAdjunto, CuerpoBecado y Estado. Frontend web con JavaScript, HTML5 y CSS3 para firma/presentación de solicitudes, subsanaciones y alegaciones y descarga de listados; backend en .NET o Java para aplicación de gestión de empleados públicos, gestor documental y servicios del Catálogo de Servicios de Administración Digital; control de versiones con Git y GitHub.",
+      "tema_numero": 12
     },
     {
       "id": "supuesto_i_reserva_4",
@@ -1890,7 +1998,8 @@
       "respuesta_correcta": "d",
       "texto_respuesta_correcta": "CORS.",
       "anulada": false,
-      "contexto_supuesto": "Sistema de información para la concesión de becas a personas opositoras. Modelo de datos con tablas Interesado, SolicitudBeca, FicheroAdjunto, CuerpoBecado y Estado. Frontend web con JavaScript, HTML5 y CSS3 para firma/presentación de solicitudes, subsanaciones y alegaciones y descarga de listados; backend en .NET o Java para aplicación de gestión de empleados públicos, gestor documental y servicios del Catálogo de Servicios de Administración Digital; control de versiones con Git y GitHub."
+      "contexto_supuesto": "Sistema de información para la concesión de becas a personas opositoras. Modelo de datos con tablas Interesado, SolicitudBeca, FicheroAdjunto, CuerpoBecado y Estado. Frontend web con JavaScript, HTML5 y CSS3 para firma/presentación de solicitudes, subsanaciones y alegaciones y descarga de listados; backend en .NET o Java para aplicación de gestión de empleados públicos, gestor documental y servicios del Catálogo de Servicios de Administración Digital; control de versiones con Git y GitHub.",
+      "tema_numero": 18
     },
     {
       "id": "supuesto_i_reserva_5",
@@ -1908,7 +2017,8 @@
       "respuesta_correcta": "b",
       "texto_respuesta_correcta": "README.MD.",
       "anulada": false,
-      "contexto_supuesto": "Sistema de información para la concesión de becas a personas opositoras. Modelo de datos con tablas Interesado, SolicitudBeca, FicheroAdjunto, CuerpoBecado y Estado. Frontend web con JavaScript, HTML5 y CSS3 para firma/presentación de solicitudes, subsanaciones y alegaciones y descarga de listados; backend en .NET o Java para aplicación de gestión de empleados públicos, gestor documental y servicios del Catálogo de Servicios de Administración Digital; control de versiones con Git y GitHub."
+      "contexto_supuesto": "Sistema de información para la concesión de becas a personas opositoras. Modelo de datos con tablas Interesado, SolicitudBeca, FicheroAdjunto, CuerpoBecado y Estado. Frontend web con JavaScript, HTML5 y CSS3 para firma/presentación de solicitudes, subsanaciones y alegaciones y descarga de listados; backend en .NET o Java para aplicación de gestión de empleados públicos, gestor documental y servicios del Catálogo de Servicios de Administración Digital; control de versiones con Git y GitHub.",
+      "tema_numero": 12
     },
     {
       "id": "supuesto_ii_1",
@@ -1926,7 +2036,8 @@
       "respuesta_correcta": "a",
       "texto_respuesta_correcta": "4094",
       "anulada": false,
-      "contexto_supuesto": "Red ministerial 10.9.0.0/16 del Ministerio de Educación, Formación Profesional y Deportes; el organismo OEOF recibe la última de las 16 subredes. Portal de formación en https://www.profesores.es (certificado SSL para profesores.es) sobre Linux Ubuntu y Apache Tomcat, correo con Postfix, DNS con BIND y DHCP. Servidor BIBLIOTECA con acceso RDP (puerto 389) para el Grupo de Profesores del Directorio Activo y base de datos MySQL. Herramientas Tenable Nessus, Nmap y Nagios sobre Ubuntu, escritorios virtuales, switches Cisco (Cisco IOS) y CPD principal TIER III con respaldo en CPD secundario no activo-activo."
+      "contexto_supuesto": "Red ministerial 10.9.0.0/16 del Ministerio de Educación, Formación Profesional y Deportes; el organismo OEOF recibe la última de las 16 subredes. Portal de formación en https://www.profesores.es (certificado SSL para profesores.es) sobre Linux Ubuntu y Apache Tomcat, correo con Postfix, DNS con BIND y DHCP. Servidor BIBLIOTECA con acceso RDP (puerto 389) para el Grupo de Profesores del Directorio Activo y base de datos MySQL. Herramientas Tenable Nessus, Nmap y Nagios sobre Ubuntu, escritorios virtuales, switches Cisco (Cisco IOS) y CPD principal TIER III con respaldo en CPD secundario no activo-activo.",
+      "tema_numero": 18
     },
     {
       "id": "supuesto_ii_2",
@@ -1944,7 +2055,8 @@
       "respuesta_correcta": "b",
       "texto_respuesta_correcta": "fsck -y /dev/sda8",
       "anulada": false,
-      "contexto_supuesto": "Red ministerial 10.9.0.0/16 del Ministerio de Educación, Formación Profesional y Deportes; el organismo OEOF recibe la última de las 16 subredes. Portal de formación en https://www.profesores.es (certificado SSL para profesores.es) sobre Linux Ubuntu y Apache Tomcat, correo con Postfix, DNS con BIND y DHCP. Servidor BIBLIOTECA con acceso RDP (puerto 389) para el Grupo de Profesores del Directorio Activo y base de datos MySQL. Herramientas Tenable Nessus, Nmap y Nagios sobre Ubuntu, escritorios virtuales, switches Cisco (Cisco IOS) y CPD principal TIER III con respaldo en CPD secundario no activo-activo."
+      "contexto_supuesto": "Red ministerial 10.9.0.0/16 del Ministerio de Educación, Formación Profesional y Deportes; el organismo OEOF recibe la última de las 16 subredes. Portal de formación en https://www.profesores.es (certificado SSL para profesores.es) sobre Linux Ubuntu y Apache Tomcat, correo con Postfix, DNS con BIND y DHCP. Servidor BIBLIOTECA con acceso RDP (puerto 389) para el Grupo de Profesores del Directorio Activo y base de datos MySQL. Herramientas Tenable Nessus, Nmap y Nagios sobre Ubuntu, escritorios virtuales, switches Cisco (Cisco IOS) y CPD principal TIER III con respaldo en CPD secundario no activo-activo.",
+      "tema_numero": 12
     },
     {
       "id": "supuesto_ii_3",
@@ -1962,7 +2074,8 @@
       "respuesta_correcta": "d",
       "texto_respuesta_correcta": "Disponer del puerto TCP/80, configurando el servidor web para que lleve a cabo una redirección automática de HTTP a HTTPS.",
       "anulada": false,
-      "contexto_supuesto": "Red ministerial 10.9.0.0/16 del Ministerio de Educación, Formación Profesional y Deportes; el organismo OEOF recibe la última de las 16 subredes. Portal de formación en https://www.profesores.es (certificado SSL para profesores.es) sobre Linux Ubuntu y Apache Tomcat, correo con Postfix, DNS con BIND y DHCP. Servidor BIBLIOTECA con acceso RDP (puerto 389) para el Grupo de Profesores del Directorio Activo y base de datos MySQL. Herramientas Tenable Nessus, Nmap y Nagios sobre Ubuntu, escritorios virtuales, switches Cisco (Cisco IOS) y CPD principal TIER III con respaldo en CPD secundario no activo-activo."
+      "contexto_supuesto": "Red ministerial 10.9.0.0/16 del Ministerio de Educación, Formación Profesional y Deportes; el organismo OEOF recibe la última de las 16 subredes. Portal de formación en https://www.profesores.es (certificado SSL para profesores.es) sobre Linux Ubuntu y Apache Tomcat, correo con Postfix, DNS con BIND y DHCP. Servidor BIBLIOTECA con acceso RDP (puerto 389) para el Grupo de Profesores del Directorio Activo y base de datos MySQL. Herramientas Tenable Nessus, Nmap y Nagios sobre Ubuntu, escritorios virtuales, switches Cisco (Cisco IOS) y CPD principal TIER III con respaldo en CPD secundario no activo-activo.",
+      "tema_numero": 32
     },
     {
       "id": "supuesto_ii_4",
@@ -1980,7 +2093,8 @@
       "respuesta_correcta": "a",
       "texto_respuesta_correcta": "Tailgating o piggybacking.",
       "anulada": false,
-      "contexto_supuesto": "Red ministerial 10.9.0.0/16 del Ministerio de Educación, Formación Profesional y Deportes; el organismo OEOF recibe la última de las 16 subredes. Portal de formación en https://www.profesores.es (certificado SSL para profesores.es) sobre Linux Ubuntu y Apache Tomcat, correo con Postfix, DNS con BIND y DHCP. Servidor BIBLIOTECA con acceso RDP (puerto 389) para el Grupo de Profesores del Directorio Activo y base de datos MySQL. Herramientas Tenable Nessus, Nmap y Nagios sobre Ubuntu, escritorios virtuales, switches Cisco (Cisco IOS) y CPD principal TIER III con respaldo en CPD secundario no activo-activo."
+      "contexto_supuesto": "Red ministerial 10.9.0.0/16 del Ministerio de Educación, Formación Profesional y Deportes; el organismo OEOF recibe la última de las 16 subredes. Portal de formación en https://www.profesores.es (certificado SSL para profesores.es) sobre Linux Ubuntu y Apache Tomcat, correo con Postfix, DNS con BIND y DHCP. Servidor BIBLIOTECA con acceso RDP (puerto 389) para el Grupo de Profesores del Directorio Activo y base de datos MySQL. Herramientas Tenable Nessus, Nmap y Nagios sobre Ubuntu, escritorios virtuales, switches Cisco (Cisco IOS) y CPD principal TIER III con respaldo en CPD secundario no activo-activo.",
+      "tema_numero": 18
     },
     {
       "id": "supuesto_ii_5",
@@ -1998,7 +2112,8 @@
       "respuesta_correcta": "b",
       "texto_respuesta_correcta": "Una pasarela (gateway).",
       "anulada": false,
-      "contexto_supuesto": "Red ministerial 10.9.0.0/16 del Ministerio de Educación, Formación Profesional y Deportes; el organismo OEOF recibe la última de las 16 subredes. Portal de formación en https://www.profesores.es (certificado SSL para profesores.es) sobre Linux Ubuntu y Apache Tomcat, correo con Postfix, DNS con BIND y DHCP. Servidor BIBLIOTECA con acceso RDP (puerto 389) para el Grupo de Profesores del Directorio Activo y base de datos MySQL. Herramientas Tenable Nessus, Nmap y Nagios sobre Ubuntu, escritorios virtuales, switches Cisco (Cisco IOS) y CPD principal TIER III con respaldo en CPD secundario no activo-activo."
+      "contexto_supuesto": "Red ministerial 10.9.0.0/16 del Ministerio de Educación, Formación Profesional y Deportes; el organismo OEOF recibe la última de las 16 subredes. Portal de formación en https://www.profesores.es (certificado SSL para profesores.es) sobre Linux Ubuntu y Apache Tomcat, correo con Postfix, DNS con BIND y DHCP. Servidor BIBLIOTECA con acceso RDP (puerto 389) para el Grupo de Profesores del Directorio Activo y base de datos MySQL. Herramientas Tenable Nessus, Nmap y Nagios sobre Ubuntu, escritorios virtuales, switches Cisco (Cisco IOS) y CPD principal TIER III con respaldo en CPD secundario no activo-activo.",
+      "tema_numero": 28
     },
     {
       "id": "supuesto_ii_6",
@@ -2016,7 +2131,8 @@
       "respuesta_correcta": "d",
       "texto_respuesta_correcta": "FTP es un protocolo de usuario y DNS es un protocolo de soporte.",
       "anulada": false,
-      "contexto_supuesto": "Red ministerial 10.9.0.0/16 del Ministerio de Educación, Formación Profesional y Deportes; el organismo OEOF recibe la última de las 16 subredes. Portal de formación en https://www.profesores.es (certificado SSL para profesores.es) sobre Linux Ubuntu y Apache Tomcat, correo con Postfix, DNS con BIND y DHCP. Servidor BIBLIOTECA con acceso RDP (puerto 389) para el Grupo de Profesores del Directorio Activo y base de datos MySQL. Herramientas Tenable Nessus, Nmap y Nagios sobre Ubuntu, escritorios virtuales, switches Cisco (Cisco IOS) y CPD principal TIER III con respaldo en CPD secundario no activo-activo."
+      "contexto_supuesto": "Red ministerial 10.9.0.0/16 del Ministerio de Educación, Formación Profesional y Deportes; el organismo OEOF recibe la última de las 16 subredes. Portal de formación en https://www.profesores.es (certificado SSL para profesores.es) sobre Linux Ubuntu y Apache Tomcat, correo con Postfix, DNS con BIND y DHCP. Servidor BIBLIOTECA con acceso RDP (puerto 389) para el Grupo de Profesores del Directorio Activo y base de datos MySQL. Herramientas Tenable Nessus, Nmap y Nagios sobre Ubuntu, escritorios virtuales, switches Cisco (Cisco IOS) y CPD principal TIER III con respaldo en CPD secundario no activo-activo.",
+      "tema_numero": 31
     },
     {
       "id": "supuesto_ii_7",
@@ -2034,7 +2150,8 @@
       "respuesta_correcta": "a",
       "texto_respuesta_correcta": "Asignar un puerto a la VLAN 1.",
       "anulada": false,
-      "contexto_supuesto": "Red ministerial 10.9.0.0/16 del Ministerio de Educación, Formación Profesional y Deportes; el organismo OEOF recibe la última de las 16 subredes. Portal de formación en https://www.profesores.es (certificado SSL para profesores.es) sobre Linux Ubuntu y Apache Tomcat, correo con Postfix, DNS con BIND y DHCP. Servidor BIBLIOTECA con acceso RDP (puerto 389) para el Grupo de Profesores del Directorio Activo y base de datos MySQL. Herramientas Tenable Nessus, Nmap y Nagios sobre Ubuntu, escritorios virtuales, switches Cisco (Cisco IOS) y CPD principal TIER III con respaldo en CPD secundario no activo-activo."
+      "contexto_supuesto": "Red ministerial 10.9.0.0/16 del Ministerio de Educación, Formación Profesional y Deportes; el organismo OEOF recibe la última de las 16 subredes. Portal de formación en https://www.profesores.es (certificado SSL para profesores.es) sobre Linux Ubuntu y Apache Tomcat, correo con Postfix, DNS con BIND y DHCP. Servidor BIBLIOTECA con acceso RDP (puerto 389) para el Grupo de Profesores del Directorio Activo y base de datos MySQL. Herramientas Tenable Nessus, Nmap y Nagios sobre Ubuntu, escritorios virtuales, switches Cisco (Cisco IOS) y CPD principal TIER III con respaldo en CPD secundario no activo-activo.",
+      "tema_numero": 28
     },
     {
       "id": "supuesto_ii_8",
@@ -2052,7 +2169,8 @@
       "respuesta_correcta": "a",
       "texto_respuesta_correcta": "A la disponibilidad porque no está accesible la base de datos y la integridad porque el fichero de la base de datos está corrupto.",
       "anulada": false,
-      "contexto_supuesto": "Red ministerial 10.9.0.0/16 del Ministerio de Educación, Formación Profesional y Deportes; el organismo OEOF recibe la última de las 16 subredes. Portal de formación en https://www.profesores.es (certificado SSL para profesores.es) sobre Linux Ubuntu y Apache Tomcat, correo con Postfix, DNS con BIND y DHCP. Servidor BIBLIOTECA con acceso RDP (puerto 389) para el Grupo de Profesores del Directorio Activo y base de datos MySQL. Herramientas Tenable Nessus, Nmap y Nagios sobre Ubuntu, escritorios virtuales, switches Cisco (Cisco IOS) y CPD principal TIER III con respaldo en CPD secundario no activo-activo."
+      "contexto_supuesto": "Red ministerial 10.9.0.0/16 del Ministerio de Educación, Formación Profesional y Deportes; el organismo OEOF recibe la última de las 16 subredes. Portal de formación en https://www.profesores.es (certificado SSL para profesores.es) sobre Linux Ubuntu y Apache Tomcat, correo con Postfix, DNS con BIND y DHCP. Servidor BIBLIOTECA con acceso RDP (puerto 389) para el Grupo de Profesores del Directorio Activo y base de datos MySQL. Herramientas Tenable Nessus, Nmap y Nagios sobre Ubuntu, escritorios virtuales, switches Cisco (Cisco IOS) y CPD principal TIER III con respaldo en CPD secundario no activo-activo.",
+      "tema_numero": 14
     },
     {
       "id": "supuesto_ii_9",
@@ -2070,7 +2188,8 @@
       "respuesta_correcta": "b",
       "texto_respuesta_correcta": "A que la tarjeta de red del dispositivo transmite a menor velocidad de la que permite la red.",
       "anulada": false,
-      "contexto_supuesto": "Red ministerial 10.9.0.0/16 del Ministerio de Educación, Formación Profesional y Deportes; el organismo OEOF recibe la última de las 16 subredes. Portal de formación en https://www.profesores.es (certificado SSL para profesores.es) sobre Linux Ubuntu y Apache Tomcat, correo con Postfix, DNS con BIND y DHCP. Servidor BIBLIOTECA con acceso RDP (puerto 389) para el Grupo de Profesores del Directorio Activo y base de datos MySQL. Herramientas Tenable Nessus, Nmap y Nagios sobre Ubuntu, escritorios virtuales, switches Cisco (Cisco IOS) y CPD principal TIER III con respaldo en CPD secundario no activo-activo."
+      "contexto_supuesto": "Red ministerial 10.9.0.0/16 del Ministerio de Educación, Formación Profesional y Deportes; el organismo OEOF recibe la última de las 16 subredes. Portal de formación en https://www.profesores.es (certificado SSL para profesores.es) sobre Linux Ubuntu y Apache Tomcat, correo con Postfix, DNS con BIND y DHCP. Servidor BIBLIOTECA con acceso RDP (puerto 389) para el Grupo de Profesores del Directorio Activo y base de datos MySQL. Herramientas Tenable Nessus, Nmap y Nagios sobre Ubuntu, escritorios virtuales, switches Cisco (Cisco IOS) y CPD principal TIER III con respaldo en CPD secundario no activo-activo.",
+      "tema_numero": 18
     },
     {
       "id": "supuesto_ii_10",
@@ -2088,7 +2207,8 @@
       "respuesta_correcta": "b",
       "texto_respuesta_correcta": "uname -r",
       "anulada": false,
-      "contexto_supuesto": "Red ministerial 10.9.0.0/16 del Ministerio de Educación, Formación Profesional y Deportes; el organismo OEOF recibe la última de las 16 subredes. Portal de formación en https://www.profesores.es (certificado SSL para profesores.es) sobre Linux Ubuntu y Apache Tomcat, correo con Postfix, DNS con BIND y DHCP. Servidor BIBLIOTECA con acceso RDP (puerto 389) para el Grupo de Profesores del Directorio Activo y base de datos MySQL. Herramientas Tenable Nessus, Nmap y Nagios sobre Ubuntu, escritorios virtuales, switches Cisco (Cisco IOS) y CPD principal TIER III con respaldo en CPD secundario no activo-activo."
+      "contexto_supuesto": "Red ministerial 10.9.0.0/16 del Ministerio de Educación, Formación Profesional y Deportes; el organismo OEOF recibe la última de las 16 subredes. Portal de formación en https://www.profesores.es (certificado SSL para profesores.es) sobre Linux Ubuntu y Apache Tomcat, correo con Postfix, DNS con BIND y DHCP. Servidor BIBLIOTECA con acceso RDP (puerto 389) para el Grupo de Profesores del Directorio Activo y base de datos MySQL. Herramientas Tenable Nessus, Nmap y Nagios sobre Ubuntu, escritorios virtuales, switches Cisco (Cisco IOS) y CPD principal TIER III con respaldo en CPD secundario no activo-activo.",
+      "tema_numero": 13
     },
     {
       "id": "supuesto_ii_11",
@@ -2106,7 +2226,8 @@
       "respuesta_correcta": "b",
       "texto_respuesta_correcta": "SFTP usa autenticación con certificado (clave pública) mientras que FTPS usa autenticación con usuario y contraseña.",
       "anulada": false,
-      "contexto_supuesto": "Red ministerial 10.9.0.0/16 del Ministerio de Educación, Formación Profesional y Deportes; el organismo OEOF recibe la última de las 16 subredes. Portal de formación en https://www.profesores.es (certificado SSL para profesores.es) sobre Linux Ubuntu y Apache Tomcat, correo con Postfix, DNS con BIND y DHCP. Servidor BIBLIOTECA con acceso RDP (puerto 389) para el Grupo de Profesores del Directorio Activo y base de datos MySQL. Herramientas Tenable Nessus, Nmap y Nagios sobre Ubuntu, escritorios virtuales, switches Cisco (Cisco IOS) y CPD principal TIER III con respaldo en CPD secundario no activo-activo."
+      "contexto_supuesto": "Red ministerial 10.9.0.0/16 del Ministerio de Educación, Formación Profesional y Deportes; el organismo OEOF recibe la última de las 16 subredes. Portal de formación en https://www.profesores.es (certificado SSL para profesores.es) sobre Linux Ubuntu y Apache Tomcat, correo con Postfix, DNS con BIND y DHCP. Servidor BIBLIOTECA con acceso RDP (puerto 389) para el Grupo de Profesores del Directorio Activo y base de datos MySQL. Herramientas Tenable Nessus, Nmap y Nagios sobre Ubuntu, escritorios virtuales, switches Cisco (Cisco IOS) y CPD principal TIER III con respaldo en CPD secundario no activo-activo.",
+      "tema_numero": 6
     },
     {
       "id": "supuesto_ii_12",
@@ -2124,7 +2245,8 @@
       "respuesta_correcta": "c",
       "texto_respuesta_correcta": "Es un ataque selectivo de ciberespionaje o cibersabotaje llevado a cabo bajo el auspicio o la dirección de un país u organización adversaria, por razones que van más allá de las meramente financieras/delictivas o de protesta política.",
       "anulada": false,
-      "contexto_supuesto": "Red ministerial 10.9.0.0/16 del Ministerio de Educación, Formación Profesional y Deportes; el organismo OEOF recibe la última de las 16 subredes. Portal de formación en https://www.profesores.es (certificado SSL para profesores.es) sobre Linux Ubuntu y Apache Tomcat, correo con Postfix, DNS con BIND y DHCP. Servidor BIBLIOTECA con acceso RDP (puerto 389) para el Grupo de Profesores del Directorio Activo y base de datos MySQL. Herramientas Tenable Nessus, Nmap y Nagios sobre Ubuntu, escritorios virtuales, switches Cisco (Cisco IOS) y CPD principal TIER III con respaldo en CPD secundario no activo-activo."
+      "contexto_supuesto": "Red ministerial 10.9.0.0/16 del Ministerio de Educación, Formación Profesional y Deportes; el organismo OEOF recibe la última de las 16 subredes. Portal de formación en https://www.profesores.es (certificado SSL para profesores.es) sobre Linux Ubuntu y Apache Tomcat, correo con Postfix, DNS con BIND y DHCP. Servidor BIBLIOTECA con acceso RDP (puerto 389) para el Grupo de Profesores del Directorio Activo y base de datos MySQL. Herramientas Tenable Nessus, Nmap y Nagios sobre Ubuntu, escritorios virtuales, switches Cisco (Cisco IOS) y CPD principal TIER III con respaldo en CPD secundario no activo-activo.",
+      "tema_numero": 18
     },
     {
       "id": "supuesto_ii_13",
@@ -2142,7 +2264,8 @@
       "respuesta_correcta": "a",
       "texto_respuesta_correcta": "SCTP, TCP (por defecto) y UDP.",
       "anulada": false,
-      "contexto_supuesto": "Red ministerial 10.9.0.0/16 del Ministerio de Educación, Formación Profesional y Deportes; el organismo OEOF recibe la última de las 16 subredes. Portal de formación en https://www.profesores.es (certificado SSL para profesores.es) sobre Linux Ubuntu y Apache Tomcat, correo con Postfix, DNS con BIND y DHCP. Servidor BIBLIOTECA con acceso RDP (puerto 389) para el Grupo de Profesores del Directorio Activo y base de datos MySQL. Herramientas Tenable Nessus, Nmap y Nagios sobre Ubuntu, escritorios virtuales, switches Cisco (Cisco IOS) y CPD principal TIER III con respaldo en CPD secundario no activo-activo."
+      "contexto_supuesto": "Red ministerial 10.9.0.0/16 del Ministerio de Educación, Formación Profesional y Deportes; el organismo OEOF recibe la última de las 16 subredes. Portal de formación en https://www.profesores.es (certificado SSL para profesores.es) sobre Linux Ubuntu y Apache Tomcat, correo con Postfix, DNS con BIND y DHCP. Servidor BIBLIOTECA con acceso RDP (puerto 389) para el Grupo de Profesores del Directorio Activo y base de datos MySQL. Herramientas Tenable Nessus, Nmap y Nagios sobre Ubuntu, escritorios virtuales, switches Cisco (Cisco IOS) y CPD principal TIER III con respaldo en CPD secundario no activo-activo.",
+      "tema_numero": 27
     },
     {
       "id": "supuesto_ii_14",
@@ -2160,7 +2283,8 @@
       "respuesta_correcta": "a",
       "texto_respuesta_correcta": "Emparejar, en el sistema MDM (Mobile Device Management) de la organización, a cada usuario con su móvil.",
       "anulada": false,
-      "contexto_supuesto": "Red ministerial 10.9.0.0/16 del Ministerio de Educación, Formación Profesional y Deportes; el organismo OEOF recibe la última de las 16 subredes. Portal de formación en https://www.profesores.es (certificado SSL para profesores.es) sobre Linux Ubuntu y Apache Tomcat, correo con Postfix, DNS con BIND y DHCP. Servidor BIBLIOTECA con acceso RDP (puerto 389) para el Grupo de Profesores del Directorio Activo y base de datos MySQL. Herramientas Tenable Nessus, Nmap y Nagios sobre Ubuntu, escritorios virtuales, switches Cisco (Cisco IOS) y CPD principal TIER III con respaldo en CPD secundario no activo-activo."
+      "contexto_supuesto": "Red ministerial 10.9.0.0/16 del Ministerio de Educación, Formación Profesional y Deportes; el organismo OEOF recibe la última de las 16 subredes. Portal de formación en https://www.profesores.es (certificado SSL para profesores.es) sobre Linux Ubuntu y Apache Tomcat, correo con Postfix, DNS con BIND y DHCP. Servidor BIBLIOTECA con acceso RDP (puerto 389) para el Grupo de Profesores del Directorio Activo y base de datos MySQL. Herramientas Tenable Nessus, Nmap y Nagios sobre Ubuntu, escritorios virtuales, switches Cisco (Cisco IOS) y CPD principal TIER III con respaldo en CPD secundario no activo-activo.",
+      "tema_numero": 14
     },
     {
       "id": "supuesto_ii_15",
@@ -2178,7 +2302,8 @@
       "respuesta_correcta": null,
       "texto_respuesta_correcta": null,
       "anulada": true,
-      "contexto_supuesto": "Red ministerial 10.9.0.0/16 del Ministerio de Educación, Formación Profesional y Deportes; el organismo OEOF recibe la última de las 16 subredes. Portal de formación en https://www.profesores.es (certificado SSL para profesores.es) sobre Linux Ubuntu y Apache Tomcat, correo con Postfix, DNS con BIND y DHCP. Servidor BIBLIOTECA con acceso RDP (puerto 389) para el Grupo de Profesores del Directorio Activo y base de datos MySQL. Herramientas Tenable Nessus, Nmap y Nagios sobre Ubuntu, escritorios virtuales, switches Cisco (Cisco IOS) y CPD principal TIER III con respaldo en CPD secundario no activo-activo."
+      "contexto_supuesto": "Red ministerial 10.9.0.0/16 del Ministerio de Educación, Formación Profesional y Deportes; el organismo OEOF recibe la última de las 16 subredes. Portal de formación en https://www.profesores.es (certificado SSL para profesores.es) sobre Linux Ubuntu y Apache Tomcat, correo con Postfix, DNS con BIND y DHCP. Servidor BIBLIOTECA con acceso RDP (puerto 389) para el Grupo de Profesores del Directorio Activo y base de datos MySQL. Herramientas Tenable Nessus, Nmap y Nagios sobre Ubuntu, escritorios virtuales, switches Cisco (Cisco IOS) y CPD principal TIER III con respaldo en CPD secundario no activo-activo.",
+      "tema_numero": 29
     },
     {
       "id": "supuesto_ii_16",
@@ -2196,7 +2321,8 @@
       "respuesta_correcta": "b",
       "texto_respuesta_correcta": "Una medida para asegurar la integridad del fichero de descarga, pues si al calcular nosotros el hash del fichero descargado no coincide con el que nos aparece en la página del CCN, el fichero descargado no sería válido para su uso.",
       "anulada": false,
-      "contexto_supuesto": "Red ministerial 10.9.0.0/16 del Ministerio de Educación, Formación Profesional y Deportes; el organismo OEOF recibe la última de las 16 subredes. Portal de formación en https://www.profesores.es (certificado SSL para profesores.es) sobre Linux Ubuntu y Apache Tomcat, correo con Postfix, DNS con BIND y DHCP. Servidor BIBLIOTECA con acceso RDP (puerto 389) para el Grupo de Profesores del Directorio Activo y base de datos MySQL. Herramientas Tenable Nessus, Nmap y Nagios sobre Ubuntu, escritorios virtuales, switches Cisco (Cisco IOS) y CPD principal TIER III con respaldo en CPD secundario no activo-activo."
+      "contexto_supuesto": "Red ministerial 10.9.0.0/16 del Ministerio de Educación, Formación Profesional y Deportes; el organismo OEOF recibe la última de las 16 subredes. Portal de formación en https://www.profesores.es (certificado SSL para profesores.es) sobre Linux Ubuntu y Apache Tomcat, correo con Postfix, DNS con BIND y DHCP. Servidor BIBLIOTECA con acceso RDP (puerto 389) para el Grupo de Profesores del Directorio Activo y base de datos MySQL. Herramientas Tenable Nessus, Nmap y Nagios sobre Ubuntu, escritorios virtuales, switches Cisco (Cisco IOS) y CPD principal TIER III con respaldo en CPD secundario no activo-activo.",
+      "tema_numero": 18
     },
     {
       "id": "supuesto_ii_17",
@@ -2214,7 +2340,8 @@
       "respuesta_correcta": "b",
       "texto_respuesta_correcta": "La salida a Internet está empleando NAT.",
       "anulada": false,
-      "contexto_supuesto": "Red ministerial 10.9.0.0/16 del Ministerio de Educación, Formación Profesional y Deportes; el organismo OEOF recibe la última de las 16 subredes. Portal de formación en https://www.profesores.es (certificado SSL para profesores.es) sobre Linux Ubuntu y Apache Tomcat, correo con Postfix, DNS con BIND y DHCP. Servidor BIBLIOTECA con acceso RDP (puerto 389) para el Grupo de Profesores del Directorio Activo y base de datos MySQL. Herramientas Tenable Nessus, Nmap y Nagios sobre Ubuntu, escritorios virtuales, switches Cisco (Cisco IOS) y CPD principal TIER III con respaldo en CPD secundario no activo-activo."
+      "contexto_supuesto": "Red ministerial 10.9.0.0/16 del Ministerio de Educación, Formación Profesional y Deportes; el organismo OEOF recibe la última de las 16 subredes. Portal de formación en https://www.profesores.es (certificado SSL para profesores.es) sobre Linux Ubuntu y Apache Tomcat, correo con Postfix, DNS con BIND y DHCP. Servidor BIBLIOTECA con acceso RDP (puerto 389) para el Grupo de Profesores del Directorio Activo y base de datos MySQL. Herramientas Tenable Nessus, Nmap y Nagios sobre Ubuntu, escritorios virtuales, switches Cisco (Cisco IOS) y CPD principal TIER III con respaldo en CPD secundario no activo-activo.",
+      "tema_numero": 31
     },
     {
       "id": "supuesto_ii_18",
@@ -2232,7 +2359,8 @@
       "respuesta_correcta": "d",
       "texto_respuesta_correcta": "Con POP3, si los usuarios organizan sus correos electrónicos en un dispositivo mediante carpetas, ya no tendrán que hacerlo en el resto de dispositivos porque se replica la organización en carpetas.",
       "anulada": false,
-      "contexto_supuesto": "Red ministerial 10.9.0.0/16 del Ministerio de Educación, Formación Profesional y Deportes; el organismo OEOF recibe la última de las 16 subredes. Portal de formación en https://www.profesores.es (certificado SSL para profesores.es) sobre Linux Ubuntu y Apache Tomcat, correo con Postfix, DNS con BIND y DHCP. Servidor BIBLIOTECA con acceso RDP (puerto 389) para el Grupo de Profesores del Directorio Activo y base de datos MySQL. Herramientas Tenable Nessus, Nmap y Nagios sobre Ubuntu, escritorios virtuales, switches Cisco (Cisco IOS) y CPD principal TIER III con respaldo en CPD secundario no activo-activo."
+      "contexto_supuesto": "Red ministerial 10.9.0.0/16 del Ministerio de Educación, Formación Profesional y Deportes; el organismo OEOF recibe la última de las 16 subredes. Portal de formación en https://www.profesores.es (certificado SSL para profesores.es) sobre Linux Ubuntu y Apache Tomcat, correo con Postfix, DNS con BIND y DHCP. Servidor BIBLIOTECA con acceso RDP (puerto 389) para el Grupo de Profesores del Directorio Activo y base de datos MySQL. Herramientas Tenable Nessus, Nmap y Nagios sobre Ubuntu, escritorios virtuales, switches Cisco (Cisco IOS) y CPD principal TIER III con respaldo en CPD secundario no activo-activo.",
+      "tema_numero": 27
     },
     {
       "id": "supuesto_ii_19",
@@ -2250,7 +2378,8 @@
       "respuesta_correcta": "c",
       "texto_respuesta_correcta": "mysql> SELECT user,host FROM mysql.user",
       "anulada": false,
-      "contexto_supuesto": "Red ministerial 10.9.0.0/16 del Ministerio de Educación, Formación Profesional y Deportes; el organismo OEOF recibe la última de las 16 subredes. Portal de formación en https://www.profesores.es (certificado SSL para profesores.es) sobre Linux Ubuntu y Apache Tomcat, correo con Postfix, DNS con BIND y DHCP. Servidor BIBLIOTECA con acceso RDP (puerto 389) para el Grupo de Profesores del Directorio Activo y base de datos MySQL. Herramientas Tenable Nessus, Nmap y Nagios sobre Ubuntu, escritorios virtuales, switches Cisco (Cisco IOS) y CPD principal TIER III con respaldo en CPD secundario no activo-activo."
+      "contexto_supuesto": "Red ministerial 10.9.0.0/16 del Ministerio de Educación, Formación Profesional y Deportes; el organismo OEOF recibe la última de las 16 subredes. Portal de formación en https://www.profesores.es (certificado SSL para profesores.es) sobre Linux Ubuntu y Apache Tomcat, correo con Postfix, DNS con BIND y DHCP. Servidor BIBLIOTECA con acceso RDP (puerto 389) para el Grupo de Profesores del Directorio Activo y base de datos MySQL. Herramientas Tenable Nessus, Nmap y Nagios sobre Ubuntu, escritorios virtuales, switches Cisco (Cisco IOS) y CPD principal TIER III con respaldo en CPD secundario no activo-activo.",
+      "tema_numero": 14
     },
     {
       "id": "supuesto_ii_20",
@@ -2268,7 +2397,8 @@
       "respuesta_correcta": "a",
       "texto_respuesta_correcta": "Una Unidad Organizativa (OU) para el grupo de usuarios Profesores.",
       "anulada": false,
-      "contexto_supuesto": "Red ministerial 10.9.0.0/16 del Ministerio de Educación, Formación Profesional y Deportes; el organismo OEOF recibe la última de las 16 subredes. Portal de formación en https://www.profesores.es (certificado SSL para profesores.es) sobre Linux Ubuntu y Apache Tomcat, correo con Postfix, DNS con BIND y DHCP. Servidor BIBLIOTECA con acceso RDP (puerto 389) para el Grupo de Profesores del Directorio Activo y base de datos MySQL. Herramientas Tenable Nessus, Nmap y Nagios sobre Ubuntu, escritorios virtuales, switches Cisco (Cisco IOS) y CPD principal TIER III con respaldo en CPD secundario no activo-activo."
+      "contexto_supuesto": "Red ministerial 10.9.0.0/16 del Ministerio de Educación, Formación Profesional y Deportes; el organismo OEOF recibe la última de las 16 subredes. Portal de formación en https://www.profesores.es (certificado SSL para profesores.es) sobre Linux Ubuntu y Apache Tomcat, correo con Postfix, DNS con BIND y DHCP. Servidor BIBLIOTECA con acceso RDP (puerto 389) para el Grupo de Profesores del Directorio Activo y base de datos MySQL. Herramientas Tenable Nessus, Nmap y Nagios sobre Ubuntu, escritorios virtuales, switches Cisco (Cisco IOS) y CPD principal TIER III con respaldo en CPD secundario no activo-activo.",
+      "tema_numero": 13
     },
     {
       "id": "supuesto_ii_reserva_1",
@@ -2286,7 +2416,8 @@
       "respuesta_correcta": "d",
       "texto_respuesta_correcta": "Editando el parámetro $helo_name en /etc/postfix/main.cf y reiniciando posteriormente el servidor Postfix.",
       "anulada": false,
-      "contexto_supuesto": "Red ministerial 10.9.0.0/16 del Ministerio de Educación, Formación Profesional y Deportes; el organismo OEOF recibe la última de las 16 subredes. Portal de formación en https://www.profesores.es (certificado SSL para profesores.es) sobre Linux Ubuntu y Apache Tomcat, correo con Postfix, DNS con BIND y DHCP. Servidor BIBLIOTECA con acceso RDP (puerto 389) para el Grupo de Profesores del Directorio Activo y base de datos MySQL. Herramientas Tenable Nessus, Nmap y Nagios sobre Ubuntu, escritorios virtuales, switches Cisco (Cisco IOS) y CPD principal TIER III con respaldo en CPD secundario no activo-activo."
+      "contexto_supuesto": "Red ministerial 10.9.0.0/16 del Ministerio de Educación, Formación Profesional y Deportes; el organismo OEOF recibe la última de las 16 subredes. Portal de formación en https://www.profesores.es (certificado SSL para profesores.es) sobre Linux Ubuntu y Apache Tomcat, correo con Postfix, DNS con BIND y DHCP. Servidor BIBLIOTECA con acceso RDP (puerto 389) para el Grupo de Profesores del Directorio Activo y base de datos MySQL. Herramientas Tenable Nessus, Nmap y Nagios sobre Ubuntu, escritorios virtuales, switches Cisco (Cisco IOS) y CPD principal TIER III con respaldo en CPD secundario no activo-activo.",
+      "tema_numero": 27
     },
     {
       "id": "supuesto_ii_reserva_2",
@@ -2304,7 +2435,8 @@
       "respuesta_correcta": "c",
       "texto_respuesta_correcta": "Un servidor RADIUS o cualquier solución que permita EAP-TLS.",
       "anulada": false,
-      "contexto_supuesto": "Red ministerial 10.9.0.0/16 del Ministerio de Educación, Formación Profesional y Deportes; el organismo OEOF recibe la última de las 16 subredes. Portal de formación en https://www.profesores.es (certificado SSL para profesores.es) sobre Linux Ubuntu y Apache Tomcat, correo con Postfix, DNS con BIND y DHCP. Servidor BIBLIOTECA con acceso RDP (puerto 389) para el Grupo de Profesores del Directorio Activo y base de datos MySQL. Herramientas Tenable Nessus, Nmap y Nagios sobre Ubuntu, escritorios virtuales, switches Cisco (Cisco IOS) y CPD principal TIER III con respaldo en CPD secundario no activo-activo."
+      "contexto_supuesto": "Red ministerial 10.9.0.0/16 del Ministerio de Educación, Formación Profesional y Deportes; el organismo OEOF recibe la última de las 16 subredes. Portal de formación en https://www.profesores.es (certificado SSL para profesores.es) sobre Linux Ubuntu y Apache Tomcat, correo con Postfix, DNS con BIND y DHCP. Servidor BIBLIOTECA con acceso RDP (puerto 389) para el Grupo de Profesores del Directorio Activo y base de datos MySQL. Herramientas Tenable Nessus, Nmap y Nagios sobre Ubuntu, escritorios virtuales, switches Cisco (Cisco IOS) y CPD principal TIER III con respaldo en CPD secundario no activo-activo.",
+      "tema_numero": 18
     },
     {
       "id": "supuesto_ii_reserva_3",
@@ -2322,7 +2454,8 @@
       "respuesta_correcta": "a",
       "texto_respuesta_correcta": "CREATE TABLE ProfesoresIngles (id INT NOT NULL PRIMARY KEY AUTO_INCREMENT, nombre VARCHAR(30), apellido1 VARCHAR(30), apellido2 VARCHAR(30));",
       "anulada": false,
-      "contexto_supuesto": "Red ministerial 10.9.0.0/16 del Ministerio de Educación, Formación Profesional y Deportes; el organismo OEOF recibe la última de las 16 subredes. Portal de formación en https://www.profesores.es (certificado SSL para profesores.es) sobre Linux Ubuntu y Apache Tomcat, correo con Postfix, DNS con BIND y DHCP. Servidor BIBLIOTECA con acceso RDP (puerto 389) para el Grupo de Profesores del Directorio Activo y base de datos MySQL. Herramientas Tenable Nessus, Nmap y Nagios sobre Ubuntu, escritorios virtuales, switches Cisco (Cisco IOS) y CPD principal TIER III con respaldo en CPD secundario no activo-activo."
+      "contexto_supuesto": "Red ministerial 10.9.0.0/16 del Ministerio de Educación, Formación Profesional y Deportes; el organismo OEOF recibe la última de las 16 subredes. Portal de formación en https://www.profesores.es (certificado SSL para profesores.es) sobre Linux Ubuntu y Apache Tomcat, correo con Postfix, DNS con BIND y DHCP. Servidor BIBLIOTECA con acceso RDP (puerto 389) para el Grupo de Profesores del Directorio Activo y base de datos MySQL. Herramientas Tenable Nessus, Nmap y Nagios sobre Ubuntu, escritorios virtuales, switches Cisco (Cisco IOS) y CPD principal TIER III con respaldo en CPD secundario no activo-activo.",
+      "tema_numero": 14
     },
     {
       "id": "supuesto_ii_reserva_4",
@@ -2340,7 +2473,8 @@
       "respuesta_correcta": "a",
       "texto_respuesta_correcta": "nagios -v /usr/local/nagios/etc/nagios.cfg",
       "anulada": false,
-      "contexto_supuesto": "Red ministerial 10.9.0.0/16 del Ministerio de Educación, Formación Profesional y Deportes; el organismo OEOF recibe la última de las 16 subredes. Portal de formación en https://www.profesores.es (certificado SSL para profesores.es) sobre Linux Ubuntu y Apache Tomcat, correo con Postfix, DNS con BIND y DHCP. Servidor BIBLIOTECA con acceso RDP (puerto 389) para el Grupo de Profesores del Directorio Activo y base de datos MySQL. Herramientas Tenable Nessus, Nmap y Nagios sobre Ubuntu, escritorios virtuales, switches Cisco (Cisco IOS) y CPD principal TIER III con respaldo en CPD secundario no activo-activo."
+      "contexto_supuesto": "Red ministerial 10.9.0.0/16 del Ministerio de Educación, Formación Profesional y Deportes; el organismo OEOF recibe la última de las 16 subredes. Portal de formación en https://www.profesores.es (certificado SSL para profesores.es) sobre Linux Ubuntu y Apache Tomcat, correo con Postfix, DNS con BIND y DHCP. Servidor BIBLIOTECA con acceso RDP (puerto 389) para el Grupo de Profesores del Directorio Activo y base de datos MySQL. Herramientas Tenable Nessus, Nmap y Nagios sobre Ubuntu, escritorios virtuales, switches Cisco (Cisco IOS) y CPD principal TIER III con respaldo en CPD secundario no activo-activo.",
+      "tema_numero": 13
     },
     {
       "id": "supuesto_ii_reserva_5",
@@ -2358,7 +2492,8 @@
       "respuesta_correcta": "c",
       "texto_respuesta_correcta": "La versión mínima aceptable es la 1.2 y se recomienda usar la 1.3",
       "anulada": false,
-      "contexto_supuesto": "Red ministerial 10.9.0.0/16 del Ministerio de Educación, Formación Profesional y Deportes; el organismo OEOF recibe la última de las 16 subredes. Portal de formación en https://www.profesores.es (certificado SSL para profesores.es) sobre Linux Ubuntu y Apache Tomcat, correo con Postfix, DNS con BIND y DHCP. Servidor BIBLIOTECA con acceso RDP (puerto 389) para el Grupo de Profesores del Directorio Activo y base de datos MySQL. Herramientas Tenable Nessus, Nmap y Nagios sobre Ubuntu, escritorios virtuales, switches Cisco (Cisco IOS) y CPD principal TIER III con respaldo en CPD secundario no activo-activo."
+      "contexto_supuesto": "Red ministerial 10.9.0.0/16 del Ministerio de Educación, Formación Profesional y Deportes; el organismo OEOF recibe la última de las 16 subredes. Portal de formación en https://www.profesores.es (certificado SSL para profesores.es) sobre Linux Ubuntu y Apache Tomcat, correo con Postfix, DNS con BIND y DHCP. Servidor BIBLIOTECA con acceso RDP (puerto 389) para el Grupo de Profesores del Directorio Activo y base de datos MySQL. Herramientas Tenable Nessus, Nmap y Nagios sobre Ubuntu, escritorios virtuales, switches Cisco (Cisco IOS) y CPD principal TIER III con respaldo en CPD secundario no activo-activo.",
+      "tema_numero": 18
     }
   ]
 }
