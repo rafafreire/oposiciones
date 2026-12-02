@@ -1,51 +1,92 @@
-# OpoGVA · Auxiliar administrativo C2-01
+# OpoGVA · Preparación de oposiciones
 
-Aplicación web estática para estudiar varias oposiciones administrativas e informáticas. Incluye la convocatoria 70/26 de Auxiliar y la 58/26 de Administrativo de la Generalitat Valenciana, cuerpos de la Administración General del Estado y el Ayuntamiento de València.
+Aplicación web estática para estudiar oposiciones administrativas e informáticas de la Generalitat Valenciana, la Administración General del Estado y el Ayuntamiento de València. Cada oposición tiene su propia pantalla y conserva el progreso por separado en el navegador.
 
-## Uso
+## Acceso y uso
 
-Abre `index.html` en el navegador. No requiere instalación. El avance se guarda en el almacenamiento local del navegador y del dispositivo; no se sincroniza con otros equipos.
+### Ejecutar en local
 
-## Incluye
+No hay que instalar dependencias. Desde la raíz del repositorio, inicia un servidor estático:
 
-- Selector entre Auxiliar y Administrativo GVA, Auxiliar AGE, Administrativo AGE, Ayuntamiento de València y Gestión de Sistemas e Informática AGE, con progreso separado para cada una.
-- Preparación del Cuerpo General Administrativo AGE (C1), ingreso libre, con el programa de 45 temas de la convocatoria 2026 y progreso independiente.
-- Temario archivado de la convocatoria 2025, cuestionarios oficiales modelos A y B en JSON, plantillas provisionales en JSON y PDF.
-- Los 24 temas del Anexo IV de GVA, agrupados en parte general y especial.
-- Los 35 temas de Administrativo GVA (convocatoria 58/26), con apuntes completos cargados desde los Markdown de `OPOSICIONES/ADMIN GVA/TEMARIO`, progreso independiente y dos preguntas de práctica por tema.
-- Temario AGE para los 28 temas, con visor de lectura y apuntes locales de los bloques I y II.
-- Programa oficial GSI AGE de ingreso libre (OEP 2025), con 57 temas en cuatro bloques, doce cuestionarios históricos en JSON y plantillas INAP de 2008, 2011, 2013, 2018, 2019, 2022 y 2024.
-- Temario del Ayuntamiento de València con 21 temas completos en los bloques I y II.
-- Enlaces al DOGV, al BOP de València y a normas publicadas por BOE o EUR-Lex.
-- En GVA, dos preguntas de práctica por tema (48 en total), con corrección y explicación.
-- Exámenes GVA de 2018, 2021, 2022 y 2023, diez cuestionarios AGE de 2008 a 2025 y un banco de 208 preguntas de Auxiliar Administrativo de València, con acceso a los PDF.
-- Temario completo de los 24 temas, desplegado dentro de la app a partir de los apuntes de `OPOSICIONES/AUX ADM GVA/TEMARIO`.
-- Seguimiento local de temas estudiados, autoevaluación, preguntas respondidas y fallos pendientes.
-- Lectura de temas GVA, AGE y València en ventanas independientes, con barra de progreso, velocidad ajustable y duración estimada; descarga de MP3 donde hay audios generados.
-- Repaso de fallos y diseño adaptable a móvil y escritorio.
-- Lectura en voz alta de las preguntas y sus opciones mediante la voz del navegador.
+```bash
+python3 -m http.server 8000
+```
 
-Las preguntas de práctica son material didáctico, no preguntas oficiales. Los cuestionarios de años anteriores se muestran aparte y corresponden a convocatorias anteriores; conviene contrastar las normas con el programa vigente. El programa oficial de Auxiliar AGE se enlaza desde el BOE. El visor usa los apuntes de los bloques I y II; el tema 26 conserva la ficha de repaso al no haber un archivo completo de Access en BLOQUE II. El archivo TEMA 24 de ese bloque duplica el contenido del tema 23, así que Word y Excel se asocian a sus apuntes por el título interno. Administrativo AGE cuenta con su propia pantalla y reserva la carpeta `OPOSICIONES/ADMIN AGE` para sus recursos. El temario GVA muestra los archivos locales completos.
+Abre <http://localhost:8000>. Se recomienda usar un servidor local en lugar de abrir el HTML como `file://`, porque algunas funciones cargan JSON y recursos mediante `fetch`.
 
-## Fuentes de convocatoria
+### Navegar entre oposiciones
 
-- [Orden 9/2026, convocatoria 70/26, DOGV núm. 10331 (PDF)](https://dogv.gva.es/datos/2026/03/27/pdf/2026_8071_es.pdf)
-- [Ficha oficial de la convocatoria en la Sede GVA](https://sede.gva.es/es/detall-ocupacio-publica?id_emp=110135)
-- [Ficha oficial de Administrativo GVA, convocatoria 58/26](https://sede.gva.es/es/detall-ocupacio-publica?id_emp=110206&id_info=info_basica)
-- [Convocatoria AGE 2025 en el BOE (Anexo I)](https://boe.es/buscar/doc.php?id=BOE-A-2025-26262)
-- [Convocatoria 2026 para Administrativo AGE en el BOE (Anexo III)](https://boe.es/buscar/doc.php?id=BOE-A-2026-24839)
-- [Cuerpo General Administrativo AGE en el INAP](https://www.inap.es/es/seleccion/procesos-selectivos-de-cuerposescalas-generales/cuerpo-general-administrativo-de-la-administracion-del-estado)
-- [GSI AGE · ingreso libre, convocatoria 2025 (INAP)](https://sede.inap.gob.es/es/procedimientos-y-servicios/seleccion/procesos-selectivos-de-cuerpos-y-escalas-generales/cuerpo-de-gestion-de-sistemas-e-informatica-de-la-administracion-del-estado-ingreso-libre-convocatoria-2025)
-- [GSI AGE · ingreso libre, OEP 2021–2024 (INAP)](https://sede.inap.gob.es/es/procedimientos-y-servicios/seleccion/procesos-selectivos-de-cuerpos-y-escalas-generales/cuerpo-de-gestion-de-sistemas-e-informatica-de-la-administracion-del-estado/cgseiae-ingreso-libre-oferta-de-empleo-publico-2021-2024)
+El desplegable **Oposición** de cada página enlaza las siete variantes:
 
-## Publicar en GitHub Pages
+1. Auxiliar administrativo GVA
+2. Administrativo GVA
+3. Auxiliar administrativo AGE
+4. Administrativo AGE
+5. Auxiliar administrativo del Ayuntamiento de València
+6. Gestión de Sistemas e Informática AGE (GSI)
+7. Técnico Auxiliar de Informática AGE (TAI)
 
-El repositorio incluye un flujo de GitHub Actions que publica la aplicación al hacer push a la rama `main`:
+El avance y los fallos se guardan en `localStorage`, con claves distintas por variante. Se conservan en el mismo navegador y dispositivo; no hay cuentas ni sincronización entre dispositivos.
 
-1. Sube el proyecto a GitHub y confirma que la rama principal se llama `main`.
-2. En el repositorio, abre **Settings → Pages** y selecciona **GitHub Actions** como origen de publicación.
-3. Cuando termine el flujo **Publicar OpoGVA en GitHub Pages** en la pestaña **Actions**, usa la URL que muestra **Settings → Pages** para abrir la app desde cualquier dispositivo.
+Consulta la [comparativa de funciones por oposición](./COMPARATIVA_VARIANTES_Y_FASES.md) y la [hoja de ruta para homogeneizar las siete páginas](./HOJA_DE_RUTA_HOMOGENEIZACION.md).
 
-El flujo publica las pantallas, los datos integrados, los PDF de exámenes necesarios y los apuntes de ADMIN GVA, AGE, GSI AGE y València. El paquete de apuntes de ADMIN GVA se regenera desde los Markdown con `python scripts/generate_admin_materials.py`. Los MP3 son opcionales: consulta [GENERAR_AUDIO_MP3.md](./GENERAR_AUDIO_MP3.md) para generarlos. Si el repositorio es público, el sitio y su contenido también serán accesibles públicamente.
+## Variantes incluidas
 
-El progreso se guarda en el almacenamiento local del navegador. Se conserva en cada dispositivo, pero no se sincroniza entre ellos.
+| Oposición | Página | Temario y funciones |
+|---|---|---|
+| **Auxiliar administrativo GVA (C2)** | [`index.html`](./index.html) | 24 temas del Anexo IV, separados en parte general y especial; preguntas de práctica por tema; tests y exámenes de 2018, 2021, 2022 y 2023; seguimiento, historial, repaso de fallos y sección de audios. |
+| **Administrativo GVA (C1)** | [`admin-gva.html`](./admin-gva.html) | 35 temas de la convocatoria 58/26 (12 generales y 23 especiales), apuntes Markdown, esquemas, resúmenes y dos preguntas de práctica por tema; tests y exámenes de 2019, 2022, 2023 y 2025; progreso, autoevaluación y repaso de fallos. |
+| **Auxiliar administrativo AGE (C2)** | [`age.html`](./age.html) | 28 temas en Organización pública y Actividad administrativa y ofimática; visor de apuntes de los bloques I y II; tests con preguntas de exámenes archivados y acceso a diez cuestionarios PDF de 2008 a 2025. Las preguntas sin plantilla se practican sin puntuación. |
+| **Administrativo AGE (C1)** | [`admin-age.html`](./admin-age.html) | 45 temas en seis bloques para la convocatoria 2026 y selector del programa archivado de 2025; avance, autoevaluación, lectura y notas por tema; exámenes interactivos de 2025 (modelos A y B) con plantillas provisionales; archivo histórico y recursos locales. |
+| **Auxiliar administrativo · Ayuntamiento de València** | [`valencia.html`](./valencia.html) | 21 temas de los bloques I y II; banco de 208 preguntas de práctica, tests, examen PDF de 2025, progreso y repaso de fallos; lector de temas y materiales locales. |
+| **Gestión de Sistemas e Informática AGE (GSI, A2)** | [`gsi-age.html`](./gsi-age.html) | Programa de 57 temas en cuatro bloques; doce cuestionarios históricos en JSON, documentación oficial y enlaces a cuestionarios y plantillas INAP; tests y seguimiento por tema. |
+| **Técnico Auxiliar de Informática AGE (TAI, C1)** | [`tai-age.html`](./tai-age.html) | 34 temas en cuatro bloques (9, 6, 9 y 10); apuntes Markdown, programa oficial archivado, estructura, tests didácticos y enlaces a cuestionarios y respuestas PDF de 2018, 2019, 2022, 2024 y 2025. |
+
+### Funciones de estudio
+
+- Resumen de progreso, temas pendientes y estadísticas de respuestas donde la variante lo ofrece.
+- Seguimiento de temas estudiados y, según la oposición, estado de lectura, autoevaluación y notas.
+- Tests por tema, bloque o programa completo en las variantes que disponen de banco de preguntas.
+- Corrección, explicaciones y acceso a la fuente cuando están disponibles.
+- Repaso de preguntas falladas; el acierto puede retirarlas de la lista.
+- Historial de intentos en Auxiliar GVA.
+- Lectura en voz alta de preguntas y opciones con la voz del navegador; lectores y audio MP3 solo en las variantes que muestran esos recursos.
+- Diseño adaptable a móvil y escritorio.
+
+## Datos y materiales
+
+Los contenidos de estudio y los documentos se organizan por oposición dentro de [`OPOSICIONES/`](./OPOSICIONES/). Las pantallas y su código están en la raíz y en [`js/`](./js/); los estilos comunes están en [`css/styles.css`](./css/styles.css).
+
+| Carpeta | Contenido |
+|---|---|
+| `OPOSICIONES/AUX ADM GVA/` | Temario, exámenes y materiales de Auxiliar GVA. |
+| `OPOSICIONES/ADMIN GVA/` | Apuntes y recursos de Administrativo GVA. |
+| `OPOSICIONES/AUX ADM AGE/` | Cuestionarios, plantillas y apuntes disponibles de Auxiliar AGE. |
+| `OPOSICIONES/ADMIN AGE/` | Exámenes, preguntas, recursos y temarios de Administrativo AGE. |
+| `OPOSICIONES/AUX ADM AYUNT VALENCIA/` | Temario, bases, cuestionario y banco de preguntas de València. |
+| `OPOSICIONES/GSI AGE/` | Temario, cuestionarios históricos y documentos de GSI. |
+| `OPOSICIONES/TAI AGE/` | 34 apuntes Markdown, programa PDF, exámenes y plantillas PDF de TAI. |
+
+Los scripts auxiliares de generación de materiales y audio están en [`scripts/`](./scripts/). Las preguntas de práctica se distinguen de los cuestionarios oficiales. En particular, el test TAI inicial contiene **una pregunta didáctica por tema**; no es una transcripción de los exámenes oficiales, que se ofrecen en PDF.
+
+## Fuentes y vigencia
+
+Las páginas enlazan las convocatorias y organismos oficiales correspondientes (DOGV, Sede GVA, BOE, INAP, BOP y EUR-Lex, según la oposición). Las convocatorias y los exámenes históricos pueden no reflejar el programa vigente. Comprueba siempre las bases, el temario, las plantillas definitivas y la normativa aplicable antes de estudiar o puntuar un examen.
+
+En TAI, la distribución de pruebas, los tiempos y los criterios de calificación dependen de la convocatoria: la pantalla enlaza el proceso selectivo del INAP y evita presentar las reglas de una convocatoria anterior como vigentes.
+
+## Publicación en GitHub Pages
+
+El flujo [`pages.yml`](./.github/workflows/pages.yml) publica el sitio al hacer `push` a `main` o al ejecutarlo manualmente con `workflow_dispatch`.
+
+1. En GitHub, abre **Settings → Pages** y selecciona **GitHub Actions** como origen.
+2. Sube los cambios a `main` o ejecuta el flujo **Publicar OpoGVA en GitHub Pages** desde **Actions**.
+3. Cuando termine, consulta la URL publicada en **Settings → Pages**.
+
+Durante la publicación se generan materiales web para Auxiliar GVA, el banco por tema de Auxiliar AGE y los apuntes de Administrativo GVA. El flujo prepara las páginas, los datos, los documentos y los apuntes requeridos por cada variante. Para regenerar los apuntes de Administrativo GVA localmente:
+
+```bash
+python scripts/generate_admin_materials.py
+```
+
+La generación de MP3 es opcional; consulta [`GENERAR_AUDIO_MP3.md`](./GENERAR_AUDIO_MP3.md).

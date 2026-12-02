@@ -23,7 +23,7 @@
   document.querySelectorAll('[data-admin-view]').forEach(button => button.addEventListener('click', () => showView(button.dataset.adminView)));
   document.querySelectorAll('[data-admin-go]').forEach(button => button.addEventListener('click', () => showView(button.dataset.adminGo)));
   $('#admin-opposition-switch').addEventListener('change', event => {
-    const pages = { gva:'index.html', age:'age.html', 'admin-age':'admin-age.html', valencia:'valencia.html', 'gsi-age':'gsi-age.html' };
+    const pages = { gva:'index.html', 'admin-gva':'admin-gva.html', age:'age.html', 'admin-age':'admin-age.html', valencia:'valencia.html', 'gsi-age':'gsi-age.html', 'tai-age':'tai-age.html' };
     window.location.href = pages[event.target.value];
   });
 

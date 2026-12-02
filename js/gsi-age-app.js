@@ -299,6 +299,7 @@ $gsi('#opposition-switch-gsi').addEventListener('change', event => {
     'admin-age': 'admin-age.html',
     valencia: 'valencia.html',
     'gsi-age': 'gsi-age.html',
+    'tai-age': 'tai-age.html',
     'admin-gva': 'admin-gva.html'
   };
   window.location.href = destinations[event.target.value];

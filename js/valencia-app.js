@@ -124,6 +124,7 @@ $vlc('#opposition-switch-valencia').addEventListener('change', event => {
   if (event.target.value === 'admin-age') window.location.href = 'admin-age.html';
   if (event.target.value === 'gsi-age') window.location.href = 'gsi-age.html';
   if (event.target.value === 'admin-gva') window.location.href = 'admin-gva.html';
+  if (event.target.value === 'tai-age') window.location.href = 'tai-age.html';
 });
 const valenciaOppositionSwitch = document.querySelector('#opposition-switch-valencia');
 if (valenciaOppositionSwitch && ![...valenciaOppositionSwitch.options].some(option => option.value === 'admin-gva')) {
