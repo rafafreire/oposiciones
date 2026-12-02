@@ -1,0 +1,83 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Pregunta de examen TAI AGE",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": [
+      "numero",
+      "pregunta",
+      "opciones",
+      "respuesta_correcta",
+      "explicacion",
+      "tema_numero",
+      "fuente_oficial"
+    ],
+    "properties": {
+      "numero": {
+        "type": "integer",
+        "minimum": 1
+      },
+      "pregunta": {
+        "type": "string",
+        "minLength": 1
+      },
+      "opciones": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "A",
+          "B",
+          "C",
+          "D"
+        ],
+        "properties": {
+          "A": {
+            "type": "string",
+            "minLength": 1
+          },
+          "B": {
+            "type": "string",
+            "minLength": 1
+          },
+          "C": {
+            "type": "string",
+            "minLength": 1
+          },
+          "D": {
+            "type": "string",
+            "minLength": 1
+          }
+        }
+      },
+      "respuesta_correcta": {
+        "enum": [
+          "A",
+          "B",
+          "C",
+          "D",
+          "Anulada",
+          null
+        ]
+      },
+      "explicacion": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "tema_numero": {
+        "type": [
+          "integer",
+          "null"
+        ],
+        "minimum": 1,
+        "maximum": 34
+      },
+      "fuente_oficial": {
+        "type": "string"
+      }
+    }
+  }
+}

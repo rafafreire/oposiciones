@@ -33,6 +33,92 @@
     return value.topicProgress?.[number] || { status: 'pending', rating: 0, read: false };
   }
 
+  function cleanStudyText(line) {
+    return line
+      .replace(/^\s*(?:[-*+]|\d+\.)\s+/, '')
+      .replace(/\[([^\]]+)\]\([^)]+\)/g, '$1')
+      .replace(/[*_`>#]/g, '')
+      .replace(/\s+/g, ' ')
+      .trim();
+  }
+
+  function studySections(markdown, topic) {
+    const sections = [];
+    let current = null;
+    const ignored = /^(?:escuchar|configurar|subir|elegir cuántas|hacer test|actualizado a?\b|temario de este tema actualizado\b|regístrate para recibir actualizaciones\b|\d+\s+(?:ley|art[ií]culos?)\b|\d+\s+de\s+\d+\s+art[ií]culos?\b|aa$|ce$)/i;
+    const isHeading = line => {
+      if (line.length < 9 || line.length > 90 || ignored.test(line)) return false;
+      if (/\t|\|/.test(line)) return false;
+      return /^#{1,6}\s+/.test(line)
+        || /^(?:art(?:ículo)?\.?\s*\d+|título\b|capítulo\b|sección\b|parte\b|estructura(?:\s|$))/i.test(line)
+        || (/^[A-ZÁÉÍÓÚÜÑ0-9][A-ZÁÉÍÓÚÜÑ0-9 .,:;()/-]{7,}$/.test(line) && !/[,.!?;]$/.test(line))
+        || (line.length <= 70 && /^[A-ZÁÉÍÓÚÜÑ]/.test(line) && !/[.,!?;:]$/.test(line) && !/\b(?:y|o|de|a|el|la|los|las|un|una|en|por|con)$/i.test(line));
+    };
+
+    markdown.split(/\r?\n/).forEach(rawLine => {
+      const line = cleanStudyText(rawLine);
+      if (!line || ignored.test(line) || /^tema\s+\d+\s*:/i.test(line)) return;
+      if (isHeading(rawLine.trim())) {
+        const title = cleanStudyText(rawLine.replace(/^#{1,6}\s+/, ''));
+        if (title) {
+          current = { title, text: [] };
+          sections.push(current);
+        }
+      } else if (current && current.text.join(' ').length < 520) {
+        current.text.push(line);
+      }
+    });
+
+    const useful = sections.filter(section =>
+      section.text.join(' ').trim().length >= 30
+      || /^(?:título|capítulo|sección|parte|estructura)\b/i.test(section.title)
+    );
+    const seen = new Set();
+    const unique = useful.filter(section => {
+      const key = section.title.toLowerCase().replace(/[.,:;()]/g, '').replace(/\s+/g, ' ').trim();
+      if (seen.has(key)) return false;
+      seen.add(key);
+      return true;
+    });
+    if (unique.length) return unique.slice(0, 40);
+
+    const excerpt = markdown.split(/\r?\n/)
+      .map(cleanStudyText)
+      .filter(line => line && !ignored.test(line) && !/^tema\s+\d+\s*:/i.test(line))
+      .join(' ')
+      .slice(0, 520);
+    return [{ title: topic.title, text: excerpt ? [excerpt] : [] }];
+  }
+
+  function openTopicStudyPage(topic, mode) {
+    const popup = window.open('', '_blank');
+    if (!popup) {
+      alert('El navegador ha bloqueado la ventana. Permite las ventanas emergentes para abrir este material.');
+      return;
+    }
+
+    popup.document.write('<!doctype html><html lang="es"><meta charset="utf-8"><title>Abriendo material…</title><p style="font:16px sans-serif;padding:24px">Cargando los apuntes del tema…</p></html>');
+    fetch(topic.path)
+      .then(response => {
+        if (!response.ok) throw new Error(`No se pudo cargar el archivo (${response.status})`);
+        return response.text();
+      })
+      .then(markdown => {
+        const sections = studySections(markdown, topic);
+        const content = sections.map((section, index) => `<article class="section"><span>${String(index + 1).padStart(2, '0')}</span><div><h2>${escapeHtml(section.title)}</h2>${mode === 'summary' && section.text.length ? `<p>${escapeHtml(section.text.join(' ').slice(0, 420))}</p>` : ''}</div></article>`).join('');
+        const heading = mode === 'outline' ? 'Esquema' : 'Resumen';
+        popup.document.open();
+        popup.document.write(`<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${heading} · Tema ${String(topic.n).padStart(2, '0')}</title><style>*{box-sizing:border-box}body{margin:0;background:#f5f7f2;color:#263328;font:15px/1.65 system-ui,-apple-system,"Segoe UI",sans-serif}main{max-width:900px;margin:32px auto;padding:0 20px 48px}.panel{background:#fff;border:1px solid #e3eae1;border-radius:14px;padding:22px;margin-bottom:14px}.eyebrow{margin:0 0 7px;color:#718879;font-size:10px;font-weight:700;letter-spacing:.12em;text-transform:uppercase}h1{margin:0;color:#173d2e;font-size:clamp(24px,4vw,34px);line-height:1.25}.subtitle{margin:8px 0 0;color:#66776b;font-size:13px}.sections{display:grid;gap:9px}.section{display:flex;gap:13px;align-items:flex-start;padding:15px;border:1px solid #e5ebe3;border-radius:11px;background:#fff}.section>span{display:grid;place-items:center;flex:none;width:30px;height:30px;border-radius:9px;background:#edf5ee;color:#286342;font-size:11px;font-weight:700}.section h2{margin:2px 0 5px;color:#245c43;font-size:15px;line-height:1.4}.section p{margin:0;color:#4f6053;font-size:13px}.note{margin-top:15px;color:#758378;font-size:12px}@media(max-width:600px){main{margin:18px auto;padding:0 12px 30px}.panel{padding:17px}.section{padding:12px}}</style></head><body><main><header class="panel"><p class="eyebrow">${heading} · TEMA ${String(topic.n).padStart(2, '0')}</p><h1>${escapeHtml(topic.title)}</h1><p class="subtitle">${mode === 'outline' ? 'Apartados detectados en los apuntes del tema.' : 'Puntos clave extraídos de los apuntes del tema.'}</p></header><div class="sections">${content}</div><p class="note">Material de orientación generado a partir de los apuntes locales; consulta el tema completo para estudiar todos los detalles.</p></main></body></html>`);
+        popup.document.close();
+      })
+      .catch(error => {
+        console.error('No se pudo cargar el material del tema TAI.', error);
+        popup.document.open();
+        popup.document.write(`<!doctype html><html lang="es"><meta charset="utf-8"><title>Error al cargar el material</title><p style="font:16px/1.5 sans-serif;padding:24px">No se pudo cargar el material de este tema. Comprueba que la página se ha abierto desde un servidor web y vuelve a intentarlo.</p></html>`);
+        popup.document.close();
+      });
+  }
+
   function showView(name) {
     document.querySelectorAll('.view').forEach(section => section.classList.remove('active-view'));
     $(`#tai-view-${name}`).classList.add('active-view');
@@ -90,33 +176,39 @@
     $('#tai-topic-list').innerHTML = filtered.map(topic => {
       const progress = topicProgress(value, topic.n);
       const label = progress.status === 'done' ? 'Estudiado' : progress.status === 'progress' ? 'En curso' : 'Pendiente';
+      const ratingLabel = ['', 'Inicial', 'Básico', 'En progreso', 'Buen dominio', 'Lo domino'][Number(progress.rating)] || 'Sin valorar';
       const url = encodeURI(topic.path);
       return `<details class="topic-card">
-        <summary><span class="topic-number">${String(topic.n).padStart(2, '0')}</span><span class="topic-title"><small>BLOQUE ${escapeHtml(topic.blockId)} · ${escapeHtml(topic.blockTitle).toUpperCase()}</small><strong>${escapeHtml(topic.title)}</strong></span><span class="topic-state ${progress.status === 'done' ? 'is-done' : ''}">${label}</span></summary>
+        <summary><span class="topic-number">${String(topic.n).padStart(2, '0')}</span><span class="topic-title"><small>BLOQUE ${escapeHtml(topic.blockId)} · ${escapeHtml(topic.blockTitle).toUpperCase()}</small><strong>${escapeHtml(topic.title)}</strong></span><span class="topic-state ${progress.status === 'done' ? 'is-done' : ''}">${label} · ${escapeHtml(ratingLabel)}</span></summary>
         <div class="topic-body"><p>Apuntes completos disponibles en el archivo Markdown del tema.</p>
           <div class="study-controls"><label>Progreso<select data-tai-status="${topic.n}"><option value="pending" ${progress.status === 'pending' ? 'selected' : ''}>Pendiente</option><option value="progress" ${progress.status === 'progress' ? 'selected' : ''}>En curso</option><option value="done" ${progress.status === 'done' ? 'selected' : ''}>Estudiado</option></select></label>
           <label>Autoevaluación<select data-tai-rating="${topic.n}"><option value="0" ${!progress.rating ? 'selected' : ''}>Sin valorar</option>${[1, 2, 3, 4, 5].map(rating => `<option value="${rating}" ${Number(progress.rating) === rating ? 'selected' : ''}>${rating} · ${['', 'Inicial', 'Básico', 'En progreso', 'Buen dominio', 'Lo domino'][rating]}</option>`).join('')}</select></label></div>
-          <label class="study-check"><input type="checkbox" data-tai-read="${topic.n}" ${progress.read ? 'checked' : ''}><span>He leído el tema</span></label>
-          <div class="topic-actions"><a class="material-link" href="${url}" target="_blank" rel="noopener">Abrir apuntes completos ↗</a><button type="button" class="secondary-button" data-tai-practice="${topic.n}">Test de este tema →</button></div>
+          <div class="gva-study-checks"><label class="study-check"><input type="checkbox" data-tai-read="${topic.n}" ${progress.read ? 'checked' : ''}><span>He leído el tema</span></label><label class="study-check"><input type="checkbox" data-tai-complete="${topic.n}" ${progress.status === 'done' ? 'checked' : ''}><span>Temario completado</span></label></div>
+          <div class="gva-topic-actions"><button type="button" class="secondary-button" data-tai-outline="${topic.n}">Esquema ↗</button><button type="button" class="secondary-button" data-tai-summary="${topic.n}">Resumen ↗</button><button type="button" class="secondary-button" data-tai-practice="${topic.n}">Preguntas ↗</button>${topic.n === 1 ? '<a class="secondary-button" href="ilustraciones-constitucion.html" target="_blank" rel="noopener">Ilustraciones ↗</a>' : ''}<a class="secondary-button" href="${url}" target="_blank" rel="noopener">Tema completo ↗</a></div>
         </div>
       </details>`;
     }).join('');
     renderFilters();
 
-    $('#tai-topic-list').querySelectorAll('[data-tai-status], [data-tai-rating], [data-tai-read]').forEach(control => {
+    $('#tai-topic-list').querySelectorAll('[data-tai-status], [data-tai-rating], [data-tai-read], [data-tai-complete]').forEach(control => {
       control.addEventListener('change', () => {
-        const number = Number(control.dataset.taiStatus || control.dataset.taiRating || control.dataset.taiRead);
+        const number = Number(control.dataset.taiStatus || control.dataset.taiRating || control.dataset.taiRead || control.dataset.taiComplete);
         const updated = state();
         updated.topicProgress[number] = {
           ...topicProgress(updated, number),
           ...(control.dataset.taiStatus ? { status: control.value } : {}),
           ...(control.dataset.taiRating ? { rating: Number(control.value) } : {}),
-          ...(control.dataset.taiRead ? { read: control.checked } : {})
+          ...(control.dataset.taiRead ? { read: control.checked } : {}),
+          ...(control.dataset.taiComplete ? { status: control.checked ? 'done' : 'progress' } : {})
         };
         saveState(updated);
         renderTopics(activeFilter);
       });
     });
+    $('#tai-topic-list').querySelectorAll('[data-tai-outline], [data-tai-summary]').forEach(button => button.addEventListener('click', () => {
+      const topic = topics.find(item => item.n === Number(button.dataset.taiOutline || button.dataset.taiSummary));
+      if (topic) openTopicStudyPage(topic, button.dataset.taiOutline ? 'outline' : 'summary');
+    }));
     $('#tai-topic-list').querySelectorAll('[data-tai-practice]').forEach(button => button.addEventListener('click', () => {
       showView('test');
       $('#tai-test-topic').value = `topic-${button.dataset.taiPractice}`;
