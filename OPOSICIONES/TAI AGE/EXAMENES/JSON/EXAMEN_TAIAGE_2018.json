@@ -1,1 +1,1472 @@
-[]
+[
+  {
+    "numero": 1,
+    "pregunta": "¿Cuál de los siguientes es uno de los derechos fundamentales y libertades públicas de la Sección 1ª del Capítulo II del Título I de la Constitución?",
+    "opciones": {
+      "A": "El derecho de reunión pacífica y sin armas.",
+      "B": "El derecho de defender a España.",
+      "C": "El derecho a la propiedad privada y a la herencia.",
+      "D": "El derecho al trabajo."
+    },
+    "respuesta_correcta": "A",
+    "explicacion": "El derecho de reunión pacífica y sin armas está regulado en el artículo 21 de la Constitución Española, dentro de la Sección 1ª ('De los derechos fundamentales y de las libertades públicas', arts. 15 a 29) del Capítulo II del Título I. Los demás corresponden a la Sección 2ª (arts. 30, 33 y 35).",
+    "tema_numero": 1,
+    "fuente_oficial": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229"
+  },
+  {
+    "numero": 2,
+    "pregunta": "En relación al artículo 64 de la Constitución, señale la correcta:",
+    "opciones": {
+      "A": "Con carácter general los actos del Rey serán refrendados por el Presidente del Congreso y, en su caso, por los Ministros competentes.",
+      "B": "El Presidente del Gobierno no puede refrendar los actos del Rey.",
+      "C": "La propuesta y nombramiento del Presidente del Gobierno, y la disolución prevista en el artículo 99 serán refrendados por el Presidente del Congreso.",
+      "D": "El Rey será directamente responsable de los actos refrendados."
+    },
+    "respuesta_correcta": "C",
+    "explicacion": "Según el artículo 64.1 de la Constitución Española, los actos del Rey serán refrendados por el Presidente del Gobierno y, en su caso, por los Ministros competentes. La propuesta y el nombramiento del Presidente del Gobierno, y la disolución prevista en el artículo 99, serán refrendados por el Presidente del Congreso.",
+    "tema_numero": 2,
+    "fuente_oficial": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229"
+  },
+  {
+    "numero": 3,
+    "pregunta": "Señale la respuesta correcta según lo establecido en el artículo 161 de la Constitución:",
+    "opciones": {
+      "A": "El Tribunal Constitucional es competente para conocer del recurso de amparo contra leyes y disposiciones normativas con rango de ley.",
+      "B": "El Tribunal Supremo es competente para conocer del recurso de amparo contra leyes y disposiciones normativas con rango de ley.",
+      "C": "El Tribunal Constitucional es competente para conocer del recurso de inconstitucionalidad contra leyes y disposiciones normativas con rango de ley.",
+      "D": "El Tribunal Supremo es competente para conocer del recurso de inconstitucionalidad contra leyes y disposiciones normativas con rango de ley."
+    },
+    "respuesta_correcta": "C",
+    "explicacion": "El artículo 161.1.a) de la Constitución Española atribuye al Tribunal Constitucional jurisdicción en todo el territorio español y competencia para conocer del recurso de inconstitucionalidad contra leyes y disposiciones normativas con fuerza de ley.",
+    "tema_numero": 2,
+    "fuente_oficial": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229"
+  },
+  {
+    "numero": 4,
+    "pregunta": "Según lo establecido en el artículo 98 de la Constitución:",
+    "opciones": {
+      "A": "El Gobierno se compone del Presidente, de los Vicepresidentes, en su caso, de los Ministros y de los Secretarios de Estado y de los demás miembros que establezca la ley.",
+      "B": "El Gobierno se compone del Presidente, de los Vicepresidentes, de los Ministros, de los Secretarios de Estado y de los demás miembros que establezca la ley.",
+      "C": "El Gobierno se compone del Presidente, de los Ministros, de los Secretarios de Estado y de los demás miembros que establezca la ley.",
+      "D": "El Gobierno se compone del Presidente, de los Vicepresidentes, en su caso, de los Ministros y de los demás miembros que establezca la ley."
+    },
+    "respuesta_correcta": "D",
+    "explicacion": "El artículo 98.1 de la Constitución Española dispone literalmente que el Gobierno se compone del Presidente, de los Vicepresidentes, en su caso, de los Ministros y de los demás miembros que establezca la ley (los Secretarios de Estado no son miembros del Gobierno sino órganos superiores de la AGE).",
+    "tema_numero": 3,
+    "fuente_oficial": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229"
+  },
+  {
+    "numero": 5,
+    "pregunta": "Señale cuál de las siguientes NO es una causa de cese del Gobierno conforme al artículo 101 de la Constitución:",
+    "opciones": {
+      "A": "Tras la celebración de elecciones generales.",
+      "B": "En los casos de pérdida de la confianza parlamentaria previstos en la Constitución.",
+      "C": "Por presentación de una moción de censura.",
+      "D": "Por dimisión o fallecimiento de su Presidente."
+    },
+    "respuesta_correcta": "C",
+    "explicacion": "Conforme al artículo 101.1 de la Constitución Española, el Gobierno cesa tras la celebración de elecciones generales, en los casos de pérdida de la confianza parlamentaria previstos en la Constitución (que requiere la aprobación de una moción de censura o la denegación de una cuestión de confianza, no la mera presentación), o por dimisión o fallecimiento de su Presidente.",
+    "tema_numero": 3,
+    "fuente_oficial": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229"
+  },
+  {
+    "numero": 6,
+    "pregunta": "¿En qué año se aprobó la Agenda 2030 para el desarrollo sostenible?",
+    "opciones": {
+      "A": "2015",
+      "B": "2016",
+      "C": "2017",
+      "D": "2018"
+    },
+    "respuesta_correcta": "A",
+    "explicacion": "La Asamblea General de las Naciones Unidas aprobó la Agenda 2030 para el Desarrollo Sostenible (con sus 17 Objetivos de Desarrollo Sostenible) el 25 de septiembre de 2015.",
+    "tema_numero": 4,
+    "fuente_oficial": "https://www.un.org/sustainabledevelopment/es/development-agenda/"
+  },
+  {
+    "numero": 7,
+    "pregunta": "El cumplimiento por la Administración General del Estado de las obligaciones de publicidad activa contenidas en el capítulo II de la Ley 19/2013, de transparencia, acceso a la información pública y buen gobierno, será objeto de control por parte de:",
+    "opciones": {
+      "A": "El Ministerio de Política Territorial y Función Pública.",
+      "B": "La Secretaría de Estado de Función Pública.",
+      "C": "El Consejo de Transparencia y Buen Gobierno.",
+      "D": "La Subdirección General de Transparencia y Atención al Ciudadano."
+    },
+    "respuesta_correcta": "C",
+    "explicacion": "De acuerdo con el artículo 9.1 de la Ley 19/2013, de 9 de diciembre, el cumplimiento por la Administración General del Estado de las obligaciones contenidas en el Capítulo II (Publicidad activa) será objeto de control por parte del Consejo de Transparencia y Buen Gobierno.",
+    "tema_numero": 4,
+    "fuente_oficial": "https://www.boe.es/buscar/act.php?id=BOE-A-2013-12887"
+  },
+  {
+    "numero": 8,
+    "pregunta": "Según la Ley 40/2015, de Régimen Jurídico del Sector Público, ¿cuál de los siguientes NO tiene la condición de alto cargo?",
+    "opciones": {
+      "A": "Un Ministro.",
+      "B": "Un Subdirector general.",
+      "C": "Un Subsecretario.",
+      "D": "Un Secretario general técnico."
+    },
+    "respuesta_correcta": "B",
+    "explicacion": "Según el artículo 55.3 y 55.4 de la Ley 40/2015, tienen la consideración de altos cargos los órganos superiores (Ministros y Secretarios de Estado) y los órganos directivos hasta el nivel de Director General (Subsecretarios, Secretarios Generales, Secretarios Generales Técnicos y Directores Generales). Los Subdirectores Generales son órganos directivos pero NO tienen la condición de alto cargo.",
+    "tema_numero": 3,
+    "fuente_oficial": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566"
+  },
+  {
+    "numero": 9,
+    "pregunta": "Conforme a lo establecido en el Texto refundido del Estatuto Básico del Empleado Público, los empleados públicos se clasifican en:",
+    "opciones": {
+      "A": "Funcionarios de carrera, funcionarios interinos, personal laboral ya sea fijo, por tiempo indefinido o temporal - y personal eventual.",
+      "B": "Funcionarios de carrera, funcionarios interinos y personal laboral fijo o por tiempo indefinido.",
+      "C": "Funcionarios de carrera y personal laboral fijo.",
+      "D": "Funcionarios de carrera, funcionarios interinos y personal eventual."
+    },
+    "respuesta_correcta": "A",
+    "explicacion": "El artículo 8.2 del Real Decreto Legislativo 5/2015 (TREBEP) establece que los empleados públicos se clasifican en: a) Funcionarios de carrera, b) Funcionarios interinos, c) Personal laboral, ya sea fijo, por tiempo indefinido o temporal, y d) Personal eventual.",
+    "tema_numero": 5,
+    "fuente_oficial": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11719"
+  },
+  {
+    "numero": 10,
+    "pregunta": "La celebración de un tratado internacional que contenga estipulaciones contrarias a la Constitución:",
+    "opciones": {
+      "A": "Es nula.",
+      "B": "Exigirá la previa revisión constitucional.",
+      "C": "Exigirá al Tribunal Supremo la previa declaración de la contradicción, que será solicitada por el Presidente del Gobierno.",
+      "D": "Exigirá al Tribunal Constitucional la previa declaración de la contradicción, que será solicitada por el Presidente del Gobierno."
+    },
+    "respuesta_correcta": "B",
+    "explicacion": "El artículo 95.1 de la Constitución Española establece textualmente que la celebración de un tratado internacional que contenga estipulaciones contrarias a la Constitución exigirá la previa revisión constitucional.",
+    "tema_numero": 1,
+    "fuente_oficial": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229"
+  },
+  {
+    "numero": 11,
+    "pregunta": "Conforme a lo establecido en el artículo 81 de la Constitución, la aprobación, modificación o derogación de las leyes orgánicas exigirá:",
+    "opciones": {
+      "A": "Mayoría absoluta del Congreso e igual mayoría del Senado, en una votación final sobre el conjunto de las enmiendas.",
+      "B": "Mayoría absoluta del Congreso, en una votación final sobre el conjunto del proyecto.",
+      "C": "Mayoría absoluta del Congreso únicamente en los casos en que exista veto establecido por mayoría simple del Senado.",
+      "D": "Mayoría simple del Congreso, en una votación final sobre el conjunto del proyecto."
+    },
+    "respuesta_correcta": "B",
+    "explicacion": "El artículo 81.2 de la Constitución Española dispone que la aprobación, modificación o derogación de las leyes orgánicas exigirá mayoría absoluta del Congreso, en una votación final sobre el conjunto del proyecto.",
+    "tema_numero": 2,
+    "fuente_oficial": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229"
+  },
+  {
+    "numero": 12,
+    "pregunta": "A los efectos de lo dispuesto en la Ley Orgánica 3/2007, para la igualdad efectiva de mujeres y hombres, se entenderá por composición equilibrada:",
+    "opciones": {
+      "A": "La presencia de mujeres y hombres de forma que, en el conjunto a que se refiera, haya un cincuenta por ciento de cada sexo.",
+      "B": "La presencia de mujeres y hombres de forma que, en el conjunto a que se refiera, las personas de cada sexo no superen el ochenta por ciento ni sean menos del veinte por ciento.",
+      "C": "La presencia de mujeres y hombres de forma que, en el conjunto a que se refiera, ambos sexos estén suficientemente representados.",
+      "D": "La presencia de mujeres y hombres de forma que, en el conjunto a que se refiera, las personas de cada sexo no superen el sesenta por ciento ni sean menos del cuarenta por ciento."
+    },
+    "respuesta_correcta": "D",
+    "explicacion": "La Disposición Adicional Primera de la Ley Orgánica 3/2007 define la presencia o composición equilibrada como aquella en la que las personas de cada sexo no superen el sesenta por ciento ni sean menos del cuarenta por ciento.",
+    "tema_numero": 6,
+    "fuente_oficial": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-6115"
+  },
+  {
+    "numero": 13,
+    "pregunta": "En relación a la firma electrónica, indique el formato de firma que añade los certificados y la información de revocación de los mismos, para su validación a largo plazo:",
+    "opciones": {
+      "A": "AdES -C",
+      "B": "AdES -X",
+      "C": "AdES -XL",
+      "D": "AdES -A"
+    },
+    "respuesta_correcta": "C",
+    "explicacion": "En los estándares de firma avanzada (CAdES, XAdES, PAdES), la modalidad AdES-XL (Extended Long-term) incorpora además de los sellos de tiempo, los certificados completos y la información sobre su estado de revocación (CRL u OCSP) para permitir la validación a largo plazo.",
+    "tema_numero": 7,
+    "fuente_oficial": "https://administracionelectronica.gob.es/"
+  },
+  {
+    "numero": 14,
+    "pregunta": "¿Cómo se llama el middleware que permite gestionar la conexión NFC entre dispositivos móviles Android y el DNIe?",
+    "opciones": {
+      "A": "DNIeNFConnect.",
+      "B": "DNIeApp.",
+      "C": "MiddleDNIe.",
+      "D": "DNIe Droid."
+    },
+    "respuesta_correcta": "D",
+    "explicacion": "DNIeDroid es la librería/middleware oficial proporcionada por la Dirección General de la Policía para gestionar la comunicación mediante interfaz NFC entre dispositivos móviles con sistema operativo Android y el DNI electrónico 3.0/4.0.",
+    "tema_numero": 7,
+    "fuente_oficial": "https://www.dnielectronico.es/"
+  },
+  {
+    "numero": 15,
+    "pregunta": "Según el Reglamento (UE) 2016/679, Reglamento General de Protección de Datos, el derecho a recibir los datos personales que incumban al interesado, que haya facilitado a un responsable del tratamiento, en un formato estructurado, de uso común y lectura mecánica, y a transmitirlos a otro responsable del tratamiento, se denomina:",
+    "opciones": {
+      "A": "Derecho de acceso.",
+      "B": "Derecho a la portabilidad de los datos.",
+      "C": "Derecho a la transferencia de los datos.",
+      "D": "Derecho a la custodia de los datos."
+    },
+    "respuesta_correcta": "B",
+    "explicacion": "El artículo 20 del Reglamento (UE) 2016/679 (RGPD) regula el derecho a la portabilidad de los datos, consistente en recibir los datos personales en un formato estructurado, de uso común y lectura mecánica y transmitirlos a otro responsable.",
+    "tema_numero": 8,
+    "fuente_oficial": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2016-80807"
+  },
+  {
+    "numero": 16,
+    "pregunta": "De acuerdo con lo establecido en la Ley 40/2015, de Régimen Jurídico del Sector Público, podemos definir el Esquema Nacional de Interoperabilidad como:",
+    "opciones": {
+      "A": "El conjunto de obligaciones aplicables a todas las Administraciones Públicas para la toma de decisiones tecnológicas que garanticen la reutilización de la información tratada.",
+      "B": "El conjunto de principios básicos y requisitos mínimos que garanticen adecuadamente la seguridad de la información tratada y que tiene por objeto establecer la política de seguridad en la utilización de medios electrónicos.",
+      "C": "El conjunto de criterios y recomendaciones en materia de seguridad, conservación y normalización de la información, de los formatos y de las aplicaciones que deberán ser tenidos en cuenta por las Administraciones Públicas para la toma de decisiones tecnológicas que garanticen la interoperabilidad.",
+      "D": "El conjunto de criterios y recomendaciones que garanticen que las aplicaciones cuya propiedad intelectual pertenezca a una Administración Pública sean declaradas como de fuentes abiertas."
+    },
+    "respuesta_correcta": "C",
+    "explicacion": "El artículo 156.1 de la Ley 40/2015 define el Esquema Nacional de Interoperabilidad (ENI) como el conjunto de criterios y recomendaciones en materia de seguridad, conservación y normalización de la información, de los formatos y de las aplicaciones que deberán ser tenidos en cuenta por las Administraciones Públicas para la toma de decisiones tecnológicas que garanticen la interoperabilidad.",
+    "tema_numero": 7,
+    "fuente_oficial": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566"
+  },
+  {
+    "numero": 17,
+    "pregunta": "Conforme a la Ley 39/2015, del Procedimiento Administrativo Común de las Administraciones Públicas, las personas físicas que no estén obligadas a relacionarse a través de medios electrónicos con las Administraciones Públicas:",
+    "opciones": {
+      "A": "Podrán elegir al principio de un procedimiento si desean comunicarse con las Administraciones Públicas para el ejercicio de sus derechos y obligaciones a través de medios electrónicos o no, y dicha opción se mantendrá necesariamente hasta el final del procedimiento.",
+      "B": "Deberán comunicarse en todo caso con las Administraciones Públicas para el ejercicio de sus derechos y obligaciones a través de medios no electrónicos.",
+      "C": "Podrán elegir en todo momento si se comunican con las Administraciones Públicas para el ejercicio de sus derechos y obligaciones a través de medios electrónicos o no, y modificar el medio elegido en cualquier momento del procedimiento.",
+      "D": "No podrán comunicarse con las Administraciones Públicas para el ejercicio de sus derechos y obligaciones a través de medios electrónicos salvo que reglamentariamente se declare que pertenecen a un colectivo de personas físicas que por razón de su capacidad económica, técnica, dedicación profesional u otros motivos quede acreditado que tienen acceso y disponibilidad de los medios electrónicos necesarios."
+    },
+    "respuesta_correcta": "C",
+    "explicacion": "El artículo 14.1 de la Ley 39/2015 establece que las personas físicas podrán elegir en todo momento si se comunican con las Administraciones Públicas para el ejercicio de sus derechos y obligaciones a través de medios electrónicos o no, salvo que estén obligadas, y el medio elegido podrá ser modificado por aquellas en cualquier momento.",
+    "tema_numero": 7,
+    "fuente_oficial": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565"
+  },
+  {
+    "numero": 18,
+    "pregunta": "Atendiendo a lo que establece el Esquema Nacional de Interoperabilidad en su Disposición Adicional Primera, señale cuál NO es una Norma Técnica de Interoperabilidad:",
+    "opciones": {
+      "A": "Catálogo de estándares.",
+      "B": "Política de Firma Electrónica y de certificados de la Administración.",
+      "C": "Política de Reutilización de Formatos utilizados por Gestores Documentales.",
+      "D": "Reutilización de recursos de información."
+    },
+    "respuesta_correcta": "C",
+    "explicacion": "La Disposición Adicional Primera del Real Decreto 4/2010 (ENI) enumera las Normas Técnicas de Interoperabilidad, entre las que figuran el Catálogo de estándares, la Política de Firma Electrónica y de certificados de la Administración y la Reutilización de recursos de información. No existe ninguna NTI denominada 'Política de Reutilización de Formatos utilizados por Gestores Documentales'.",
+    "tema_numero": 7,
+    "fuente_oficial": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-1331"
+  },
+  {
+    "numero": 19,
+    "pregunta": "Indique cuál es la solución que proporciona un inventario unificado y común de las unidades orgánicas y oficinas asociadas de las Administraciones públicas:",
+    "opciones": {
+      "A": "DIR3",
+      "B": "ORVE",
+      "C": "SICRES",
+      "D": "Autentica"
+    },
+    "respuesta_correcta": "A",
+    "explicacion": "DIR3 (Directorio Común de Unidades Orgánicas y Oficinas) es la solución tecnológica de la Administración General del Estado que proporciona un inventario unificado y común a toda la Administración de las unidades orgánicas de las Administraciones Públicas, sus oficinas asociadas y unidades de gestión económica-presupuestaria.",
+    "tema_numero": 7,
+    "fuente_oficial": "https://administracionelectronica.gob.es/"
+  },
+  {
+    "numero": 20,
+    "pregunta": "Con respecto a la solución horizontal Port@firmas AGE, señale la INCORRECTA:",
+    "opciones": {
+      "A": "Permite incorporar la firma electrónica en los flujos de trabajo de una organización.",
+      "B": "Admite distintos formatos de firma, entre ellos CADES, XADES y PADES.",
+      "C": "Puede integrarse con los Sistemas de Información del Organismo a través de Servicios Web.",
+      "D": "La versión para clientes o aplicaciones móviles estará disponible a principios de 2020."
+    },
+    "respuesta_correcta": "D",
+    "explicacion": "La afirmación D es falsa porque Port@firmas AGE ya disponía de cliente móvil (app móvil para Android e iOS) operativa con anterioridad a 2020, permitiendo firmar peticiones desde dispositivos móviles.",
+    "tema_numero": 7,
+    "fuente_oficial": "https://administracionelectronica.gob.es/"
+  },
+  {
+    "numero": 21,
+    "pregunta": "En relación con las funciones lógicas básicas. Suponiendo que a=0 y b=1, ¿cuál de las siguientes sentencias es INCORRECTA?",
+    "opciones": {
+      "A": "a XOR b = 1",
+      "B": "a XNOR b = 0",
+      "C": "a NOR b = 1",
+      "D": "a NAND b = 1"
+    },
+    "respuesta_correcta": "C",
+    "explicacion": "Para a=0 y b=1: a OR b = 1, por lo que su negación (a NOR b) es 0, no 1. Las demás son correctas: 0 XOR 1 = 1; 0 XNOR 1 = 0; 0 NAND 1 = 1.",
+    "tema_numero": 9,
+    "fuente_oficial": "https://www.inap.es/cuerpo-de-tecnicos-auxiliares-de-informatica-de-la-administracion-del-estado"
+  },
+  {
+    "numero": 22,
+    "pregunta": "En cuanto a las características del formato de imagen JPEG original, señale la opción correcta:",
+    "opciones": {
+      "A": "Realiza una compresión sin pérdidas.",
+      "B": "Ofrece flexibilidad para ajustar el grado de compresión de la imagen.",
+      "C": "No soporta millones de colores.",
+      "D": "Soporta fondos transparentes."
+    },
+    "respuesta_correcta": "B",
+    "explicacion": "El estándar JPEG original utiliza compresión con pérdidas (DCT), soporta color de 24 bits (16,7 millones de colores), no admite canales alfa/transparencia y permite configurar el factor o grado de compresión según la relación calidad/tamaño deseada.",
+    "tema_numero": 10,
+    "fuente_oficial": "https://www.inap.es/cuerpo-de-tecnicos-auxiliares-de-informatica-de-la-administracion-del-estado"
+  },
+  {
+    "numero": 23,
+    "pregunta": "Indique cuál de las siguientes unidades de medida de almacenamiento tiene mayor capacidad:",
+    "opciones": {
+      "A": "Exabyte.",
+      "B": "Zettabyte.",
+      "C": "Petabyte.",
+      "D": "Yottabyte."
+    },
+    "respuesta_correcta": "D",
+    "explicacion": "En orden creciente de capacidad según el Sistema Internacional: Petabyte (10^15 bytes) < Exabyte (10^18 bytes) < Zettabyte (10^21 bytes) < Yottabyte (10^24 bytes).",
+    "tema_numero": 9,
+    "fuente_oficial": "https://www.inap.es/cuerpo-de-tecnicos-auxiliares-de-informatica-de-la-administracion-del-estado"
+  },
+  {
+    "numero": 24,
+    "pregunta": "De entre los siguientes, ¿cuál NO es un componentes de la placa base de un ordenador?",
+    "opciones": {
+      "A": "Zócalo del procesador.",
+      "B": "Chipset.",
+      "C": "Reloj.",
+      "D": "Chip EAC."
+    },
+    "respuesta_correcta": "D",
+    "explicacion": "El zócalo de CPU (socket), el chipset y el generador de reloj son componentes estándar de una placa base. No existe ningún componente de placa base llamado 'Chip EAC'.",
+    "tema_numero": 9,
+    "fuente_oficial": "https://www.inap.es/cuerpo-de-tecnicos-auxiliares-de-informatica-de-la-administracion-del-estado"
+  },
+  {
+    "numero": 25,
+    "pregunta": "Indique cuál de las siguientes afirmaciones, respecto a los distintos tipos de conexión, es correcta:",
+    "opciones": {
+      "A": "HDMI se trata de una entrada de video que permite conectar la pantalla del ordenador en analógico.",
+      "B": "FireWire sirve tanto para conectar videocámaras digitales como para conectar discos duros externos.",
+      "C": "eSata es una salida de audio digital.",
+      "D": "P.Link se trata de una salida para conectar una televisión, de modo que sea posible ver una película en la pantalla de la televisión, en lugar de en la del PC."
+    },
+    "respuesta_correcta": "B",
+    "explicacion": "FireWire (IEEE 1394) es un bus serie de alta velocidad empleado habitualmente para conectar videocámaras digitales (DV) y unidades de almacenamiento externo como discos duros. HDMI es digital, eSATA es una interfaz externa para almacenamiento y no existe P.Link como salida de TV.",
+    "tema_numero": 10,
+    "fuente_oficial": "https://www.inap.es/cuerpo-de-tecnicos-auxiliares-de-informatica-de-la-administracion-del-estado"
+  },
+  {
+    "numero": 26,
+    "pregunta": "En cuanto al proceso de digitalización de la información, señale la información correcta:",
+    "opciones": {
+      "A": "El modo HSB clasifica los colores de acuerdo a tres características: tono, saturación y compresión.",
+      "B": "El sistema de representación del color CRYK se refiere a cyan, rojo, amarillo y negro.",
+      "C": "La resolución de una imagen es el número de bits utilizados para describir el color de cada pixel de la imagen.",
+      "D": "En cuanto a la profundidad de color, si tenemos un 1 bit para describir el color de cada pixel podremos elegir 2 colores."
+    },
+    "respuesta_correcta": "D",
+    "explicacion": "La profundidad de color expresa cuántos bits definen cada píxel; con n bits se pueden representar 2^n colores, por lo que con 1 bit se representan 2^1 = 2 colores (habitualmente blanco y negro). HSB es Tono, Saturación y Brillo; el modelo sustractivo es CMYK (Cian, Magenta, Amarillo y Negro); y el número de bits por píxel es la profundidad de color, no la resolución.",
+    "tema_numero": 10,
+    "fuente_oficial": "https://www.inap.es/cuerpo-de-tecnicos-auxiliares-de-informatica-de-la-administracion-del-estado"
+  },
+  {
+    "numero": 27,
+    "pregunta": "¿Cuál de las siguientes respuestas NO es una interfaz de conexión válida para discos SSD?",
+    "opciones": {
+      "A": "SAS",
+      "B": "SATA",
+      "C": "DVI",
+      "D": "PCIe"
+    },
+    "respuesta_correcta": "C",
+    "explicacion": "DVI (Digital Visual Interface) es una interfaz de vídeo destinada a conectar monitores y pantallas, no unidades de almacenamiento SSD. SAS, SATA y PCIe sí son interfaces habituales para SSD.",
+    "tema_numero": 10,
+    "fuente_oficial": "https://www.inap.es/cuerpo-de-tecnicos-auxiliares-de-informatica-de-la-administracion-del-estado"
+  },
+  {
+    "numero": 28,
+    "pregunta": "La tecnología Thunderbolt 3 permite transferencias de datos de hasta:",
+    "opciones": {
+      "A": "20 Gbps.",
+      "B": "30 Gbps.",
+      "C": "40 Gbps.",
+      "D": "60 Gbps."
+    },
+    "respuesta_correcta": "C",
+    "explicacion": "Thunderbolt 3 utiliza conector USB-C y alcanza un ancho de banda bidireccional máximo de 40 Gbps (el doble que Thunderbolt 2, que llegaba a 20 Gbps).",
+    "tema_numero": 10,
+    "fuente_oficial": "https://www.inap.es/cuerpo-de-tecnicos-auxiliares-de-informatica-de-la-administracion-del-estado"
+  },
+  {
+    "numero": 29,
+    "pregunta": "Dado un árbol binario no vacío, ¿cómo se denomina el recorrido que primero recorre el sub-árbol izquierdo, luego la raíz y, por último, el sub-árbol derecho?",
+    "opciones": {
+      "A": "Recorrido INORDEN.",
+      "B": "Recorrido PREORDEN.",
+      "C": "Recorrido EXORDEN.",
+      "D": "Recorrido POSORDEN."
+    },
+    "respuesta_correcta": "A",
+    "explicacion": "En árboles binarios: Inorden sigue la secuencia Izquierda -> Raíz -> Derecha; Preorden es Raíz -> Izquierda -> Derecha; Posorden es Izquierda -> Derecha -> Raíz.",
+    "tema_numero": 11,
+    "fuente_oficial": "https://www.inap.es/cuerpo-de-tecnicos-auxiliares-de-informatica-de-la-administracion-del-estado"
+  },
+  {
+    "numero": 30,
+    "pregunta": "¿Cuál es el grado de un árbol binario lleno de 15 nodos?",
+    "opciones": {
+      "A": "1",
+      "B": "2",
+      "C": "3",
+      "D": "4"
+    },
+    "respuesta_correcta": "B",
+    "explicacion": "El grado de un árbol es el grado máximo de cualquiera de sus nodos (número máximo de hijos que puede tener un nodo). En todo árbol binario lleno de más de 1 nodo, el máximo número de hijos por nodo es 2.",
+    "tema_numero": 11,
+    "fuente_oficial": "https://www.inap.es/cuerpo-de-tecnicos-auxiliares-de-informatica-de-la-administracion-del-estado"
+  },
+  {
+    "numero": 31,
+    "pregunta": "En relación a las estructuras de datos, señale la INCORRECTA:",
+    "opciones": {
+      "A": "Las cadenas son estructuras de datos contiguas.",
+      "B": "Los vectores no son estructuras de datos contiguas.",
+      "C": "Un array bidimensional es una matriz.",
+      "D": "Una cola es una estructura FIFO (first in, first out)."
+    },
+    "respuesta_correcta": "B",
+    "explicacion": "Los vectores (arrays unidimensionales) se almacenan precisamente en posiciones de memoria contiguas para permitir el acceso directo por índice en tiempo constante O(1), por lo que afirmar que no son estructuras contiguas es falso.",
+    "tema_numero": 11,
+    "fuente_oficial": "https://www.inap.es/cuerpo-de-tecnicos-auxiliares-de-informatica-de-la-administracion-del-estado"
+  },
+  {
+    "numero": 32,
+    "pregunta": "Con respecto a JSON, señale la correcta:",
+    "opciones": {
+      "A": "Es un tipo de gramática XML.",
+      "B": "Es una API de Java.",
+      "C": "Es un conjunto de librerías de Javacript.",
+      "D": "Es un formato de intercambio de datos."
+    },
+    "respuesta_correcta": "D",
+    "explicacion": "JSON (JavaScript Object Notation) es un formato ligero de texto plano para el intercambio de datos, independiente del lenguaje de programación.",
+    "tema_numero": 11,
+    "fuente_oficial": "https://www.json.org/"
+  },
+  {
+    "numero": 33,
+    "pregunta": "En Linux, ¿cuál de los siguientes comandos se debe utilizar para listar los ficheros contenidos en el archivo \"fichero.tar\"?",
+    "opciones": {
+      "A": "tar tvf fichero.tar",
+      "B": "tar xvf fichero.tar",
+      "C": "tar cvf fichero.tar",
+      "D": "tar avf fichero.tar"
+    },
+    "respuesta_correcta": "A",
+    "explicacion": "En la utilidad tar de Linux, la opción -t (--list) lista el contenido del archivo tar, -v muestra información detallada (verbose) y -f indica el nombre del fichero. -x extrae, -c crea y -a selecciona compresión automáticamente.",
+    "tema_numero": 13,
+    "fuente_oficial": "https://www.inap.es/cuerpo-de-tecnicos-auxiliares-de-informatica-de-la-administracion-del-estado"
+  },
+  {
+    "numero": 34,
+    "pregunta": "Seleccione la respuesta adecuada respecto al uso de Bitlocker en Windows:",
+    "opciones": {
+      "A": "Característica de protección de la información que ayuda a mitigar el acceso no autorizado a datos mejorando las protecciones de archivo y de sistema.",
+      "B": "Permite a un usuario acceder a las aplicaciones y datos almacenados en otro ordenador mediante un acceso por red.",
+      "C": "Desfragmenta el disco duro y las unidades para mejorar el rendimiento del sistema realizándolo bit a bit, bloqueando el sector que se encuentra en proceso de optimización.",
+      "D": "Es una herramienta de organización de trabajo en equipo y colaboración on-line."
+    },
+    "respuesta_correcta": "A",
+    "explicacion": "BitLocker es la tecnología de cifrado completo de volúmenes de Microsoft Windows diseñada para proteger los datos contra el acceso no autorizado (por ejemplo, en caso de pérdida o robo del equipo).",
+    "tema_numero": 13,
+    "fuente_oficial": "https://www.inap.es/cuerpo-de-tecnicos-auxiliares-de-informatica-de-la-administracion-del-estado"
+  },
+  {
+    "numero": 35,
+    "pregunta": "Indique cuál de las siguientes opciones NO corresponde con un identificador vinculado a información sobre un proceso en Linux:",
+    "opciones": {
+      "A": "TPID: identificador del hilo (thread) del proceso.",
+      "B": "UID: identificador del usuario propietario.",
+      "C": "PPID: identificador del proceso padre.",
+      "D": "PID: identificador único del proceso."
+    },
+    "respuesta_correcta": "A",
+    "explicacion": "En Linux existen PID (Process ID), PPID (Parent Process ID) y UID (User ID), mientras que el identificador de hilo (thread) se denomina TID (Thread ID) o LWP, no TPID.",
+    "tema_numero": 13,
+    "fuente_oficial": "https://www.inap.es/cuerpo-de-tecnicos-auxiliares-de-informatica-de-la-administracion-del-estado"
+  },
+  {
+    "numero": 36,
+    "pregunta": "En un sistema operativo, indique el scheduler que decide qué proceso entra en el procesador para su ejecución:",
+    "opciones": {
+      "A": "Short term scheduler.",
+      "B": "Mid term scheduler.",
+      "C": "Long term scheduler.",
+      "D": "Main term scheduler."
+    },
+    "respuesta_correcta": "A",
+    "explicacion": "El planificador a corto plazo (Short-term scheduler o planificador de CPU) selecciona de entre los procesos que están listos en memoria principal (cola de listos) cuál debe recibir la CPU a continuación.",
+    "tema_numero": 12,
+    "fuente_oficial": "https://www.inap.es/cuerpo-de-tecnicos-auxiliares-de-informatica-de-la-administracion-del-estado"
+  },
+  {
+    "numero": 37,
+    "pregunta": "La versión Pie de Android se corresponde con la versión:",
+    "opciones": {
+      "A": "7.0",
+      "B": "8.0",
+      "C": "9.0",
+      "D": "10.0"
+    },
+    "respuesta_correcta": "C",
+    "explicacion": "Android 9.0 recibió el nombre clave Pie (lanzado en agosto de 2018). Android 7.0 fue Nougat y Android 8.0 fue Oreo.",
+    "tema_numero": 13,
+    "fuente_oficial": "https://www.inap.es/cuerpo-de-tecnicos-auxiliares-de-informatica-de-la-administracion-del-estado"
+  },
+  {
+    "numero": 38,
+    "pregunta": "¿Cuál de las siguientes opciones NO es una Base de Datos NoSQL?",
+    "opciones": {
+      "A": "Riak.",
+      "B": "DynamoDB.",
+      "C": "Aurora.",
+      "D": "Redis."
+    },
+    "respuesta_correcta": "C",
+    "explicacion": "Amazon Aurora es un motor de base de datos relacional (SQL) compatible con MySQL y PostgreSQL. Riak, DynamoDB y Redis son bases de datos NoSQL.",
+    "tema_numero": 14,
+    "fuente_oficial": "https://www.inap.es/cuerpo-de-tecnicos-auxiliares-de-informatica-de-la-administracion-del-estado"
+  },
+  {
+    "numero": 39,
+    "pregunta": "En relación al gestor de base de datos ORACLE, señale la correcta:",
+    "opciones": {
+      "A": "Un tablespace es una unidad lógica de almacenamiento.",
+      "B": "Un datafile (archivo de datos) puede pertenecer a varios tablespace.",
+      "C": "Un segmento es la unidad mínima de almacenamiento físico.",
+      "D": "Una extensión es una agrupación de índices multinivel."
+    },
+    "respuesta_correcta": "A",
+    "explicacion": "En Oracle Database, un tablespace es una unidad lógica de almacenamiento formada por uno o más ficheros físicos (datafiles). Un datafile pertenece a un único tablespace, y la unidad mínima lógica/física es el bloque de datos (Oracle data block), no el segmento.",
+    "tema_numero": 14,
+    "fuente_oficial": "https://www.inap.es/cuerpo-de-tecnicos-auxiliares-de-informatica-de-la-administracion-del-estado"
+  },
+  {
+    "numero": 40,
+    "pregunta": "Según Métrica v3, en el modelo Entidad/Relación extendido las relaciones se definen por:",
+    "opciones": {
+      "A": "Categoría, nombre, tipo de correspondencia.",
+      "B": "Atributo, cardinalidad, nombre.",
+      "C": "Atributo, dominio, nombre.",
+      "D": "Cardinalidad, nombre, tipo de correspondencia."
+    },
+    "respuesta_correcta": "D",
+    "explicacion": "En la técnica Modelo Entidad/Relación Extendido de Métrica v3, las relaciones (interrelaciones) se caracterizan por su nombre, tipo de correspondencia (1:1, 1:N, N:M) y cardinalidad.",
+    "tema_numero": 15,
+    "fuente_oficial": "https://administracionelectronica.gob.es/"
+  },
+  {
+    "numero": 41,
+    "pregunta": "En un Diagrama de Flujo de Datos (DFD), indique cuál de las siguientes afirmaciones es FALSA:",
+    "opciones": {
+      "A": "El proceso nunca es el origen ni el final de los datos.",
+      "B": "El almacén no puede crear, transformar o destruir datos.",
+      "C": "Un almacén no puede aparecer varias veces en el diagrama.",
+      "D": "Un proceso siempre es necesario como intermediario entre una entidad externa y un almacén de datos."
+    },
+    "respuesta_correcta": "C",
+    "explicacion": "En un DFD, tanto las entidades externas como los almacenes de datos sí pueden repetirse (duplicarse) en el mismo diagrama para evitar el cruce excesivo de líneas de flujo de datos y mejorar la legibilidad.",
+    "tema_numero": 15,
+    "fuente_oficial": "https://administracionelectronica.gob.es/"
+  },
+  {
+    "numero": 42,
+    "pregunta": "Señale la INCORRECTA con respecto a la comprobación de la consistencia de un DFD resultado de una explosión:",
+    "opciones": {
+      "A": "No deben faltar flujos de datos de entrada o salida que acompañaban al proceso del nivel superior.",
+      "B": "No debe aparecer algún flujo de datos que no estuviese ya asociado al proceso de nivel superior.",
+      "C": "Todos los elementos del DFD resultante deben estar conectados directa o indirectamente con los flujos del proceso origen.",
+      "D": "Las entidades externas deben descomponerse en cada explosión del DFD al igual que el resto de los elementos."
+    },
+    "respuesta_correcta": "D",
+    "explicacion": "En la explosión (descomposición jerárquica) de un DFD únicamente se descomponen los procesos en subprocesos; las entidades externas representan límites del sistema y nunca se descomponen.",
+    "tema_numero": 15,
+    "fuente_oficial": "https://administracionelectronica.gob.es/"
+  },
+  {
+    "numero": 43,
+    "pregunta": "En la teoría de normalización cuando una relación puede ser reconstruida sin pérdida de información a partir de una combinación de algunas de sus proyecciones se dice que tiene una:",
+    "opciones": {
+      "A": "Dependencia de reunión.",
+      "B": "Dependencia multivaluada.",
+      "C": "Dependencia funcional de Boyce/Codd.",
+      "D": "Dependencia funcional mutua."
+    },
+    "respuesta_correcta": "A",
+    "explicacion": "La dependencia de reunión (o dependencia de combinación / Join Dependency, JD) se da cuando una relación R puede reconstruirse sin pérdida de información mediante la reunión natural (join) de varias de sus proyecciones, y constituye la base de la Quinta Forma Normal (5FN).",
+    "tema_numero": 14,
+    "fuente_oficial": "https://www.inap.es/cuerpo-de-tecnicos-auxiliares-de-informatica-de-la-administracion-del-estado"
+  },
+  {
+    "numero": 44,
+    "pregunta": "En el contexto del modelo relacional, ¿qué regla de integridad determina que los atributos de la clave primaria de una relación no puedan tener valores nulos?",
+    "opciones": {
+      "A": "Integridad referencial.",
+      "B": "Integridad de propagación.",
+      "C": "Integridad de entidad.",
+      "D": "Integridad de negocio."
+    },
+    "respuesta_correcta": "C",
+    "explicacion": "La regla de integridad de entidad del modelo relacional establece que ningún atributo que forme parte de la clave primaria de una relación base puede aceptar valores nulos (NULL).",
+    "tema_numero": 14,
+    "fuente_oficial": "https://www.inap.es/cuerpo-de-tecnicos-auxiliares-de-informatica-de-la-administracion-del-estado"
+  },
+  {
+    "numero": 45,
+    "pregunta": "Señale cuál NO es una opción a la hora de desarrollar una aplicación móvil:",
+    "opciones": {
+      "A": "Desarrollo de aplicaciones nativas.",
+      "B": "Desarrollo de aplicaciones web progresivas.",
+      "C": "Desarrollo de aplicaciones híbridas.",
+      "D": "Desarrollo de aplicaciones web graduales."
+    },
+    "respuesta_correcta": "D",
+    "explicacion": "Los enfoques reconocidos de desarrollo de aplicaciones móviles son las aplicaciones nativas, híbridas y las aplicaciones web progresivas (PWA). El término 'aplicaciones web graduales' no corresponde a ningún paradigma estándar.",
+    "tema_numero": 17,
+    "fuente_oficial": "https://www.inap.es/cuerpo-de-tecnicos-auxiliares-de-informatica-de-la-administracion-del-estado"
+  },
+  {
+    "numero": 46,
+    "pregunta": "¿Cuál de las siguientes opciones NO representa un tipo de datos primitivo de Java?",
+    "opciones": {
+      "A": "short.",
+      "B": "simple.",
+      "C": "long.",
+      "D": "double."
+    },
+    "respuesta_correcta": "B",
+    "explicacion": "Los ocho tipos de datos primitivos en Java son: byte, short, int, long, float, double, boolean y char. 'simple' no existe en Java.",
+    "tema_numero": 16,
+    "fuente_oficial": "https://www.inap.es/cuerpo-de-tecnicos-auxiliares-de-informatica-de-la-administracion-del-estado"
+  },
+  {
+    "numero": 47,
+    "pregunta": "En PostgreSQL 9.2, una vez conectado al terminal interactivo de PostgreSQL mediante el comando psql, ¿qué opción se puede ejecutar para obtener las bases de datos disponibles?",
+    "opciones": {
+      "A": "Show databases;",
+      "B": "\\list",
+      "C": "select databases from dual;",
+      "D": "psql_show_db"
+    },
+    "respuesta_correcta": "B",
+    "explicacion": "En el cliente de terminal interactivo psql de PostgreSQL, el metacomando \\l o \\list muestra el listado de todas las bases de datos existentes en el servidor.",
+    "tema_numero": 14,
+    "fuente_oficial": "https://www.postgresql.org/docs/"
+  },
+  {
+    "numero": 48,
+    "pregunta": "Dada una tabla 'Personal' con una columna 'lugar', se quiere obtener el número de personas en cada lugar, cuando haya más de 10 personas en el mismo. Señale la sentencia SQL correcta:",
+    "opciones": {
+      "A": "SELECT lugar, Count(*) AS numPersonas FROM Personal GROUP BY lugar HAVING Count(*)>10",
+      "B": "SELECT lugar, Count(*)>10 AS numPersonas FROM Personal GROUP BY lugar",
+      "C": "SELECT lugar, Count(*) AS numPersonas FROM Personal WHERE Count(*)>10 GROUP BY lugar",
+      "D": "SELECT lugar, Count(*) AS numPersonas FROM Personal WHERE Count(lugar)>10"
+    },
+    "respuesta_correcta": "A",
+    "explicacion": "Para filtrar grupos resultantes de una cláusula GROUP BY utilizando funciones de agregación como COUNT(*), SQL exige emplear la cláusula HAVING (no WHERE, que filtra filas individuales antes de agrupar).",
+    "tema_numero": 14,
+    "fuente_oficial": "https://www.inap.es/cuerpo-de-tecnicos-auxiliares-de-informatica-de-la-administracion-del-estado"
+  },
+  {
+    "numero": 49,
+    "pregunta": "En relación a las sentencias utilizadas en SQL y su tipología, indique la afirmación INCORRECTA:",
+    "opciones": {
+      "A": "Las sentencias de control de datos permiten la gestión de privilegios a los usuarios mediante GRANT y REVOKE.",
+      "B": "Las sentencias de tipo DML se utilizan para manipulación de datos e incluyen instrucciones como SELECT, INSERT y DELETE.",
+      "C": "Las sentencias de tipo DCL permiten la definición de estructuras de datos mediante CREATE TABLE y DROP TABLE.",
+      "D": "Las sentencias de control de transacciones incluyen las instrucciones COMMIT y ROLLBACK."
+    },
+    "respuesta_correcta": "C",
+    "explicacion": "La afirmación C es incorrecta porque las instrucciones CREATE TABLE y DROP TABLE pertenecen al lenguaje de definición de datos (DDL, Data Definition Language), no al lenguaje de control de datos (DCL, que incluye GRANT y REVOKE).",
+    "tema_numero": 14,
+    "fuente_oficial": "https://www.inap.es/cuerpo-de-tecnicos-auxiliares-de-informatica-de-la-administracion-del-estado"
+  },
+  {
+    "numero": 50,
+    "pregunta": "Dado un procedimiento almacenado en SQL Server con la cabecera CREATE PROCEDURE getEmployees @LastName varchar(50), @FirstName nvarchar(50) ¿Cuál NO sería una instrucción válida para ejecutar dicho procedimiento?",
+    "opciones": {
+      "A": "EXECUTE getEmployees @FirstName = N'Pilar', @LastName = N'Rojas';",
+      "B": "EXEC getEmployees @LastName = N'Rojas', @FirstName = N'Pilar';",
+      "C": "EXECUTE getEmployees N'Rojas', N'Pilar';",
+      "D": "EXEC getEmployees @LastName = N'Rojas', N'Pilar';"
+    },
+    "respuesta_correcta": "D",
+    "explicacion": "En Transact-SQL (SQL Server), una vez que se pasa un parámetro por nombre (@LastName = ...), todos los parámetros siguientes deben pasarse también por nombre; no se permite mezclar un parámetro con nombre seguido de otro posicional.",
+    "tema_numero": 14,
+    "fuente_oficial": "https://learn.microsoft.com/es-es/sql/"
+  },
+  {
+    "numero": 51,
+    "pregunta": "De entre las siguientes, señale cuál es una ventaja de las instantáneas de Base de Datos (snapshot) en SQLSERVER:",
+    "opciones": {
+      "A": "Ofrecen una interfaz gráfica que facilita la normalización de las relaciones existentes en la Base de Datos.",
+      "B": "Facilitan la automatización de catálogos compuestos por elementos repetitivos simples utilizando los datos de un archivo de texto separado por comas o tabuladores.",
+      "C": "Permiten crear instantáneas de un momento temporal determinado permitiendo, entre otros, la generación de informes a partir de los datos contenidos en las mismas.",
+      "D": "Optimizan la indexación para el manejo eficiente de consultas en tiempo real en archivos en formato XES (Extensible Event Stream)."
+    },
+    "respuesta_correcta": "C",
+    "explicacion": "Una instantánea de base de datos (Database Snapshot) en SQL Server es una vista estática y de solo lectura de una base de datos de origen en un instante concreto, muy utilizada para generar informes sin bloquear la base transaccional o para revertir errores.",
+    "tema_numero": 14,
+    "fuente_oficial": "https://learn.microsoft.com/es-es/sql/"
+  },
+  {
+    "numero": 52,
+    "pregunta": "En UML 2.5, ¿cuál de los siguientes diagramas pertenece a la categoría de diagramas de estructura?",
+    "opciones": {
+      "A": "Diagrama de paquetes.",
+      "B": "Diagrama de flujo de información.",
+      "C": "Diagrama de secuencia.",
+      "D": "Diagrama de actividad."
+    },
+    "respuesta_correcta": "A",
+    "explicacion": "En UML 2.5, los diagramas de estructura incluyen: clases, objetos, componentes, estructura compuesta, paquetes, despliegue y perfiles. Los diagramas de secuencia, actividad y casos de uso/comunicación pertenecen a los diagramas de comportamiento.",
+    "tema_numero": 15,
+    "fuente_oficial": "https://www.omg.org/spec/UML/"
+  },
+  {
+    "numero": 53,
+    "pregunta": "¿Cuál de los siguientes NO es una de las características del modelo orientado a objetos?",
+    "opciones": {
+      "A": "Modularidad",
+      "B": "Abstracción",
+      "C": "Durabilidad",
+      "D": "Reusabilidad"
+    },
+    "respuesta_correcta": "C",
+    "explicacion": "La durabilidad es una de las propiedades ACID de las transacciones en bases de datos (Atomicidad, Consistencia, Aislamiento y Durabilidad), no una característica del paradigma de orientación a objetos.",
+    "tema_numero": 16,
+    "fuente_oficial": "https://www.inap.es/cuerpo-de-tecnicos-auxiliares-de-informatica-de-la-administracion-del-estado"
+  },
+  {
+    "numero": 54,
+    "pregunta": "Indique cuál de los siguientes es un patrón de tipo creacional:",
+    "opciones": {
+      "A": "Composite",
+      "B": "Proxy",
+      "C": "Iterator",
+      "D": "Singleton"
+    },
+    "respuesta_correcta": "D",
+    "explicacion": "Según la clasificación GoF (Gang of Four), Singleton es un patrón creacional (garantiza una única instancia de una clase). Composite y Proxy son patrones estructurales, e Iterator es un patrón de comportamiento.",
+    "tema_numero": 16,
+    "fuente_oficial": "https://www.inap.es/cuerpo-de-tecnicos-auxiliares-de-informatica-de-la-administracion-del-estado"
+  },
+  {
+    "numero": 55,
+    "pregunta": "En el contexto de Java EE (ahora Jakarta EE), ¿en qué paquete se encuentran las clases e interfaces de Enterprise JavaBeans?",
+    "opciones": {
+      "A": "java.ejb2",
+      "B": "javax.ejb",
+      "C": "javax.persistence.ejb",
+      "D": "java.transaction.ejb"
+    },
+    "respuesta_correcta": "B",
+    "explicacion": "En la especificación Java EE, las clases y anotaciones de Enterprise JavaBeans (EJB) se alojan en el paquete javax.ejb.",
+    "tema_numero": 16,
+    "fuente_oficial": "https://www.inap.es/cuerpo-de-tecnicos-auxiliares-de-informatica-de-la-administracion-del-estado"
+  },
+  {
+    "numero": 56,
+    "pregunta": "¿Cuál de las siguientes opciones sobre ADO.NET y los proveedores de datos del framework.NET es FALSA?",
+    "opciones": {
+      "A": "ADO.NET permite acceder a datos alojados en XML.",
+      "B": "El objeto Connection es el que proporciona conectividad con las distintas fuentes de datos.",
+      "C": "El objeto Operation permite invocar peticiones para recuperación y/o modificación de información sobre la fuente de datos.",
+      "D": "Los objetos de tipo DataSet están formados por una colección de objetos de tipo DataTable."
+    },
+    "respuesta_correcta": "C",
+    "explicacion": "En ADO.NET el objeto encargado de ejecutar comandos o consultas SQL contra la fuente de datos se denomina Command (SqlCommand, OleDbCommand, etc.), no 'Operation'.",
+    "tema_numero": 16,
+    "fuente_oficial": "https://learn.microsoft.com/es-es/dotnet/framework/data/adonet/"
+  },
+  {
+    "numero": 57,
+    "pregunta": "En Java, una variable definida con el modificador de acceso protected, es accesible:",
+    "opciones": {
+      "A": "Desde cualquier clase.",
+      "B": "Únicamente desde la clase en la que se ha definido.",
+      "C": "Únicamente desde las clases que están dentro del mismo paquete.",
+      "D": "Desde la clase en la que se ha definido, sus subclases, y desde las clases dentro del mismo paquete."
+    },
+    "respuesta_correcta": "D",
+    "explicacion": "En Java, el modificador protected otorga visibilidad dentro de la propia clase, a todas las clases pertenecientes al mismo paquete y a las subclases (incluso si están en paquetes diferentes).",
+    "tema_numero": 16,
+    "fuente_oficial": "https://www.inap.es/cuerpo-de-tecnicos-auxiliares-de-informatica-de-la-administracion-del-estado"
+  },
+  {
+    "numero": 58,
+    "pregunta": "Spring Boot es:",
+    "opciones": {
+      "A": "Un plataforma de desarrollo móvil basada en Javascript que permite desarrollo de apps multiplataforma.",
+      "B": "Una plataforma que permite el desarrollo de aplicaciones web \"autocontenidas\" que llevan embebido el contenedor de servlets.",
+      "C": "Una plataforma que permite, entre otras cosas, la conexión lógica entre bases de datos relacionales clásicas y bases de datos NOSQL.",
+      "D": "Una plataforma que permite automatizar las pruebas de software para aplicaciones con lenguaje de programación JAVA."
+    },
+    "respuesta_correcta": "B",
+    "explicacion": "Spring Boot es un framework basado en Spring que facilita la creación de aplicaciones Java autónomas y listas para producción que incrustan su propio servidor o contenedor de servlets (como Tomcat, Jetty o Undertow).",
+    "tema_numero": 16,
+    "fuente_oficial": "https://spring.io/projects/spring-boot"
+  },
+  {
+    "numero": 59,
+    "pregunta": "En un documento WSDL, ¿cómo se denomina la operación que describe un servicio en el que se recibe un mensaje pero no se responde?",
+    "opciones": {
+      "A": "One-way.",
+      "B": "Notification.",
+      "C": "Request-no response.",
+      "D": "Petition-no response."
+    },
+    "respuesta_correcta": "A",
+    "explicacion": "En WSDL (portType), los cuatro tipos de operaciones son: One-way (el endpoint recibe un mensaje sin enviar respuesta), Request-response (recibe y responde), Solicit-response (envía y recibe respuesta) y Notification (envía un mensaje sin esperar respuesta).",
+    "tema_numero": 17,
+    "fuente_oficial": "https://www.w3.org/TR/wsdl/"
+  },
+  {
+    "numero": 60,
+    "pregunta": "En cuanto a la tecnología REST utilizada para la construcción de sistemas con arquitectura orientada a servicios, indique la opción INCORRECTA:",
+    "opciones": {
+      "A": "Realiza el transporte de datos con los métodos proporcionados por HTTP, como GET, POST, PUT, DELETE y PATCH.",
+      "B": "Utiliza los códigos de respuesta nativos de HTTP como 200, 204, 404 y 409.",
+      "C": "En un sistema REST cada recurso es direccionable a través de su URI.",
+      "D": "A pesar de la gran variedad de tipos de datos que podemos mandar con REST, no es posible utilizar el formato XML."
+    },
+    "respuesta_correcta": "D",
+    "explicacion": "La afirmación D es falsa: REST es agnóstico respecto al formato de representación de los recursos y soporta perfectamente XML (application/xml), JSON (application/json), texto plano, HTML, etc.",
+    "tema_numero": 17,
+    "fuente_oficial": "https://www.inap.es/cuerpo-de-tecnicos-auxiliares-de-informatica-de-la-administracion-del-estado"
+  },
+  {
+    "numero": 61,
+    "pregunta": "¿Cuál de los siguientes NO es un elemento en el esqueleto base de un mensaje SOAP 1.2?",
+    "opciones": {
+      "A": "Envelope",
+      "B": "Header",
+      "C": "Body",
+      "D": "Title"
+    },
+    "respuesta_correcta": "D",
+    "explicacion": "Un mensaje SOAP 1.2 se compone del elemento raíz Envelope, que contiene un elemento opcional Header, un elemento obligatorio Body y, dentro de Body en caso de error, un elemento Fault. No existe el elemento Title.",
+    "tema_numero": 17,
+    "fuente_oficial": "https://www.w3.org/TR/soap12/"
+  },
+  {
+    "numero": 62,
+    "pregunta": "En Python 3.7, indique qué resultado se obtiene al ejecutar print(\"Java\"*4+\"Linux\")",
+    "opciones": {
+      "A": "Java4Linux",
+      "B": "Devuelve un error de sintaxis.",
+      "C": "Genera excepción, por tipo de operando no soportado.",
+      "D": "JavaJavaJavaJavaLinux"
+    },
+    "respuesta_correcta": "D",
+    "explicacion": "En Python, el operador * aplicado entre una cadena de texto y un entero repite la cadena ese número de veces ('Java'*4 -> 'JavaJavaJavaJava'), y el operador + concatena cadenas, produciendo 'JavaJavaJavaJavaLinux'.",
+    "tema_numero": 16,
+    "fuente_oficial": "https://docs.python.org/3/"
+  },
+  {
+    "numero": 63,
+    "pregunta": "¿Cuál de las siguientes opciones representa una de las nuevas etiquetas introducidas por HTML5?",
+    "opciones": {
+      "A": "<progress>",
+      "B": "<socialmedia>",
+      "C": "<blog>",
+      "D": "<navigation>"
+    },
+    "respuesta_correcta": "A",
+    "explicacion": "La etiqueta <progress> fue introducida en HTML5 para representar el progreso de finalización de una tarea. Las etiquetas <socialmedia>, <blog> y <navigation> (en HTML5 es <nav>) no existen en la especificación.",
+    "tema_numero": 17,
+    "fuente_oficial": "https://html.spec.whatwg.org/"
+  },
+  {
+    "numero": 64,
+    "pregunta": "Considerando como premisa la existencia del archivo foto.jpg en la misma ubicación que el archivo que contiene el código HTML indicado a continuación, ¿qué mostraría en pantalla el siguiente código? <a href=\"https://www.boe.es\"><img src=\"foto.jpg\" alt=\"Acceso al BOE\"/></a>",
+    "opciones": {
+      "A": "Mostraría la imagen foto.jpg siendo esta un hipervínculo a la página https://www.boe.es",
+      "B": "Mostraría el texto \"Acceso al BOE\" siendo este un hipervínculo a la página https://www.boe.es",
+      "C": "Mostraría la imagen foto.jpg y a continuación el texto \"Acceso al BOE\", siendo este un hipervínculo a la página https://www.boe.es",
+      "D": "Mostraría el texto \"Acceso al BOE\" como hipervínculo a la página https://www.boe.es y a continuación la imagen foto.jpg"
+    },
+    "respuesta_correcta": "A",
+    "explicacion": "Al estar la etiqueta <img> anidada dentro de <a href=\"https://www.boe.es\">, se renderiza la imagen foto.jpg actuando como enlace clickable. El atributo alt solo se muestra si la imagen no puede cargarse o mediante lectores de pantalla.",
+    "tema_numero": 17,
+    "fuente_oficial": "https://html.spec.whatwg.org/"
+  },
+  {
+    "numero": 65,
+    "pregunta": "Señale cual NO es una pauta del Principio Perceptible de WCAG 2.1:",
+    "opciones": {
+      "A": "Alternativas textuales: Proporcione alternativas textuales para todo contenido no textual, de manera que pueda modificarse para ajustarse a las necesidades de las personas, como por ejemplo en una letra mayor, braille, voz, símbolos o un lenguaje más simple.",
+      "B": "Distinguible: Haga más fácil para los usuarios ver y oír el contenido, incluyendo la separación entre primer plano y fondo.",
+      "C": "Contenido multimedia dependiente del tiempo: Proporcione alternativas para contenidos multimedia sincronizados dependientes del tiempo.",
+      "D": "Ataques epilépticos: No diseñar contenido que pueda causar ataques epilépticos."
+    },
+    "respuesta_correcta": "D",
+    "explicacion": "En WCAG 2.1, la pauta 2.3 ('Convulsiones y reacciones físicas' / evitar contenido que cause ataques epilépticos) pertenece al Principio 2: Operable, no al Principio 1: Perceptible (que abarca las pautas 1.1 Alternativas textuales, 1.2 Medios tempodependientes, 1.3 Adaptable y 1.4 Distinguible).",
+    "tema_numero": 17,
+    "fuente_oficial": "https://www.w3.org/TR/WCAG21/"
+  },
+  {
+    "numero": 66,
+    "pregunta": "Las pruebas cuya finalidad es verificar que los distintos componentes del sistema interactúan correctamente a través de sus interfaces se denominan:",
+    "opciones": {
+      "A": "Pruebas de artefactos.",
+      "B": "Pruebas de integración.",
+      "C": "Pruebas de interacción.",
+      "D": "Pruebas de implantación."
+    },
+    "respuesta_correcta": "B",
+    "explicacion": "Las pruebas de integración tienen como objetivo comprobar que los diferentes módulos o componentes del software, previamente probados de forma unitaria, se comunican e interactúan correctamente entre sí a través de sus interfaces.",
+    "tema_numero": 18,
+    "fuente_oficial": "https://administracionelectronica.gob.es/"
+  },
+  {
+    "numero": 67,
+    "pregunta": "Dado un proyecto git, ¿con qué comando puedo listar las etiquetas?",
+    "opciones": {
+      "A": "git tag",
+      "B": "git list-tag",
+      "C": "git rebase",
+      "D": "git -t"
+    },
+    "respuesta_correcta": "A",
+    "explicacion": "Ejecutar `git tag` (o `git tag -l`) sin argumentos lista todas las etiquetas (tags) existentes en el repositorio local de Git.",
+    "tema_numero": 18,
+    "fuente_oficial": "https://git-scm.com/docs/git-tag"
+  },
+  {
+    "numero": 68,
+    "pregunta": "La plataforma de control de versiones de Microsoft es:",
+    "opciones": {
+      "A": "CVS",
+      "B": "Trello",
+      "C": "Team Foundation Server",
+      "D": "ClearCase"
+    },
+    "respuesta_correcta": "C",
+    "explicacion": "Team Foundation Server (TFS, posteriormente renombrado a Azure DevOps Server) es la plataforma de Microsoft que proporciona control de código fuente (TFVC y Git), seguimiento de incidencias y gestión del ciclo de vida de aplicaciones.",
+    "tema_numero": 18,
+    "fuente_oficial": "https://www.inap.es/cuerpo-de-tecnicos-auxiliares-de-informatica-de-la-administracion-del-estado"
+  },
+  {
+    "numero": 69,
+    "pregunta": "Con respecto a SonarQube, señale la INCORRECTA:",
+    "opciones": {
+      "A": "Solución diseñada para realizar análisis dinámico del código fuente de manera automática.",
+      "B": "Entre las verificaciones que puede realizar está la detección de código duplicado.",
+      "C": "Obtiene diversas métricas sobre el código.",
+      "D": "Permite definir \"Quality Gates\" con las condiciones mínimas que el proyecto debe cumplir para subir a producción."
+    },
+    "respuesta_correcta": "A",
+    "explicacion": "La opción A es falsa porque SonarQube es una herramienta de análisis ESTÁTICO de código fuente (SAST / calidad del código sin ejecutar el programa), no de análisis dinámico.",
+    "tema_numero": 18,
+    "fuente_oficial": "https://docs.sonarsource.com/sonarqube/"
+  },
+  {
+    "numero": 70,
+    "pregunta": "Con respecto a las pruebas de regresión, señale la INCORRECTA:",
+    "opciones": {
+      "A": "Ante cambios sobre un componente software, ayudan a garantizar que el resto de componentes no se ve afectado.",
+      "B": "Son compatibles con las metodologías ágiles de desarrollo.",
+      "C": "Normalmente, implican la repetición de las pruebas que ya se han realizado previamente.",
+      "D": "No es posible automatizar las pruebas de regresión."
+    },
+    "respuesta_correcta": "D",
+    "explicacion": "La opción D es incorrecta: las pruebas de regresión no solo pueden automatizarse, sino que su automatización es una práctica esencial en integración continua y desarrollo ágil para ejecutarlas rápidamente tras cada cambio.",
+    "tema_numero": 18,
+    "fuente_oficial": "https://www.inap.es/cuerpo-de-tecnicos-auxiliares-de-informatica-de-la-administracion-del-estado"
+  },
+  {
+    "numero": 71,
+    "pregunta": "En Debian GNU/Linux, ¿cómo se puede obtener la versión de Linux instalada?",
+    "opciones": {
+      "A": "lsb_release -a",
+      "B": "lsb_release -x",
+      "C": "lsb_release -I",
+      "D": "lsb_release -m"
+    },
+    "respuesta_correcta": "A",
+    "explicacion": "El comando `lsb_release -a` muestra toda la información LSB (Linux Standard Base) de la distribución instalada, incluyendo distribuidor, descripción, número de versión (release) y nombre en clave (codename).",
+    "tema_numero": 13,
+    "fuente_oficial": "https://www.inap.es/cuerpo-de-tecnicos-auxiliares-de-informatica-de-la-administracion-del-estado"
+  },
+  {
+    "numero": 72,
+    "pregunta": "En relación al framework PowerShell Core de administración y configuración de sistemas Windows, indique la afirmación correcta:",
+    "opciones": {
+      "A": "Permite interactuar con el sistema operativo, pero no con otras herramientas como IIS o Exchange.",
+      "B": "Es un intérprete de comandos que devuelve y recibe texto, no objetos.",
+      "C": "No permite ciertas acciones como apagar o detener servicios o modificar registros del sistema.",
+      "D": "Es un proyecto open source y se encuentra disponible para Linux y macOS."
+    },
+    "respuesta_correcta": "D",
+    "explicacion": "PowerShell Core (basado en .NET Core) es un proyecto de código abierto (open source) y multiplataforma disponible para Windows, Linux y macOS. Además, trabaja con objetos .NET (no solo texto) y permite gestionar servicios, registro, IIS o Exchange.",
+    "tema_numero": 13,
+    "fuente_oficial": "https://learn.microsoft.com/es-es/powershell/"
+  },
+  {
+    "numero": 73,
+    "pregunta": "Señale la respuesta que refleja, de forma ordenada, la estructura jerárquica del Directorio Activo de Microsoft.",
+    "opciones": {
+      "A": "Dominio, bosque, árbol, unidad organizativa.",
+      "B": "Bosque, árbol, dominio, unidad organizativa.",
+      "C": "Unidad organizativa, dominio, bosque, árbol.",
+      "D": "Unidad organizativa, bosque, árbol, dominio."
+    },
+    "respuesta_correcta": "B",
+    "explicacion": "La jerarquía lógica de Active Directory de mayor a menor nivel es: Bosque (Forest) -> Árbol (Tree) -> Dominio (Domain) -> Unidad Organizativa (Organizational Unit, OU).",
+    "tema_numero": 13,
+    "fuente_oficial": "https://learn.microsoft.com/es-es/windows-server/identity/ad-ds/"
+  },
+  {
+    "numero": 74,
+    "pregunta": "De las siguientes, ¿cuál es una solución de virtualización?",
+    "opciones": {
+      "A": "Roundcube VM",
+      "B": "PowerVM",
+      "C": "Mattermost",
+      "D": "SlackVM"
+    },
+    "respuesta_correcta": "B",
+    "explicacion": "IBM PowerVM es una tecnología de virtualización empresarial para servidores IBM Power Systems. Roundcube es un cliente webmail y Mattermost y Slack son herramientas de mensajería colaborativa.",
+    "tema_numero": 19,
+    "fuente_oficial": "https://www.inap.es/cuerpo-de-tecnicos-auxiliares-de-informatica-de-la-administracion-del-estado"
+  },
+  {
+    "numero": 75,
+    "pregunta": "Señale la respuesta INCORRECTA con respecto a los sistemas RAID:",
+    "opciones": {
+      "A": "RAID 3 precisa al menos tres discos.",
+      "B": "RAID 0 es tolerante a fallos.",
+      "C": "RAID 1 duplica la información en discos espejo.",
+      "D": "RAID 5 distribuye la información de paridad."
+    },
+    "respuesta_correcta": "B",
+    "explicacion": "La opción B es incorrecta porque RAID 0 (striping o reparto de bandas sin paridad ni espejo) no ofrece redundancia ni tolerancia a fallos: si falla un solo disco se pierden todos los datos del conjunto.",
+    "tema_numero": 10,
+    "fuente_oficial": "https://www.inap.es/cuerpo-de-tecnicos-auxiliares-de-informatica-de-la-administracion-del-estado"
+  },
+  {
+    "numero": 76,
+    "pregunta": "En relación a la virtualización de escritorio, ¿qué opción NO es correcta?:",
+    "opciones": {
+      "A": "Implementa el escritorio como un servicio.",
+      "B": "Permite el acceso a un escritorio alojado en un servicio remoto a través de una red.",
+      "C": "Es una copia del escritorio que incluye el sistema operativo, aplicaciones y datos.",
+      "D": "VDI en modo no persistente cada usuario tiene su propia imagen de escritorio, que mantiene su configuración una vez cerrada la sesión."
+    },
+    "respuesta_correcta": "D",
+    "explicacion": "En VDI (Virtual Desktop Infrastructure) en modo NO persistente, los usuarios se conectan a escritorios genéricos procedentes de una imagen maestra común y todos los cambios realizados durante la sesión se descartan al cerrarla (es el modo persistente el que mantiene la imagen y configuración propia de cada usuario).",
+    "tema_numero": 19,
+    "fuente_oficial": "https://www.inap.es/cuerpo-de-tecnicos-auxiliares-de-informatica-de-la-administracion-del-estado"
+  },
+  {
+    "numero": 77,
+    "pregunta": "¿Cuál es el puerto por defecto usado por IMAP sobre TLS?",
+    "opciones": {
+      "A": "990",
+      "B": "991",
+      "C": "995",
+      "D": "993"
+    },
+    "respuesta_correcta": "D",
+    "explicacion": "El puerto TCP asignado por defecto por IANA para IMAPS (IMAP sobre SSL/TLS) es el 993 (mientras que IMAP sin cifrar usa el 143, POP3S usa el 995 y FTPS implícito usa el 990).",
+    "tema_numero": 20,
+    "fuente_oficial": "https://www.iana.org/assignments/service-names-port-numbers/"
+  },
+  {
+    "numero": 78,
+    "pregunta": "¿Cuál de las siguientes opciones sobre el protocolo Exchange ActiveSync es FALSA?",
+    "opciones": {
+      "A": "Está basado en los protocolos HTTP y XML.",
+      "B": "Consigue un mayor rendimiento gracias al empleo de JSON para la reducción del peso de los mensajes.",
+      "C": "Permite configuración para usar SSL entre cliente y servidor.",
+      "D": "Permite ejecutar una acción de Remote wipe (limpieza remota) para la eliminación del contenido relacionado con el servidor Exchange alojado en un dispositivo móvil."
+    },
+    "respuesta_correcta": "B",
+    "explicacion": "La afirmación B es falsa porque Exchange ActiveSync (EAS) optimiza el ancho de banda utilizando WBXML (WAP Binary XML, una representación binaria compacta de XML) sobre HTTP/HTTPS, no JSON.",
+    "tema_numero": 20,
+    "fuente_oficial": "https://learn.microsoft.com/es-es/exchange/"
+  },
+  {
+    "numero": 79,
+    "pregunta": "En el protocolo de correo electrónico POP3, el comando que permite obtener información acerca del número de mensajes del servidor y lo que ocupan en total en bytes es:",
+    "opciones": {
+      "A": "STAT",
+      "B": "RGET",
+      "C": "RETR",
+      "D": "PASS"
+    },
+    "respuesta_correcta": "A",
+    "explicacion": "En POP3 (RFC 1939), el comando STAT devuelve una línea de estado (+OK nn mm) con el número total de mensajes en el buzón y su tamaño total en octetos (bytes). RETR descarga un mensaje concreto y PASS envía la contraseña.",
+    "tema_numero": 20,
+    "fuente_oficial": "https://www.rfc-editor.org/rfc/rfc1939"
+  },
+  {
+    "numero": 80,
+    "pregunta": "¿Desde línea de comandos, en Windows 10, con los privilegios adecuados, cómo podemos cambiar la contraseña de un usuario llamado pepe?",
+    "opciones": {
+      "A": "net user --change pepe",
+      "B": "net user --passwd pepe",
+      "C": "net user pepe",
+      "D": "net user pepe *"
+    },
+    "respuesta_correcta": "D",
+    "explicacion": "En Windows, la sintaxis `net user <usuario> *` solicita de forma interactiva y oculta una nueva contraseña para el usuario indicado (en el PDF original el asterisco aparece como un símbolo/caracter tipográfico al final de la opción D).",
+    "tema_numero": 13,
+    "fuente_oficial": "https://learn.microsoft.com/es-es/windows-server/administration/windows-commands/net-user"
+  },
+  {
+    "numero": 81,
+    "pregunta": "Dentro del protocolo SNMP v3, ¿cómo se denomina a los mensajes no solicitados por el administrador SNMP que remiten los agentes cuando ocurre algún evento inesperado?",
+    "opciones": {
+      "A": "SetNextRequest",
+      "B": "Information Message",
+      "C": "Trap",
+      "D": "SetResponse"
+    },
+    "respuesta_correcta": "C",
+    "explicacion": "En SNMP, los mensajes asíncronos y no solicitados que un agente envía al gestor (NMS) para notificar un evento o anomalía se denominan Traps (además de InformRequest cuando requieren acuse de recibo).",
+    "tema_numero": 21,
+    "fuente_oficial": "https://www.rfc-editor.org/rfc/rfc3416"
+  },
+  {
+    "numero": 82,
+    "pregunta": "Señale la correcta en cuanto a los medios de transmisión:",
+    "opciones": {
+      "A": "Los medios de transmisión guiados hacen uso del interfaz radio para la transmisión de señales.",
+      "B": "En los medios de transmisión no guiados la señal queda confinada en el interior de dicho medio.",
+      "C": "En los medios de transmisión no guiados es necesario el uso de dispositivos que emitan o capten la señal.",
+      "D": "Los medios de transmisión guiados utilizan siempre sistemas de secuencia directa para ampliar el espectro."
+    },
+    "respuesta_correcta": "C",
+    "explicacion": "En los medios no guiados (inalámbricos: radio, microondas, infrarrojos), la señal se propaga libremente por el espacio y requiere antenas/transceptores que emitan y capten la radiación electromagnética.",
+    "tema_numero": 22,
+    "fuente_oficial": "https://www.inap.es/cuerpo-de-tecnicos-auxiliares-de-informatica-de-la-administracion-del-estado"
+  },
+  {
+    "numero": 83,
+    "pregunta": "Indique el protocolo que permite conocer la dirección IP asociada a una dirección MAC:",
+    "opciones": {
+      "A": "ARP",
+      "B": "BOOTP",
+      "C": "RARP",
+      "D": "LSMAC"
+    },
+    "respuesta_correcta": "C",
+    "explicacion": "RARP (Reverse Address Resolution Protocol, RFC 903) permite a un host conocer su dirección IPv4 a partir de su dirección física (MAC), realizando la operación inversa al protocolo ARP.",
+    "tema_numero": 21,
+    "fuente_oficial": "https://www.rfc-editor.org/rfc/rfc903"
+  },
+  {
+    "numero": 84,
+    "pregunta": "La herramienta del CCN-CERT dedicada al análisis automatizado de ficheros que puedan tener un comportamiento malicioso se llama:",
+    "opciones": {
+      "A": "ANA",
+      "B": "MARTA",
+      "C": "REYES",
+      "D": "GLORIA"
+    },
+    "respuesta_correcta": "B",
+    "explicacion": "MARTA (Malware Analysis and Real-Time Threat Assessment) es la plataforma/herramienta del CCN-CERT para el análisis automatizado de muestras y ficheros potencialmente maliciosos.",
+    "tema_numero": 23,
+    "fuente_oficial": "https://www.ccn-cert.cni.es/"
+  },
+  {
+    "numero": 85,
+    "pregunta": "¿Cómo se llama la causa potencial de un incidente que puede causar daños a un sistema de información o a una organización?",
+    "opciones": {
+      "A": "Amenaza",
+      "B": "Riesgo",
+      "C": "Impacto",
+      "D": "Vulnerabilidad"
+    },
+    "respuesta_correcta": "A",
+    "explicacion": "Según los glosarios de seguridad de la información (ISO/IEC 27000 y MAGERIT), una amenaza es toda causa potencial de un incidente no deseado que puede ocasionar daños a un sistema o a una organización.",
+    "tema_numero": 23,
+    "fuente_oficial": "https://www.ccn-cert.cni.es/"
+  },
+  {
+    "numero": 86,
+    "pregunta": "En relación con el segundo dividendo digital, ¿qué banda es la que necesitará ser liberada?",
+    "opciones": {
+      "A": "La banda de 700 MHz.",
+      "B": "La banda de 900 MHz.",
+      "C": "La banda de 1800 MHz.",
+      "D": "La banda de 2100 MHz."
+    },
+    "respuesta_correcta": "A",
+    "explicacion": "El Segundo Dividendo Digital consistió en la liberación de la banda de frecuencias de 700 MHz (694-790 MHz), utilizada anteriormente por la TDT, para destinarla al despliegue de redes móviles 5G.",
+    "tema_numero": 22,
+    "fuente_oficial": "https://televisiondigital.mineco.gob.es/"
+  },
+  {
+    "numero": 87,
+    "pregunta": "Indique cuál de las siguientes afirmaciones sobre RIPng es verdadera:",
+    "opciones": {
+      "A": "Es un protocolo de enrutamiento para IPv6.",
+      "B": "Está especificado en el RFC 2180.",
+      "C": "Es un protocolo basado en TCP.",
+      "D": "Usa el puerto 646."
+    },
+    "respuesta_correcta": "A",
+    "explicacion": "RIPng (RIP Next Generation, especificado en el RFC 2080) es la adaptación del protocolo de enrutamiento por vector de distancias RIP para redes IPv6, y utiliza UDP puerto 521.",
+    "tema_numero": 21,
+    "fuente_oficial": "https://www.rfc-editor.org/rfc/rfc2080"
+  },
+  {
+    "numero": 88,
+    "pregunta": "En una transmisión se envían secuencialmente dos tramas (A:0111011; B:0011100). Para incorporar un mecanismo de detección de errores se va a añadir un bit de paridad impar a cada una. ¿Cuáles serían los bits de paridad impar en cada caso?",
+    "opciones": {
+      "A": "A:0; B:0",
+      "B": "A:1; B:0",
+      "C": "A:0; B:1",
+      "D": "A:1; B:1"
+    },
+    "respuesta_correcta": "A",
+    "explicacion": "En paridad impar el número total de bits a '1' (datos + bit de paridad) debe ser impar. La trama A (0111011) tiene cinco '1' (ya es impar), luego su bit de paridad es 0. La trama B (0011100) tiene tres '1' (también es impar), luego su bit de paridad es 0.",
+    "tema_numero": 22,
+    "fuente_oficial": "https://www.inap.es/cuerpo-de-tecnicos-auxiliares-de-informatica-de-la-administracion-del-estado"
+  },
+  {
+    "numero": 89,
+    "pregunta": "Seleccione cuál de las siguientes tecnologías Ethernet está basada exclusivamente en fibra óptica multimodo con una velocidad de transmisión de 1000 Mbps:",
+    "opciones": {
+      "A": "1000BASE-ZX.",
+      "B": "1000BASE-LX.",
+      "C": "1000BASE-SX.",
+      "D": "1000BASE-T."
+    },
+    "respuesta_correcta": "C",
+    "explicacion": "El estándar IEEE 802.3z 1000BASE-SX opera sobre fibra óptica multimodo con longitud de onda corta (850 nm) hasta 550 m. 1000BASE-LX soporta tanto multimodo como monomodo, 1000BASE-ZX es monomodo de largo alcance y 1000BASE-T usa par trenzado de cobre.",
+    "tema_numero": 22,
+    "fuente_oficial": "https://www.inap.es/cuerpo-de-tecnicos-auxiliares-de-informatica-de-la-administracion-del-estado"
+  },
+  {
+    "numero": 90,
+    "pregunta": "En cuanto al modelo de interconexión de sistemas abiertos OSI, escoja la opción correcta:",
+    "opciones": {
+      "A": "Las unidades de información de la capa de transporte se denominan paquetes.",
+      "B": "Cada capa presta servicios a la capa inferior.",
+      "C": "La capa de transporte trabaja siempre con protocolos no orientados a conexión.",
+      "D": "La capa de presentación se encarga del formato de los datos que se van a intercambiar entre las aplicaciones."
+    },
+    "respuesta_correcta": "D",
+    "explicacion": "En el modelo OSI (ISO/IEC 7498-1), la capa 6 (Presentación) se ocupa de la sintaxis y semántica de la información transmitida (codificación, formato de datos, cifrado y compresión). Las PDU de transporte son segmentos, cada capa presta servicio a la superior y transporte admite protocolos orientados (TCP) y no orientados a conexión (UDP).",
+    "tema_numero": 21,
+    "fuente_oficial": "https://www.inap.es/cuerpo-de-tecnicos-auxiliares-de-informatica-de-la-administracion-del-estado"
+  },
+  {
+    "numero": 91,
+    "pregunta": "Señale la opción INCORRECTA con respecto al protocolo IPv4:",
+    "opciones": {
+      "A": "La transmisión de datos se realiza mediante datagramas (paquetes IP).",
+      "B": "Es orientado a conexión, por lo que los paquetes son tratados de forma conjunta.",
+      "C": "No es fiable, por lo que no garantiza la entrega de paquetes, ni la entrega en secuencia.",
+      "D": "En su cabecera incluye el campo Checksum."
+    },
+    "respuesta_correcta": "B",
+    "explicacion": "La opción B es incorrecta porque IPv4 (RFC 791) es un protocolo NO orientado a conexión (connectionless) y de mejor esfuerzo (best-effort), donde cada datagrama se enruta de forma independiente.",
+    "tema_numero": 21,
+    "fuente_oficial": "https://www.rfc-editor.org/rfc/rfc791"
+  },
+  {
+    "numero": 92,
+    "pregunta": "De entre las siguientes opciones de direcciones IPv4, ¿cuáles son dos direcciones asignables a dos host en distintas redes?",
+    "opciones": {
+      "A": "190.11.255.255 y 190.10.30.40",
+      "B": "19.24.48.35 y 19.132.250.35",
+      "C": "246.2.8.44 y 246.2.240.3",
+      "D": "213.45.128.8 y 213.45.126.74"
+    },
+    "respuesta_correcta": "D",
+    "explicacion": "En direccionamiento con clase (classful): 213.45.128.8 y 213.45.126.74 son direcciones de Clase C (/24) válidas para hosts y pertenecen a redes distintas (213.45.128.0 y 213.45.126.0). En A, 190.11.255.255 es dirección de broadcast de Clase B; en B, ambas pertenecen a la misma red Clase A (19.0.0.0/8); y en C, 246.x.x.x pertenece a Clase E (experimental, no asignable a hosts).",
+    "tema_numero": 21,
+    "fuente_oficial": "https://www.inap.es/cuerpo-de-tecnicos-auxiliares-de-informatica-de-la-administracion-del-estado"
+  },
+  {
+    "numero": 93,
+    "pregunta": "¿Cuál de las siguientes afirmaciones sobre HTTP/2 es correcta?",
+    "opciones": {
+      "A": "Es un protocolo binario, a diferencia de HTTP 1.1",
+      "B": "El identificador h2 se refiere a HTTP/2 sobre TCP en texto plano.",
+      "C": "El identificador h2c se refiere a HTTP/2 sobre TLS.",
+      "D": "Está definido en RFC 7543."
+    },
+    "respuesta_correcta": "A",
+    "explicacion": "HTTP/2 (definido en el RFC 7540) utiliza un entramado binario en lugar de texto plano como HTTP/1.1. Además, 'h2' identifica HTTP/2 sobre TLS y 'h2c' HTTP/2 en texto claro sobre TCP.",
+    "tema_numero": 20,
+    "fuente_oficial": "https://www.rfc-editor.org/rfc/rfc7540"
+  },
+  {
+    "numero": 94,
+    "pregunta": "De acuerdo al RFC 8446, ¿cuál de las siguientes opciones NO representa uno de los tipos de mensajes mediante los que TLS v 1.3 negocia los parámetros de seguridad de la conexión?",
+    "opciones": {
+      "A": "ServerHello",
+      "B": "HelloRequest",
+      "C": "HelloRetryRequest",
+      "D": "ClientHello"
+    },
+    "respuesta_correcta": "B",
+    "explicacion": "En TLS 1.3 (RFC 8446) se eliminó la renegociación de sesiones de TLS 1.2 y con ella el mensaje HelloRequest. Los mensajes de negociación inicial en TLS 1.3 son ClientHello, ServerHello y HelloRetryRequest.",
+    "tema_numero": 23,
+    "fuente_oficial": "https://www.rfc-editor.org/rfc/rfc8446"
+  },
+  {
+    "numero": 95,
+    "pregunta": "¿Cuál de los siguientes protocolos NO tiene relación directa con la telefonía IP?",
+    "opciones": {
+      "A": "H.323",
+      "B": "SIP",
+      "C": "NETCDF",
+      "D": "RTP"
+    },
+    "respuesta_correcta": "C",
+    "explicacion": "NetCDF (Network Common Data Form) es un formato de archivo y conjunto de bibliotecas para datos científicos multidimensionales, sin relación con VoIP. H.323, SIP y RTP son protocolos fundamentales de telefonía IP.",
+    "tema_numero": 22,
+    "fuente_oficial": "https://www.inap.es/cuerpo-de-tecnicos-auxiliares-de-informatica-de-la-administracion-del-estado"
+  },
+  {
+    "numero": 96,
+    "pregunta": "Señale cuál de las siguientes descripciones se corresponde con la amenaza denominada \"Clickjacking\":",
+    "opciones": {
+      "A": "Un usuario malicioso puede ejecutar comandos en el sistema operativo host.",
+      "B": "Un usuario malicioso intenta acceder a partes del sistema de ficheros del servidor web a los que no debería tener acceso.",
+      "C": "Un usuario malicioso secuestra las pulsaciones de ratón dirigidas a un sitio aparentemente inocente y las redirige a otro sitio, engañando a usuarios de Internet.",
+      "D": "Inundación de peticiones no legítimas a un servidor de manera que se interrumpa el acceso a usuarios legítimos."
+    },
+    "respuesta_correcta": "C",
+    "explicacion": "El Clickjacking (secuestro de clics o UI redressing) consiste en superponer capas o iframes transparentes sobre una página aparentemente legítima para engañar al usuario y hacer que haga clic en elementos ocultos de otro sitio sin su consentimiento.",
+    "tema_numero": 23,
+    "fuente_oficial": "https://owasp.org/www-community/attacks/Clickjacking"
+  },
+  {
+    "numero": 97,
+    "pregunta": "De entre las siguientes afirmaciones relacionadas con el uso de cortafuegos, seleccione la afirmación correcta:",
+    "opciones": {
+      "A": "Un cortafuegos DPI permite una inspección profunda del contenido completo del paquete.",
+      "B": "Los cortafuegos de tipo stateless guardan información de las sesiones a las que pertenecen los paquetes.",
+      "C": "Los cortafuegos de tipo stateful no guardan información de las sesiones a las que pertenecen los paquetes.",
+      "D": "Los cortafuegos de próxima generación no incorporan funciones de NAT ni VPN para aligerar su carga."
+    },
+    "respuesta_correcta": "B",
+    "explicacion": "Nota: En la plantilla oficial definitiva del INAP para la convocatoria 2018-TAI-LI consta como válida la opción B (pese a que conceptualmente los cortafuegos stateful son los que mantienen estado de sesión y los DPI realizan inspección profunda de paquetes).",
+    "tema_numero": 23,
+    "fuente_oficial": "https://www.inap.es/cuerpo-de-tecnicos-auxiliares-de-informatica-de-la-administracion-del-estado"
+  },
+  {
+    "numero": 98,
+    "pregunta": "¿Cuál de las siguientes opciones es cierta con respecto a los protocolos IPSec, PPTP y OpenVPN?",
+    "opciones": {
+      "A": "IPSec utiliza dos protocolos de seguridad (AH y ESK) y un protocolo de gestión de claves (IKE).",
+      "B": "El protocolo OpenVPN no es compatible con IPSec, IKE, PPTP y L2TP.",
+      "C": "El protocolo PPTP es el que ofrece un nivel de encriptación más fuerte, pero precisa de un esfuerzo elevado para su configuración.",
+      "D": "Los tres protocolos protegen las comunicaciones a nivel 2 de la pila OSI."
+    },
+    "respuesta_correcta": "B",
+    "explicacion": "OpenVPN utiliza su propio protocolo personalizado basado en SSL/TLS y no es compatible directamente con IPsec, IKE, PPTP ni L2TP. Además, en A el protocolo de IPsec es ESP (no ESK), PPTP tiene cifrado débil e IPsec opera en capa 3 (red).",
+    "tema_numero": 23,
+    "fuente_oficial": "https://www.inap.es/cuerpo-de-tecnicos-auxiliares-de-informatica-de-la-administracion-del-estado"
+  },
+  {
+    "numero": 99,
+    "pregunta": "De entre los siguientes, ¿qué dispositivo utiliza tablas de encaminamiento?",
+    "opciones": {
+      "A": "Un router.",
+      "B": "Un hub.",
+      "C": "Un media converter.",
+      "D": "Un switch."
+    },
+    "respuesta_correcta": "A",
+    "explicacion": "Un router (encaminador) opera en la capa 3 (red) del modelo OSI y utiliza tablas de encaminamiento (routing tables) para determinar la mejor ruta hacia las redes de destino.",
+    "tema_numero": 21,
+    "fuente_oficial": "https://www.inap.es/cuerpo-de-tecnicos-auxiliares-de-informatica-de-la-administracion-del-estado"
+  },
+  {
+    "numero": 100,
+    "pregunta": "¿Cuál de las siguientes opciones representa el nombre de los paquetes que utiliza el protocolo STP para determinar la topología de la red y evitar la aparición de bucles en redes de datos?",
+    "opciones": {
+      "A": "BPDUs (Bridge Protocol Data Units)",
+      "B": "SPDUs (Spanning Protocol Data Units)",
+      "C": "TPDUs (Tree Protocol Data Units)",
+      "D": "SPDUs (Switch Protocol Data Units)"
+    },
+    "respuesta_correcta": "A",
+    "explicacion": "El protocolo Spanning Tree (STP, IEEE 802.1D) intercambia tramas de control denominadas BPDUs (Bridge Protocol Data Units) entre los switches/puentes para elegir el puente raíz y bloquear puertos redundantes evitando bucles de nivel 2.",
+    "tema_numero": 22,
+    "fuente_oficial": "https://www.inap.es/cuerpo-de-tecnicos-auxiliares-de-informatica-de-la-administracion-del-estado"
+  },
+  {
+    "numero": 101,
+    "pregunta": "[Reserva 1] En Java, el operador == es:",
+    "opciones": {
+      "A": "Un operador aritmético.",
+      "B": "Un operador relacional.",
+      "C": "Un operador de asignación.",
+      "D": "Un operador a nivel de bit."
+    },
+    "respuesta_correcta": "B",
+    "explicacion": "En Java, el operador `==` es un operador relacional (o de comparación de igualdad) que evalúa si dos valores primitivos son iguales o si dos referencias apuntan al mismo objeto en memoria, devolviendo un boolean.",
+    "tema_numero": 16,
+    "fuente_oficial": "https://docs.oracle.com/javase/tutorial/java/nutsandbolts/operators.html"
+  },
+  {
+    "numero": 102,
+    "pregunta": "[Reserva 2] El estándar de accesibilidad para productos y servicios TIC que aplica a las Administraciones Públicas españolas es:",
+    "opciones": {
+      "A": "UNE-EN 301549:2019",
+      "B": "UNE-EN 301341:2019",
+      "C": "UNE-EN 301876:2019",
+      "D": "UNE-EN 301803:2019"
+    },
+    "respuesta_correcta": "A",
+    "explicacion": "La norma UNE-EN 301549 establece los requisitos de accesibilidad aplicables a productos y servicios TIC en Europa y en las Administraciones Públicas españolas (en el marco del Real Decreto 1112/2018).",
+    "tema_numero": 17,
+    "fuente_oficial": "https://administracionelectronica.gob.es/"
+  },
+  {
+    "numero": 103,
+    "pregunta": "[Reserva 3] ¿Cuál de las siguientes afirmaciones es correcta?",
+    "opciones": {
+      "A": "L2TP se refiere a Layer 2 Tunneling Protocol.",
+      "B": "IKEv2 se refiere a Internet Key Extended Protocol Version 2.",
+      "C": "ESP se refiere a Enhanced Security Payload.",
+      "D": "SSTP se refiere a Secure System Transport Protocol."
+    },
+    "respuesta_correcta": "A",
+    "explicacion": "L2TP corresponde a Layer 2 Tunneling Protocol (RFC 2661). Las demás siglas son incorrectas: IKEv2 es Internet Key Exchange v2, ESP es Encapsulating Security Payload y SSTP es Secure Socket Tunneling Protocol.",
+    "tema_numero": 23,
+    "fuente_oficial": "https://www.rfc-editor.org/rfc/rfc2661"
+  },
+  {
+    "numero": 104,
+    "pregunta": "[Reserva 4] El control de la potestad reglamentaria y la legalidad de la actuación administrativa, así como el sometimiento de ésta a los fines que la justifican, corresponde:",
+    "opciones": {
+      "A": "Al Gobierno.",
+      "B": "Al Ministro competente por razón de la materia.",
+      "C": "A los Tribunales.",
+      "D": "A las Cortes Generales."
+    },
+    "respuesta_correcta": "C",
+    "explicacion": "El artículo 106.1 de la Constitución Española establece literalmente que los Tribunales controlan la potestad reglamentaria y la legalidad de la actuación administrativa, así como el sometimiento de ésta a los fines que la justifican.",
+    "tema_numero": 3,
+    "fuente_oficial": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229"
+  },
+  {
+    "numero": 105,
+    "pregunta": "[Reserva 5] De entre las siguientes, señale cuál NO es una regla de CODD del modelo relacional de Bases de Datos:",
+    "opciones": {
+      "A": "Regla del acceso garantizado.",
+      "B": "Regla del tratamiento sistemático de valores nulos.",
+      "C": "Regla de la cardinalidad de las entidades.",
+      "D": "Regla de la independencia de la distribución."
+    },
+    "respuesta_correcta": "C",
+    "explicacion": "Entre las 12 reglas de Codd (numeradas de la 0 a la 12) figuran la regla del acceso garantizado (regla 2), el tratamiento sistemático de valores nulos (regla 3) y la independencia de la distribución (regla 11). No existe ninguna regla llamada 'de la cardinalidad de las entidades'.",
+    "tema_numero": 14,
+    "fuente_oficial": "https://www.inap.es/cuerpo-de-tecnicos-auxiliares-de-informatica-de-la-administracion-del-estado"
+  }
+]

@@ -1,1 +1,1892 @@
-[]
+[
+  {
+    "numero": 1,
+    "pregunta": "En relación a los derechos y deberes de los ciudadanos, el artículo 30 de la Constitución Española indica que:",
+    "opciones": {
+      "A": "Mediante ley podrán ser de obligado cumplimiento los deberes de los ciudadanos en los casos de grave riesgo, catástrofe o calamidad pública.",
+      "B": "Mediante Real Decreto podrán ser de obligado cumplimiento los deberes de los ciudadanos en los casos de grave riesgo, catástrofe o calamidad pública.",
+      "C": "Mediante ley podrán eliminarse los deberes de los ciudadanos en los casos de grave riesgo, catástrofe o calamidad pública.",
+      "D": "Mediante ley podrán regularse los deberes de los ciudadanos en los casos de grave riesgo, catástrofe o calamidad pública."
+    },
+    "respuesta_correcta": "D",
+    "explicacion": "El artículo 30.4 de la Constitución Española establece textualmente que mediante ley podrán regularse los deberes de los ciudadanos en los casos de grave riesgo, catástrofe o calamidad pública.",
+    "tema_numero": 1,
+    "fuente_oficial": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229"
+  },
+  {
+    "numero": 2,
+    "pregunta": "Según el artículo 62 de la Constitución Española, ¿a quién corresponde expedir los decretos acordados en el Consejo de Ministros?",
+    "opciones": {
+      "A": "Al Rey.",
+      "B": "Al Presidente del Gobierno.",
+      "C": "Al titular del Ministerio de la Presidencia.",
+      "D": "Al Presidente de la Mesa del Congreso."
+    },
+    "respuesta_correcta": "A",
+    "explicacion": "El artículo 62.f) de la Constitución Española dispone que corresponde al Rey expedir los decretos acordados en el Consejo de Ministros, conferir los empleos civiles y militares y conceder honores y distinciones con arreglo a las leyes.",
+    "tema_numero": 2,
+    "fuente_oficial": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229"
+  },
+  {
+    "numero": 3,
+    "pregunta": "Según el artículo 159 de la Constitución Española, el Tribunal Constitucional se compone de:",
+    "opciones": {
+      "A": "Doce miembros nombrados por el Rey; de ellos, tres serán a propuesta del Congreso por mayoría de tres quintos de sus miembros.",
+      "B": "Doce miembros nombrados por el Rey; de ellos, cuatro serán a propuesta del Congreso por mayoría de tres quintos de sus miembros.",
+      "C": "Dieciséis miembros nombrados por el Rey; de ellos, cuatro serán a propuesta del Congreso por mayoría de tres quintos de sus miembros.",
+      "D": "Dieciséis miembros nombrados por el Rey; de ellos, tres serán a propuesta del Congreso por mayoría de tres quintos de sus miembros."
+    },
+    "respuesta_correcta": "B",
+    "explicacion": "Conforme al artículo 159.1 de la Constitución Española, el Tribunal Constitucional se compone de 12 miembros nombrados por el Rey; de ellos, cuatro a propuesta del Congreso por mayoría de tres quintos de sus miembros, cuatro a propuesta del Senado por idéntica mayoría, dos a propuesta del Gobierno y dos a propuesta del Consejo General del Poder Judicial.",
+    "tema_numero": 2,
+    "fuente_oficial": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229"
+  },
+  {
+    "numero": 4,
+    "pregunta": "Según el artículo 68 de la Constitución Española, indique de cuántos diputados se compone el Congreso:",
+    "opciones": {
+      "A": "De un mínimo de 250 y de un máximo de 350.",
+      "B": "De un mínimo de 300 y de un máximo de 400.",
+      "C": "De un mínimo de 300 y de un máximo de 350.",
+      "D": "De un mínimo de 350 y de un máximo de 400."
+    },
+    "respuesta_correcta": "B",
+    "explicacion": "El artículo 68.1 de la Constitución Española establece que el Congreso se compone de un mínimo de 300 y un máximo de 400 Diputados, elegidos por sufragio universal, libre, igual, directo y secreto (siendo actualmente 350 según la LOREG).",
+    "tema_numero": 2,
+    "fuente_oficial": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229"
+  },
+  {
+    "numero": 5,
+    "pregunta": "Según se expone en el artículo 113 de la Constitución Española, la moción de censura deberá ser propuesta por:",
+    "opciones": {
+      "A": "Al menos la décima parte de los Diputados.",
+      "B": "Al menos un veinte por ciento de los Diputados.",
+      "C": "Al menos la décima parte de cada una de las Cámaras.",
+      "D": "Al menos 20 Diputados y 20 Senadores."
+    },
+    "respuesta_correcta": "A",
+    "explicacion": "El artículo 113.2 de la Constitución Española dispone que la moción de censura deberá ser propuesta al menos por la décima parte de los Diputados, y habrá de incluir un candidato a la Presidencia del Gobierno.",
+    "tema_numero": 3,
+    "fuente_oficial": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229"
+  },
+  {
+    "numero": 6,
+    "pregunta": "¿Cuál de los siguientes NO es uno de los 17 Objetivos de Desarrollo Sostenibles de la Agenda 2030?",
+    "opciones": {
+      "A": "Hambre cero.",
+      "B": "Educación de calidad.",
+      "C": "Aguas residuales y saneamiento.",
+      "D": "Trabajo decente y crecimiento económico."
+    },
+    "respuesta_correcta": "C",
+    "explicacion": "El ODS 6 de la Agenda 2030 se denomina 'Agua limpia y saneamiento', no 'Aguas residuales y saneamiento'. Hambre cero (ODS 2), Educación de calidad (ODS 4) y Trabajo decente y crecimiento económico (ODS 8) sí son denominaciones oficiales.",
+    "tema_numero": 4,
+    "fuente_oficial": "https://www.un.org/sustainabledevelopment/es/objetivos-de-desarrollo-sostenible/"
+  },
+  {
+    "numero": 7,
+    "pregunta": "Según la Ley 19/2013, de transparencia, acceso a la información pública y buen gobierno, ¿cuál de los siguientes NO es miembro de la Comisión de Transparencia y Buen Gobierno?",
+    "opciones": {
+      "A": "Un Diputado.",
+      "B": "Un representante de la Subsecretaria de Estado de Administraciones Públicas.",
+      "C": "Un representante del Defensor del Pueblo.",
+      "D": "Un representante de la Autoridad Independiente de Responsabilidad Fiscal."
+    },
+    "respuesta_correcta": "B",
+    "explicacion": "El artículo 36.2 de la Ley 19/2013 establece que la Comisión de Transparencia y Buen Gobierno estará compuesta por el Presidente del Consejo, un Diputado, un Senador, un representante del Tribunal de Cuentas, uno del Defensor del Pueblo, uno de la AEPD, uno de la Secretaría de Estado de Administraciones Públicas (no 'Subsecretaria de Estado') y uno de la AIReF.",
+    "tema_numero": 4,
+    "fuente_oficial": "https://www.boe.es/buscar/act.php?id=BOE-A-2013-12887"
+  },
+  {
+    "numero": 8,
+    "pregunta": "Indique cuál es el Título de la Constitución Española relativo a la Organización Territorial del Estado:",
+    "opciones": {
+      "A": "Título IV.",
+      "B": "Título VI.",
+      "C": "Título VIII.",
+      "D": "Título X."
+    },
+    "respuesta_correcta": "C",
+    "explicacion": "El Título VIII de la Constitución Española (artículos 137 a 158) lleva por rúbrica 'De la Organización Territorial del Estado'.",
+    "tema_numero": 3,
+    "fuente_oficial": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229"
+  },
+  {
+    "numero": 9,
+    "pregunta": "De acuerdo con el artículo 103.1 de la Constitución Española, la Administración Pública sirve con objetividad los intereses generales y actúa de acuerdo con los principios de:",
+    "opciones": {
+      "A": "Eficacia, eficiencia, descentralización, desconcentración y cooperación, con sometimiento pleno a la Ley y al Derecho.",
+      "B": "Eficacia, jerarquía, descentralización, desconcentración y coordinación, con sometimiento pleno a la ley y al Derecho.",
+      "C": "Eficacia, jerarquía, descentralización, concentración y coordinación, con sometimiento pleno al ordenamiento jurídico.",
+      "D": "Eficacia, jerarquía, descentralización, desconcentración y cooperación, con sometimiento pleno a la Ley y al Derecho."
+    },
+    "respuesta_correcta": "B",
+    "explicacion": "El artículo 103.1 de la Constitución Española establece literalmente que la Administración Pública sirve con objetividad los intereses generales y actúa de acuerdo con los principios de eficacia, jerarquía, descentralización, desconcentración y coordinación, con sometimiento pleno a la ley y al Derecho.",
+    "tema_numero": 3,
+    "fuente_oficial": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229"
+  },
+  {
+    "numero": 10,
+    "pregunta": "Según lo establecido en el artículo 82 de la Constitución Española, cuando se trate de refundir varios textos legales en uno solo, la delegación legislativa de las Cortes Generales en el Gobierno deberá otorgarse mediante:",
+    "opciones": {
+      "A": "Una Ley de Bases.",
+      "B": "Una Ley Orgánica.",
+      "C": "Una Ley Ordinaria.",
+      "D": "Un Decreto Legislativo."
+    },
+    "respuesta_correcta": "C",
+    "explicacion": "El artículo 82.2 de la Constitución Española dispone que la delegación legislativa deberá otorgarse mediante una ley de bases cuando su objeto sea la formación de textos articulados o por una ley ordinaria cuando se trate de refundir varios textos legales en uno solo.",
+    "tema_numero": 2,
+    "fuente_oficial": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229"
+  },
+  {
+    "numero": 11,
+    "pregunta": "En el artículo 51 de la Ley Orgánica 3/2007, para la igualdad efectiva de mujeres y hombres, se definen criterios de actuación de las Administraciones públicas. ¿Cuál de los siguientes es uno de ellos?",
+    "opciones": {
+      "A": "Facilitar la conciliación de la vida familiar y laboral, sin menoscabo de la formación profesional y acción social.",
+      "B": "Fomentar la participación en igualdad, tanto en el acceso al empleo público como a lo largo de la carrera profesional.",
+      "C": "Establecer medidas cautelares de protección frente al acoso sexual.",
+      "D": "Establecer medidas efectivas para eliminar cualquier discriminación retributiva, directa o indirecta, por razón de sexo."
+    },
+    "respuesta_correcta": "D",
+    "explicacion": "El artículo 51.d) de la Ley Orgánica 3/2007 incluye literalmente entre los criterios de actuación de las Administraciones Públicas el de 'Establecer medidas efectivas para eliminar cualquier discriminación retributiva, directa o indirecta, por razón de sexo'.",
+    "tema_numero": 6,
+    "fuente_oficial": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-6115"
+  },
+  {
+    "numero": 12,
+    "pregunta": "Según el artículo 8 de la Ley Orgánica 3/2007, para la igualdad efectiva de mujeres y hombres, todo trato desfavorable a las mujeres relacionado con el embarazo o la maternidad constituye:",
+    "opciones": {
+      "A": "Discriminación indirecta por razón de sexo.",
+      "B": "Discriminación directa por razón de sexo.",
+      "C": "Discriminación por asociación en razón de sexo.",
+      "D": "Discriminación maternal por razón de sexo."
+    },
+    "respuesta_correcta": "B",
+    "explicacion": "El artículo 8 de la Ley Orgánica 3/2007 dispone expresamente que todo trato desfavorable a las mujeres relacionado con el embarazo o la maternidad constituye discriminación directa por razón de sexo.",
+    "tema_numero": 6,
+    "fuente_oficial": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-6115"
+  },
+  {
+    "numero": 13,
+    "pregunta": "Según el artículo 26 de la Ley 39/2006, de Promoción de la Autonomía Personal y Atención a las personas en situación de dependencia, señale la opción correcta en relación a la clasificación de los grados de dependencia:",
+    "opciones": {
+      "A": "Grado I. Dependencia moderada: cuando la persona necesita ayuda para realizar varias actividades básicas de la vida diaria, al menos una vez al día o tiene necesidades de apoyo intermitente o limitado para su autonomía personal.",
+      "B": "Grado II. Gran dependencia: cuando la persona necesita ayuda para realizar varias actividades básicas de la vida diaria una o dos veces al día, pero no quiere el apoyo permanente de un cuidador o tiene necesidades de apoyo extenso para su autonomía personal.",
+      "C": "Grado III. Dependencia total: cuando la persona necesita ayuda para realizar varias actividades básicas de la vida diaria varias veces al día y, por su pérdida total de autonomía necesita el apoyo indispensable y continuo de otra persona o tiene necesidades de apoyo generalizado para su autonomía personal.",
+      "D": "Grado IV. Dependencia máxima: cuando la persona necesita constantemente ayuda para realizar cualquier actividad básica de la vida diaria."
+    },
+    "respuesta_correcta": "A",
+    "explicacion": "El artículo 26.1 de la Ley 39/2006 clasifica la situación de dependencia en tres grados: Grado I (Dependencia moderada, definida literalmente como indica la opción A), Grado II (Dependencia severa, no gran dependencia) y Grado III (Gran dependencia, no dependencia total).",
+    "tema_numero": 6,
+    "fuente_oficial": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-21990"
+  },
+  {
+    "numero": 14,
+    "pregunta": "En relación al DNIe v3.0, indique la respuesta correcta:",
+    "opciones": {
+      "A": "Contiene dos certificados electrónicos de componentes: uno de Autenticación y otro de Firma.",
+      "B": "La renovación de los certificados incluidos en la tarjeta del DNI electrónico puede realizarse en los Puntos de Actualización del DNIe y a través de Internet.",
+      "C": "Actualmente, los certificados electrónicos de Autenticación y de Firma Electrónica que contiene tienen un plazo de validez de 24 meses.",
+      "D": "El PIN debe tener un mínimo de 8 caracteres y un máximo de 12."
+    },
+    "respuesta_correcta": "C",
+    "explicacion": "En el momento de celebración de la convocatoria (y conforme a la normativa del DNIe aplicable entonces, antes de la ampliación posterior a 60 meses), los certificados electrónicos de Autenticación y Firma del DNIe 3.0 tenían un periodo de validez de 24 meses y su renovación exigía presencia física en un Punto de Actualización (PAD), no por Internet.",
+    "tema_numero": 7,
+    "fuente_oficial": "https://www.dnielectronico.es/"
+  },
+  {
+    "numero": 15,
+    "pregunta": "La nueva Agenda Digital \"España Digital 2025\" recoge un conjunto de medidas, reformas e inversiones. ¿En cuántos ejes se articulan estas medidas?",
+    "opciones": {
+      "A": "6",
+      "B": "9",
+      "C": "12",
+      "D": "10"
+    },
+    "respuesta_correcta": "D",
+    "explicacion": "El plan 'España Digital 2025', presentado en julio de 2020, se estructura en 10 ejes estratégicos (conectividad digital, impulso del 5G, competencias digitales, ciberseguridad, transformación digital del sector público, digitalización de la empresa, etc.).",
+    "tema_numero": 7,
+    "fuente_oficial": "https://administracionelectronica.gob.es/"
+  },
+  {
+    "numero": 16,
+    "pregunta": "¿Qué algoritmos criptográficos soporta el DNIe v3.0?",
+    "opciones": {
+      "A": "RSA, PGP y Blowfish.",
+      "B": "RC5 y algoritmo de hash MD5.",
+      "C": "ElGamal, algoritmo de hash MD5 y cifrado simétrico Triple DES.",
+      "D": "RSA, algoritmo de hash SHA-256 y cifrado simétrico Triple DES y AES."
+    },
+    "respuesta_correcta": "D",
+    "explicacion": "El chip criptográfico del DNIe 3.0 soporta criptografía asimétrica RSA (2048 bits), funciones resumen SHA-1 y SHA-256, y algoritmos de cifrado simétrico 3DES (Triple DES) y AES.",
+    "tema_numero": 7,
+    "fuente_oficial": "https://www.dnielectronico.es/"
+  },
+  {
+    "numero": 17,
+    "pregunta": "Con respecto a la prescripción de las sanciones referidas a la Ley Orgánica 3/2018, de Protección de Datos Personales y garantía de los derechos digitales, señale cuál de estas afirmaciones es correcta:",
+    "opciones": {
+      "A": "Las sanciones por importe igual o inferior a 40.000 euros, prescriben en el plazo de diez meses.",
+      "B": "Las sanciones por importe igual o inferior a 40.000 euros, prescriben en el plazo de un año.",
+      "C": "Las sanciones por importe igual o inferior a 40.000 euros, prescriben en el plazo de dos años",
+      "D": "Las sanciones por importe igual o inferior a 40.000 euros, prescriben en el plazo de tres años."
+    },
+    "respuesta_correcta": "B",
+    "explicacion": "El artículo 78.1.a) de la LOPDGDD (LO 3/2018) establece que las sanciones por importe igual o inferior a 40.000 euros prescriben en el plazo de un año (de 40.001 a 300.000 euros a los dos años, y superiores a 300.000 euros a los tres años).",
+    "tema_numero": 8,
+    "fuente_oficial": "https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673"
+  },
+  {
+    "numero": 18,
+    "pregunta": "Señale la respuesta correcta en relación al ámbito de aplicación material del Reglamento (UE) 2016/679 en lo que respecta al tratamiento de datos personales:",
+    "opciones": {
+      "A": "Se aplica al tratamiento total o parcialmente automatizado de datos personales por parte de las autoridades competentes con fines de prevención, investigación, detección o enjuiciamiento de infracciones penales, o de ejecución de sanciones penales, incluida la de protección frente a amenazas a la seguridad pública y su prevención.",
+      "B": "Se aplica al tratamiento total o parcialmente automatizado de datos personales, así como al tratamiento no automatizado de datos personales contenidos o destinados a ser incluidos en un fichero.",
+      "C": "Se aplica al tratamiento de datos personales efectuado por una persona física en el ejercicio de actividades exclusivamente personales o domésticas.",
+      "D": "Se aplica al tratamiento total de datos personales."
+    },
+    "respuesta_correcta": "B",
+    "explicacion": "El artículo 2.1 del RGPD dispone que el Reglamento se aplica al tratamiento total o parcialmente automatizado de datos personales, así como al tratamiento no automatizado de datos personales contenidos o destinados a ser incluidos en un fichero (excluyendo actividades domésticas y el ámbito penal policial).",
+    "tema_numero": 8,
+    "fuente_oficial": "https://www.boe.es/buscar/doc.php?id=DOUE-L-2016-80807"
+  },
+  {
+    "numero": 19,
+    "pregunta": "Según el Esquema Nacional de Seguridad, ¿cuál de las siguientes medidas de seguridad afecta a la dimensión de Trazabilidad?",
+    "opciones": {
+      "A": "Copias de seguridad.",
+      "B": "Sellos de tiempo.",
+      "C": "Cifrado.",
+      "D": "Firma electrónica."
+    },
+    "respuesta_correcta": "B",
+    "explicacion": "En el Anexo II del Esquema Nacional de Seguridad (Real Decreto 3/2010), la medida de seguridad 'Sellos de tiempo' [mp.info.9] está asociada directamente a la dimensión de Trazabilidad [T] para acreditar el momento exacto en que se produjo una actuación.",
+    "tema_numero": 7,
+    "fuente_oficial": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-1330"
+  },
+  {
+    "numero": 20,
+    "pregunta": "Conforme al artículo 30 de la Ley 39/2015, de Procedimiento Administrativo Común de las Administraciones Públicas, el cómputo de plazos señalados en días, siempre que por Ley o en el Derecho de la Unión Europea no se exprese otro cómputo, se entienden como:",
+    "opciones": {
+      "A": "Días hábiles, contados a partir del día siguiente a aquel que tenga la notificación o publicación del acto de que se trate.",
+      "B": "Días hábiles, contados a partir del mismo día a aquel que tenga la notificación o publicación del acto de que se trate.",
+      "C": "Días naturales, contados a partir del día siguiente a aquel que tenga la notificación o publicación del acto de que se trate.",
+      "D": "Días naturales, contados a partir del mismo día a aquel que tenga la notificación o publicación del acto de que se trate."
+    },
+    "respuesta_correcta": "A",
+    "explicacion": "De acuerdo con los apartados 2 y 3 del artículo 30 de la Ley 39/2015, cuando los plazos se señalen por días se entiende que son hábiles (excluyendo sábados, domingos y festivos) y se contarán a partir del día siguiente a aquel en que tenga lugar la notificación o publicación del acto de que se trate.",
+    "tema_numero": 7,
+    "fuente_oficial": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565"
+  },
+  {
+    "numero": 21,
+    "pregunta": "La guía de auditoría, que identifica los requisitos a cumplir en conformidad con el Esquema Nacional de Interoperabilidad (ENI), contiene un conjunto de controles apropiados para evaluar el cumplimiento de lo previsto en el ENI, agrupados en tres categorías:",
+    "opciones": {
+      "A": "Marco organizativo, Marco operacional y Medidas de protección.",
+      "B": "Marco organizativo, Marco semántico y Marco de seguridad.",
+      "C": "Evaluación organizativa, Evaluación semántica y Evaluación temporal.",
+      "D": "Marco organizativo, Marco operacional y Medidas técnicas."
+    },
+    "respuesta_correcta": "D",
+    "explicacion": "La Guía de Auditoría del Esquema Nacional de Interoperabilidad (CCN-STIC / PAe) estructura sus controles en tres categorías: Marco organizativo, Marco operacional y Medidas técnicas (a diferencia del ENS, que emplea Medidas de protección).",
+    "tema_numero": 7,
+    "fuente_oficial": "https://administracionelectronica.gob.es/"
+  },
+  {
+    "numero": 22,
+    "pregunta": "¿Cuál de las siguientes NO es una Norma Técnica de Interoperabilidad?",
+    "opciones": {
+      "A": "Catálogo de estándares.",
+      "B": "Modelo de Datos para el intercambio de asientos entre las Entidades Registrales.",
+      "C": "Protocolo de gestión de recursos de la Administración.",
+      "D": "Expediente Electrónico."
+    },
+    "respuesta_correcta": "C",
+    "explicacion": "En la Disposición Adicional Primera del Real Decreto 4/2010 (ENI) figuran el Catálogo de estándares, el Modelo de Datos para el intercambio de asientos entre las Entidades Registrales (SICRES 3.0) y el Expediente Electrónico. No existe ninguna NTI denominada 'Protocolo de gestión de recursos de la Administración'.",
+    "tema_numero": 7,
+    "fuente_oficial": "https://www.boe.es/buscar/act.php?id=BOE-A-2010-1331"
+  },
+  {
+    "numero": 23,
+    "pregunta": "Dentro de los servicios horizontales de Administración Electrónica, indique la afirmación correcta respecto a la funcionalidad principal del producto eVisor:",
+    "opciones": {
+      "A": "Es un servicio que permite la creación de mapas interactivos para su presentación en portales web, cuadros de mando y otras aplicaciones sin necesidad de conocimientos de georreferenciación ni desarrollos adicionales.",
+      "B": "Es una aplicación web de generación de copia auténtica en papel de documentos con firma electrónica y de justificantes de firma electrónica.",
+      "C": "Es una herramienta basada en un Sistema de Información Territorial (GIS), que ofrece las funcionalidades necesarias para facilitar la gestión de la información de las Administraciones Públicas mediante la georreferenciación.",
+      "D": "Es una herramienta que ofrece el Observatorio de Accesibilidad Web para realizar el servicio de diagnóstico en línea para las Administraciones Públicas."
+    },
+    "respuesta_correcta": "B",
+    "explicacion": "eVisor es la solución horizontal de la Administración General del Estado para la generación de informes de firma electrónica y copias auténticas en papel (con Código Seguro de Verificación, CSV) a partir de documentos firmados electrónicamente.",
+    "tema_numero": 7,
+    "fuente_oficial": "https://administracionelectronica.gob.es/"
+  },
+  {
+    "numero": 24,
+    "pregunta": "¿Qué solución común permite la gestión de la nómina de empleados públicos?",
+    "opciones": {
+      "A": "SOROLLA2",
+      "B": "BADARAL",
+      "C": "NEDAES",
+      "D": "NOMINAE"
+    },
+    "respuesta_correcta": "C",
+    "explicacion": "NEDAES (Nómina Estándar Descentralizada de la Administración del Estado) es el sistema de información común para la gestión y cálculo centralizado/descentralizado de las nóminas de los empleados públicos de la AGE.",
+    "tema_numero": 7,
+    "fuente_oficial": "https://administracionelectronica.gob.es/"
+  },
+  {
+    "numero": 25,
+    "pregunta": "¿Qué es la arquitectura ARM?",
+    "opciones": {
+      "A": "Una arquitectura avanzada para microprocesadores RISC.",
+      "B": "Una arquitectura para computación en la nube, basada en el intercambio asíncrono de información entre nodos usando agentes autónomos.",
+      "C": "Una arquitectura de almacenamiento de información basada en redes de comunicaciones de fibra óptica.",
+      "D": "Una arquitectura de computación cuántica."
+    },
+    "respuesta_correcta": "A",
+    "explicacion": "ARM (Advanced RISC Machines) es una familia de arquitecturas de microprocesadores de conjunto de instrucciones reducido (RISC) de 32 y 64 bits ampliamente utilizada en dispositivos móviles, sistemas embebidos y servidores de bajo consumo.",
+    "tema_numero": 9,
+    "fuente_oficial": "https://www.inap.es/cuerpo-de-tecnicos-auxiliares-de-informatica-de-la-administracion-del-estado"
+  },
+  {
+    "numero": 26,
+    "pregunta": "Indique la velocidad máxima de transferencia del USB 4.0:",
+    "opciones": {
+      "A": "Hasta 20 Gbps.",
+      "B": "Hasta 30 Gbps.",
+      "C": "Hasta 40 Gbps.",
+      "D": "Hasta 50 Gbps."
+    },
+    "respuesta_correcta": "C",
+    "explicacion": "La especificación USB4 (basada en el protocolo Thunderbolt 3 y usando exclusivamente conector USB-C) alcanza una velocidad máxima de transferencia de hasta 40 Gbps.",
+    "tema_numero": 10,
+    "fuente_oficial": "https://www.usb.org/"
+  },
+  {
+    "numero": 27,
+    "pregunta": "Indique cuál de las siguientes es una tecnología de interfaz hardware:",
+    "opciones": {
+      "A": "Thunderbird",
+      "B": "HIT",
+      "C": "Thunderbolt",
+      "D": "RISC"
+    },
+    "respuesta_correcta": "C",
+    "explicacion": "Thunderbolt es una interfaz hardware de alta velocidad desarrollada por Intel junto con Apple para conectar periféricos externos (monitores, almacenamiento, docks) mediante buses PCIe y DisplayPort.",
+    "tema_numero": 10,
+    "fuente_oficial": "https://www.inap.es/cuerpo-de-tecnicos-auxiliares-de-informatica-de-la-administracion-del-estado"
+  },
+  {
+    "numero": 28,
+    "pregunta": "En relación con el almacenamiento, ¿qué es un SSD?",
+    "opciones": {
+      "A": "Secure System Disk. Es un sistema de almacenamiento de datos cifrado AES 128.",
+      "B": "Solid State Disk. Es un dispositivo de almacenamiento de datos que utiliza discos magnéticos.",
+      "C": "Solid State Drive. Es un dispositivo de almacenamiento de datos que utiliza memoria no volátil.",
+      "D": "Solid State Device. Es un dispositivo de almacenamiento de datos que utiliza memoria volátil."
+    },
+    "respuesta_correcta": "C",
+    "explicacion": "SSD son las siglas de Solid State Drive (unidad de estado sólido), un dispositivo de almacenamiento secundario que emplea memoria flash NAND no volátil sin partes mecánicas móviles.",
+    "tema_numero": 10,
+    "fuente_oficial": "https://www.inap.es/cuerpo-de-tecnicos-auxiliares-de-informatica-de-la-administracion-del-estado"
+  },
+  {
+    "numero": 29,
+    "pregunta": "AV1 es un:",
+    "opciones": {
+      "A": "Nuevo sistema de realidad aumentada.",
+      "B": "Nuevo sistema operativo para la IoT.",
+      "C": "Nuevo códec de vídeo.",
+      "D": "Nuevo estándar de seguridad para WiFi 6."
+    },
+    "respuesta_correcta": "C",
+    "explicacion": "AV1 (AOMedia Video 1) es un formato de codificación y códec de vídeo abierto y libre de regalías desarrollado por la Alliance for Open Media (AOMedia) como sucesor de VP9.",
+    "tema_numero": 10,
+    "fuente_oficial": "https://aomedia.org/"
+  },
+  {
+    "numero": 30,
+    "pregunta": "Si un árbol binario lo recorremos siguiendo el orden siguiente: raíz, subárbol izquierdo, subárbol derecho, ¿cuál de los siguientes tipos de recorrido estamos utilizando?",
+    "opciones": {
+      "A": "Preorden",
+      "B": "Inorden",
+      "C": "Postorden",
+      "D": "Reorden"
+    },
+    "respuesta_correcta": "A",
+    "explicacion": "El recorrido en Preorden (R-I-D) visita primero el nodo raíz, luego recorre en preorden el subárbol izquierdo y finalmente el subárbol derecho.",
+    "tema_numero": 11,
+    "fuente_oficial": "https://www.inap.es/cuerpo-de-tecnicos-auxiliares-de-informatica-de-la-administracion-del-estado"
+  },
+  {
+    "numero": 31,
+    "pregunta": "En una distribución Linux, ¿qué directorio contiene, entre otros, los ficheros de configuración tanto a nivel de componentes del sistema operativo en sí, como de los programas y aplicaciones instaladas a posteriori?",
+    "opciones": {
+      "A": "/root",
+      "B": "/bin",
+      "C": "/dev",
+      "D": "/etc"
+    },
+    "respuesta_correcta": "D",
+    "explicacion": "Según el estándar FHS (Filesystem Hierarchy Standard), el directorio /etc almacena los archivos de configuración específicos del sistema y de las aplicaciones instaladas.",
+    "tema_numero": 13,
+    "fuente_oficial": "https://www.inap.es/cuerpo-de-tecnicos-auxiliares-de-informatica-de-la-administracion-del-estado"
+  },
+  {
+    "numero": 32,
+    "pregunta": "En los sistemas Linux, si se ejecuta el comando chmod 640 para modificar los permisos de un archivo, ¿qué permisos estoy asignando?",
+    "opciones": {
+      "A": "Acceso de lectura, escritura y ejecución al propietario, acceso de lectura al grupo y ningún acceso al resto de usuarios.",
+      "B": "Acceso de lectura, escritura y ejecución al propietario, acceso de lectura y escritura al grupo, y acceso de ejecución al resto de usuarios.",
+      "C": "Acceso de lectura y escritura al propietario, acceso de lectura al grupo, y ningún acceso al resto de usuarios.",
+      "D": "Acceso de lectura y escritura al propietario, acceso de ejecución al grupo, y ningún acceso al resto de usuarios."
+    },
+    "respuesta_correcta": "C",
+    "explicacion": "En notación octal de permisos Unix/Linux: 6 = 4+2 (lectura y escritura: rw-) para el propietario; 4 (solo lectura: r--) para el grupo; y 0 (sin permisos: ---) para el resto de usuarios (-rw-r-----).",
+    "tema_numero": 13,
+    "fuente_oficial": "https://www.inap.es/cuerpo-de-tecnicos-auxiliares-de-informatica-de-la-administracion-del-estado"
+  },
+  {
+    "numero": 33,
+    "pregunta": "¿Cuál de los siguientes NO es un ORM (Mapeador Objeto-Relacional)?",
+    "opciones": {
+      "A": "ADO.NET Entity Framework",
+      "B": "Ruby Hibernation",
+      "C": "NHibernate",
+      "D": "Hibernate"
+    },
+    "respuesta_correcta": "B",
+    "explicacion": "Entity Framework (.NET), NHibernate (.NET) y Hibernate (Java) son frameworks ORM reales. 'Ruby Hibernation' es un nombre inventado (en Ruby el ORM estándar es ActiveRecord).",
+    "tema_numero": 16,
+    "fuente_oficial": "https://www.inap.es/cuerpo-de-tecnicos-auxiliares-de-informatica-de-la-administracion-del-estado"
+  },
+  {
+    "numero": 34,
+    "pregunta": "¿Cuál de las siguientes opciones NO se corresponde con una de las 12 Reglas de Codd?",
+    "opciones": {
+      "A": "Regla de la no subversión. Si el sistema ofrece una interfaz de acceso a bajo nivel, dicho acceso no se podrá usar para subvertir el sistema (por ejemplo para sortear restricciones de integridad o seguridad).",
+      "B": "Tratamiento sistemático de valores nulos. El sistema debe permitir que haya campos nulos. Se debe disponer de una representación de valores desconocidos y no aplicables diferente de los valores normales.",
+      "C": "Dependencia de la distribución. Que la base de datos se almacene o gestione de forma distribuida en varios servidores afecta al uso de la misma y a la programación de las aplicaciones de usuario.",
+      "D": "Catálogo dinámico en línea basado en el modelo relacional. El sistema debe soportar un catálogo en línea, el catálogo relacional, que da acceso a la estructura de la base de datos y que debe ser accesible a los usuarios autorizados."
+    },
+    "respuesta_correcta": "C",
+    "explicacion": "La Regla 11 de Codd se denomina 'Independencia de la distribución' (no dependencia): las aplicaciones y usuarios deben permanecer lógicamente inalterados tanto si los datos están centralizados como distribuidos en varios nodos.",
+    "tema_numero": 14,
+    "fuente_oficial": "https://www.inap.es/cuerpo-de-tecnicos-auxiliares-de-informatica-de-la-administracion-del-estado"
+  },
+  {
+    "numero": 35,
+    "pregunta": "Indique la definición correcta en referencia a los diagramas de flujo de datos de Métrica v3:",
+    "opciones": {
+      "A": "Almacén de datos: representa la información en movimiento utilizada por el sistema.",
+      "B": "Proceso de control: representa procesos que coordinan y sincronizan las actividades de otros procesos del diagrama de flujo de datos.",
+      "C": "Flujo de control: representa el flujo entre dos procesos de control.",
+      "D": "Flujo de datos: representa el movimiento de los datos, y establece la comunicación entre dos almacenes."
+    },
+    "respuesta_correcta": "B",
+    "explicacion": "Según la técnica DFD de Métrica v3, un proceso de control coordina y sincroniza las actividades de otros procesos del diagrama (especialmente en sistemas de tiempo real). El almacén representa información en reposo y dos almacenes nunca pueden comunicarse directamente mediante un flujo de datos sin un proceso intermedio.",
+    "tema_numero": 15,
+    "fuente_oficial": "https://administracionelectronica.gob.es/"
+  },
+  {
+    "numero": 36,
+    "pregunta": "Una tabla se encuentra en Tercera Forma Normal (3FN) si:",
+    "opciones": {
+      "A": "Está en 2FN y todo atributo que no forma parte de una clave candidata depende de ella al completo.",
+      "B": "Está en 2FN y no existe ninguna dependencia transitiva de atributos no principales respecto de las claves.",
+      "C": "Está en 2FN y no existen relaciones de dependencia de reunión no triviales que no se generen desde las claves.",
+      "D": "Está en 2FN y los atributos que no forman parte de ninguna clave dependen de la clave principal."
+    },
+    "respuesta_correcta": "B",
+    "explicacion": "Una relación está en Tercera Forma Normal (3FN) cuando cumple los requisitos de la Segunda Forma Normal (2FN) y ningún atributo no principal (no primo) depende transitivamente de ninguna clave candidata.",
+    "tema_numero": 14,
+    "fuente_oficial": "https://www.inap.es/cuerpo-de-tecnicos-auxiliares-de-informatica-de-la-administracion-del-estado"
+  },
+  {
+    "numero": 37,
+    "pregunta": "Según Métrica v3, en la teoría de la normalización se define el término de Dependencia Funcional como:",
+    "opciones": {
+      "A": "Un atributo Y depende funcionalmente respecto de otro X, si depende funcionalmente de él en su totalidad, es decir, no depende de ninguno de los posibles atributos que formen parte de X.",
+      "B": "Un atributo Y se dice que depende funcionalmente de otro X si, y sólo si, a cada valor de X le corresponde un único valor de Y.",
+      "C": "Un atributo depende funcionalmente de otro si, y sólo si, depende de él a través de otro atributo.",
+      "D": "Un atributo X sólo puede tomar un único valor de dominio simple."
+    },
+    "respuesta_correcta": "B",
+    "explicacion": "En Métrica v3, un atributo Y depende funcionalmente de otro X (X -> Y) si, y solo si, a cada valor de X le corresponde en todo momento un único valor de Y.",
+    "tema_numero": 14,
+    "fuente_oficial": "https://administracionelectronica.gob.es/"
+  },
+  {
+    "numero": 38,
+    "pregunta": "En el lenguaje C++, si hablamos de un bucle con estructura do...while:",
+    "opciones": {
+      "A": "Sólo se ejecuta si la condición del bucle es verdadera.",
+      "B": "Evalúa la condición del bucle y después se ejecuta al menos una vez.",
+      "C": "Se ejecuta una vez antes de evaluar la condición del bucle.",
+      "D": "Se ejecuta una sola vez siempre y cuando sea verdadera la condición del bucle."
+    },
+    "respuesta_correcta": "C",
+    "explicacion": "La estructura iterativa `do { ... } while (condición);` de C++ es un bucle poscondicional: ejecuta primero el cuerpo del bucle una vez y, al finalizar la iteración, evalúa la condición para decidir si repite.",
+    "tema_numero": 16,
+    "fuente_oficial": "https://www.inap.es/cuerpo-de-tecnicos-auxiliares-de-informatica-de-la-administracion-del-estado"
+  },
+  {
+    "numero": 39,
+    "pregunta": "Señale la respuesta correcta en relación a las tecnologías y herramientas de desarrollo front-end:",
+    "opciones": {
+      "A": "Sass, Less y Stylus, son preprocesadores de CSS.",
+      "B": "Postman es una herramienta que sirve para probar la parte de front-end, no permitiendo validar los servicios REST.",
+      "C": "Node js fue construido con el motor de java jre 1.9",
+      "D": "Bootstrap es una herramienta de desarrollo que permite realizar test de los servicios REST, aislando al programador del front-end."
+    },
+    "respuesta_correcta": "A",
+    "explicacion": "Sass, Less y Stylus son preprocesadores de hojas de estilo CSS que añaden variables, anidamiento y mixins antes de compilar a CSS estándar. Postman prueba APIs/servicios web, Node.js usa el motor V8 de JavaScript y Bootstrap es un framework CSS de diseño web.",
+    "tema_numero": 17,
+    "fuente_oficial": "https://www.inap.es/cuerpo-de-tecnicos-auxiliares-de-informatica-de-la-administracion-del-estado"
+  },
+  {
+    "numero": 40,
+    "pregunta": "En Java, una clase declarada como 'abstract':",
+    "opciones": {
+      "A": "Puede no estar implementada o estarlo de manera incompleta.",
+      "B": "Puede ser instanciada.",
+      "C": "No puede ser extendida por subclases.",
+      "D": "No existe el modificador abstract en Java."
+    },
+    "respuesta_correcta": "A",
+    "explicacion": "En Java, una clase declarada con el modificador `abstract` no puede ser instanciada directamente con `new`, está pensada para ser heredada (`extends`) y puede contener métodos abstractos (sin implementación) junto con métodos concretos.",
+    "tema_numero": 16,
+    "fuente_oficial": "https://docs.oracle.com/javase/tutorial/java/IandI/abstract.html"
+  },
+  {
+    "numero": 41,
+    "pregunta": "En la declaración de una clase en java, ¿mediante qué cláusula es posible definir un listado de uno o varios interfaces para la clase en cuestión?",
+    "opciones": {
+      "A": "Mediante la cláusula 'interfaces'.",
+      "B": "Mediante la cláusula 'declares'.",
+      "C": "Mediante la cláusula 'implements'.",
+      "D": "En Java no es posible declarar una clase con más de un interface."
+    },
+    "respuesta_correcta": "C",
+    "explicacion": "En Java, una clase utiliza la palabra reservada `implements` seguida de los nombres de las interfaces separados por comas (ej. `public class MiClase implements InterfazA, InterfazB`).",
+    "tema_numero": 16,
+    "fuente_oficial": "https://docs.oracle.com/javase/tutorial/java/IandI/usinginterface.html"
+  },
+  {
+    "numero": 42,
+    "pregunta": "Teniendo una base de datos relacional, con una tabla \"Empleados\" con campos {Id, Nombre, Puesto, Salario,....}, indique cuál sería una forma válida de comenzar la creación de un Trigger en ANSI SQL, si lo que se quiere validar es un cambio de valor del campo \"Salario\":",
+    "opciones": {
+      "A": "CREATE TRIGGER Validar salario BEFORE UPDATE OF Salario OF TABLE Empleados",
+      "B": "CREATE NEW TRIGGER BEFORE UPDATE OF Salario ON Empleados",
+      "C": "CREATE TRIGGER Validar_salario IN Empleados BEFORE UPDATE OF Salario",
+      "D": "CREATE TRIGGER Validar_salario BEFORE UPDATE OF Salario ON Empleados"
+    },
+    "respuesta_correcta": "D",
+    "explicacion": "La sintaxis estándar ANSI SQL (SQL:1999 y posteriores) para definir un disparador asociado a la actualización de una columna concreta es `CREATE TRIGGER <nombre_trigger> BEFORE UPDATE OF <columna> ON <tabla>`.",
+    "tema_numero": 14,
+    "fuente_oficial": "https://www.inap.es/cuerpo-de-tecnicos-auxiliares-de-informatica-de-la-administracion-del-estado"
+  },
+  {
+    "numero": 43,
+    "pregunta": "Si utilizamos el gestor de base de datos Oracle (v.10g), ¿qué podríamos hacer si dentro de una transacción de la base de datos se quiere establecer un punto de recuperación?",
+    "opciones": {
+      "A": "Utilizar la sentencia SAVEPOINT y así definir un punto de salvaguarda dentro de una transacción.",
+      "B": "Utilizar la sentencia ROLLBACK y así definir un punto de salvaguarda dentro de una transacción",
+      "C": "Usar los comandos GRANT para dar permisos adecuados de administrador DBA sobre las tablas.",
+      "D": "Utilizar la sentencia RECOVERPOINT y así definir un punto de salvaguarda dentro de una transacción."
+    },
+    "respuesta_correcta": "A",
+    "explicacion": "En Oracle SQL, la sentencia `SAVEPOINT <nombre>;` marca un punto intermedio dentro de la transacción actual al que posteriormente se puede deshacer parcialmente mediante `ROLLBACK TO SAVEPOINT <nombre>;`.",
+    "tema_numero": 14,
+    "fuente_oficial": "https://docs.oracle.com/database/"
+  },
+  {
+    "numero": 44,
+    "pregunta": "Respecto a los patrones de diseño GoF (Gang of Four), indique cuál de las siguientes definiciones se corresponde con el patrón Decorator:",
+    "opciones": {
+      "A": "Proporciona el poder agregar una nueva funcionalidad a un objeto dinámicamente.",
+      "B": "Proporciona una interfaz unificada para un conjunto de interfaces de un subsistema.",
+      "C": "Proporciona un sustituto o representante de otro objeto para controlar el acceso a éste.",
+      "D": "Proporciona un modo de acceder secuencialmente a los elementos de un objeto agregado sin exponer su representación interna."
+    },
+    "respuesta_correcta": "A",
+    "explicacion": "El patrón estructural Decorator permite añadir responsabilidades o funcionalidades adicionales a un objeto de manera dinámica como alternativa flexible a la herencia. B corresponde a Facade, C a Proxy y D a Iterator.",
+    "tema_numero": 16,
+    "fuente_oficial": "https://www.inap.es/cuerpo-de-tecnicos-auxiliares-de-informatica-de-la-administracion-del-estado"
+  },
+  {
+    "numero": 45,
+    "pregunta": "Cuál de las siguientes afirmaciones NO se corresponde con el lenguaje UML:",
+    "opciones": {
+      "A": "Una clase se representa mediante un rectángulo con tres secciones, la superior contiene el identificador o nombre de la clase, la central contiene los atributos, y la inferior, las operaciones o métodos que tienen asociados.",
+      "B": "Las asociaciones son los elementos que representan las relaciones que existen entre los elementos estructurales que se utilizan en los modelos.",
+      "C": "Un tipo de asociación entre elementos estructurales es la dispersión.",
+      "D": "La agregación es un tipo de asociación entre elementos estructurales que representa una clase que es parte de otra."
+    },
+    "respuesta_correcta": "C",
+    "explicacion": "En UML los tipos especiales de asociación son la agregación y la composición; no existe ningún tipo de asociación denominado 'dispersión'.",
+    "tema_numero": 15,
+    "fuente_oficial": "https://www.omg.org/spec/UML/"
+  },
+  {
+    "numero": 46,
+    "pregunta": "En JAVA, siendo x=6 e y=3 (ambas variables de tipo int), la operación x^y da como resultado:",
+    "opciones": {
+      "A": "216",
+      "B": "63",
+      "C": "3",
+      "D": "5"
+    },
+    "respuesta_correcta": "D",
+    "explicacion": "En Java el operador `^` es el operador lógico/a nivel de bits XOR (OR exclusivo), no la potencia. En binario: 6 es `110` y 3 es `011`; aplicando XOR bit a bit (`110 ^ 011`) se obtiene `101`, que en decimal es 5.",
+    "tema_numero": 16,
+    "fuente_oficial": "https://docs.oracle.com/javase/tutorial/java/nutsandbolts/op3.html"
+  },
+  {
+    "numero": 47,
+    "pregunta": "En el entorno de programación .Net, indique que es un NuGet:",
+    "opciones": {
+      "A": "Una biblioteca de clases base.",
+      "B": "Un administrador de paquetes.",
+      "C": "Una implementación de .Net.",
+      "D": "Un entorno de ejecución."
+    },
+    "respuesta_correcta": "B",
+    "explicacion": "NuGet es el administrador de paquetes oficial y gratuito de código abierto para la plataforma de desarrollo .NET de Microsoft.",
+    "tema_numero": 16,
+    "fuente_oficial": "https://learn.microsoft.com/es-es/nuget/"
+  },
+  {
+    "numero": 48,
+    "pregunta": "Indique cuál de las siguientes opciones corresponde a una API de Java para el procesamiento de documentos en formato XML.",
+    "opciones": {
+      "A": "JNA",
+      "B": "StAX",
+      "C": "JNI",
+      "D": "JPaX"
+    },
+    "respuesta_correcta": "B",
+    "explicacion": "StAX (Streaming API for XML, JSR 173) es una API estándar de Java para leer y escribir documentos XML mediante un modelo basado en eventos de tipo pull. JNA y JNI permiten invocar código nativo.",
+    "tema_numero": 16,
+    "fuente_oficial": "https://www.inap.es/cuerpo-de-tecnicos-auxiliares-de-informatica-de-la-administracion-del-estado"
+  },
+  {
+    "numero": 49,
+    "pregunta": "¿Cuál NO es una característica de los servicios REST?",
+    "opciones": {
+      "A": "Utiliza métodos del protocolo HTTP de forma explícita.",
+      "B": "La solicitud no requiere que el servidor recupere información de estado de la aplicación.",
+      "C": "Son admitidos los formatos XML y JSON para la transmisión o recepción de datos.",
+      "D": "Usa la especificación UDDI para publicar y encontrar información sobre los servicios web expuestos."
+    },
+    "respuesta_correcta": "D",
+    "explicacion": "UDDI (Universal Description, Discovery and Integration) es un estándar asociado a los servicios web clásicos basados en SOAP/WSDL, no a la arquitectura REST.",
+    "tema_numero": 17,
+    "fuente_oficial": "https://www.inap.es/cuerpo-de-tecnicos-auxiliares-de-informatica-de-la-administracion-del-estado"
+  },
+  {
+    "numero": 50,
+    "pregunta": "Indique, de entre las siguientes afirmaciones, cuál es relativa a Ruby on Rails (RoR):",
+    "opciones": {
+      "A": "Es un lenguaje de programación creado por G. Ruby.",
+      "B": "Es un framework de control de versiones escrito en el lenguaje Ruby.",
+      "C": "Es un framework de desarrollo de aplicaciones web basado en el patrón MVC.",
+      "D": "Es un servicio de .NET."
+    },
+    "respuesta_correcta": "C",
+    "explicacion": "Ruby on Rails es un framework de desarrollo de aplicaciones web de código abierto escrito en el lenguaje Ruby que implementa el patrón arquitectónico Modelo-Vista-Controlador (MVC).",
+    "tema_numero": 17,
+    "fuente_oficial": "https://rubyonrails.org/"
+  },
+  {
+    "numero": 51,
+    "pregunta": "En una sentencia \"if\" en el lenguaje de programación Python, ¿cómo se identifica el bloque de código a ejecutar si la condición se cumple?",
+    "opciones": {
+      "A": "El bloque debe estar delimitado por llaves {}",
+      "B": "El bloque debe estar delimitado por corchetes [ ]",
+      "C": "El bloque debe estar delimitado por corchetes ()",
+      "D": "Cada línea del bloque debe estar precedida por el mismo número de espacios en blanco, con la misma sangría."
+    },
+    "respuesta_correcta": "D",
+    "explicacion": "Python delimita los bloques de código (en sentencias `if`, bucles, funciones o clases) mediante la indentación o sangría uniforme de sus líneas tras los dos puntos (`:`), sin usar llaves.",
+    "tema_numero": 16,
+    "fuente_oficial": "https://docs.python.org/3/"
+  },
+  {
+    "numero": 52,
+    "pregunta": "En el lenguaje XML, ¿cuál de las siguientes sentencias sería correcta para añadir comentarios?",
+    "opciones": {
+      "A": "<-- Aquí va el comentario /-->",
+      "B": "< Aquí va el comentario !>",
+      "C": "<!-- Aquí va el comentario -->",
+      "D": "<--! Aquí va el comentario -->"
+    },
+    "respuesta_correcta": "C",
+    "explicacion": "En XML (al igual que en HTML), los comentarios se abren con `<!--` y se cierran con `-->`, sin que pueda aparecer la secuencia `--` en su interior.",
+    "tema_numero": 17,
+    "fuente_oficial": "https://www.w3.org/TR/xml/"
+  },
+  {
+    "numero": 53,
+    "pregunta": "En relación con el Real Decreto 1112/2018, sobre accesibilidad de los sitios web y aplicaciones para dispositivos móviles del sector público, indique qué respuesta es INCORRECTA:",
+    "opciones": {
+      "A": "Las entidades obligadas deberán ofrecer un mecanismo de comunicación para presentar sugerencias y quejas.",
+      "B": "La primera revisión de accesibilidad deberá haberse realizado en el caso de los sitios web antes de dos años desde la entrada en vigor de este real decreto.",
+      "C": "La primera revisión de accesibilidad deberá haberse realizado en el caso de las aplicaciones móviles, antes de dos años desde la entrada en vigor de este real decreto.",
+      "D": "La entidad obligada deberá responder a la persona interesada sobre las solicitudes de información accesible y quejas, en el plazo de veinte días hábiles."
+    },
+    "respuesta_correcta": "C",
+    "explicacion": "Según el artículo 17.3 del Real Decreto 1112/2018 (en relación con la Disposición Final Tercera), la primera revisión de accesibilidad de los sitios web debía realizarse antes de dos años desde la entrada en vigor, mientras que para las aplicaciones móviles el plazo era antes de tres años desde su entrada en vigor (no dos años).",
+    "tema_numero": 17,
+    "fuente_oficial": "https://www.boe.es/buscar/act.php?id=BOE-A-2018-12699"
+  },
+  {
+    "numero": 54,
+    "pregunta": "Según las Pautas de Accesibilidad para el Contenido Web (WCAG) 2.1, ¿cuál es el objetivo de que un contenido sea Distinguible?",
+    "opciones": {
+      "A": "Crear contenido que pueda presentarse de diferentes formas (por ejemplo, con una disposición más simple) sin perder información o estructura.",
+      "B": "Facilitar a los usuarios ver y oír el contenido, incluyendo la separación entre el primer plano y el fondo.",
+      "C": "Proporcionar alternativas textuales para todo contenido no textual de modo que se pueda convertir a otros formatos que las personas necesiten, tales como textos ampliados, braille, voz, símbolos o en un lenguaje más simple.",
+      "D": "Proporcionar alternativas para los medios tempodependientes."
+    },
+    "respuesta_correcta": "B",
+    "explicacion": "La Pauta 1.4 ('Distinguible') de WCAG 2.1 tiene como objetivo facilitar a los usuarios ver y oír el contenido, incluyendo la separación entre el primer plano y el fondo (contraste, control de audio, tamaño de texto, etc.). A corresponde a Adaptable (1.3), C a Alternativas textuales (1.1) y D a Medios tempodependientes (1.2).",
+    "tema_numero": 17,
+    "fuente_oficial": "https://www.w3.org/TR/WCAG21/"
+  },
+  {
+    "numero": 55,
+    "pregunta": "Según Métrica v3, ¿qué tipo de pruebas consiste en determinar que los tiempos de respuesta están dentro de los intervalos establecidos en las especificaciones del sistema?",
+    "opciones": {
+      "A": "Pruebas de respuesta.",
+      "B": "Pruebas de sobrecarga.",
+      "C": "Pruebas de rendimiento.",
+      "D": "Pruebas de tiempo."
+    },
+    "respuesta_correcta": "C",
+    "explicacion": "En Métrica v3 (actividad ASI 9 / CSI 6), las pruebas de rendimiento consisten en verificar que los tiempos de respuesta del sistema están dentro de los intervalos establecidos en las especificaciones.",
+    "tema_numero": 18,
+    "fuente_oficial": "https://administracionelectronica.gob.es/"
+  },
+  {
+    "numero": 56,
+    "pregunta": "En el software para control de versiones GIT, hacer un 'commit' es:",
+    "opciones": {
+      "A": "La acción de introducir comentarios iterativos entre versiones.",
+      "B": "La acción de establecer un compromiso de uso (commitment) entre ambas partes.",
+      "C": "La acción de descargar la rama de trabajo del repositorio central.",
+      "D": "La acción de almacenar una nueva instantánea (snapshot) del estado del proyecto en el historial de GIT."
+    },
+    "respuesta_correcta": "D",
+    "explicacion": "En Git, `git commit` registra los cambios preparados en el área de ensayo (staging area) generando una nueva instantánea (snapshot) inmutable en el historial del repositorio local.",
+    "tema_numero": 18,
+    "fuente_oficial": "https://git-scm.com/docs/git-commit"
+  },
+  {
+    "numero": 57,
+    "pregunta": "Señale cuál de las siguientes herramientas de software libre se utiliza para realizar pruebas de carga y de estrés, permitiendo simular escenarios de concurrencia de usuarios:",
+    "opciones": {
+      "A": "Cactus",
+      "B": "Mockito",
+      "C": "JMeter",
+      "D": "Foglight"
+    },
+    "respuesta_correcta": "C",
+    "explicacion": "Apache JMeter es una herramienta open source en Java diseñada para realizar pruebas de carga, rendimiento y estrés simulando múltiples usuarios concurrentes sobre aplicaciones web, bases de datos y servicios.",
+    "tema_numero": 18,
+    "fuente_oficial": "https://jmeter.apache.org/"
+  },
+  {
+    "numero": 58,
+    "pregunta": "En Linux, ¿cuál de las siguientes opciones utilizaría para conocer qué puertos tiene abiertos un servidor?",
+    "opciones": {
+      "A": "ntpq",
+      "B": "ntport",
+      "C": "nmap",
+      "D": "traceroute"
+    },
+    "respuesta_correcta": "C",
+    "explicacion": "Nmap (Network Mapper) es la herramienta estándar de exploración de red y auditoría de seguridad utilizada para descubrir hosts y escanear los puertos abiertos y servicios activos en un servidor.",
+    "tema_numero": 23,
+    "fuente_oficial": "https://nmap.org/"
+  },
+  {
+    "numero": 59,
+    "pregunta": "En sistemas Debian, ¿cuál de los siguientes comandos permitiría descargar la información de los paquetes desde todas las fuentes configuradas?",
+    "opciones": {
+      "A": "apt update",
+      "B": "apt upgrade",
+      "C": "apt full-upgrade",
+      "D": "apt list"
+    },
+    "respuesta_correcta": "A",
+    "explicacion": "`apt update` descarga y actualiza la lista e índices de paquetes disponibles desde todos los repositorios configurados en `/etc/apt/sources.list` y `/etc/apt/sources.list.d/` sin instalar ni actualizar aún ningún paquete.",
+    "tema_numero": 13,
+    "fuente_oficial": "https://www.inap.es/cuerpo-de-tecnicos-auxiliares-de-informatica-de-la-administracion-del-estado"
+  },
+  {
+    "numero": 60,
+    "pregunta": "En el contexto de la administración del almacenamiento, ¿qué es el \"Thin Provisioning\"?",
+    "opciones": {
+      "A": "Es un mecanismo de despliegue de discos en red para clientes ligeros.",
+      "B": "Es método de virtualización de almacenamiento que permite que el espacio se asigne de forma justa y puntual.",
+      "C": "Es una tecnología que permite agregar discos físicos en caliente a las cabinas de la SAN de forma ligera.",
+      "D": "Es un método por el que se asigna todo el espacio virtualizado disponible y se va a reduciendo (shrinking) a medida que el cliente lo descarta."
+    },
+    "respuesta_correcta": "B",
+    "explicacion": "El aprovisionamiento ligero (Thin Provisioning) es una técnica de virtualización del almacenamiento que asigna espacio físico real bajo demanda, únicamente a medida que se van escribiendo datos, evitando reservar capacidad física ociosa por adelantado.",
+    "tema_numero": 19,
+    "fuente_oficial": "https://www.inap.es/cuerpo-de-tecnicos-auxiliares-de-informatica-de-la-administracion-del-estado"
+  },
+  {
+    "numero": 61,
+    "pregunta": "En relación a los sistemas RAID, indique qué configuración permite acceso independiente con paridad distribuida:",
+    "opciones": {
+      "A": "RAID 1",
+      "B": "RAID 3",
+      "C": "RAID 4",
+      "D": "RAID 5"
+    },
+    "respuesta_correcta": "D",
+    "explicacion": "RAID 5 distribuye tanto los bloques de datos (striping a nivel de bloque con acceso independiente) como la información de paridad entre todos los discos del conjunto (mínimo 3 discos), evitando el cuello de botella del disco dedicado de paridad de RAID 3 y RAID 4.",
+    "tema_numero": 10,
+    "fuente_oficial": "https://www.inap.es/cuerpo-de-tecnicos-auxiliares-de-informatica-de-la-administracion-del-estado"
+  },
+  {
+    "numero": 62,
+    "pregunta": "Considerando que tanto en el punto de origen como en el punto de destino disponemos de un ordenador de usuario con un cliente de correo electrónico instalado y un servidor de correo electrónico, ¿qué papel juegan los protocolos SMTP, POP3 e IMAP durante el envío de uno de estos correos electrónicos?",
+    "opciones": {
+      "A": "SMTP se usa desde el ordenador del usuario de origen al servidor de correo electrónico en el origen. POP3 o IMAP se usan entre el servidor de correo en el origen y el servidor de correo en el destino. SMTP se usa de nuevo entre el servidor de correo de destino y el destinatario, para enviarle el mensaje cuando se conecte.",
+      "B": "POP3 se usa desde el ordenador del usuario de origen al servidor de correo electrónico en el origen. IMAP se usa entre el servidor de correo en el origen y el servidor de correo en el destino. SMTP se usa entre el servidor de correo de destino y el destinatario, para enviarle el mensaje cuando se conecte.",
+      "C": "SMTP se usa desde el ordenador del usuario de origen al servidor de correo electrónico en el origen, así como desde el servidor de origen al servidor de destino. POP3 o IMAP se usan desde el servidor de correo en el destino hasta el ordenador del destinatario, para enviarle el mensaje cuando se conecte.",
+      "D": "POP3 e IMAP se usan desde el ordenador del usuario de origen al servidor de correo electrónico en el origen, así como desde el servidor de origen al servidor de destino. SMTP se usa desde el servidor de correo en el destino hasta el ordenador del destinatario, para enviarle el mensaje cuando se conecte."
+    },
+    "respuesta_correcta": "C",
+    "explicacion": "SMTP es el protocolo de envío y transferencia de mensajes (tanto del cliente MUA al servidor saliente MSA/MTA como entre servidores MTA de origen y destino), mientras que POP3 e IMAP son protocolos de acceso y descarga empleados por el cliente del destinatario para recuperar los mensajes de su servidor.",
+    "tema_numero": 20,
+    "fuente_oficial": "https://www.inap.es/cuerpo-de-tecnicos-auxiliares-de-informatica-de-la-administracion-del-estado"
+  },
+  {
+    "numero": 63,
+    "pregunta": "En las arquitecturas de microservicios las funcionalidades se implementan mediante la composición de distintos microservicios. Existen dos estrategias para gestionar esta composición, que son:",
+    "opciones": {
+      "A": "Coreografía y orquestación.",
+      "B": "Coreografía y coordinación.",
+      "C": "Coordinación y orquestación.",
+      "D": "Gestión y orquestación."
+    },
+    "respuesta_correcta": "A",
+    "explicacion": "La composición y coordinación de flujos entre microservicios sigue dos patrones principales: la orquestación (un coordinador central dirige las llamadas a cada servicio) y la coreografía (cada servicio reacciona de forma descentralizada a eventos publicados por otros).",
+    "tema_numero": 17,
+    "fuente_oficial": "https://www.inap.es/cuerpo-de-tecnicos-auxiliares-de-informatica-de-la-administracion-del-estado"
+  },
+  {
+    "numero": 64,
+    "pregunta": "¿Qué comando se debe ejecutar para mostrar un listado de los servicios en ejecución en un ordenador con sistema operativo Windows 10?",
+    "opciones": {
+      "A": "Net view services",
+      "B": "Net start process",
+      "C": "Net start",
+      "D": "Net start all"
+    },
+    "respuesta_correcta": "C",
+    "explicacion": "En la consola de comandos de Windows, ejecutar `net start` sin parámetros muestra la lista de todos los servicios de Windows que se encuentran actualmente iniciados (en ejecución).",
+    "tema_numero": 13,
+    "fuente_oficial": "https://learn.microsoft.com/es-es/windows-server/administration/windows-commands/net-start"
+  },
+  {
+    "numero": 65,
+    "pregunta": "¿Cuál es la última versión del protocolo de administración de red SNMP?",
+    "opciones": {
+      "A": "SNMP v2",
+      "B": "SNMP v3",
+      "C": "SNMP v4",
+      "D": "SNMP v5"
+    },
+    "respuesta_correcta": "B",
+    "explicacion": "SNMPv3 (estandarizado por el IETF en los RFC 3411-3418) es la última versión estándar del protocolo Simple Network Management Protocol, incorporando mejoras críticas de autenticación y cifrado.",
+    "tema_numero": 21,
+    "fuente_oficial": "https://www.rfc-editor.org/rfc/rfc3411"
+  },
+  {
+    "numero": 66,
+    "pregunta": "¿Indique la afirmación FALSA con respecto al proceso de firma digital?",
+    "opciones": {
+      "A": "La aplicación o dispositivo digital utilizados para la firma digital crea un resumen del documento a firmar utilizando una función hash.",
+      "B": "La aplicación cifra el documento a firmar asegurando la confidencialidad.",
+      "C": "La aplicación cifra el resumen del documento a firmar obteniendo a su vez otro documento electrónico que corresponde con la firma electrónica.",
+      "D": "Para cifrar el resumen, la aplicación utiliza la clave privada."
+    },
+    "respuesta_correcta": "B",
+    "explicacion": "La firma digital garantiza autenticidad, integridad y no repudio, pero NO cifra el documento original ni proporciona confidencialidad por sí sola (únicamente cifra el resumen/hash con la clave privada del firmante).",
+    "tema_numero": 23,
+    "fuente_oficial": "https://www.inap.es/cuerpo-de-tecnicos-auxiliares-de-informatica-de-la-administracion-del-estado"
+  },
+  {
+    "numero": 67,
+    "pregunta": "Indique cuál de las siguientes opciones se corresponde con el concepto de ITIL:",
+    "opciones": {
+      "A": "Su origen proviene de la metodología Kaizen y ofrece a las organizaciones un instrumento útil para la sistematización de las actividades que dan soporte al ciclo de vida del software.",
+      "B": "Es una librería java, referida a la seguridad, que forma parte de la plataforma de Jakarta EE.",
+      "C": "Es una colección de mejores prácticas de gestión de servicios de tecnologías de la información.",
+      "D": "Es una metodología de análisis y gestión de riesgos de los sistemas de información."
+    },
+    "respuesta_correcta": "C",
+    "explicacion": "ITIL (Information Technology Infrastructure Library) es un marco de referencia que recopila las mejores prácticas para la gestión de servicios de TI (ITSM), alineando los servicios tecnológicos con las necesidades de la organización.",
+    "tema_numero": 18,
+    "fuente_oficial": "https://www.inap.es/cuerpo-de-tecnicos-auxiliares-de-informatica-de-la-administracion-del-estado"
+  },
+  {
+    "numero": 68,
+    "pregunta": "¿Cuál es la última versión estable del protocolo TLS?",
+    "opciones": {
+      "A": "TLS 1.2",
+      "B": "TLS 1.3",
+      "C": "TLS 1.4",
+      "D": "SSL 3.0"
+    },
+    "respuesta_correcta": "B",
+    "explicacion": "TLS 1.3, publicado por el IETF en agosto de 2018 mediante el RFC 8446, es la última versión estándar del protocolo Transport Layer Security.",
+    "tema_numero": 23,
+    "fuente_oficial": "https://www.rfc-editor.org/rfc/rfc8446"
+  },
+  {
+    "numero": 69,
+    "pregunta": "Señale cuál de los siguientes NO es un algoritmo asimétrico:",
+    "opciones": {
+      "A": "RSA",
+      "B": "GOST",
+      "C": "ECDSA",
+      "D": "ElGamal"
+    },
+    "respuesta_correcta": "B",
+    "explicacion": "GOST (GOST 28147-89 / Magma / Kuznyechik) es un estándar soviético/ruso de cifrado simétrico por bloques. RSA, ECDSA y ElGamal son algoritmos criptográficos asimétricos (de clave pública).",
+    "tema_numero": 23,
+    "fuente_oficial": "https://www.inap.es/cuerpo-de-tecnicos-auxiliares-de-informatica-de-la-administracion-del-estado"
+  },
+  {
+    "numero": 70,
+    "pregunta": "Sobre redes inalámbricas, indique cuál de las siguientes afirmaciones es INCORRECTA:",
+    "opciones": {
+      "A": "La frecuencia de 2,4 GHz presenta interferencias con algunas versiones de Bluetooth.",
+      "B": "La seguridad del protocolo WEP es superior a la del protocolo WPA2.",
+      "C": "El protocolo WPA3 surge, entre otros, a raíz del ataque KRACK, mejorando la modalidad de cifrado WPA2-PSK (AES).",
+      "D": "La frecuencia de 5 GHz tiene menor alcance que la de 2,4 GHz."
+    },
+    "respuesta_correcta": "B",
+    "explicacion": "La afirmación B es falsa: WEP (Wired Equivalent Privacy) presenta graves vulnerabilidades criptográficas (uso de RC4 con vectores de inicialización cortos) y es muy inferior en seguridad a WPA2 (basado en AES-CCMP).",
+    "tema_numero": 22,
+    "fuente_oficial": "https://www.inap.es/cuerpo-de-tecnicos-auxiliares-de-informatica-de-la-administracion-del-estado"
+  },
+  {
+    "numero": 71,
+    "pregunta": "El estándar comercializado con el nombre de Wi-Fi 6 se corresponde con el estándar de IEEE:",
+    "opciones": {
+      "A": "802.11ax",
+      "B": "802.11ac",
+      "C": "802.11ac wave 2",
+      "D": "802.11az"
+    },
+    "respuesta_correcta": "A",
+    "explicacion": "La Wi-Fi Alliance adoptó la nomenclatura Wi-Fi 6 para designar a los dispositivos basados en el estándar IEEE 802.11ax (mientras que 802.11ac corresponde a Wi-Fi 5).",
+    "tema_numero": 22,
+    "fuente_oficial": "https://www.wi-fi.org/"
+  },
+  {
+    "numero": 72,
+    "pregunta": "¿Cuál es el prefijo para las direcciones multicast en el protocolo IPv6?",
+    "opciones": {
+      "A": "FF80::/10",
+      "B": "FF00::/8",
+      "C": "FE00::/8",
+      "D": "FE80::/10"
+    },
+    "respuesta_correcta": "B",
+    "explicacion": "Según el RFC 4291, todas las direcciones IPv6 de multidifusión (multicast) comienzan por los 8 bits `11111111`, es decir, el prefijo `FF00::/8` (mientras que `FE80::/10` corresponde a unicast de enlace local).",
+    "tema_numero": 21,
+    "fuente_oficial": "https://www.rfc-editor.org/rfc/rfc4291"
+  },
+  {
+    "numero": 73,
+    "pregunta": "De los siguientes protocolos de enrutamiento, ¿cuál utiliza un algoritmo de vector de distancia?",
+    "opciones": {
+      "A": "OSPF",
+      "B": "IGRP",
+      "C": "IS-IS",
+      "D": "OLSR"
+    },
+    "respuesta_correcta": "B",
+    "explicacion": "IGRP (Interior Gateway Routing Protocol, al igual que RIP y EIGRP) es un protocolo de encaminamiento interior basado en vector de distancias. OSPF, IS-IS y OLSR son protocolos de estado de enlace.",
+    "tema_numero": 21,
+    "fuente_oficial": "https://www.inap.es/cuerpo-de-tecnicos-auxiliares-de-informatica-de-la-administracion-del-estado"
+  },
+  {
+    "numero": 74,
+    "pregunta": "En el protocolo HTTP, el código de error que indica que el servicio no está disponible es el:",
+    "opciones": {
+      "A": "500",
+      "B": "501",
+      "C": "502",
+      "D": "503"
+    },
+    "respuesta_correcta": "D",
+    "explicacion": "El código de estado HTTP 503 ('Service Unavailable') indica que el servidor no está listo para manejar la petición actualmente (habitualmente por sobrecarga temporal o mantenimiento).",
+    "tema_numero": 20,
+    "fuente_oficial": "https://www.rfc-editor.org/rfc/rfc7231"
+  },
+  {
+    "numero": 75,
+    "pregunta": "¿Cuál de los siguientes registros DNS proporciona información sobre las características básicas del dominio y de la zona en la que se encuentra?",
+    "opciones": {
+      "A": "AAAA",
+      "B": "PTR",
+      "C": "MX",
+      "D": "SOA"
+    },
+    "respuesta_correcta": "D",
+    "explicacion": "El registro SOA (Start of Authority) contiene información administrativa y autoritativa fundamental sobre una zona DNS, como el servidor de nombres primario, el correo del administrador, el número de serie de la zona y los temporizadores de refresco/reintento/expiración.",
+    "tema_numero": 20,
+    "fuente_oficial": "https://www.rfc-editor.org/rfc/rfc1035"
+  },
+  {
+    "numero": 76,
+    "pregunta": "¿Qué modalidad de gestión de dispositivos móviles se basa en permitir al usuario usar su propio dispositivo personal para tareas profesionales o educativas?",
+    "opciones": {
+      "A": "COPE",
+      "B": "BYOD",
+      "C": "COBO",
+      "D": "CYOD"
+    },
+    "respuesta_correcta": "B",
+    "explicacion": "BYOD son las siglas de 'Bring Your Own Device' (Trae tu propio dispositivo), modelo en el que los empleados o estudiantes utilizan sus propios dispositivos personales para acceder a recursos corporativos o educativos.",
+    "tema_numero": 13,
+    "fuente_oficial": "https://www.inap.es/cuerpo-de-tecnicos-auxiliares-de-informatica-de-la-administracion-del-estado"
+  },
+  {
+    "numero": 77,
+    "pregunta": "La herramienta del CCN-CERT que permite realizar análisis estático de código dañino a través de múltiples motores antivirus y antimalware para plataformas Windows y Linux es:",
+    "opciones": {
+      "A": "MARIA",
+      "B": "PILAR",
+      "C": "CLARA",
+      "D": "REYES"
+    },
+    "respuesta_correcta": "A",
+    "explicacion": "MARIA (Malware Analysis and Reverse Engineering / análisis estático multimotor del CCN-CERT) analiza ficheros en busca de código dañino empleando múltiples motores antivirus/antimalware y técnicas estáticas.",
+    "tema_numero": 23,
+    "fuente_oficial": "https://www.ccn-cert.cni.es/"
+  },
+  {
+    "numero": 78,
+    "pregunta": "En relación con las VPN de nivel de enlace, ¿cuál de los siguientes protocolos NO se utiliza para la implementación de dicha VPN?",
+    "opciones": {
+      "A": "PPTP (Point-to-Point Tunneling Protocol).",
+      "B": "L2F (Layer Two Forwarding).",
+      "C": "L2TP (Layer Two Tunneling Protocol).",
+      "D": "P2TP (Point two Tunneling Protocol)."
+    },
+    "respuesta_correcta": "D",
+    "explicacion": "PPTP, L2F y L2TP son protocolos reales de túneles VPN de nivel 2 (enlace). 'P2TP (Point two Tunneling Protocol)' no existe.",
+    "tema_numero": 23,
+    "fuente_oficial": "https://www.inap.es/cuerpo-de-tecnicos-auxiliares-de-informatica-de-la-administracion-del-estado"
+  },
+  {
+    "numero": 79,
+    "pregunta": "¿Qué es una red Scatternet?",
+    "opciones": {
+      "A": "Es un tipo de red MAN (Metropolitan area network).",
+      "B": "Es una red de dispositivos WIFI en LAN (Local area network).",
+      "C": "Es un grupo de Piconets.",
+      "D": "Es la red utilizada para interconectar CubeSATs."
+    },
+    "respuesta_correcta": "C",
+    "explicacion": "En la arquitectura Bluetooth (IEEE 802.15.1), una Scatternet es una red formada por dos o más Piconets interconectadas entre sí a través de dispositivos que actúan como puente compartiendo tiempo entre ellas.",
+    "tema_numero": 22,
+    "fuente_oficial": "https://www.inap.es/cuerpo-de-tecnicos-auxiliares-de-informatica-de-la-administracion-del-estado"
+  },
+  {
+    "numero": 80,
+    "pregunta": "En relación a TCP y UDP indique cuál de las siguientes características NO es correcta:",
+    "opciones": {
+      "A": "TCP es fiable.",
+      "B": "UDP obliga al nivel de red a verificar que el envío es correcto.",
+      "C": "TCP trabaja con un flujo de bytes.",
+      "D": "UDP es un protocolo sin conexión."
+    },
+    "respuesta_correcta": "B",
+    "explicacion": "La afirmación B es falsa: UDP (User Datagram Protocol) es un protocolo de transporte no orientado a conexión y no fiable (best-effort) que no realiza retransmisiones ni obliga al nivel de red (IP) a verificar la entrega.",
+    "tema_numero": 21,
+    "fuente_oficial": "https://www.rfc-editor.org/rfc/rfc768"
+  },
+  {
+    "numero": 81,
+    "pregunta": "[Reserva Primera Parte 1] La arquitectura de ordenadores Harvard:",
+    "opciones": {
+      "A": "Tiene un único espacio de memoria para datos e instrucciones.",
+      "B": "Tiene dos espacios de memoria separados, uno para datos y otro para instrucciones.",
+      "C": "Es un tipo de arquitectura Von Neumann.",
+      "D": "Tiene tres espacios de memoria separados, uno para datos, otro para instrucciones y otro para la memoria no volátil."
+    },
+    "respuesta_correcta": "B",
+    "explicacion": "A diferencia de la arquitectura Von Neumann (que comparte memoria y bus para datos e instrucciones), la arquitectura Harvard dispone de memorias y buses físicamente separados para instrucciones y para datos.",
+    "tema_numero": 9,
+    "fuente_oficial": "https://www.inap.es/cuerpo-de-tecnicos-auxiliares-de-informatica-de-la-administracion-del-estado"
+  },
+  {
+    "numero": 82,
+    "pregunta": "[Reserva Primera Parte 2] ¿Cuál es la funcionalidad de la herramienta \"FACILITA\"?",
+    "opciones": {
+      "A": "Una herramienta de la Agencia Española de Protección de Datos para el tratamiento de datos personales de escaso riesgo.",
+      "B": "Una herramienta ofrecida por la Administración Pública que facilita la adecuación del plan de actuación para ayudar a las personas con movilidad reducida.",
+      "C": "Una aplicación de código abierto que ofrece la Administración General del Estado para que facilitar la visualización de contenidos multimedia.",
+      "D": "Una aplicación para móviles que ofrece la Agencia Estatal de Administración Tributaria para generar y presentar la declaración de la renta."
+    },
+    "respuesta_correcta": "A",
+    "explicacion": "Facilita RGPD es una herramienta gratuita puesta a disposición por la Agencia Española de Protección de Datos (AEPD) dirigida a empresas y profesionales que realizan tratamientos de datos personales de escaso riesgo para ayudarles a cumplir con el RGPD.",
+    "tema_numero": 8,
+    "fuente_oficial": "https://www.aepd.es/"
+  },
+  {
+    "numero": 83,
+    "pregunta": "[Reserva Primera Parte 3] En JAVA podemos utilizar el interface PreparedStatement para:",
+    "opciones": {
+      "A": "Inicializar las variables locales del programa con valores preestablecidos.",
+      "B": "Preparar los valores que introduciremos en un archivo de texto externo al programa.",
+      "C": "Permitir ejecutar muchas veces una sentencia SQL.",
+      "D": "Administrar el consumo de memoria que utilizan los objetos creados."
+    },
+    "respuesta_correcta": "C",
+    "explicacion": "En JDBC (java.sql.PreparedStatement), una sentencia SQL se precompila en el SGBD y se almacena en un objeto PreparedStatement, lo que permite ejecutarla eficientemente múltiples veces con distintos parámetros y previene la inyección SQL.",
+    "tema_numero": 16,
+    "fuente_oficial": "https://docs.oracle.com/javase/tutorial/jdbc/basics/prepared.html"
+  },
+  {
+    "numero": 84,
+    "pregunta": "[Reserva Primera Parte 4] Para valorar el nivel de disponibilidad y seguridad de un CPD, el estándar ANSI EIA/TIA 942 estableció:",
+    "opciones": {
+      "A": "Cuatro niveles, siendo TIER I el de mayor disponibilidad y TIER IV el de menor.",
+      "B": "Tres niveles, siendo TIER I el de mayor disponibilidad y TIER III el de menor.",
+      "C": "Tres niveles, siendo TIER I el de menor disponibilidad y TIER III el de mayor.",
+      "D": "Cuatro niveles, siendo TIER I el de menor disponibilidad y TIER IV el de mayor."
+    },
+    "respuesta_correcta": "D",
+    "explicacion": "El estándar ANSI/TIA-942 clasifica la infraestructura de los Centros de Proceso de Datos (CPD) en cuatro niveles o Tiers (I, II, III y IV), donde TIER I ofrece la disponibilidad básica (99,671%) y TIER IV la máxima disponibilidad y tolerancia a fallos (99,995%).",
+    "tema_numero": 19,
+    "fuente_oficial": "https://www.inap.es/cuerpo-de-tecnicos-auxiliares-de-informatica-de-la-administracion-del-estado"
+  },
+  {
+    "numero": 85,
+    "pregunta": "[Reserva Primera Parte 5] Indique cuál de las siguientes característica de JavaScript es INCORRECTA:",
+    "opciones": {
+      "A": "Es imperativo y dinámico.",
+      "B": "Proporciona funciones de segunda clase.",
+      "C": "Es débilmente tipado.",
+      "D": "Está basado en prototipos."
+    },
+    "respuesta_correcta": "B",
+    "explicacion": "En JavaScript las funciones son ciudadanos de PRIMERA clase (first-class functions), no de segunda clase, ya que pueden asignarse a variables, pasarse como argumentos y devolverse desde otras funciones.",
+    "tema_numero": 17,
+    "fuente_oficial": "https://www.inap.es/cuerpo-de-tecnicos-auxiliares-de-informatica-de-la-administracion-del-estado"
+  },
+  {
+    "numero": 86,
+    "pregunta": "[Supuesto I - Pregunta 1] Contexto: En el departamento TIC, al que usted se acaba de incorporar, quiere desarrollar para la Subdirección de Selección un sistema integral de información para la gestión de los procesos selectivos y convocatorias de oposiciones de la Administración General del Estado. El sistema incluirá: Gestión de solicitudes de inscripción de aspirantes al proceso selectivo; Gestión de colaboradores; Generación de listados, estadísticas y cuadros de mando; y Generación de certificados para aspirantes y colaboradores. Van a convivir diferentes lenguajes de programación (Java, C# o Python), distintos gestores de Bases de Datos, Git como repositorio de código, HTML5, estándar ANSI SQL y Métrica v3 como metodología. Diagrama de clases simplificado: Solicitud (+IdSolicitud, +IdOpositor, +IdProceso) [1..N] presentada por [1] Opositor (+IdOpositor, +NIF); Solicitud [1..N] pertenece a [1] Proceso (+IdProceso, +IdFormaAcceso); Proceso [1] consta [1..N] Ejercicio (+IdEjercicio, +IdProceso, +Duracion).\n\nSe necesita presentar una estadística utilizando HTML5 mediante una tabla en la que una de sus columnas contendrá la descripción de cada Proceso Selectivo. Suponiendo que a dicha columna la denominamos \"Proceso\", ¿qué etiqueta deberá utilizar para definir la celda de encabezado de la tabla para dicha columna, con un formato de letra diferenciado?",
+    "opciones": {
+      "A": "<th>Proceso</th>",
+      "B": "<tableheader>Proceso</tableheader>",
+      "C": "<theader>Proceso</theader>",
+      "D": "<tableh>Proceso</tableh>"
+    },
+    "respuesta_correcta": "A",
+    "explicacion": "En HTML5, la etiqueta `<th>` (table header) define una celda de encabezado dentro de una tabla (`<table>`), que por defecto los navegadores renderizan en negrita y centrada.",
+    "tema_numero": 17,
+    "fuente_oficial": "https://html.spec.whatwg.org/"
+  },
+  {
+    "numero": 87,
+    "pregunta": "[Supuesto I - Pregunta 2] Contexto: En el departamento TIC, al que usted se acaba de incorporar, quiere desarrollar para la Subdirección de Selección un sistema integral de información para la gestión de los procesos selectivos y convocatorias de oposiciones de la Administración General del Estado. El sistema incluirá: Gestión de solicitudes de inscripción de aspirantes al proceso selectivo; Gestión de colaboradores; Generación de listados, estadísticas y cuadros de mando; y Generación de certificados para aspirantes y colaboradores. Van a convivir diferentes lenguajes de programación (Java, C# o Python), distintos gestores de Bases de Datos, Git como repositorio de código, HTML5, estándar ANSI SQL y Métrica v3 como metodología. Diagrama de clases simplificado: Solicitud (+IdSolicitud, +IdOpositor, +IdProceso) [1..N] presentada por [1] Opositor (+IdOpositor, +NIF); Solicitud [1..N] pertenece a [1] Proceso (+IdProceso, +IdFormaAcceso); Proceso [1] consta [1..N] Ejercicio (+IdEjercicio, +IdProceso, +Duracion).\n\nLe indican que debe presentar también una lista de opositores con las notas correspondientes a los dos primeros ejercicios. Las notas se representarán como una lista anidada para cada opositor, debiendo ser el resultado a obtener:\n• Opositor\n  ◦ Nota 1\n  ◦ Nota 2\n¿Cuál es el código HTML5 correcto si presentamos un solo opositor?",
+    "opciones": {
+      "A": "<ul><li>Opositor<ul><li>Nota 1</li><li>Nota 2</li></ul></li></ul>",
+      "B": "<ul><li>Opositor</li></ul><ul><li>Nota 1</li><li>Nota 2</li></ul>",
+      "C": "<ul><li>Opositor</li><li2>Nota 1</li><li2>Nota 2</li2></ul>",
+      "D": "<ul><li>Opositor<li>Nota 1</li><li>Nota 2</li></li></ul>"
+    },
+    "respuesta_correcta": "A",
+    "explicacion": "En HTML5 válido, una lista anidada (`<ul>...</ul>`) debe colocarse dentro del elemento `<li>` padre al que pertenece (`<li>Opositor<ul><li>Nota 1</li><li>Nota 2</li></ul></li>`).",
+    "tema_numero": 17,
+    "fuente_oficial": "https://html.spec.whatwg.org/"
+  },
+  {
+    "numero": 88,
+    "pregunta": "[Supuesto I - Pregunta 3] Contexto: En el departamento TIC, al que usted se acaba de incorporar, quiere desarrollar para la Subdirección de Selección un sistema integral de información para la gestión de los procesos selectivos y convocatorias de oposiciones de la Administración General del Estado. El sistema incluirá: Gestión de solicitudes de inscripción de aspirantes al proceso selectivo; Gestión de colaboradores; Generación de listados, estadísticas y cuadros de mando; y Generación de certificados para aspirantes y colaboradores. Van a convivir diferentes lenguajes de programación (Java, C# o Python), distintos gestores de Bases de Datos, Git como repositorio de código, HTML5, estándar ANSI SQL y Métrica v3 como metodología. Diagrama de clases simplificado: Solicitud (+IdSolicitud, +IdOpositor, +IdProceso) [1..N] presentada por [1] Opositor (+IdOpositor, +NIF); Solicitud [1..N] pertenece a [1] Proceso (+IdProceso, +IdFormaAcceso); Proceso [1] consta [1..N] Ejercicio (+IdEjercicio, +IdProceso, +Duracion).\n\nEn el formulario web de inscripción se le pide forzar a la introducción del nombre del opositor como campo obligatorio. Para desarrollar esta petición, de entre las siguientes opciones de código, ¿cuál debería utilizar para incorporarlo en el fragmento de código marcado como [----------?\n<form>\n<label for=\"username\">Nombre de Opositor: </label>\n[----------\n<input type=\"submit\" value=\"Confirmar\"/>\n</form>",
+    "opciones": {
+      "A": "<input type=\"text\" name=\"username\" required/>",
+      "B": "<input type=\"text\" name=\"username\" enforced/>",
+      "C": "<input type=\"text\" name=\"username\" mandatory/>",
+      "D": "<input type=\"text\" name=\"username\" compulsory/>"
+    },
+    "respuesta_correcta": "A",
+    "explicacion": "HTML5 incorpora el atributo booleano `required` en los elementos `<input>`, `<select>` y `<textarea>` para exigir que el usuario rellene el campo antes de enviar el formulario.",
+    "tema_numero": 17,
+    "fuente_oficial": "https://html.spec.whatwg.org/"
+  },
+  {
+    "numero": 89,
+    "pregunta": "[Supuesto I - Pregunta 4] Contexto: En el departamento TIC, al que usted se acaba de incorporar, quiere desarrollar para la Subdirección de Selección un sistema integral de información para la gestión de los procesos selectivos y convocatorias de oposiciones de la Administración General del Estado. El sistema incluirá: Gestión de solicitudes de inscripción de aspirantes al proceso selectivo; Gestión de colaboradores; Generación de listados, estadísticas y cuadros de mando; y Generación de certificados para aspirantes y colaboradores. Van a convivir diferentes lenguajes de programación (Java, C# o Python), distintos gestores de Bases de Datos, Git como repositorio de código, HTML5, estándar ANSI SQL y Métrica v3 como metodología. Diagrama de clases simplificado: Solicitud (+IdSolicitud, +IdOpositor, +IdProceso) [1..N] presentada por [1] Opositor (+IdOpositor, +NIF); Solicitud [1..N] pertenece a [1] Proceso (+IdProceso, +IdFormaAcceso); Proceso [1] consta [1..N] Ejercicio (+IdEjercicio, +IdProceso, +Duracion).\n\nEn la página web a la que accederán los aspirantes, se quiere aplicar el color verde a todos los elementos que tengan etiqueta <a> que sean hijos de un elemento con etiqueta <li> ¿Cuál es el código CSS adecuado?",
+    "opciones": {
+      "A": "li.a {color: green;}",
+      "B": "li>a {color: green;}",
+      "C": "li#a {color: green;}",
+      "D": "li_a {color: green;}"
+    },
+    "respuesta_correcta": "B",
+    "explicacion": "En CSS, el combinador de hijo directo `>` (`li > a`) selecciona todos los elementos `<a>` que son hijos directos de un elemento `<li>`.",
+    "tema_numero": 17,
+    "fuente_oficial": "https://www.w3.org/TR/selectors/"
+  },
+  {
+    "numero": 90,
+    "pregunta": "[Supuesto I - Pregunta 5] Contexto: En el departamento TIC, al que usted se acaba de incorporar, quiere desarrollar para la Subdirección de Selección un sistema integral de información para la gestión de los procesos selectivos y convocatorias de oposiciones de la Administración General del Estado. El sistema incluirá: Gestión de solicitudes de inscripción de aspirantes al proceso selectivo; Gestión de colaboradores; Generación de listados, estadísticas y cuadros de mando; y Generación de certificados para aspirantes y colaboradores. Van a convivir diferentes lenguajes de programación (Java, C# o Python), distintos gestores de Bases de Datos, Git como repositorio de código, HTML5, estándar ANSI SQL y Métrica v3 como metodología. Diagrama de clases simplificado: Solicitud (+IdSolicitud, +IdOpositor, +IdProceso) [1..N] presentada por [1] Opositor (+IdOpositor, +NIF); Solicitud [1..N] pertenece a [1] Proceso (+IdProceso, +IdFormaAcceso); Proceso [1] consta [1..N] Ejercicio (+IdEjercicio, +IdProceso, +Duracion).\n\nUn compañero le consulta la forma de aplicar el modelo de Diseño de Caja Flexible (o Flexbox) a un elemento div con id=\"principal\". De entre los siguientes, ¿cuál es el código CSS correcto que debería proponer?",
+    "opciones": {
+      "A": "div#principal {display: flex;}",
+      "B": "div#principal {display: flexbox;}",
+      "C": "div#principal {display: flex-container;}",
+      "D": "div#principal {display: flexible;}"
+    },
+    "respuesta_correcta": "A",
+    "explicacion": "En la especificación estándar CSS Flexible Box Layout Module, para convertir un elemento en un contenedor flex se utiliza la propiedad `display: flex;` (o `display: inline-flex;`).",
+    "tema_numero": 17,
+    "fuente_oficial": "https://www.w3.org/TR/css-flexbox-1/"
+  },
+  {
+    "numero": 91,
+    "pregunta": "[Supuesto I - Pregunta 6] Contexto: En el departamento TIC, al que usted se acaba de incorporar, quiere desarrollar para la Subdirección de Selección un sistema integral de información para la gestión de los procesos selectivos y convocatorias de oposiciones de la Administración General del Estado. El sistema incluirá: Gestión de solicitudes de inscripción de aspirantes al proceso selectivo; Gestión de colaboradores; Generación de listados, estadísticas y cuadros de mando; y Generación de certificados para aspirantes y colaboradores. Van a convivir diferentes lenguajes de programación (Java, C# o Python), distintos gestores de Bases de Datos, Git como repositorio de código, HTML5, estándar ANSI SQL y Métrica v3 como metodología. Diagrama de clases simplificado: Solicitud (+IdSolicitud, +IdOpositor, +IdProceso) [1..N] presentada por [1] Opositor (+IdOpositor, +NIF); Solicitud [1..N] pertenece a [1] Proceso (+IdProceso, +IdFormaAcceso); Proceso [1] consta [1..N] Ejercicio (+IdEjercicio, +IdProceso, +Duracion).\n\nSe han detectado varios errores en la exportación a XML de los diferentes listados de notas y le solicitan su ayuda. Sin tener en cuenta si la información está bien representada, ¿cuál de los siguientes XML está bien formado?",
+    "opciones": {
+      "A": "<Opositor>Winston Churchill<Nota1>95</nota1><Nota2>65</nota2></opositor>",
+      "B": "<Opositor>Winston Churchill<Nota1>95</Nota1><Nota2>65</Opositor></Nota2>",
+      "C": "<Opositor>Winston Churchill<Nota1/>95<Nota2/>65</Opositor>",
+      "D": "<Opositor>Winston Churchill<Nota1>95</><Nota2>65</></>"
+    },
+    "respuesta_correcta": "C",
+    "explicacion": "XML es sensible a mayúsculas y minúsculas (A falla al cerrar `<Opositor>` con `</opositor>` y `<Nota1>` con `</nota1>`), exige anidamiento estricto (B cruza etiquetas) y requiere el nombre de etiqueta en el cierre (D usa `</>`). C tiene el elemento raíz `<Opositor>...</Opositor>` correctamente cerrado y etiquetas vacías autocerradas (`<Nota1/>`, `<Nota2/>`).",
+    "tema_numero": 17,
+    "fuente_oficial": "https://www.w3.org/TR/xml/"
+  },
+  {
+    "numero": 92,
+    "pregunta": "[Supuesto I - Pregunta 7] Contexto: En el departamento TIC, al que usted se acaba de incorporar, quiere desarrollar para la Subdirección de Selección un sistema integral de información para la gestión de los procesos selectivos y convocatorias de oposiciones de la Administración General del Estado. El sistema incluirá: Gestión de solicitudes de inscripción de aspirantes al proceso selectivo; Gestión de colaboradores; Generación de listados, estadísticas y cuadros de mando; y Generación de certificados para aspirantes y colaboradores. Van a convivir diferentes lenguajes de programación (Java, C# o Python), distintos gestores de Bases de Datos, Git como repositorio de código, HTML5, estándar ANSI SQL y Métrica v3 como metodología. Diagrama de clases simplificado: Solicitud (+IdSolicitud, +IdOpositor, +IdProceso) [1..N] presentada por [1] Opositor (+IdOpositor, +NIF); Solicitud [1..N] pertenece a [1] Proceso (+IdProceso, +IdFormaAcceso); Proceso [1] consta [1..N] Ejercicio (+IdEjercicio, +IdProceso, +Duracion).\n\nEn su Subdirección van a usar JSON para realizar intercambio de datos, y le preguntan, de entre los siguientes, cuál sería un fichero JSON válido.",
+    "opciones": {
+      "A": "{\"nombre\": \"Juana\", \"apellido\": \"Ruiz\"}",
+      "B": "{'nombre': 'Juana', 'apellido': 'Ruiz'}",
+      "C": "{nombre: \"Juana\", apellido: \"Ruiz\"}",
+      "D": "{nombre: \"Juana\"; apellido: \"Ruiz\"}"
+    },
+    "respuesta_correcta": "A",
+    "explicacion": "Según el estándar JSON (RFC 8259), tanto las claves de los objetos como las cadenas de texto deben ir encerradas obligatoriamente entre comillas dobles (`\"`), y los pares clave-valor se separan por comas (`,`).",
+    "tema_numero": 11,
+    "fuente_oficial": "https://www.rfc-editor.org/rfc/rfc8259"
+  },
+  {
+    "numero": 93,
+    "pregunta": "[Supuesto I - Pregunta 8] Contexto: En el departamento TIC, al que usted se acaba de incorporar, quiere desarrollar para la Subdirección de Selección un sistema integral de información para la gestión de los procesos selectivos y convocatorias de oposiciones de la Administración General del Estado. El sistema incluirá: Gestión de solicitudes de inscripción de aspirantes al proceso selectivo; Gestión de colaboradores; Generación de listados, estadísticas y cuadros de mando; y Generación de certificados para aspirantes y colaboradores. Van a convivir diferentes lenguajes de programación (Java, C# o Python), distintos gestores de Bases de Datos, Git como repositorio de código, HTML5, estándar ANSI SQL y Métrica v3 como metodología. Diagrama de clases simplificado: Solicitud (+IdSolicitud, +IdOpositor, +IdProceso) [1..N] presentada por [1] Opositor (+IdOpositor, +NIF); Solicitud [1..N] pertenece a [1] Proceso (+IdProceso, +IdFormaAcceso); Proceso [1] consta [1..N] Ejercicio (+IdEjercicio, +IdProceso, +Duracion).\n\nDentro de las tecnologías para el desarrollo web utilizadas en su unidad, se contempla utilizar javascript. ¿Qué valor devuelve la siguiente función javascript?\nfunction prueba() {\n  var i = 1;\n  var j = 0;\n  while (i < 7) {\n    j += i;\n    i += 2;\n  }\n  return j;\n}",
+    "opciones": {
+      "A": "2",
+      "B": "9",
+      "C": "6",
+      "D": "0"
+    },
+    "respuesta_correcta": "B",
+    "explicacion": "Trazando el bucle: inicialmente i=1, j=0. Iteración 1 (1<7): j = 0+1 = 1, i = 3. Iteración 2 (3<7): j = 1+3 = 4, i = 5. Iteración 3 (5<7): j = 4+5 = 9, i = 7. Como 7<7 es falso, termina y devuelve j = 9.",
+    "tema_numero": 17,
+    "fuente_oficial": "https://www.inap.es/cuerpo-de-tecnicos-auxiliares-de-informatica-de-la-administracion-del-estado"
+  },
+  {
+    "numero": 94,
+    "pregunta": "[Supuesto I - Pregunta 9] Contexto: En el departamento TIC, al que usted se acaba de incorporar, quiere desarrollar para la Subdirección de Selección un sistema integral de información para la gestión de los procesos selectivos y convocatorias de oposiciones de la Administración General del Estado. El sistema incluirá: Gestión de solicitudes de inscripción de aspirantes al proceso selectivo; Gestión de colaboradores; Generación de listados, estadísticas y cuadros de mando; y Generación de certificados para aspirantes y colaboradores. Van a convivir diferentes lenguajes de programación (Java, C# o Python), distintos gestores de Bases de Datos, Git como repositorio de código, HTML5, estándar ANSI SQL y Métrica v3 como metodología. Diagrama de clases simplificado: Solicitud (+IdSolicitud, +IdOpositor, +IdProceso) [1..N] presentada por [1] Opositor (+IdOpositor, +NIF); Solicitud [1..N] pertenece a [1] Proceso (+IdProceso, +IdFormaAcceso); Proceso [1] consta [1..N] Ejercicio (+IdEjercicio, +IdProceso, +Duracion).\n\nUtilizando el lenguaje Python, a continuación se muestra la variable opositor, en la que se almacena el nombre y las puntuaciones de tres ejercicios por orden:\nopositor = {'nombre': 'Sandra Gomez', 'notas': [27, 36, 12]}\n¿Cómo asignaría a una variable llamada notaSegundoEjercicio el valor 36?",
+    "opciones": {
+      "A": "notaSegundoEjercicio = opositor.notas.Value.Item2",
+      "B": "notaSegundoEjercicio = opositor['notas'][1]",
+      "C": "notaSegundoEjercicio = opositor.Key[notas].Value[1]",
+      "D": "notaSegundoEjercicio = opositor(notas(2))"
+    },
+    "respuesta_correcta": "B",
+    "explicacion": "En Python, para acceder al valor de la clave `'notas'` en el diccionario `opositor` se usa `opositor['notas']`, y como las listas empiezan en el índice 0, el segundo elemento (36) se obtiene con `[1]`.",
+    "tema_numero": 16,
+    "fuente_oficial": "https://docs.python.org/3/"
+  },
+  {
+    "numero": 95,
+    "pregunta": "[Supuesto I - Pregunta 10] Contexto: En el departamento TIC, al que usted se acaba de incorporar, quiere desarrollar para la Subdirección de Selección un sistema integral de información para la gestión de los procesos selectivos y convocatorias de oposiciones de la Administración General del Estado. El sistema incluirá: Gestión de solicitudes de inscripción de aspirantes al proceso selectivo; Gestión de colaboradores; Generación de listados, estadísticas y cuadros de mando; y Generación de certificados para aspirantes y colaboradores. Van a convivir diferentes lenguajes de programación (Java, C# o Python), distintos gestores de Bases de Datos, Git como repositorio de código, HTML5, estándar ANSI SQL y Métrica v3 como metodología. Diagrama de clases simplificado: Solicitud (+IdSolicitud, +IdOpositor, +IdProceso) [1..N] presentada por [1] Opositor (+IdOpositor, +NIF); Solicitud [1..N] pertenece a [1] Proceso (+IdProceso, +IdFormaAcceso); Proceso [1] consta [1..N] Ejercicio (+IdEjercicio, +IdProceso, +Duracion).\n\nSe está valorando la realización de otros desarrollos de Machine Learning para Python y le preguntan cuál de las siguientes podría ser una librería válida para ello.",
+    "opciones": {
+      "A": "Keras",
+      "B": "Yum",
+      "C": "Mahotas",
+      "D": "Openpyxl"
+    },
+    "respuesta_correcta": "A",
+    "explicacion": "Keras es una popular API/biblioteca de alto nivel para aprendizaje profundo (Deep Learning / Machine Learning) en Python. Yum es un gestor de paquetes RPM, Mahotas es de visión artificial/procesamiento de imágenes y Openpyxl manipula ficheros Excel.",
+    "tema_numero": 16,
+    "fuente_oficial": "https://keras.io/"
+  },
+  {
+    "numero": 96,
+    "pregunta": "[Supuesto I - Pregunta 11] Contexto: En el departamento TIC, al que usted se acaba de incorporar, quiere desarrollar para la Subdirección de Selección un sistema integral de información para la gestión de los procesos selectivos y convocatorias de oposiciones de la Administración General del Estado. El sistema incluirá: Gestión de solicitudes de inscripción de aspirantes al proceso selectivo; Gestión de colaboradores; Generación de listados, estadísticas y cuadros de mando; y Generación de certificados para aspirantes y colaboradores. Van a convivir diferentes lenguajes de programación (Java, C# o Python), distintos gestores de Bases de Datos, Git como repositorio de código, HTML5, estándar ANSI SQL y Métrica v3 como metodología. Diagrama de clases simplificado: Solicitud (+IdSolicitud, +IdOpositor, +IdProceso) [1..N] presentada por [1] Opositor (+IdOpositor, +NIF); Solicitud [1..N] pertenece a [1] Proceso (+IdProceso, +IdFormaAcceso); Proceso [1] consta [1..N] Ejercicio (+IdEjercicio, +IdProceso, +Duracion).\n\nLe piden opinión porque en uno de los módulos Java se detecta un bucle que concatena una cantidad muy elevada de cadenas de texto, penalizando el rendimiento. ¿Qué clase de java.lang habría que utilizar para mejorar la eficiencia?",
+    "opciones": {
+      "A": "StringConcat",
+      "B": "StringConstruct",
+      "C": "StringBuilder",
+      "D": "StringCreator"
+    },
+    "respuesta_correcta": "C",
+    "explicacion": "Como los objetos `String` en Java son inmutables, concatenar dentro de un bucle crea múltiples objetos temporales. La clase `java.lang.StringBuilder` representa una secuencia mutable de caracteres que optimiza la concatenación repetida sin sincronización innecesaria.",
+    "tema_numero": 16,
+    "fuente_oficial": "https://docs.oracle.com/javase/8/docs/api/java/lang/StringBuilder.html"
+  },
+  {
+    "numero": 97,
+    "pregunta": "[Supuesto I - Pregunta 12] Contexto: En el departamento TIC, al que usted se acaba de incorporar, quiere desarrollar para la Subdirección de Selección un sistema integral de información para la gestión de los procesos selectivos y convocatorias de oposiciones de la Administración General del Estado. El sistema incluirá: Gestión de solicitudes de inscripción de aspirantes al proceso selectivo; Gestión de colaboradores; Generación de listados, estadísticas y cuadros de mando; y Generación de certificados para aspirantes y colaboradores. Van a convivir diferentes lenguajes de programación (Java, C# o Python), distintos gestores de Bases de Datos, Git como repositorio de código, HTML5, estándar ANSI SQL y Métrica v3 como metodología. Diagrama de clases simplificado: Solicitud (+IdSolicitud, +IdOpositor, +IdProceso) [1..N] presentada por [1] Opositor (+IdOpositor, +NIF); Solicitud [1..N] pertenece a [1] Proceso (+IdProceso, +IdFormaAcceso); Proceso [1] consta [1..N] Ejercicio (+IdEjercicio, +IdProceso, +Duracion).\n\n¿Cómo debe definir el equipo de desarrollo en Java una clase llamada Ejercicio si quiere impedir que se pueda heredar de la misma?",
+    "opciones": {
+      "A": "closed class Ejercicio",
+      "B": "final class Ejercicio",
+      "C": "private class Ejercicio",
+      "D": "immutable class Ejercicio"
+    },
+    "respuesta_correcta": "B",
+    "explicacion": "En Java, el modificador `final` aplicado a la declaración de una clase (`final class Ejercicio`) impide que ninguna otra clase pueda extenderla (heredar de ella).",
+    "tema_numero": 16,
+    "fuente_oficial": "https://docs.oracle.com/javase/tutorial/java/IandI/final.html"
+  },
+  {
+    "numero": 98,
+    "pregunta": "[Supuesto I - Pregunta 13] Contexto: En el departamento TIC, al que usted se acaba de incorporar, quiere desarrollar para la Subdirección de Selección un sistema integral de información para la gestión de los procesos selectivos y convocatorias de oposiciones de la Administración General del Estado. El sistema incluirá: Gestión de solicitudes de inscripción de aspirantes al proceso selectivo; Gestión de colaboradores; Generación de listados, estadísticas y cuadros de mando; y Generación de certificados para aspirantes y colaboradores. Van a convivir diferentes lenguajes de programación (Java, C# o Python), distintos gestores de Bases de Datos, Git como repositorio de código, HTML5, estándar ANSI SQL y Métrica v3 como metodología. Diagrama de clases simplificado: Solicitud (+IdSolicitud, +IdOpositor, +IdProceso) [1..N] presentada por [1] Opositor (+IdOpositor, +NIF); Solicitud [1..N] pertenece a [1] Proceso (+IdProceso, +IdFormaAcceso); Proceso [1] consta [1..N] Ejercicio (+IdEjercicio, +IdProceso, +Duracion).\n\nEn C# debe crear un objeto de tipo SqlConnection y que se llame al método Dispose, para así liberar recursos al final del bloque de código que aparece entre llaves. ¿Qué instrucción debemos utilizar?",
+    "opciones": {
+      "A": "using (SqlConnection conn = new SqlConnection(connString)) {conn.Open();}",
+      "B": "scope (SqlConnection conn = new SqlConnection(connString)) {conn.Open();}",
+      "C": "dispose (SqlConnection conn = new SqlConnection(connString)) {conn.Open();}",
+      "D": "internal (SqlConnection conn = new SqlConnection(connString)) {conn.Open();}"
+    },
+    "respuesta_correcta": "A",
+    "explicacion": "En C#, la instrucción `using (...) { ... }` garantiza que al salir del bloque (incluso si ocurre una excepción) se invoque automáticamente el método `Dispose()` sobre el objeto que implementa `IDisposable`.",
+    "tema_numero": 16,
+    "fuente_oficial": "https://learn.microsoft.com/es-es/dotnet/csharp/language-reference/statements/using"
+  },
+  {
+    "numero": 99,
+    "pregunta": "[Supuesto I - Pregunta 14] Contexto: En el departamento TIC, al que usted se acaba de incorporar, quiere desarrollar para la Subdirección de Selección un sistema integral de información para la gestión de los procesos selectivos y convocatorias de oposiciones de la Administración General del Estado. El sistema incluirá: Gestión de solicitudes de inscripción de aspirantes al proceso selectivo; Gestión de colaboradores; Generación de listados, estadísticas y cuadros de mando; y Generación de certificados para aspirantes y colaboradores. Van a convivir diferentes lenguajes de programación (Java, C# o Python), distintos gestores de Bases de Datos, Git como repositorio de código, HTML5, estándar ANSI SQL y Métrica v3 como metodología. Diagrama de clases simplificado: Solicitud (+IdSolicitud, +IdOpositor, +IdProceso) [1..N] presentada por [1] Opositor (+IdOpositor, +NIF); Solicitud [1..N] pertenece a [1] Proceso (+IdProceso, +IdFormaAcceso); Proceso [1] consta [1..N] Ejercicio (+IdEjercicio, +IdProceso, +Duracion).\n\nPara cumplir el cometido que le ha sido asignado va a tener que definir arrays. ¿Cuál es la forma correcta de definir un array de enteros en C#?",
+    "opciones": {
+      "A": "int[] arrayEnteros = new {1, 2, 3};",
+      "B": "int arrayEnteros[] = new() {1, 2, 3};",
+      "C": "int[] arrayEnteros = new[] {1, 2, 3};",
+      "D": "int arrayEnteros[] = new {1, 2, 3};"
+    },
+    "respuesta_correcta": "C",
+    "explicacion": "En C# los corchetes van junto al tipo (`int[]`), no tras el identificador, y la inicialización implícita con llaves se escribe `new[] {1, 2, 3}` (o `new int[] {1, 2, 3}`).",
+    "tema_numero": 16,
+    "fuente_oficial": "https://learn.microsoft.com/es-es/dotnet/csharp/programming-guide/arrays/"
+  },
+  {
+    "numero": 100,
+    "pregunta": "[Supuesto I - Pregunta 15] Contexto: En el departamento TIC, al que usted se acaba de incorporar, quiere desarrollar para la Subdirección de Selección un sistema integral de información para la gestión de los procesos selectivos y convocatorias de oposiciones de la Administración General del Estado. El sistema incluirá: Gestión de solicitudes de inscripción de aspirantes al proceso selectivo; Gestión de colaboradores; Generación de listados, estadísticas y cuadros de mando; y Generación de certificados para aspirantes y colaboradores. Van a convivir diferentes lenguajes de programación (Java, C# o Python), distintos gestores de Bases de Datos, Git como repositorio de código, HTML5, estándar ANSI SQL y Métrica v3 como metodología. Diagrama de clases simplificado: Solicitud (+IdSolicitud, +IdOpositor, +IdProceso) [1..N] presentada por [1] Opositor (+IdOpositor, +NIF); Solicitud [1..N] pertenece a [1] Proceso (+IdProceso, +IdFormaAcceso); Proceso [1] consta [1..N] Ejercicio (+IdEjercicio, +IdProceso, +Duracion).\n\nSu equipo está estudiando la información existente dispersa en distintas fuentes de datos con el fin de consolidarla. En una base de datos antigua, hay una tabla que contiene el siguiente registro:\nNIF: 12345678Z\nNombre: Emilia\nPrimer Apellido: Pardo\nSegundoApellido: Bazán\nDireccion: Atocha 106\nTelefonos: 916666666;917777777\n¿En qué forma normal está la tabla?",
+    "opciones": {
+      "A": "En primera forma normal.",
+      "B": "En segunda forma normal.",
+      "C": "En tercera forma normal.",
+      "D": "No está en ninguna forma normal."
+    },
+    "respuesta_correcta": "D",
+    "explicacion": "El campo `Telefonos` contiene múltiples valores separados por punto y coma (`916666666;917777777`), es decir, no es atómico (grupo repetitivo), por lo que incumple la Primera Forma Normal (1FN) y no está en ninguna forma normal.",
+    "tema_numero": 14,
+    "fuente_oficial": "https://www.inap.es/cuerpo-de-tecnicos-auxiliares-de-informatica-de-la-administracion-del-estado"
+  },
+  {
+    "numero": 101,
+    "pregunta": "[Supuesto I - Pregunta 16] Contexto: En el departamento TIC, al que usted se acaba de incorporar, quiere desarrollar para la Subdirección de Selección un sistema integral de información para la gestión de los procesos selectivos y convocatorias de oposiciones de la Administración General del Estado. El sistema incluirá: Gestión de solicitudes de inscripción de aspirantes al proceso selectivo; Gestión de colaboradores; Generación de listados, estadísticas y cuadros de mando; y Generación de certificados para aspirantes y colaboradores. Van a convivir diferentes lenguajes de programación (Java, C# o Python), distintos gestores de Bases de Datos, Git como repositorio de código, HTML5, estándar ANSI SQL y Métrica v3 como metodología. Diagrama de clases simplificado: Solicitud (+IdSolicitud, +IdOpositor, +IdProceso) [1..N] presentada por [1] Opositor (+IdOpositor, +NIF); Solicitud [1..N] pertenece a [1] Proceso (+IdProceso, +IdFormaAcceso); Proceso [1] consta [1..N] Ejercicio (+IdEjercicio, +IdProceso, +Duracion).\n\nEn la base de datos, el campo \"IdFormaAcceso\" de la tabla \"Proceso\" es de tipo char(1) y puede tomar los valores \"L\" (Ingreso Libre) y \"P\" (Promocion Interna). ¿Qué instrucción deberá utilizar para obtener un listado de todos los IdProceso de forma que aparezca el nombre descriptivo de la correspondiente Forma de Acceso?",
+    "opciones": {
+      "A": "SELECT IdProceso, IF IdFormaAcceso = 'L' THEN 'Ingreso Libre' ELSE 'Promocion Interna' ENDIF AS FormaAcceso FROM Proceso",
+      "B": "SELECT IdProceso, CASE IdFormaAcceso WHEN 'L' THEN 'Ingreso Libre' WHEN 'P' THEN 'Promocion Interna' END AS FormaAcceso FROM Proceso",
+      "C": "SELECT IdProceso, SWITCH IdFormaAcceso ('L' = 'Ingreso Libre', 'P' = 'Promocion Interna') AS FormaAcceso FROM Proceso",
+      "D": "SELECT IdProceso, IIF(IdFormaAcceso, 'L' = 'Ingreso Libre', 'P' = 'Promocion Interna') AS FormaAcceso FROM Proceso"
+    },
+    "respuesta_correcta": "B",
+    "explicacion": "La expresión condicional estándar del lenguaje ANSI SQL dentro de una consulta `SELECT` es `CASE <columna> WHEN <valor1> THEN <res1> ... END`.",
+    "tema_numero": 14,
+    "fuente_oficial": "https://www.inap.es/cuerpo-de-tecnicos-auxiliares-de-informatica-de-la-administracion-del-estado"
+  },
+  {
+    "numero": 102,
+    "pregunta": "[Supuesto I - Pregunta 17] Contexto: En el departamento TIC, al que usted se acaba de incorporar, quiere desarrollar para la Subdirección de Selección un sistema integral de información para la gestión de los procesos selectivos y convocatorias de oposiciones de la Administración General del Estado. El sistema incluirá: Gestión de solicitudes de inscripción de aspirantes al proceso selectivo; Gestión de colaboradores; Generación de listados, estadísticas y cuadros de mando; y Generación de certificados para aspirantes y colaboradores. Van a convivir diferentes lenguajes de programación (Java, C# o Python), distintos gestores de Bases de Datos, Git como repositorio de código, HTML5, estándar ANSI SQL y Métrica v3 como metodología. Diagrama de clases simplificado: Solicitud (+IdSolicitud, +IdOpositor, +IdProceso) [1..N] presentada por [1] Opositor (+IdOpositor, +NIF); Solicitud [1..N] pertenece a [1] Proceso (+IdProceso, +IdFormaAcceso); Proceso [1] consta [1..N] Ejercicio (+IdEjercicio, +IdProceso, +Duracion).\n\nTambién le consultan sobre la sentencia SQL a utilizar para obtener el listado del identificador de los opositores (IdOpositor) que tienen más de una entrada en la tabla Solicitud.",
+    "opciones": {
+      "A": "SELECT IdOpositor, COUNT(IdSolicitud) AS NumeroSolicitudes FROM Solicitud GROUP BY IdOpositor WHERE NumeroSolicitudes > 1",
+      "B": "SELECT IdOpositor, IdSolicitud FROM Solicitud WHERE COUNT(IdSolicitud) > 1",
+      "C": "SELECT IdOpositor, COUNT(IdSolicitud) FROM Solicitud WHERE COUNT(IdSolicitud) > 1 GROUP BY IdOpositor",
+      "D": "SELECT IdOpositor, COUNT(IdSolicitud) FROM Solicitud GROUP BY IdOpositor HAVING COUNT(IdSolicitud) > 1"
+    },
+    "respuesta_correcta": "D",
+    "explicacion": "Para agrupar por `IdOpositor` y filtrar aquellos grupos cuyo recuento `COUNT(IdSolicitud)` sea mayor que 1, es obligatorio utilizar `GROUP BY IdOpositor` seguido de `HAVING COUNT(IdSolicitud) > 1`.",
+    "tema_numero": 14,
+    "fuente_oficial": "https://www.inap.es/cuerpo-de-tecnicos-auxiliares-de-informatica-de-la-administracion-del-estado"
+  },
+  {
+    "numero": 103,
+    "pregunta": "[Supuesto I - Pregunta 18] Contexto: En el departamento TIC, al que usted se acaba de incorporar, quiere desarrollar para la Subdirección de Selección un sistema integral de información para la gestión de los procesos selectivos y convocatorias de oposiciones de la Administración General del Estado. El sistema incluirá: Gestión de solicitudes de inscripción de aspirantes al proceso selectivo; Gestión de colaboradores; Generación de listados, estadísticas y cuadros de mando; y Generación de certificados para aspirantes y colaboradores. Van a convivir diferentes lenguajes de programación (Java, C# o Python), distintos gestores de Bases de Datos, Git como repositorio de código, HTML5, estándar ANSI SQL y Métrica v3 como metodología. Diagrama de clases simplificado: Solicitud (+IdSolicitud, +IdOpositor, +IdProceso) [1..N] presentada por [1] Opositor (+IdOpositor, +NIF); Solicitud [1..N] pertenece a [1] Proceso (+IdProceso, +IdFormaAcceso); Proceso [1] consta [1..N] Ejercicio (+IdEjercicio, +IdProceso, +Duracion).\n\n¿Con qué instrucción ANSI SQL incrementaría un diez por ciento el valor de la columna Duracion para todos los registros de la tabla Ejercicio?",
+    "opciones": {
+      "A": "UPDATE Duracion = Duracion + (0.10* Duracion) FROM Ejercicio",
+      "B": "UPDATE Ejercicio SET Duracion = Duracion * 1.1",
+      "C": "UPDATE TABLE Ejercicio (Duracion = Duracion + 10%)",
+      "D": "UPDATE SET Duracion *= 1.10 FROM Ejercicio"
+    },
+    "respuesta_correcta": "B",
+    "explicacion": "La sintaxis estándar ANSI SQL para actualizar filas de una tabla es `UPDATE <tabla> SET <columna> = <expresión>`, y multiplicar por `1.1` incrementa el valor en un 10%.",
+    "tema_numero": 14,
+    "fuente_oficial": "https://www.inap.es/cuerpo-de-tecnicos-auxiliares-de-informatica-de-la-administracion-del-estado"
+  },
+  {
+    "numero": 104,
+    "pregunta": "[Supuesto I - Pregunta 19] Contexto: En el departamento TIC, al que usted se acaba de incorporar, quiere desarrollar para la Subdirección de Selección un sistema integral de información para la gestión de los procesos selectivos y convocatorias de oposiciones de la Administración General del Estado. El sistema incluirá: Gestión de solicitudes de inscripción de aspirantes al proceso selectivo; Gestión de colaboradores; Generación de listados, estadísticas y cuadros de mando; y Generación de certificados para aspirantes y colaboradores. Van a convivir diferentes lenguajes de programación (Java, C# o Python), distintos gestores de Bases de Datos, Git como repositorio de código, HTML5, estándar ANSI SQL y Métrica v3 como metodología. Diagrama de clases simplificado: Solicitud (+IdSolicitud, +IdOpositor, +IdProceso) [1..N] presentada por [1] Opositor (+IdOpositor, +NIF); Solicitud [1..N] pertenece a [1] Proceso (+IdProceso, +IdFormaAcceso); Proceso [1] consta [1..N] Ejercicio (+IdEjercicio, +IdProceso, +Duracion).\n\nSi el campo DNI de la tabla Opositor es de tipo char(9), ¿cuál es la instrucción SQL para obtener el listado de todos los registros de la tabla Opositor cuyo DNI empieza por 3?",
+    "opciones": {
+      "A": "SELECT * FROM Opositor WHERE DNI = 3*",
+      "B": "SELECT * FROM Opositor WHERE DNI IN ('3.')",
+      "C": "SELECT * FROM Opositor WHERE DNI LIKE '3%'",
+      "D": "SELECT DNI (3*) FROM Opositor"
+    },
+    "respuesta_correcta": "C",
+    "explicacion": "En SQL estándar, la búsqueda por patrones en cadenas utiliza el operador `LIKE` junto con el comodín `%` (que representa cero o más caracteres cualesquiera): `WHERE DNI LIKE '3%'`.",
+    "tema_numero": 14,
+    "fuente_oficial": "https://www.inap.es/cuerpo-de-tecnicos-auxiliares-de-informatica-de-la-administracion-del-estado"
+  },
+  {
+    "numero": 105,
+    "pregunta": "[Supuesto I - Pregunta 20] Contexto: En el departamento TIC, al que usted se acaba de incorporar, quiere desarrollar para la Subdirección de Selección un sistema integral de información para la gestión de los procesos selectivos y convocatorias de oposiciones de la Administración General del Estado. El sistema incluirá: Gestión de solicitudes de inscripción de aspirantes al proceso selectivo; Gestión de colaboradores; Generación de listados, estadísticas y cuadros de mando; y Generación de certificados para aspirantes y colaboradores. Van a convivir diferentes lenguajes de programación (Java, C# o Python), distintos gestores de Bases de Datos, Git como repositorio de código, HTML5, estándar ANSI SQL y Métrica v3 como metodología. Diagrama de clases simplificado: Solicitud (+IdSolicitud, +IdOpositor, +IdProceso) [1..N] presentada por [1] Opositor (+IdOpositor, +NIF); Solicitud [1..N] pertenece a [1] Proceso (+IdProceso, +IdFormaAcceso); Proceso [1] consta [1..N] Ejercicio (+IdEjercicio, +IdProceso, +Duracion).\n\nComo repositorio de código en su unidad se utiliza Git, y le preguntan, ¿qué comando, de entre los siguientes, muestra una lista de los commits anteriores?",
+    "opciones": {
+      "A": "git commit",
+      "B": "git fetch",
+      "C": "git status",
+      "D": "git log"
+    },
+    "respuesta_correcta": "D",
+    "explicacion": "El comando `git log` muestra el historial cronológico inverso de los commits realizados en el repositorio.",
+    "tema_numero": 18,
+    "fuente_oficial": "https://git-scm.com/docs/git-log"
+  },
+  {
+    "numero": 106,
+    "pregunta": "[Supuesto I - Reserva 1] Contexto: En el departamento TIC, al que usted se acaba de incorporar, quiere desarrollar para la Subdirección de Selección un sistema integral de información para la gestión de los procesos selectivos y convocatorias de oposiciones de la Administración General del Estado. El sistema incluirá: Gestión de solicitudes de inscripción de aspirantes al proceso selectivo; Gestión de colaboradores; Generación de listados, estadísticas y cuadros de mando; y Generación de certificados para aspirantes y colaboradores. Van a convivir diferentes lenguajes de programación (Java, C# o Python), distintos gestores de Bases de Datos, Git como repositorio de código, HTML5, estándar ANSI SQL y Métrica v3 como metodología. Diagrama de clases simplificado: Solicitud (+IdSolicitud, +IdOpositor, +IdProceso) [1..N] presentada por [1] Opositor (+IdOpositor, +NIF); Solicitud [1..N] pertenece a [1] Proceso (+IdProceso, +IdFormaAcceso); Proceso [1] consta [1..N] Ejercicio (+IdEjercicio, +IdProceso, +Duracion).\n\nDentro del código de la página web a la que acceden los opositores, se encuentra el siguiente código HTML:\n<html><body><h1 id=\"titulo\">Primer ejercicio TAI</h1></body></html>\n¿Cuál es el código javascript para obtener la cadena \"Primer ejercicio TAI\"?",
+    "opciones": {
+      "A": "var titulo = document.getElementById(\"titulo\").firstChild.nodeValue;",
+      "B": "var titulo = document.titulo.InnerHTML;",
+      "C": "var titulo = document.getElement(\"h1\").InnerText;",
+      "D": "var titulo = document.children[0].getValue();"
+    },
+    "respuesta_correcta": "A",
+    "explicacion": "En el DOM estándar de JavaScript, `document.getElementById(\"titulo\")` devuelve el elemento `<h1>`, su propiedad `.firstChild` accede al nodo de texto hijo y `.nodeValue` devuelve el texto `'Primer ejercicio TAI'`.",
+    "tema_numero": 17,
+    "fuente_oficial": "https://www.inap.es/cuerpo-de-tecnicos-auxiliares-de-informatica-de-la-administracion-del-estado"
+  },
+  {
+    "numero": 107,
+    "pregunta": "[Supuesto I - Reserva 2] Contexto: En el departamento TIC, al que usted se acaba de incorporar, quiere desarrollar para la Subdirección de Selección un sistema integral de información para la gestión de los procesos selectivos y convocatorias de oposiciones de la Administración General del Estado. El sistema incluirá: Gestión de solicitudes de inscripción de aspirantes al proceso selectivo; Gestión de colaboradores; Generación de listados, estadísticas y cuadros de mando; y Generación de certificados para aspirantes y colaboradores. Van a convivir diferentes lenguajes de programación (Java, C# o Python), distintos gestores de Bases de Datos, Git como repositorio de código, HTML5, estándar ANSI SQL y Métrica v3 como metodología. Diagrama de clases simplificado: Solicitud (+IdSolicitud, +IdOpositor, +IdProceso) [1..N] presentada por [1] Opositor (+IdOpositor, +NIF); Solicitud [1..N] pertenece a [1] Proceso (+IdProceso, +IdFormaAcceso); Proceso [1] consta [1..N] Ejercicio (+IdEjercicio, +IdProceso, +Duracion).\n\nEl equipo de proyecto está estudiando varios framework para valorar su utilización. ¿Cuál es el propósito principal del framework de javascript Jest?",
+    "opciones": {
+      "A": "Testeado de código.",
+      "B": "Machine learning.",
+      "C": "Animacion y efectos gráficos.",
+      "D": "Funciones matemáticas y tratamiento de cadenas."
+    },
+    "respuesta_correcta": "A",
+    "explicacion": "Jest es un framework de pruebas (testing) unitarias y de integración para JavaScript y TypeScript desarrollado originalmente por Meta (Facebook).",
+    "tema_numero": 18,
+    "fuente_oficial": "https://jestjs.io/"
+  },
+  {
+    "numero": 108,
+    "pregunta": "[Supuesto I - Reserva 3] Contexto: En el departamento TIC, al que usted se acaba de incorporar, quiere desarrollar para la Subdirección de Selección un sistema integral de información para la gestión de los procesos selectivos y convocatorias de oposiciones de la Administración General del Estado. El sistema incluirá: Gestión de solicitudes de inscripción de aspirantes al proceso selectivo; Gestión de colaboradores; Generación de listados, estadísticas y cuadros de mando; y Generación de certificados para aspirantes y colaboradores. Van a convivir diferentes lenguajes de programación (Java, C# o Python), distintos gestores de Bases de Datos, Git como repositorio de código, HTML5, estándar ANSI SQL y Métrica v3 como metodología. Diagrama de clases simplificado: Solicitud (+IdSolicitud, +IdOpositor, +IdProceso) [1..N] presentada por [1] Opositor (+IdOpositor, +NIF); Solicitud [1..N] pertenece a [1] Proceso (+IdProceso, +IdFormaAcceso); Proceso [1] consta [1..N] Ejercicio (+IdEjercicio, +IdProceso, +Duracion).\n\nEntre los lenguajes contemplados para el nuevo sistema de información se encuentra Python. De entre los siguientes, ¿cuál es un framework para desarrollo web en Python?",
+    "opciones": {
+      "A": "Django",
+      "B": "Keras",
+      "C": "Pip",
+      "D": "Numpy"
+    },
+    "respuesta_correcta": "A",
+    "explicacion": "Django es un framework web de alto nivel escrito en Python que sigue el patrón Modelo-Plantilla-Vista (MTV). Keras es de Deep Learning, Pip es el gestor de paquetes de Python y NumPy es de cálculo numérico.",
+    "tema_numero": 17,
+    "fuente_oficial": "https://www.djangoproject.com/"
+  },
+  {
+    "numero": 109,
+    "pregunta": "[Supuesto I - Reserva 4] Contexto: En el departamento TIC, al que usted se acaba de incorporar, quiere desarrollar para la Subdirección de Selección un sistema integral de información para la gestión de los procesos selectivos y convocatorias de oposiciones de la Administración General del Estado. El sistema incluirá: Gestión de solicitudes de inscripción de aspirantes al proceso selectivo; Gestión de colaboradores; Generación de listados, estadísticas y cuadros de mando; y Generación de certificados para aspirantes y colaboradores. Van a convivir diferentes lenguajes de programación (Java, C# o Python), distintos gestores de Bases de Datos, Git como repositorio de código, HTML5, estándar ANSI SQL y Métrica v3 como metodología. Diagrama de clases simplificado: Solicitud (+IdSolicitud, +IdOpositor, +IdProceso) [1..N] presentada por [1] Opositor (+IdOpositor, +NIF); Solicitud [1..N] pertenece a [1] Proceso (+IdProceso, +IdFormaAcceso); Proceso [1] consta [1..N] Ejercicio (+IdEjercicio, +IdProceso, +Duracion).\n\nSe ha realizado un vídeo explicativo para los opositores y se ha publicado en una página web. ¿Qué mostrará el siguiente fragmento de código en un navegador que soporte HTML5?:\n<video width=\"320\" height=\"240\" controls><source src=\"movie.mp4\" type=\"video/mp4\"><source src=\"movie.ogg\" type=\"video/ogg\">No soportado</video>",
+    "opciones": {
+      "A": "Se mostrarán los dos vídeos \"movie.mp4\" y \"movie.ogg\".",
+      "B": "Se mostrará el mensaje \"No soportado\" en todos los casos.",
+      "C": "Se mostrará el vídeo \"movie.mp4\" si el navegador soporta el formato mp4.",
+      "D": "No se mostrará nada porque el código no está bien formado."
+    },
+    "respuesta_correcta": "C",
+    "explicacion": "La etiqueta `<video>` de HTML5 evalúa secuencialmente los elementos `<source>` hijos y reproduce el primero cuyo formato soporte el navegador (en este caso `movie.mp4`); el texto interior solo se muestra si el navegador no soporta `<video>`.",
+    "tema_numero": 17,
+    "fuente_oficial": "https://html.spec.whatwg.org/"
+  },
+  {
+    "numero": 110,
+    "pregunta": "[Supuesto I - Reserva 5] Contexto: En el departamento TIC, al que usted se acaba de incorporar, quiere desarrollar para la Subdirección de Selección un sistema integral de información para la gestión de los procesos selectivos y convocatorias de oposiciones de la Administración General del Estado. El sistema incluirá: Gestión de solicitudes de inscripción de aspirantes al proceso selectivo; Gestión de colaboradores; Generación de listados, estadísticas y cuadros de mando; y Generación de certificados para aspirantes y colaboradores. Van a convivir diferentes lenguajes de programación (Java, C# o Python), distintos gestores de Bases de Datos, Git como repositorio de código, HTML5, estándar ANSI SQL y Métrica v3 como metodología. Diagrama de clases simplificado: Solicitud (+IdSolicitud, +IdOpositor, +IdProceso) [1..N] presentada por [1] Opositor (+IdOpositor, +NIF); Solicitud [1..N] pertenece a [1] Proceso (+IdProceso, +IdFormaAcceso); Proceso [1] consta [1..N] Ejercicio (+IdEjercicio, +IdProceso, +Duracion).\n\nPara intentar obtener información de la base de datos de aspirantes, un usuario malintencionado introduce la siguiente cadena en el campo \"Número de opositor\" de un formulario incluido en la página web de inscripciones al proceso:\n100 OR 1=1\n¿Qué técnica está utilizando?",
+    "opciones": {
+      "A": "Denial of Service.",
+      "B": "Phishing",
+      "C": "Malware attack.",
+      "D": "SQL Injection."
+    },
+    "respuesta_correcta": "D",
+    "explicacion": "Introducir cláusulas booleanas como `OR 1=1` en un campo de entrada no saneado para alterar la lógica de la consulta SQL ejecutada en el servidor es el ejemplo clásico de ataque de Inyección SQL (SQL Injection).",
+    "tema_numero": 23,
+    "fuente_oficial": "https://owasp.org/www-community/attacks/SQL_Injection"
+  },
+  {
+    "numero": 111,
+    "pregunta": "[Supuesto II - Pregunta 1] Contexto: Debido a la pandemia ocasionada por el SARS-CoV-2, las Administraciones Públicas han impulsado el teletrabajo y cambiado su estrategia TIC. Se le ha asignado la integración de dos organismos en su departamento: la Demarcación de Carreteras de Madrid (DCM), que tiene máquinas físicas RedHat Enterprise Linux (RHEL) y 3 áreas con 20 personas cada una; y la Confederación Hidrográfica del Tajo (CHT), que tiene máquinas físicas Solaris y 5 áreas con 50 personas cada una. Ambos organismos tienen máquinas Windows 10 y equipamiento específico que deberá trasladarse a su CPD, garantizando la salvaguarda e integridad de los datos y disponiendo de permisos adecuados.\n\nEl equipo de comunicaciones le asigna la red 10.0.4.0 con la máscara 255.255.255.128 para el direccionamiento de la DCM. ¿Cuantos bits tiene la máscara de red?",
+    "opciones": {
+      "A": "24",
+      "B": "26",
+      "C": "25",
+      "D": "23"
+    },
+    "respuesta_correcta": "C",
+    "explicacion": "En binario, 255.255.255.128 equivale a `11111111.11111111.11111111.10000000`, lo que suma 8 + 8 + 8 + 1 = 25 bits a '1' (/25).",
+    "tema_numero": 21,
+    "fuente_oficial": "https://www.inap.es/cuerpo-de-tecnicos-auxiliares-de-informatica-de-la-administracion-del-estado"
+  },
+  {
+    "numero": 112,
+    "pregunta": "[Supuesto II - Pregunta 2] Contexto: Debido a la pandemia ocasionada por el SARS-CoV-2, las Administraciones Públicas han impulsado el teletrabajo y cambiado su estrategia TIC. Se le ha asignado la integración de dos organismos en su departamento: la Demarcación de Carreteras de Madrid (DCM), que tiene máquinas físicas RedHat Enterprise Linux (RHEL) y 3 áreas con 20 personas cada una; y la Confederación Hidrográfica del Tajo (CHT), que tiene máquinas físicas Solaris y 5 áreas con 50 personas cada una. Ambos organismos tienen máquinas Windows 10 y equipamiento específico que deberá trasladarse a su CPD, garantizando la salvaguarda e integridad de los datos y disponiendo de permisos adecuados.\n\nTambién le preguntan a qué Clase pertenece la red asignada (10.0.4.0).",
+    "opciones": {
+      "A": "Clase A.",
+      "B": "Clase B.",
+      "C": "Clase C.",
+      "D": "Clase D."
+    },
+    "respuesta_correcta": "A",
+    "explicacion": "En el direccionamiento IPv4 con clase, las direcciones cuyo primer octeto está comprendido entre 1 y 126 (primer bit a 0, como `10.x.x.x`) pertenecen a la Clase A.",
+    "tema_numero": 21,
+    "fuente_oficial": "https://www.inap.es/cuerpo-de-tecnicos-auxiliares-de-informatica-de-la-administracion-del-estado"
+  },
+  {
+    "numero": 113,
+    "pregunta": "[Supuesto II - Pregunta 3] Contexto: Debido a la pandemia ocasionada por el SARS-CoV-2, las Administraciones Públicas han impulsado el teletrabajo y cambiado su estrategia TIC. Se le ha asignado la integración de dos organismos en su departamento: la Demarcación de Carreteras de Madrid (DCM), que tiene máquinas físicas RedHat Enterprise Linux (RHEL) y 3 áreas con 20 personas cada una; y la Confederación Hidrográfica del Tajo (CHT), que tiene máquinas físicas Solaris y 5 áreas con 50 personas cada una. Ambos organismos tienen máquinas Windows 10 y equipamiento específico que deberá trasladarse a su CPD, garantizando la salvaguarda e integridad de los datos y disponiendo de permisos adecuados.\n\nPara la CHT los compañeros de redes le asignan el direccionamiento 10.0.0.0/21. ¿Cuál es el número máximo de hosts disponible?",
+    "opciones": {
+      "A": "1024",
+      "B": "2046",
+      "C": "32",
+      "D": "256"
+    },
+    "respuesta_correcta": "B",
+    "explicacion": "Con un prefijo /21 quedan 32 - 21 = 11 bits para hosts. El número máximo de direcciones asignables a hosts es 2^11 - 2 = 2048 - 2 = 2046 (restando dirección de red y broadcast).",
+    "tema_numero": 21,
+    "fuente_oficial": "https://www.inap.es/cuerpo-de-tecnicos-auxiliares-de-informatica-de-la-administracion-del-estado"
+  },
+  {
+    "numero": 114,
+    "pregunta": "[Supuesto II - Pregunta 4] Contexto: Debido a la pandemia ocasionada por el SARS-CoV-2, las Administraciones Públicas han impulsado el teletrabajo y cambiado su estrategia TIC. Se le ha asignado la integración de dos organismos en su departamento: la Demarcación de Carreteras de Madrid (DCM), que tiene máquinas físicas RedHat Enterprise Linux (RHEL) y 3 áreas con 20 personas cada una; y la Confederación Hidrográfica del Tajo (CHT), que tiene máquinas físicas Solaris y 5 áreas con 50 personas cada una. Ambos organismos tienen máquinas Windows 10 y equipamiento específico que deberá trasladarse a su CPD, garantizando la salvaguarda e integridad de los datos y disponiendo de permisos adecuados.\n\nDado el direccionamiento anterior (10.0.0.0/21) su responsable le pregunta cuál es el rango de hosts, para poder calcular si el direccionamiento es el adecuado.",
+    "opciones": {
+      "A": "10.0.3.1 10.0.3.254",
+      "B": "10.0.0.1 10.0.0.254",
+      "C": "10.0.3.0 10.0.3.255",
+      "D": "10.0.0.1 10.0.7.254"
+    },
+    "respuesta_correcta": "D",
+    "explicacion": "La máscara /21 (255.255.248.0) abarca un bloque de 8 en el tercer octeto (del 0 al 7): la dirección de red es 10.0.0.0, la de broadcast es 10.0.7.255 y el rango útil de hosts va desde 10.0.0.1 hasta 10.0.7.254.",
+    "tema_numero": 21,
+    "fuente_oficial": "https://www.inap.es/cuerpo-de-tecnicos-auxiliares-de-informatica-de-la-administracion-del-estado"
+  },
+  {
+    "numero": 115,
+    "pregunta": "[Supuesto II - Pregunta 5] Contexto: Debido a la pandemia ocasionada por el SARS-CoV-2, las Administraciones Públicas han impulsado el teletrabajo y cambiado su estrategia TIC. Se le ha asignado la integración de dos organismos en su departamento: la Demarcación de Carreteras de Madrid (DCM), que tiene máquinas físicas RedHat Enterprise Linux (RHEL) y 3 áreas con 20 personas cada una; y la Confederación Hidrográfica del Tajo (CHT), que tiene máquinas físicas Solaris y 5 áreas con 50 personas cada una. Ambos organismos tienen máquinas Windows 10 y equipamiento específico que deberá trasladarse a su CPD, garantizando la salvaguarda e integridad de los datos y disponiendo de permisos adecuados.\n\nLa DCM no es capaz de especificarle la versión de RHEL que tienen sus máquinas, por lo que debe decirles el comando a ejecutar. ¿Cuál de los siguientes sería?",
+    "opciones": {
+      "A": "rm -f /etc/redhat-release",
+      "B": "cat /etc/redhat-version",
+      "C": "cat /etc/redhat-release",
+      "D": "mv /etc/redhat-release"
+    },
+    "respuesta_correcta": "C",
+    "explicacion": "En Red Hat Enterprise Linux (RHEL), el fichero `/etc/redhat-release` contiene la cadena con la edición y versión exacta del sistema operativo, que se consulta mediante `cat /etc/redhat-release`.",
+    "tema_numero": 13,
+    "fuente_oficial": "https://www.inap.es/cuerpo-de-tecnicos-auxiliares-de-informatica-de-la-administracion-del-estado"
+  },
+  {
+    "numero": 116,
+    "pregunta": "[Supuesto II - Pregunta 6] Contexto: Debido a la pandemia ocasionada por el SARS-CoV-2, las Administraciones Públicas han impulsado el teletrabajo y cambiado su estrategia TIC. Se le ha asignado la integración de dos organismos en su departamento: la Demarcación de Carreteras de Madrid (DCM), que tiene máquinas físicas RedHat Enterprise Linux (RHEL) y 3 áreas con 20 personas cada una; y la Confederación Hidrográfica del Tajo (CHT), que tiene máquinas físicas Solaris y 5 áreas con 50 personas cada una. Ambos organismos tienen máquinas Windows 10 y equipamiento específico que deberá trasladarse a su CPD, garantizando la salvaguarda e integridad de los datos y disponiendo de permisos adecuados.\n\nPara poder tener conectividad, la CHT necesita poner una ruta persistente en una de sus máquinas Solaris a la red 10.0.5.0/24 con una máscara de red 255.255.255.0 y usando como puerta de enlace la dirección IP 10.0.5.150 ¿Cuál sería el comando correcto?",
+    "opciones": {
+      "A": "route -p add -net 10.0.5.0/24 -gateway 10.0.5.150",
+      "B": "route new -p -net 10.0.5.0/24 -gateway 10.0.5.150",
+      "C": "route -static add -net 10.0.5.0/24 -gateway 10.0.5.150",
+      "D": "route add -static -net 10.0.5.0/24 -gateway 10.0.5.150"
+    },
+    "respuesta_correcta": "A",
+    "explicacion": "En Oracle Solaris, la opción `-p` (persistent) del comando `route` registra la ruta en la tabla de enrutamiento persistente para que se mantenga tras reiniciar el sistema: `route -p add -net <red> -gateway <puerta_enlace>`.",
+    "tema_numero": 13,
+    "fuente_oficial": "https://docs.oracle.com/cd/E88353_01/html/E72487/route-8.html"
+  },
+  {
+    "numero": 117,
+    "pregunta": "[Supuesto II - Pregunta 7] Contexto: Debido a la pandemia ocasionada por el SARS-CoV-2, las Administraciones Públicas han impulsado el teletrabajo y cambiado su estrategia TIC. Se le ha asignado la integración de dos organismos en su departamento: la Demarcación de Carreteras de Madrid (DCM), que tiene máquinas físicas RedHat Enterprise Linux (RHEL) y 3 áreas con 20 personas cada una; y la Confederación Hidrográfica del Tajo (CHT), que tiene máquinas físicas Solaris y 5 áreas con 50 personas cada una. Ambos organismos tienen máquinas Windows 10 y equipamiento específico que deberá trasladarse a su CPD, garantizando la salvaguarda e integridad de los datos y disponiendo de permisos adecuados.\n\nSe está realizando una auditoría de seguridad en uno de los servidores Linux y le preguntan dónde se están guardando las contraseñas encriptadas de los usuarios:",
+    "opciones": {
+      "A": "/etc/passwd",
+      "B": "/etc/users",
+      "C": "/etc/shadow",
+      "D": "/etc/groups"
+    },
+    "respuesta_correcta": "C",
+    "explicacion": "En los sistemas Linux modernos, los hashes de las contraseñas de los usuarios y las políticas de caducidad se almacenan en el archivo `/etc/shadow` (con permisos de lectura restringidos a root), dejando una 'x' en `/etc/passwd`.",
+    "tema_numero": 13,
+    "fuente_oficial": "https://www.inap.es/cuerpo-de-tecnicos-auxiliares-de-informatica-de-la-administracion-del-estado"
+  },
+  {
+    "numero": 118,
+    "pregunta": "[Supuesto II - Pregunta 8] Contexto: Debido a la pandemia ocasionada por el SARS-CoV-2, las Administraciones Públicas han impulsado el teletrabajo y cambiado su estrategia TIC. Se le ha asignado la integración de dos organismos en su departamento: la Demarcación de Carreteras de Madrid (DCM), que tiene máquinas físicas RedHat Enterprise Linux (RHEL) y 3 áreas con 20 personas cada una; y la Confederación Hidrográfica del Tajo (CHT), que tiene máquinas físicas Solaris y 5 áreas con 50 personas cada una. Ambos organismos tienen máquinas Windows 10 y equipamiento específico que deberá trasladarse a su CPD, garantizando la salvaguarda e integridad de los datos y disponiendo de permisos adecuados.\n\nUna pieza crucial en cualquier sistema informático son las BBDD. Le han informado que tanto la DCM como la CHT utilizan Oracle, pero no le han dicho la versión. ¿Qué consulta podría hacer en la base de datos para conocer esta información?",
+    "opciones": {
+      "A": "SELECT * FROM V$VERSION",
+      "B": "SELECT * FROM V$VERSIONADO",
+      "C": "SELECT * FROM V$VERSIONDB",
+      "D": "SELECT * FROM V$VERSIONTABLE"
+    },
+    "respuesta_correcta": "A",
+    "explicacion": "En Oracle Database, la vista dinámica del diccionario de datos `V$VERSION` muestra los números de versión de los componentes principales instalados.",
+    "tema_numero": 14,
+    "fuente_oficial": "https://docs.oracle.com/database/"
+  },
+  {
+    "numero": 119,
+    "pregunta": "[Supuesto II - Pregunta 9] Contexto: Debido a la pandemia ocasionada por el SARS-CoV-2, las Administraciones Públicas han impulsado el teletrabajo y cambiado su estrategia TIC. Se le ha asignado la integración de dos organismos en su departamento: la Demarcación de Carreteras de Madrid (DCM), que tiene máquinas físicas RedHat Enterprise Linux (RHEL) y 3 áreas con 20 personas cada una; y la Confederación Hidrográfica del Tajo (CHT), que tiene máquinas físicas Solaris y 5 áreas con 50 personas cada una. Ambos organismos tienen máquinas Windows 10 y equipamiento específico que deberá trasladarse a su CPD, garantizando la salvaguarda e integridad de los datos y disponiendo de permisos adecuados.\n\nSe le solicita crear un backup del directorio /home/opositor/temas/ comprimido con gzip en RHEL. Indique el comando correcto para realizarlo.",
+    "opciones": {
+      "A": "tar -czf TEMAS.tar.gz /home/opositor/temas/",
+      "B": "tar -xzf TEMAS.tar.gz /home/opositor/temas/",
+      "C": "tar -xzf /home/opositor/temas/ TEMAS.tar.gz",
+      "D": "tar -cjf /home/opositor/temas/ TEMAS.tar.gz"
+    },
+    "respuesta_correcta": "A",
+    "explicacion": "Para crear (`-c`) un archivo tar comprimido con gzip (`-z`) indicando el nombre del fichero de salida (`-f TEMAS.tar.gz`) seguido del directorio origen, el comando correcto es `tar -czf TEMAS.tar.gz /home/opositor/temas/`. `-x` es para extraer y `-j` es para bzip2.",
+    "tema_numero": 13,
+    "fuente_oficial": "https://www.inap.es/cuerpo-de-tecnicos-auxiliares-de-informatica-de-la-administracion-del-estado"
+  },
+  {
+    "numero": 120,
+    "pregunta": "[Supuesto II - Pregunta 10] Contexto: Debido a la pandemia ocasionada por el SARS-CoV-2, las Administraciones Públicas han impulsado el teletrabajo y cambiado su estrategia TIC. Se le ha asignado la integración de dos organismos en su departamento: la Demarcación de Carreteras de Madrid (DCM), que tiene máquinas físicas RedHat Enterprise Linux (RHEL) y 3 áreas con 20 personas cada una; y la Confederación Hidrográfica del Tajo (CHT), que tiene máquinas físicas Solaris y 5 áreas con 50 personas cada una. Ambos organismos tienen máquinas Windows 10 y equipamiento específico que deberá trasladarse a su CPD, garantizando la salvaguarda e integridad de los datos y disponiendo de permisos adecuados.\n\nLe preguntan sobre las cuentas de usuario que pertenecen al grupo Administradores locales de una máquina, ¿qué comando de Windows debería utilizar?",
+    "opciones": {
+      "A": "net local administradores",
+      "B": "net localgroup admin",
+      "C": "net local admin",
+      "D": "net localgroup administradores"
+    },
+    "respuesta_correcta": "D",
+    "explicacion": "En Windows en español, el comando `net localgroup administradores` consulta los miembros pertenecientes al grupo local 'Administradores'.",
+    "tema_numero": 13,
+    "fuente_oficial": "https://learn.microsoft.com/es-es/windows-server/administration/windows-commands/net-localgroup"
+  },
+  {
+    "numero": 121,
+    "pregunta": "[Supuesto II - Pregunta 11] Contexto: Debido a la pandemia ocasionada por el SARS-CoV-2, las Administraciones Públicas han impulsado el teletrabajo y cambiado su estrategia TIC. Se le ha asignado la integración de dos organismos en su departamento: la Demarcación de Carreteras de Madrid (DCM), que tiene máquinas físicas RedHat Enterprise Linux (RHEL) y 3 áreas con 20 personas cada una; y la Confederación Hidrográfica del Tajo (CHT), que tiene máquinas físicas Solaris y 5 áreas con 50 personas cada una. Ambos organismos tienen máquinas Windows 10 y equipamiento específico que deberá trasladarse a su CPD, garantizando la salvaguarda e integridad de los datos y disponiendo de permisos adecuados.\n\nTambién se le consulta sobre la configuración actual de las políticas de cuentas y contraseñas de una máquina local. ¿Qué comando de Windows muestra esa información?",
+    "opciones": {
+      "A": "net computer",
+      "B": "net localgroup",
+      "C": "net config",
+      "D": "net accounts"
+    },
+    "respuesta_correcta": "D",
+    "explicacion": "El comando `net accounts` ejecutado sin opciones en Windows muestra la configuración actual de las directivas de contraseñas (longitud mínima, vigencia máxima/mínima, historial) y bloqueo de cuentas.",
+    "tema_numero": 13,
+    "fuente_oficial": "https://learn.microsoft.com/es-es/windows-server/administration/windows-commands/net-accounts"
+  },
+  {
+    "numero": 122,
+    "pregunta": "[Supuesto II - Pregunta 12] Contexto: Debido a la pandemia ocasionada por el SARS-CoV-2, las Administraciones Públicas han impulsado el teletrabajo y cambiado su estrategia TIC. Se le ha asignado la integración de dos organismos en su departamento: la Demarcación de Carreteras de Madrid (DCM), que tiene máquinas físicas RedHat Enterprise Linux (RHEL) y 3 áreas con 20 personas cada una; y la Confederación Hidrográfica del Tajo (CHT), que tiene máquinas físicas Solaris y 5 áreas con 50 personas cada una. Ambos organismos tienen máquinas Windows 10 y equipamiento específico que deberá trasladarse a su CPD, garantizando la salvaguarda e integridad de los datos y disponiendo de permisos adecuados.\n\nSe están realizando en su unidad informes de las capacidades de los discos y requieren de su ayuda. Si se dispone de 5 discos duros de 6 TB, y se decide configurarlos en RAID 6, ¿qué capacidad neta de almacenamiento se obtendrá?",
+    "opciones": {
+      "A": "12 TB",
+      "B": "18 TB",
+      "C": "24 TB",
+      "D": "30 TB"
+    },
+    "respuesta_correcta": "B",
+    "explicacion": "RAID 6 utiliza doble paridad distribuida, por lo que destina el equivalente a 2 discos a redundancia y la capacidad útil es `(N - 2) * capacidad_disco`. Con 5 discos de 6 TB: `(5 - 2) * 6 TB = 18 TB`.",
+    "tema_numero": 10,
+    "fuente_oficial": "https://www.inap.es/cuerpo-de-tecnicos-auxiliares-de-informatica-de-la-administracion-del-estado"
+  },
+  {
+    "numero": 123,
+    "pregunta": "[Supuesto II - Pregunta 13] Contexto: Debido a la pandemia ocasionada por el SARS-CoV-2, las Administraciones Públicas han impulsado el teletrabajo y cambiado su estrategia TIC. Se le ha asignado la integración de dos organismos en su departamento: la Demarcación de Carreteras de Madrid (DCM), que tiene máquinas físicas RedHat Enterprise Linux (RHEL) y 3 áreas con 20 personas cada una; y la Confederación Hidrográfica del Tajo (CHT), que tiene máquinas físicas Solaris y 5 áreas con 50 personas cada una. Ambos organismos tienen máquinas Windows 10 y equipamiento específico que deberá trasladarse a su CPD, garantizando la salvaguarda e integridad de los datos y disponiendo de permisos adecuados.\n\nEn sus instalaciones no disponen de un Windows Server 2008, pero como tienen instalado Docker han decidido crear uno y arrancarlo a partir de una imagen llamada SW2008. ¿Con qué sentencia debería realizar esta petición?",
+    "opciones": {
+      "A": "docker run SW2008",
+      "B": "docker start SW2008",
+      "C": "start docker SW2008",
+      "D": "docker start run SW2008"
+    },
+    "respuesta_correcta": "A",
+    "explicacion": "El comando `docker run <imagen>` crea un nuevo contenedor a partir de la imagen especificada (`SW2008`) y lo inicia (`docker start` solo arranca contenedores ya creados previamente).",
+    "tema_numero": 19,
+    "fuente_oficial": "https://docs.docker.com/reference/cli/docker/container/run/"
+  },
+  {
+    "numero": 124,
+    "pregunta": "[Supuesto II - Pregunta 14] Contexto: Debido a la pandemia ocasionada por el SARS-CoV-2, las Administraciones Públicas han impulsado el teletrabajo y cambiado su estrategia TIC. Se le ha asignado la integración de dos organismos en su departamento: la Demarcación de Carreteras de Madrid (DCM), que tiene máquinas físicas RedHat Enterprise Linux (RHEL) y 3 áreas con 20 personas cada una; y la Confederación Hidrográfica del Tajo (CHT), que tiene máquinas físicas Solaris y 5 áreas con 50 personas cada una. Ambos organismos tienen máquinas Windows 10 y equipamiento específico que deberá trasladarse a su CPD, garantizando la salvaguarda e integridad de los datos y disponiendo de permisos adecuados.\n\nNo está seguro de que el contenedor se haya arrancado correctamente. ¿Qué comando utilizaría para listar todos los contenedores, estén o no en marcha?",
+    "opciones": {
+      "A": "docker ps",
+      "B": "docker ps -a",
+      "C": "docker list",
+      "D": "docker list-container -all"
+    },
+    "respuesta_correcta": "B",
+    "explicacion": "Por defecto `docker ps` solo muestra los contenedores en ejecución; añadiendo la opción `-a` (`--all`) lista todos los contenedores existentes, incluidos los detenidos.",
+    "tema_numero": 19,
+    "fuente_oficial": "https://docs.docker.com/reference/cli/docker/container/ls/"
+  },
+  {
+    "numero": 125,
+    "pregunta": "[Supuesto II - Pregunta 15] Contexto: Debido a la pandemia ocasionada por el SARS-CoV-2, las Administraciones Públicas han impulsado el teletrabajo y cambiado su estrategia TIC. Se le ha asignado la integración de dos organismos en su departamento: la Demarcación de Carreteras de Madrid (DCM), que tiene máquinas físicas RedHat Enterprise Linux (RHEL) y 3 áreas con 20 personas cada una; y la Confederación Hidrográfica del Tajo (CHT), que tiene máquinas físicas Solaris y 5 áreas con 50 personas cada una. Ambos organismos tienen máquinas Windows 10 y equipamiento específico que deberá trasladarse a su CPD, garantizando la salvaguarda e integridad de los datos y disponiendo de permisos adecuados.\n\nEstán estudiando el traslado de algunos equipos de la CHT a su CPD y le informan de que tienen una sonda de alrededor de 70 watios que utilizan 1 hora a la semana y que debe permanecer apagada el resto del tiempo. Le indican que sería necesario poder encenderla remotamente por red. ¿Sería posible hacerlo?",
+    "opciones": {
+      "A": "No, no sería posible.",
+      "B": "Si, mediante PoE IEEE 802.3ct",
+      "C": "Si, mediante PoE IEEE 802.3bt",
+      "D": "Si, mediante PoE IEEE 802.3dt"
+    },
+    "respuesta_correcta": "C",
+    "explicacion": "El estándar IEEE 802.3bt (PoE++ / 4PPoE) permite suministrar hasta 71,3 W en el dispositivo alimentado (PD) usando los 4 pares del cable Ethernet, cubriendo los 70 W requeridos por la sonda y permitiendo gestionar su encendido/apagado remoto desde el switch PoE.",
+    "tema_numero": 22,
+    "fuente_oficial": "https://www.inap.es/cuerpo-de-tecnicos-auxiliares-de-informatica-de-la-administracion-del-estado"
+  },
+  {
+    "numero": 126,
+    "pregunta": "[Supuesto II - Pregunta 16] Contexto: Debido a la pandemia ocasionada por el SARS-CoV-2, las Administraciones Públicas han impulsado el teletrabajo y cambiado su estrategia TIC. Se le ha asignado la integración de dos organismos en su departamento: la Demarcación de Carreteras de Madrid (DCM), que tiene máquinas físicas RedHat Enterprise Linux (RHEL) y 3 áreas con 20 personas cada una; y la Confederación Hidrográfica del Tajo (CHT), que tiene máquinas físicas Solaris y 5 áreas con 50 personas cada una. Ambos organismos tienen máquinas Windows 10 y equipamiento específico que deberá trasladarse a su CPD, garantizando la salvaguarda e integridad de los datos y disponiendo de permisos adecuados.\n\nLa DCM le informa que tienen un acuerdo con la Dirección General de Tráfico y alojan en sus instalaciones un medidor de tráfico que requiere una conexión Ethernet de unos 30 Gbps. Según el estándar ANSI/TIA-568, ¿qué categoría de cableado sería necesitaría?",
+    "opciones": {
+      "A": "Categoría 6.",
+      "B": "Categoría 7.",
+      "C": "Categoría 7A.",
+      "D": "Categoría 8."
+    },
+    "respuesta_correcta": "D",
+    "explicacion": "Según ANSI/TIA-568, el cableado de par trenzado de Categoría 8 (hasta 2000 MHz y 30 m) es el único reconocido por dicho estándar capaz de soportar velocidades Ethernet superiores a 10 Gbps, concretamente 25GBASE-T (25 Gbps) y 40GBASE-T (40 Gbps).",
+    "tema_numero": 22,
+    "fuente_oficial": "https://www.inap.es/cuerpo-de-tecnicos-auxiliares-de-informatica-de-la-administracion-del-estado"
+  },
+  {
+    "numero": 127,
+    "pregunta": "[Supuesto II - Pregunta 17] Contexto: Debido a la pandemia ocasionada por el SARS-CoV-2, las Administraciones Públicas han impulsado el teletrabajo y cambiado su estrategia TIC. Se le ha asignado la integración de dos organismos en su departamento: la Demarcación de Carreteras de Madrid (DCM), que tiene máquinas físicas RedHat Enterprise Linux (RHEL) y 3 áreas con 20 personas cada una; y la Confederación Hidrográfica del Tajo (CHT), que tiene máquinas físicas Solaris y 5 áreas con 50 personas cada una. Ambos organismos tienen máquinas Windows 10 y equipamiento específico que deberá trasladarse a su CPD, garantizando la salvaguarda e integridad de los datos y disponiendo de permisos adecuados.\n\nDurante el proceso de creación de reglas, se da cuenta de un grave problema de seguridad. Algunos de los equipos Windows no tienen habilitado el firewall. ¿Qué comando utilizaría para habilitarlo?",
+    "opciones": {
+      "A": "netsh advfirewall set allprofiles enable",
+      "B": "netsh advfirewall set allprofiles state on",
+      "C": "netsh advfirewall set allprofiles state online",
+      "D": "netsh advfirewall set allprofiles on"
+    },
+    "respuesta_correcta": "B",
+    "explicacion": "Para activar el Firewall de Windows Defender en todos los perfiles (Dominio, Privado y Público) desde línea de comandos se ejecuta `netsh advfirewall set allprofiles state on`.",
+    "tema_numero": 13,
+    "fuente_oficial": "https://learn.microsoft.com/es-es/troubleshoot/windows-server/networking/netsh-advfirewall-firewall-control-firewall-behavior"
+  },
+  {
+    "numero": 128,
+    "pregunta": "[Supuesto II - Pregunta 18] Contexto: Debido a la pandemia ocasionada por el SARS-CoV-2, las Administraciones Públicas han impulsado el teletrabajo y cambiado su estrategia TIC. Se le ha asignado la integración de dos organismos en su departamento: la Demarcación de Carreteras de Madrid (DCM), que tiene máquinas físicas RedHat Enterprise Linux (RHEL) y 3 áreas con 20 personas cada una; y la Confederación Hidrográfica del Tajo (CHT), que tiene máquinas físicas Solaris y 5 áreas con 50 personas cada una. Ambos organismos tienen máquinas Windows 10 y equipamiento específico que deberá trasladarse a su CPD, garantizando la salvaguarda e integridad de los datos y disponiendo de permisos adecuados.\n\nDebido al creciente número de ataques, se decide implantar en su CPD un IPS que analice el comportamiento de la red y que examine el tráfico inusual para detectar posibles ataques DoS y malwares. ¿Qué tipo de IPS necesita?",
+    "opciones": {
+      "A": "DIPS",
+      "B": "WIPS",
+      "C": "NBA",
+      "D": "HIPS"
+    },
+    "respuesta_correcta": "C",
+    "explicacion": "NBA son las siglas de Network Behavior Analysis (Análisis de Comportamiento de Red), un tipo de sistema de prevención de intrusiones que monitoriza los flujos de tráfico de red para detectar anomalías como ataques DoS/DDoS y propagación de malware.",
+    "tema_numero": 23,
+    "fuente_oficial": "https://www.inap.es/cuerpo-de-tecnicos-auxiliares-de-informatica-de-la-administracion-del-estado"
+  },
+  {
+    "numero": 129,
+    "pregunta": "[Supuesto II - Pregunta 19] Contexto: Debido a la pandemia ocasionada por el SARS-CoV-2, las Administraciones Públicas han impulsado el teletrabajo y cambiado su estrategia TIC. Se le ha asignado la integración de dos organismos en su departamento: la Demarcación de Carreteras de Madrid (DCM), que tiene máquinas físicas RedHat Enterprise Linux (RHEL) y 3 áreas con 20 personas cada una; y la Confederación Hidrográfica del Tajo (CHT), que tiene máquinas físicas Solaris y 5 áreas con 50 personas cada una. Ambos organismos tienen máquinas Windows 10 y equipamiento específico que deberá trasladarse a su CPD, garantizando la salvaguarda e integridad de los datos y disponiendo de permisos adecuados.\n\nUn aspecto importante es el protocolo de correo que se va a utilizar para las comunicaciones vía email. En la DCM están preocupados y no les parece seguro usar SMTP por lo que usted rápidamente sugiere usar SMTPS. ¿Qué puerto por defecto tendrá que solicitar a los compañero de seguridad para este protocolo SMTPS?",
+    "opciones": {
+      "A": "25",
+      "B": "465",
+      "C": "443",
+      "D": "425"
+    },
+    "respuesta_correcta": "B",
+    "explicacion": "El puerto TCP 465 es el puerto estándar asociado tradicionalmente a SMTPS (SMTP sobre TLS implícito; RFC 8314), mientras que el 25 es SMTP estándar y el 587 es Submission.",
+    "tema_numero": 20,
+    "fuente_oficial": "https://www.iana.org/assignments/service-names-port-numbers/"
+  },
+  {
+    "numero": 130,
+    "pregunta": "[Supuesto II - Pregunta 20] Contexto: Debido a la pandemia ocasionada por el SARS-CoV-2, las Administraciones Públicas han impulsado el teletrabajo y cambiado su estrategia TIC. Se le ha asignado la integración de dos organismos en su departamento: la Demarcación de Carreteras de Madrid (DCM), que tiene máquinas físicas RedHat Enterprise Linux (RHEL) y 3 áreas con 20 personas cada una; y la Confederación Hidrográfica del Tajo (CHT), que tiene máquinas físicas Solaris y 5 áreas con 50 personas cada una. Ambos organismos tienen máquinas Windows 10 y equipamiento específico que deberá trasladarse a su CPD, garantizando la salvaguarda e integridad de los datos y disponiendo de permisos adecuados.\n\nPara evitar problemas de resolución de nombres en estos equipos Windows donde se está configurando el cliente de correo, han decidido limpiar la caché DNS. ¿Cuál sería el comando adecuado?",
+    "opciones": {
+      "A": "ifconfig /flushdns",
+      "B": "ipconfig /flushdns",
+      "C": "ipconfig /cleardns",
+      "D": "ifconfig /cleardns"
+    },
+    "respuesta_correcta": "B",
+    "explicacion": "En sistemas operativos Windows, el comando `ipconfig /flushdns` vacía y restablece el contenido de la caché de resolución del cliente DNS.",
+    "tema_numero": 21,
+    "fuente_oficial": "https://learn.microsoft.com/es-es/windows-server/administration/windows-commands/ipconfig"
+  },
+  {
+    "numero": 131,
+    "pregunta": "[Supuesto II - Reserva 1] Contexto: Debido a la pandemia ocasionada por el SARS-CoV-2, las Administraciones Públicas han impulsado el teletrabajo y cambiado su estrategia TIC. Se le ha asignado la integración de dos organismos en su departamento: la Demarcación de Carreteras de Madrid (DCM), que tiene máquinas físicas RedHat Enterprise Linux (RHEL) y 3 áreas con 20 personas cada una; y la Confederación Hidrográfica del Tajo (CHT), que tiene máquinas físicas Solaris y 5 áreas con 50 personas cada una. Ambos organismos tienen máquinas Windows 10 y equipamiento específico que deberá trasladarse a su CPD, garantizando la salvaguarda e integridad de los datos y disponiendo de permisos adecuados.\n\nCon el objetivo de recabar información sobre los equipos Windows, disponen de un software de inventariado que necesita acceso por el puerto 4433 (TCP) en los equipos destino. ¿Qué comando utilizaría en estos últimos para añadir la regla al firewall?",
+    "opciones": {
+      "A": "netsh advfirewall firewall create rule name= \"Inventariado\" dir=in action=allow protocol=TCP localport=4433",
+      "B": "netsh advfirewall firewall add rule name= \"Inventariado\" dir=in action=permit protocol=TCP localport=4433",
+      "C": "netsh advfirewall firewall add rule name= \"Inventariado\" dir=in action=allow protocol=TCP localport=4433",
+      "D": "netsh advfirewall firewall new rule name= \"Inventariado\" dir=in action=allow protocol=TCP localport=4433"
+    },
+    "respuesta_correcta": "C",
+    "explicacion": "La sintaxis correcta del contexto `netsh advfirewall firewall` para crear una regla entrante permitiendo tráfico TCP en el puerto 4433 utiliza el verbo `add rule` y el parámetro `action=allow`.",
+    "tema_numero": 13,
+    "fuente_oficial": "https://learn.microsoft.com/es-es/troubleshoot/windows-server/networking/netsh-advfirewall-firewall-control-firewall-behavior"
+  },
+  {
+    "numero": 132,
+    "pregunta": "[Supuesto II - Reserva 2] Contexto: Debido a la pandemia ocasionada por el SARS-CoV-2, las Administraciones Públicas han impulsado el teletrabajo y cambiado su estrategia TIC. Se le ha asignado la integración de dos organismos en su departamento: la Demarcación de Carreteras de Madrid (DCM), que tiene máquinas físicas RedHat Enterprise Linux (RHEL) y 3 áreas con 20 personas cada una; y la Confederación Hidrográfica del Tajo (CHT), que tiene máquinas físicas Solaris y 5 áreas con 50 personas cada una. Ambos organismos tienen máquinas Windows 10 y equipamiento específico que deberá trasladarse a su CPD, garantizando la salvaguarda e integridad de los datos y disponiendo de permisos adecuados.\n\nDesde la unidad responsable de la red, le indican que por motivos de seguridad van a realizar la conexión por el puerto 422. ¿Qué comando debería utilizar en sus equipos RHEL para comprobar que la comunicación ya está abierta, si la IP destino es la 10.0.4.22?",
+    "opciones": {
+      "A": "nc -v -ip 10.0.4.22 -port 422",
+      "B": "nc -v 10.0.4.22 422",
+      "C": "nc -v 422 10.0.4.22",
+      "D": "nc -v 10.0.4.22:422"
+    },
+    "respuesta_correcta": "B",
+    "explicacion": "La sintaxis de Netcat (`nc`) en Linux recibe como argumentos posicionales la dirección destino seguida del puerto: `nc -v 10.0.4.22 422` (donde `-v` habilita la salida detallada).",
+    "tema_numero": 21,
+    "fuente_oficial": "https://www.inap.es/cuerpo-de-tecnicos-auxiliares-de-informatica-de-la-administracion-del-estado"
+  },
+  {
+    "numero": 133,
+    "pregunta": "[Supuesto II - Reserva 3] Contexto: Debido a la pandemia ocasionada por el SARS-CoV-2, las Administraciones Públicas han impulsado el teletrabajo y cambiado su estrategia TIC. Se le ha asignado la integración de dos organismos en su departamento: la Demarcación de Carreteras de Madrid (DCM), que tiene máquinas físicas RedHat Enterprise Linux (RHEL) y 3 áreas con 20 personas cada una; y la Confederación Hidrográfica del Tajo (CHT), que tiene máquinas físicas Solaris y 5 áreas con 50 personas cada una. Ambos organismos tienen máquinas Windows 10 y equipamiento específico que deberá trasladarse a su CPD, garantizando la salvaguarda e integridad de los datos y disponiendo de permisos adecuados.\n\nDurante el proceso de traslado, uno de los equipos Windows más importantes de la DCM da problemas de corrupción de datos y han decidido restaurar la copia de seguridad. Le indican que el dispositivo está cifrado. ¿Qué necesita que le proporcionen para poder restaurar la copia?",
+    "opciones": {
+      "A": "El certificado digital.",
+      "B": "La clave de BitLocker.",
+      "C": "La clave privada.",
+      "D": "La clave de sesión."
+    },
+    "respuesta_correcta": "B",
+    "explicacion": "Cuando una unidad de sistema o de datos de Windows está cifrada mediante BitLocker y se arranca desde un entorno de recuperación o se traslada el disco, es imprescindible disponer de la clave de recuperación de BitLocker (48 dígitos) para desbloquear el volumen.",
+    "tema_numero": 13,
+    "fuente_oficial": "https://learn.microsoft.com/es-es/windows/security/operating-system-security/data-protection/bitlocker/"
+  },
+  {
+    "numero": 134,
+    "pregunta": "[Supuesto II - Reserva 4] Contexto: Debido a la pandemia ocasionada por el SARS-CoV-2, las Administraciones Públicas han impulsado el teletrabajo y cambiado su estrategia TIC. Se le ha asignado la integración de dos organismos en su departamento: la Demarcación de Carreteras de Madrid (DCM), que tiene máquinas físicas RedHat Enterprise Linux (RHEL) y 3 áreas con 20 personas cada una; y la Confederación Hidrográfica del Tajo (CHT), que tiene máquinas físicas Solaris y 5 áreas con 50 personas cada una. Ambos organismos tienen máquinas Windows 10 y equipamiento específico que deberá trasladarse a su CPD, garantizando la salvaguarda e integridad de los datos y disponiendo de permisos adecuados.\n\nDesde su unidad también se está valorando el uso de RAID 10, ¿cuántos discos duros son necesarios para crearlo?",
+    "opciones": {
+      "A": "2 discos duros.",
+      "B": "3 discos duros.",
+      "C": "Al menos 4 discos duros.",
+      "D": "Es indiferente."
+    },
+    "respuesta_correcta": "C",
+    "explicacion": "RAID 10 (RAID 1+0) combina conjuntos en espejo (RAID 1, mínimo 2 discos por pareja) unidos mediante distribución de bandas (RAID 0, mínimo 2 parejas), por lo que requiere un mínimo de 4 discos duros.",
+    "tema_numero": 10,
+    "fuente_oficial": "https://www.inap.es/cuerpo-de-tecnicos-auxiliares-de-informatica-de-la-administracion-del-estado"
+  },
+  {
+    "numero": 135,
+    "pregunta": "[Supuesto II - Reserva 5] Contexto: Debido a la pandemia ocasionada por el SARS-CoV-2, las Administraciones Públicas han impulsado el teletrabajo y cambiado su estrategia TIC. Se le ha asignado la integración de dos organismos en su departamento: la Demarcación de Carreteras de Madrid (DCM), que tiene máquinas físicas RedHat Enterprise Linux (RHEL) y 3 áreas con 20 personas cada una; y la Confederación Hidrográfica del Tajo (CHT), que tiene máquinas físicas Solaris y 5 áreas con 50 personas cada una. Ambos organismos tienen máquinas Windows 10 y equipamiento específico que deberá trasladarse a su CPD, garantizando la salvaguarda e integridad de los datos y disponiendo de permisos adecuados.\n\nMuchas de las comunicaciones se van a realizar mediante conexiones ssh y tiene que solicitar las reglas de firewall al equipo de comunicaciones. ¿Cuál es el puerto que debe solicitar?",
+    "opciones": {
+      "A": "21",
+      "B": "63",
+      "C": "69",
+      "D": "22"
+    },
+    "respuesta_correcta": "D",
+    "explicacion": "El protocolo SSH (Secure Shell) utiliza por defecto el puerto TCP 22 (mientras que el 21 corresponde a FTP y el 69 a TFTP).",
+    "tema_numero": 23,
+    "fuente_oficial": "https://www.iana.org/assignments/service-names-port-numbers/"
+  }
+]
