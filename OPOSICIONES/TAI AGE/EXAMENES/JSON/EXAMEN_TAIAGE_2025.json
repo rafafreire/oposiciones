@@ -1,1483 +1,1892 @@
-{
-  "metadata": {
-    "convocatoria": "Oferta de Empleo Público de 2025",
-    "cuerpo": "Cuerpo de Técnicos Auxiliares de Informática de la Administración del Estado",
-    "sistema_acceso": "Ingreso Libre",
-    "modelo_examen": "MODELO A",
-    "codigo_examen": "2025 - TAI-L (MODELO A)",
-    "archivos_fuente": [
-      "Cuestionario TAI_L_2025A.pdf",
-      "Respuestas TAI_L_2025A.pdf"
-    ],
-    "total_preguntas": 135,
-    "total_preguntas_ordinarias": 120,
-    "total_preguntas_reserva": 15,
-    "total_preguntas_anuladas": 2
+[
+  {
+    "numero": 1,
+    "pregunta": "[Primera parte, pregunta 1] En la Constitución Española de 1978, en relación con la sucesión al trono se prefiere siempre:",
+    "opciones": {
+      "A": "En la misma línea, el grado más lejano al más próximo.",
+      "B": "En el mismo grado, la línea anterior a las posteriores.",
+      "C": "En la misma línea, el grado más próximo al más remoto.",
+      "D": "En el mismo grado, la línea posterior a las anteriores."
+    },
+    "respuesta_correcta": "C",
+    "explicacion": null,
+    "tema_numero": null,
+    "fuente_oficial": ""
   },
-  "preguntas": [
-    {
-      "id": "primera_parte_1",
-      "seccion": "Primera parte",
-      "es_pregunta_reserva": false,
-      "numero": 1,
-      "pagina_cuestionario": 1,
-      "enunciado": "En la Constitución Española de 1978, en relación con la sucesión al trono se prefiere siempre:",
-      "opciones": {
-        "a": "En la misma línea, el grado más lejano al más próximo.",
-        "b": "En el mismo grado, la línea anterior a las posteriores.",
-        "c": "En la misma línea, el grado más próximo al más remoto.",
-        "d": "En el mismo grado, la línea posterior a las anteriores."
-      },
-      "respuesta_correcta": "c",
-      "texto_respuesta_correcta": "En la misma línea, el grado más próximo al más remoto.",
-      "anulada": false
-    },
-    {
-      "id": "primera_parte_2",
-      "seccion": "Primera parte",
-      "es_pregunta_reserva": false,
-      "numero": 2,
-      "pagina_cuestionario": 1,
-      "enunciado": "Indique cuál de los siguientes principios se garantiza en el artículo 9 de la Constitución Española de 1978:",
-      "opciones": {
-        "a": "La retroactividad de disposiciones sancionadoras no favorables o restrictivas de derechos individuales.",
-        "b": "La retroactividad de disposiciones sancionadoras favorables.",
-        "c": "La interdicción de la arbitrariedad de los poderes públicos.",
-        "d": "La irretroactividad de disposiciones sancionadoras favorables o restrictivas de derechos colectivos."
-      },
-      "respuesta_correcta": "c",
-      "texto_respuesta_correcta": "La interdicción de la arbitrariedad de los poderes públicos.",
-      "anulada": false
-    },
-    {
-      "id": "primera_parte_3",
-      "seccion": "Primera parte",
-      "es_pregunta_reserva": false,
-      "numero": 3,
-      "pagina_cuestionario": 1,
-      "enunciado": "¿Cuál de las siguientes afirmaciones sobre la Diputación Permanente es correcta, según el artículo 78 de la Constitución Española de 1978?",
-      "opciones": {
-        "a": "Cada Cámara contará con una Diputación Permanente de al menos quince miembros, elegidos por sufragio directo de entre los parlamentarios de cada grupo.",
-        "b": "La Diputación Permanente del Congreso será presidida por el Presidente del Senado, y la del Senado por el Presidente del Congreso.",
-        "c": "En cada Cámara habrá una Diputación Permanente compuesta de un mínimo de veintiún miembros, que representarán a los grupos parlamentarios en proporción a su importancia numérica.",
-        "d": "La Diputación Permanente solo puede ejercer sus funciones durante los períodos entre sesiones ordinarias, quedando suspendidas en caso de disolución de las Cámaras."
-      },
-      "respuesta_correcta": "c",
-      "texto_respuesta_correcta": "En cada Cámara habrá una Diputación Permanente compuesta de un mínimo de veintiún miembros, que representarán a los grupos parlamentarios en proporción a su importancia numérica.",
-      "anulada": false
-    },
-    {
-      "id": "primera_parte_4",
-      "seccion": "Primera parte",
-      "es_pregunta_reserva": false,
-      "numero": 4,
-      "pagina_cuestionario": 1,
-      "enunciado": "¿Cuáles son las funciones que el artículo 66 de la Constitución Española de 1978 atribuye directamente a las Cortes Generales?",
-      "opciones": {
-        "a": "Ejercer la potestad legislativa del Estado, aprobar los Presupuestos y controlar la acción del Gobierno.",
-        "b": "Elegir al Presidente del Gobierno, aprobar los Presupuestos y ratificar los tratados internacionales.",
-        "c": "Dictar decretos-leyes, aprobar los Presupuestos y controlar la acción del Gobierno.",
-        "d": "Ejercer la potestad legislativa del Estado, nombrar al Defensor del Pueblo y elegir a los magistrados del Tribunal Supremo."
-      },
-      "respuesta_correcta": "a",
-      "texto_respuesta_correcta": "Ejercer la potestad legislativa del Estado, aprobar los Presupuestos y controlar la acción del Gobierno.",
-      "anulada": false
-    },
-    {
-      "id": "primera_parte_5",
-      "seccion": "Primera parte",
-      "es_pregunta_reserva": false,
-      "numero": 5,
-      "pagina_cuestionario": 1,
-      "enunciado": "Conforme al artículo 21 de la Ley 50/1997, de 27 de noviembre, del Gobierno, ¿cuál de las siguientes opciones es una función del Gobierno en funciones?",
-      "opciones": {
-        "a": "Aprobar el Proyecto de Ley de Presupuestos Generales del Estado.",
-        "b": "Presentar Proyectos de Ley al Congreso de los Diputados.",
-        "c": "Proponer al Rey la disolución del Congreso de los Diputados.",
-        "d": "Limitar su gestión al despacho ordinario de los asuntos públicos."
-      },
-      "respuesta_correcta": "d",
-      "texto_respuesta_correcta": "Limitar su gestión al despacho ordinario de los asuntos públicos.",
-      "anulada": false
-    },
-    {
-      "id": "primera_parte_6",
-      "seccion": "Primera parte",
-      "es_pregunta_reserva": false,
-      "numero": 6,
-      "pagina_cuestionario": 1,
-      "enunciado": "Según establece el artículo 99 de la Constitución Española de 1978 que regula el proceso de investidura del Presidente del Gobierno, ¿qué mayoría se exige en la primera votación?",
-      "opciones": {
-        "a": "Mayoría simple del Congreso de los Diputados.",
-        "b": "Mayoría absoluta del Congreso de los Diputados.",
-        "c": "Mayoría absoluta del Senado.",
-        "d": "Mayoría de dos tercios del Congreso de los Diputados."
-      },
-      "respuesta_correcta": "b",
-      "texto_respuesta_correcta": "Mayoría absoluta del Congreso de los Diputados.",
-      "anulada": false
-    },
-    {
-      "id": "primera_parte_7",
-      "seccion": "Primera parte",
-      "es_pregunta_reserva": false,
-      "numero": 7,
-      "pagina_cuestionario": 1,
-      "enunciado": "Dentro del marco de la Agenda 2030, señale cuál de los siguientes es el Objetivo de Desarrollo Sostenible número 1:",
-      "opciones": {
-        "a": "Lucha contra el hambre.",
-        "b": "Consumo responsable.",
-        "c": "Paz y justicia.",
-        "d": "Erradicación de la pobreza."
-      },
-      "respuesta_correcta": "d",
-      "texto_respuesta_correcta": "Erradicación de la pobreza.",
-      "anulada": false
-    },
-    {
-      "id": "primera_parte_8",
-      "seccion": "Primera parte",
-      "es_pregunta_reserva": false,
-      "numero": 8,
-      "pagina_cuestionario": 1,
-      "enunciado": "Según establece el artículo 78 del Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público, señale cuál de los siguientes NO es uno de los principios de provisión de puestos de trabajo del personal funcionario de carrera:",
-      "opciones": {
-        "a": "Mérito.",
-        "b": "Conocimiento.",
-        "c": "Igualdad.",
-        "d": "Publicidad."
-      },
-      "respuesta_correcta": "b",
-      "texto_respuesta_correcta": "Conocimiento.",
-      "anulada": false
-    },
-    {
-      "id": "primera_parte_9",
-      "seccion": "Primera parte",
-      "es_pregunta_reserva": false,
-      "numero": 9,
-      "pagina_cuestionario": 1,
-      "enunciado": "Según establece la Ley 19/2013, de 9 de diciembre, de transparencia, acceso a la información pública y buen gobierno, señale cuál de los siguientes es miembro de la Comisión de Transparencia y Buen Gobierno:",
-      "opciones": {
-        "a": "Un representante del Defensor del Pueblo.",
-        "b": "Un representante de la Subsecretaría de Estado del Ministerio de Hacienda.",
-        "c": "Un representante del Tribunal Constitucional.",
-        "d": "Un representante de la Agencia Estatal de Administración Tributaria."
-      },
-      "respuesta_correcta": "a",
-      "texto_respuesta_correcta": "Un representante del Defensor del Pueblo.",
-      "anulada": false
-    },
-    {
-      "id": "primera_parte_10",
-      "seccion": "Primera parte",
-      "es_pregunta_reserva": false,
-      "numero": 10,
-      "pagina_cuestionario": 1,
-      "enunciado": "De conformidad con el artículo 4 de la Ley Orgánica 1/2004, de 28 de diciembre, de Medidas de Protección Integral contra la Violencia de Género, indique cuál de las siguientes opciones es correcta en relación con los principios y valores del sistema educativo:",
-      "opciones": {
-        "a": "La Educación Infantil contribuirá a desarrollar en el alumnado su capacidad para adquirir habilidades en la resolución pacífica de conflictos y para comprender y respetar la igualdad entre sexos.",
-        "b": "La Educación Primaria contribuirá a desarrollar en el alumnado la capacidad para relacionarse con los demás de forma pacífica y para conocer, valorar y respetar la igualdad de oportunidades de hombres y mujeres.",
-        "c": "La Educación Secundaria Obligatoria contribuirá a desarrollar en el alumnado la capacidad para consolidar su madurez personal, social y moral, que les permita actuar de forma responsable y autónoma y para analizar y valorar críticamente las desigualdades de sexo y fomentar la igualdad real y efectiva entre hombres y mujeres.",
-        "d": "Las Universidades incluirán y fomentarán en todos los ámbitos académicos la formación, docencia e investigación en igualdad de género y no discriminación de forma transversal."
-      },
-      "respuesta_correcta": "d",
-      "texto_respuesta_correcta": "Las Universidades incluirán y fomentarán en todos los ámbitos académicos la formación, docencia e investigación en igualdad de género y no discriminación de forma transversal.",
-      "anulada": false
-    },
-    {
-      "id": "primera_parte_11",
-      "seccion": "Primera parte",
-      "es_pregunta_reserva": false,
-      "numero": 11,
-      "pagina_cuestionario": 1,
-      "enunciado": "De conformidad con el artículo 4.2 del Real Decreto Legislativo 1/2013, de 29 de noviembre, por el que se aprueba el Texto Refundido de la Ley General de derechos de las personas con discapacidad y de su inclusión social, a los efectos de esta ley, ¿cuál es el grado minimo reconocido a partir del cual se tiene la consideración de persona con discapacidad?",
-      "opciones": {
-        "a": "30 por ciento.",
-        "b": "33 por ciento.",
-        "c": "35 por ciento.",
-        "d": "38 por ciento."
-      },
-      "respuesta_correcta": "b",
-      "texto_respuesta_correcta": "33 por ciento.",
-      "anulada": false
-    },
-    {
-      "id": "primera_parte_12",
-      "seccion": "Primera parte",
-      "es_pregunta_reserva": false,
-      "numero": 12,
-      "pagina_cuestionario": 2,
-      "enunciado": "¿Qué información está almacenada en la zona de seguridad del DNI electrónico, accesible en lectura por el ciudadano en los Puntos de Actualización del DNIe?",
-      "opciones": {
-        "a": "El certificado de Firma (No Repudio).",
-        "b": "El certificado de Autenticación (Digital Signature).",
-        "c": "El certificado CA intermedia emisora.",
-        "d": "La imagen de la fotografía."
-      },
-      "respuesta_correcta": "d",
-      "texto_respuesta_correcta": "La imagen de la fotografía.",
-      "anulada": false
-    },
-    {
-      "id": "primera_parte_13",
-      "seccion": "Primera parte",
-      "es_pregunta_reserva": false,
-      "numero": 13,
-      "pagina_cuestionario": 2,
-      "enunciado": "De conformidad con el Anexo III del Reglamento 910/2014 del Parlamento Europeo y del Consejo de 23 de julio de 2014 relativo a la identificación electrónica y los servicios de confianza para las transacciones electrónicas en el mercado interior y por la que se deroga la Directiva 1999/93/CE, los certificados cualificados de sello electrónico contendrán:",
-      "opciones": {
-        "a": "El nombre o los nombres de dominio explotados por la persona física o jurídica a la que se expida el certificado.",
-        "b": "Al menos, el nombre del creador del sello y, cuando proceda, el número de registro, tal como se recojan en los registros oficiales.",
-        "c": "Los elementos de la dirección, incluyendo al menos la ciudad y el Estado de la persona física o jurídica a quien se expida el certificado, y, cuando proceda, según figure en los registros oficiales.",
-        "d": "Para personas físicas: al menos el nombre de la persona a la que se expida el certificado, o un seudónimo; si se usara un seudónimo, se indicará claramente."
-      },
-      "respuesta_correcta": "b",
-      "texto_respuesta_correcta": "Al menos, el nombre del creador del sello y, cuando proceda, el número de registro, tal como se recojan en los registros oficiales.",
-      "anulada": false
-    },
-    {
-      "id": "primera_parte_14",
-      "seccion": "Primera parte",
-      "es_pregunta_reserva": false,
-      "numero": 14,
-      "pagina_cuestionario": 2,
-      "enunciado": "En relación con el uso de pseudónimos en los certificados cualificados, la Ley 6/2020, de 11 de noviembre, reguladora de determinados aspectos de los servicios electrónicos de confianza, establece que:",
-      "opciones": {
-        "a": "Está prohibido el uso de pseudónimos para garantizar la transparencia y la gestión del proceso administrativo.",
-        "b": "El prestador debe revelar la identidad real del titular únicamente si este lo autoriza expresamente.",
-        "c": "El prestador está obligado a revelar la identidad real a solicitud de los órganos judiciales y otras autoridades públicas en el ejercicio de sus funciones.",
-        "d": "Solo los certificados de sello electrónico de persona jurídica admiten pseudónimo."
-      },
-      "respuesta_correcta": "c",
-      "texto_respuesta_correcta": "El prestador está obligado a revelar la identidad real a solicitud de los órganos judiciales y otras autoridades públicas en el ejercicio de sus funciones.",
-      "anulada": false
-    },
-    {
-      "id": "primera_parte_15",
-      "seccion": "Primera parte",
-      "es_pregunta_reserva": false,
-      "numero": 15,
-      "pagina_cuestionario": 2,
-      "enunciado": "De conformidad con el artículo 96 de la Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales, ¿a qué hace referencia el derecho al testamento digital?",
-      "opciones": {
-        "a": "A la transmisión automática de activos financieros digitales de personas fallecidas.",
-        "b": "Al acceso a contenidos gestionados por prestadores de servicios de la sociedad de la información sobre personas fallecidas.",
-        "c": "A la herencia de dispositivos digitales físicos del fallecido.",
-        "d": "A la supresión automática y obligatoria de los datos personales del fallecido."
-      },
-      "respuesta_correcta": "b",
-      "texto_respuesta_correcta": "Al acceso a contenidos gestionados por prestadores de servicios de la sociedad de la información sobre personas fallecidas.",
-      "anulada": false
-    },
-    {
-      "id": "primera_parte_16",
-      "seccion": "Primera parte",
-      "es_pregunta_reserva": false,
-      "numero": 16,
-      "pagina_cuestionario": 2,
-      "enunciado": "Según el artículo 79 de la Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales, indique cuándo son aplicables los derechos y libertades consagrados en la Constitución y en los Tratados y Convenios Internacionales:",
-      "opciones": {
-        "a": "Solo son aplicables fuera de Internet.",
-        "b": "Son aplicables en Internet únicamente cuando exista tratamiento de datos personales.",
-        "c": "Son plenamente aplicables en Internet, con la colaboración de los prestadores de servicios de la sociedad de la información.",
-        "d": "Se aplican en Internet solo si así lo establece un desarrollo reglamentario posterior."
-      },
-      "respuesta_correcta": "c",
-      "texto_respuesta_correcta": "Son plenamente aplicables en Internet, con la colaboración de los prestadores de servicios de la sociedad de la información.",
-      "anulada": false
-    },
-    {
-      "id": "primera_parte_17",
-      "seccion": "Primera parte",
-      "es_pregunta_reserva": false,
-      "numero": 17,
-      "pagina_cuestionario": 2,
-      "enunciado": "¿Cuál de las siguientes opciones NO está considerada una norma técnica de interoperabilidad a desarrollar, de obligado cumplimiento por parte de las Administraciones Públicas, según el Real Decreto 4/2010, de 8 de enero, por el que se regula el Esquema Nacional de Interoperabilidad en el ámbito de la Administración Electrónica?",
-      "opciones": {
-        "a": "Norma Técnica de Interoperabilidad de Reutilización de Activos en modo producto y en modo servicio.",
-        "b": "Norma Técnica de Interoperabilidad de Plan de Seguridad para gestión de ciberataques.",
-        "c": "Norma Técnica de Interoperabilidad de Plan de Direccionamiento.",
-        "d": "Norma Técnica de Interoperabilidad de Sistema de Referencia de documentos y repositorios de confianza."
-      },
-      "respuesta_correcta": "b",
-      "texto_respuesta_correcta": "Norma Técnica de Interoperabilidad de Plan de Seguridad para gestión de ciberataques.",
-      "anulada": false
-    },
-    {
-      "id": "primera_parte_18",
-      "seccion": "Primera parte",
-      "es_pregunta_reserva": false,
-      "numero": 18,
-      "pagina_cuestionario": 2,
-      "enunciado": "Con base en el Real Decreto 311/2022, de 3 de mayo, por el que se regula el Esquema Nacional de Seguridad, indique qué se define como un incidente de seguridad en el que, debido a una violación de las medidas técnicas u organizativas de seguridad, una información o un servicio quedan expuestos, o potencialmente expuestos, a un acceso no autorizado.",
-      "opciones": {
-        "a": "Ciberincidente.",
-        "b": "Ciberataque.",
-        "c": "Compromiso de la seguridad.",
-        "d": "Categoría de seguridad de un sistema."
-      },
-      "respuesta_correcta": "c",
-      "texto_respuesta_correcta": "Compromiso de la seguridad.",
-      "anulada": false
-    },
-    {
-      "id": "primera_parte_19",
-      "seccion": "Primera parte",
-      "es_pregunta_reserva": false,
-      "numero": 19,
-      "pagina_cuestionario": 2,
-      "enunciado": "De conformidad con el artículo 13 del Real Decreto 311/2022, de 3 de mayo, por el que se regula el Esquema Nacional de Seguridad, ¿a quién le corresponde, por sí mismo o a través de recursos propios o contratados, encargarse de desarrollar la forma concreta de implementar la seguridad en el sistema y la supervisión de la operación diaria del mismo?",
-      "opciones": {
-        "a": "Al responsable del sistema.",
-        "b": "Al responsable del servicio del sistema.",
-        "c": "Al responsable de la Inspección Técnica de Seguridad.",
-        "d": "Al responsable de la seguridad."
-      },
-      "respuesta_correcta": "a",
-      "texto_respuesta_correcta": "Al responsable del sistema.",
-      "anulada": false
-    },
-    {
-      "id": "primera_parte_20",
-      "seccion": "Primera parte",
-      "es_pregunta_reserva": false,
-      "numero": 20,
-      "pagina_cuestionario": 2,
-      "enunciado": "De conformidad con el artículo 18 del Real Decreto 209/2003, de 21 de febrero, por el que se regulan los registros y las notificaciones telemáticas, así como la utilización de medios telemáticos para la sustitución de la aportación de certificados por los ciudadanos, indique la sentencia INCORRECTA:",
-      "opciones": {
-        "a": "En los registros telemáticos serán considerados días inhábiles los así declarados para todo el territorio nacional en el calendario anual de días inhábiles.",
-        "b": "La entrada de las solicitudes, escritos y comunicaciones recibidas en un día inhábil para el registro telemático se entenderá efectuada en la primera hora del primer día hábil siguiente.",
-        "c": "Los registros telemáticos realizarán y anotarán entradas y salidas de escritos y comunicaciones en días inhábiles, aunque no compute a efectos de los plazos.",
-        "d": "En lo que respecta a registros telemáticos referentes a trámites cuya instrucción y resolución corresponda a órganos cuya competencia esté territorialmente delimitada a una comunidad autónoma, provincia o municipio, serán días inhábiles los así declarados en el ámbito territorial correspondiente."
-      },
-      "respuesta_correcta": null,
-      "texto_respuesta_correcta": null,
-      "anulada": true
-    },
-    {
-      "id": "primera_parte_21",
-      "seccion": "Primera parte",
-      "es_pregunta_reserva": false,
-      "numero": 21,
-      "pagina_cuestionario": 2,
-      "enunciado": "¿Cuál de los siguientes NO es uno de los servicios de la Plataforma de Intermediación de Datos?",
-      "opciones": {
-        "a": "Consulta de datos de identidad.",
-        "b": "Consulta de situación actual de prestaciones por desempleo.",
-        "c": "Consulta de datos de patrimonio.",
-        "d": "Consulta de títulos no universitarios por documentación."
-      },
-      "respuesta_correcta": "c",
-      "texto_respuesta_correcta": "Consulta de datos de patrimonio.",
-      "anulada": false
-    },
-    {
-      "id": "primera_parte_22",
-      "seccion": "Primera parte",
-      "es_pregunta_reserva": false,
-      "numero": 22,
-      "pagina_cuestionario": 3,
-      "enunciado": "Según el artículo 2 del Real Decreto 203/2021, de 30 de marzo, por el que se aprueba el Reglamento de actuación y funcionamiento del sector público por medios electrónicos, el principio de personalización y proactividad se entiende como la capacidad de las Administraciones Públicas para:",
-      "opciones": {
-        "a": "Proporcionar servicios precumplimentados y anticiparse a las posibles necesidades del usuario final, partiendo del conocimiento adquirido de este último.",
-        "b": "Personalizar la imagen y el diseño de la sede electrónica según las preferencias de cada interesado.",
-        "c": "Compartir datos y posibilitar el intercambio personalizado de información.",
-        "d": "Verificar la identidad del usuario mediante múltiples factores de autenticación personalizados en función del riesgo del trámite."
-      },
-      "respuesta_correcta": "a",
-      "texto_respuesta_correcta": "Proporcionar servicios precumplimentados y anticiparse a las posibles necesidades del usuario final, partiendo del conocimiento adquirido de este último.",
-      "anulada": false
-    },
-    {
-      "id": "primera_parte_23",
-      "seccion": "Primera parte",
-      "es_pregunta_reserva": false,
-      "numero": 23,
-      "pagina_cuestionario": 3,
-      "enunciado": "¿Qué nivel de caché está integrado físicamente dentro del núcleo del procesador, es el más rápido y tiene la menor capacidad de almacenamiento?",
-      "opciones": {
-        "a": "Caché L1.",
-        "b": "Caché L2.",
-        "c": "Caché L3.",
-        "d": "Caché L4."
-      },
-      "respuesta_correcta": "a",
-      "texto_respuesta_correcta": "Caché L1.",
-      "anulada": false
-    },
-    {
-      "id": "primera_parte_24",
-      "seccion": "Primera parte",
-      "es_pregunta_reserva": false,
-      "numero": 24,
-      "pagina_cuestionario": 3,
-      "enunciado": "En relación con los componentes de un ordenador, ¿cuál es la función principal del bus del sistema?",
-      "opciones": {
-        "a": "Ejecutar las instrucciones del sistema almacenadas en memoria.",
-        "b": "Suministrar energía eléctrica del sistema a todos los componentes del ordenador.",
-        "c": "Almacenar de forma permanente el sistema operativo y los datos del usuario.",
-        "d": "Transferir datos, direcciones y señales de control entre la CPU, la memoria y los periféricos."
-      },
-      "respuesta_correcta": "d",
-      "texto_respuesta_correcta": "Transferir datos, direcciones y señales de control entre la CPU, la memoria y los periféricos.",
-      "anulada": false
-    },
-    {
-      "id": "primera_parte_25",
-      "seccion": "Primera parte",
-      "es_pregunta_reserva": false,
-      "numero": 25,
-      "pagina_cuestionario": 3,
-      "enunciado": "¿Cuál de las siguientes características describe correctamente una unidad de estado sólido (SSD)?",
-      "opciones": {
-        "a": "Almacena datos en discos magnéticos giratorios de alta densidad.",
-        "b": "Utiliza memoria RAM volátil para el almacenamiento persistente de datos.",
-        "c": "Es un dispositivo para almacenar datos en memoria no volátil sin partes móviles.",
-        "d": "Requiere cabezales de lectura mecánicos para acceder a los datos almacenados."
-      },
-      "respuesta_correcta": "c",
-      "texto_respuesta_correcta": "Es un dispositivo para almacenar datos en memoria no volátil sin partes móviles.",
-      "anulada": false
-    },
-    {
-      "id": "primera_parte_26",
-      "seccion": "Primera parte",
-      "es_pregunta_reserva": false,
-      "numero": 26,
-      "pagina_cuestionario": 3,
-      "enunciado": "¿Cuál es el ancho de banda máximo de la especificación HDMI 2.1?",
-      "opciones": {
-        "a": "10 Gbps.",
-        "b": "18 Gbps.",
-        "c": "32 Gbps.",
-        "d": "48 Gbps."
-      },
-      "respuesta_correcta": "d",
-      "texto_respuesta_correcta": "48 Gbps.",
-      "anulada": false
-    },
-    {
-      "id": "primera_parte_27",
-      "seccion": "Primera parte",
-      "es_pregunta_reserva": false,
-      "numero": 27,
-      "pagina_cuestionario": 3,
-      "enunciado": "¿Cuántos fallos de dispositivo puede tolerar un conjunto RAID 5 sin pérdida de datos?",
-      "opciones": {
-        "a": "Ningún fallo de dispositivo.",
-        "b": "Un fallo de dispositivo.",
-        "c": "Dos fallos de dispositivo.",
-        "d": "Tres fallos de dispositivo."
-      },
-      "respuesta_correcta": "b",
-      "texto_respuesta_correcta": "Un fallo de dispositivo.",
-      "anulada": false
-    },
-    {
-      "id": "primera_parte_28",
-      "seccion": "Primera parte",
-      "es_pregunta_reserva": false,
-      "numero": 28,
-      "pagina_cuestionario": 3,
-      "enunciado": "¿Qué es el Internet Printing Protocol (IPP)?",
-      "opciones": {
-        "a": "Una colección de estándares abiertos que define un protocolo de impresión en red de alto nivel.",
-        "b": "Un protocolo de compresión de datos orientado a la transmisión de documentos a impresoras.",
-        "c": "Un formato de archivo para documentos imprimibles de tipo vectorial.",
-        "d": "Un estándar de conexión física para impresoras mediante cable USB."
-      },
-      "respuesta_correcta": "a",
-      "texto_respuesta_correcta": "Una colección de estándares abiertos que define un protocolo de impresión en red de alto nivel.",
-      "anulada": false
-    },
-    {
-      "id": "primera_parte_29",
-      "seccion": "Primera parte",
-      "es_pregunta_reserva": false,
-      "numero": 29,
-      "pagina_cuestionario": 3,
-      "enunciado": "En el formato de ficheros CSV, descrito en RFC 4180, ¿qué regla es correcta?",
-      "opciones": {
-        "a": "Las comillas dobles están prohibidas, solo se permiten comillas simples.",
-        "b": "Cada registro va en una línea separada por CRLF; y los campos que contengan caracteres coma, comillas o saltos de línea deben ir con comillas dobles.",
-        "c": "Los campos nunca pueden contener comas, aunque estén delimitados por comillas dobles.",
-        "d": "El tipo MIME registrado para CSV es “application/csv”."
-      },
-      "respuesta_correcta": "b",
-      "texto_respuesta_correcta": "Cada registro va en una línea separada por CRLF; y los campos que contengan caracteres coma, comillas o saltos de línea deben ir con comillas dobles.",
-      "anulada": false
-    },
-    {
-      "id": "primera_parte_30",
-      "seccion": "Primera parte",
-      "es_pregunta_reserva": false,
-      "numero": 30,
-      "pagina_cuestionario": 3,
-      "enunciado": "Según la definición estándar de JSON, RFC 8259, un valor JSON debe pertenecer a uno de estos tipos o literales. ¿Cuál es el conjunto correcto?",
-      "opciones": {
-        "a": "object, array, number, string, date y undefined.",
-        "b": "object, array, number, string, boolean y function.",
-        "c": "object, array, number, string, true, false y null.",
-        "d": "object, array, number, string, boolean y NaN."
-      },
-      "respuesta_correcta": "c",
-      "texto_respuesta_correcta": "object, array, number, string, true, false y null.",
-      "anulada": false
-    },
-    {
-      "id": "primera_parte_31",
-      "seccion": "Primera parte",
-      "es_pregunta_reserva": false,
-      "numero": 31,
-      "pagina_cuestionario": 3,
-      "enunciado": "¿Cuál es el kernel sobre el que se basa Android?",
-      "opciones": {
-        "a": "Mach Kernel.",
-        "b": "Windows NT Kernel.",
-        "c": "Kernel de Linux.",
-        "d": "Microkernel L4."
-      },
-      "respuesta_correcta": "c",
-      "texto_respuesta_correcta": "Kernel de Linux.",
-      "anulada": false
-    },
-    {
-      "id": "primera_parte_32",
-      "seccion": "Primera parte",
-      "es_pregunta_reserva": false,
-      "numero": 32,
-      "pagina_cuestionario": 3,
-      "enunciado": "En el contexto de iOS, ¿cómo se denomina la técnica que garantiza que las aplicaciones solo accedan a sus propios recursos y datos, mejorando la seguridad del sistema?",
-      "opciones": {
-        "a": "Sandboxing.",
-        "b": "Jailbreaking.",
-        "c": "Sideloading.",
-        "d": "Hypervisioning."
-      },
-      "respuesta_correcta": "a",
-      "texto_respuesta_correcta": "Sandboxing.",
-      "anulada": false
-    },
-    {
-      "id": "primera_parte_33",
-      "seccion": "Primera parte",
-      "es_pregunta_reserva": false,
-      "numero": 33,
-      "pagina_cuestionario": 3,
-      "enunciado": "¿Cuál de las siguientes bases de datos utiliza Cypher como lenguaje de consulta de información?",
-      "opciones": {
-        "a": "MongoDB.",
-        "b": "CouchDB.",
-        "c": "Cassandra.",
-        "d": "Neo4j."
-      },
-      "respuesta_correcta": "d",
-      "texto_respuesta_correcta": "Neo4j.",
-      "anulada": false
-    },
-    {
-      "id": "primera_parte_34",
-      "seccion": "Primera parte",
-      "es_pregunta_reserva": false,
-      "numero": 34,
-      "pagina_cuestionario": 3,
-      "enunciado": "En el contexto de las bases de datos orientadas a objetos, ¿cuál de los siguientes NO es considerado un constructor de tipo de colección?",
-      "opciones": {
-        "a": "Columna.",
-        "b": "Array.",
-        "c": "Bolsa.",
-        "d": "Lista."
-      },
-      "respuesta_correcta": "a",
-      "texto_respuesta_correcta": "Columna.",
-      "anulada": false
-    },
-    {
-      "id": "primera_parte_35",
-      "seccion": "Primera parte",
-      "es_pregunta_reserva": false,
-      "numero": 35,
-      "pagina_cuestionario": 3,
-      "enunciado": "En el contexto de las bases de datos orientadas a objetos, y en relación con el identificador de objeto único (OID), ¿cuál de las siguientes opciones es correcta?",
-      "opciones": {
-        "a": "Es visible para el usuario externo.",
-        "b": "Puede depender de atributos del objeto.",
-        "c": "Está generado por el sistema.",
-        "d": "Está almacenado en el programa de aplicación que declara el objeto."
-      },
-      "respuesta_correcta": "c",
-      "texto_respuesta_correcta": "Está generado por el sistema.",
-      "anulada": false
-    },
-    {
-      "id": "primera_parte_36",
-      "seccion": "Primera parte",
-      "es_pregunta_reserva": false,
-      "numero": 36,
-      "pagina_cuestionario": 3,
-      "enunciado": "Indique cuál de las siguientes opciones se corresponde con tipos de bases de datos NoSQL:",
-      "opciones": {
-        "a": "Sistemáticos y documentales.",
-        "b": "Clave-valor y sistemáticos.",
-        "c": "Documentales y clave-valor.",
-        "d": "Grafos y metodológicas."
-      },
-      "respuesta_correcta": "c",
-      "texto_respuesta_correcta": "Documentales y clave-valor.",
-      "anulada": false
-    },
-    {
-      "id": "primera_parte_37",
-      "seccion": "Primera parte",
-      "es_pregunta_reserva": false,
-      "numero": 37,
-      "pagina_cuestionario": 4,
-      "enunciado": "En el modelo de datos dimensional de Kimball, una dimensión outrigger es:",
-      "opciones": {
-        "a": "Una tabla de hechos enlazada en otra tabla de hechos.",
-        "b": "Una tabla de dimensión enlazada en otra tabla de dimensión.",
-        "c": "Una tabla de dimensión enlazada en una tabla de hechos.",
-        "d": "Una tabla de hechos enlazada en una tabla de dimensión."
-      },
-      "respuesta_correcta": "b",
-      "texto_respuesta_correcta": "Una tabla de dimensión enlazada en otra tabla de dimensión.",
-      "anulada": false
-    },
-    {
-      "id": "primera_parte_38",
-      "seccion": "Primera parte",
-      "es_pregunta_reserva": false,
-      "numero": 38,
-      "pagina_cuestionario": 4,
-      "enunciado": "En una entidad de base de datos con 4 columnas y 7 filas:",
-      "opciones": {
-        "a": "El grado es 4 y la cardinalidad 7.",
-        "b": "La cardinalidad es 4 y el grado 7.",
-        "c": "El grado es 4 y el dominio 7.",
-        "d": "El dominio es 4 y la cardinalidad 7."
-      },
-      "respuesta_correcta": "a",
-      "texto_respuesta_correcta": "El grado es 4 y la cardinalidad 7.",
-      "anulada": false
-    },
-    {
-      "id": "primera_parte_39",
-      "seccion": "Primera parte",
-      "es_pregunta_reserva": false,
-      "numero": 39,
-      "pagina_cuestionario": 4,
-      "enunciado": "Un atributo representado con una elipse discontinua en un diagrama entidad-relación significa que es un atributo:",
-      "opciones": {
-        "a": "Clave primaria.",
-        "b": "Compuesto.",
-        "c": "Multivaluado.",
-        "d": "Derivado."
-      },
-      "respuesta_correcta": "d",
-      "texto_respuesta_correcta": "Derivado.",
-      "anulada": false
-    },
-    {
-      "id": "primera_parte_40",
-      "seccion": "Primera parte",
-      "es_pregunta_reserva": false,
-      "numero": 40,
-      "pagina_cuestionario": 4,
-      "enunciado": "En JavaScript, siendo a = 10, b = 4 y c = 4, la expresión condicional (a + b) % 2 == 0 ? c + 4 : c - 2 da como resultado:",
-      "opciones": {
-        "a": "8",
-        "b": "4",
-        "c": "7",
-        "d": "9"
-      },
-      "respuesta_correcta": "a",
-      "texto_respuesta_correcta": "8",
-      "anulada": false
-    },
-    {
-      "id": "primera_parte_41",
-      "seccion": "Primera parte",
-      "es_pregunta_reserva": false,
-      "numero": 41,
-      "pagina_cuestionario": 4,
-      "enunciado": "Señale la opción correcta en relación a los árboles rojo-negro:",
-      "opciones": {
-        "a": "Un nodo negro puede tener más de 2 subárboles.",
-        "b": "Si un nodo es rojo, sus hijos son nodos rojos.",
-        "c": "Para cada nodo, el camino de ese nodo a las hojas descendientes contiene la misma cantidad de nodos rojos.",
-        "d": "La raíz es un nodo negro."
-      },
-      "respuesta_correcta": "d",
-      "texto_respuesta_correcta": "La raíz es un nodo negro.",
-      "anulada": false
-    },
-    {
-      "id": "primera_parte_42",
-      "seccion": "Primera parte",
-      "es_pregunta_reserva": false,
-      "numero": 42,
-      "pagina_cuestionario": 4,
-      "enunciado": "¿A qué tipo de comandos SQL pertenece la instrucción DENY en Transact-SQL?",
-      "opciones": {
-        "a": "DCL.",
-        "b": "DQL.",
-        "c": "DML.",
-        "d": "TCL."
-      },
-      "respuesta_correcta": "a",
-      "texto_respuesta_correcta": "DCL.",
-      "anulada": false
-    },
-    {
-      "id": "primera_parte_43",
-      "seccion": "Primera parte",
-      "es_pregunta_reserva": false,
-      "numero": 43,
-      "pagina_cuestionario": 4,
-      "enunciado": "En SQL, si se quiere restituir todas las modificaciones de datos realizadas desde el inicio de una transacción, o desde un punto de retorno, se debe usar la sentencia:",
-      "opciones": {
-        "a": "SAVEPOINT",
-        "b": "DELETE",
-        "c": "ROLLBACK",
-        "d": "RETURNBACK"
-      },
-      "respuesta_correcta": "c",
-      "texto_respuesta_correcta": "ROLLBACK",
-      "anulada": false
-    },
-    {
-      "id": "primera_parte_44",
-      "seccion": "Primera parte",
-      "es_pregunta_reserva": false,
-      "numero": 44,
-      "pagina_cuestionario": 4,
-      "enunciado": "En una base de datos relacional existe una tabla \"Departamento\". Si lo que se quiere validar es un cambio antes del evento, indique cuál sería una forma válida de comenzar la creación de un Trigger en el estándar ANSI SQL:",
-      "opciones": {
-        "a": "CREATE TRIGGER Validar_cambio BEFORE UPDATE OF TABLE Departamento",
-        "b": "CREATE NEW TRIGGER Validar_cambio OF Departamento BEFORE UPDATE",
-        "c": "CREATE TRIGGER Validar_cambio ON TABLE Departamento BEFORE UPDATE",
-        "d": "CREATE TRIGGER Validar_cambio BEFORE UPDATE ON Departamento"
-      },
-      "respuesta_correcta": "d",
-      "texto_respuesta_correcta": "CREATE TRIGGER Validar_cambio BEFORE UPDATE ON Departamento",
-      "anulada": false
-    },
-    {
-      "id": "primera_parte_45",
-      "seccion": "Primera parte",
-      "es_pregunta_reserva": false,
-      "numero": 45,
-      "pagina_cuestionario": 4,
-      "enunciado": "¿Qué patrón de diseño de comportamiento se utiliza para notificar automáticamente a múltiples objetos sobre los cambios de estado de un sujeto, manteniendo un acoplamiento débil?",
-      "opciones": {
-        "a": "Singleton.",
-        "b": "Observer.",
-        "c": "Adapter.",
-        "d": "Factory Method."
-      },
-      "respuesta_correcta": "b",
-      "texto_respuesta_correcta": "Observer.",
-      "anulada": false
-    },
-    {
-      "id": "primera_parte_46",
-      "seccion": "Primera parte",
-      "es_pregunta_reserva": false,
-      "numero": 46,
-      "pagina_cuestionario": 4,
-      "enunciado": "En una arquitectura de herencia simple, si una subclase define un método con la misma lista de parámetros que un método de su superclase para especializar su comportamiento, ¿qué concepto se está aplicando?",
-      "opciones": {
-        "a": "Sobrecarga (Overloading).",
-        "b": "Ocultación de atributos (Field Hiding).",
-        "c": "Sobrescritura (Overriding).",
-        "d": "Agregación (Aggregating)."
-      },
-      "respuesta_correcta": "c",
-      "texto_respuesta_correcta": "Sobrescritura (Overriding).",
-      "anulada": false
-    },
-    {
-      "id": "primera_parte_47",
-      "seccion": "Primera parte",
-      "es_pregunta_reserva": false,
-      "numero": 47,
-      "pagina_cuestionario": 4,
-      "enunciado": "¿Cuál es el componente encargado de compilar el código intermedio a código máquina en tiempo de ejecución en la arquitectura Java EE/Jakarta EE?",
-      "opciones": {
-        "a": "El Garbage Collector.",
-        "b": "El bytecode.",
-        "c": "El JIT (Just-In-Time Compiler).",
-        "d": "El SDK (Software Development Kit)."
-      },
-      "respuesta_correcta": "c",
-      "texto_respuesta_correcta": "El JIT (Just-In-Time Compiler).",
-      "anulada": false
-    },
-    {
-      "id": "primera_parte_48",
-      "seccion": "Primera parte",
-      "es_pregunta_reserva": false,
-      "numero": 48,
-      "pagina_cuestionario": 4,
-      "enunciado": "Dentro de la plataforma .NET, ¿cómo se denomina el componente encargado de ejecutar el manejo de excepciones y la recolección de basura?",
-      "opciones": {
-        "a": "MSBuild.",
-        "b": "Kestrel.",
-        "c": "CLR (Common Language Runtime).",
-        "d": "NuGet."
-      },
-      "respuesta_correcta": "c",
-      "texto_respuesta_correcta": "CLR (Common Language Runtime).",
-      "anulada": false
-    },
-    {
-      "id": "primera_parte_49",
-      "seccion": "Primera parte",
-      "es_pregunta_reserva": false,
-      "numero": 49,
-      "pagina_cuestionario": 4,
-      "enunciado": "Los ensamblados son, entre otras cosas, las unidades fundamentales de implementación para aplicaciones basadas en la plataforma .NET. Señale cuál es una de sus características:",
-      "opciones": {
-        "a": "Se implementan como archivos que tienen \".jpx\" o \".dtl\" como extensión.",
-        "b": "En el caso de las bibliotecas que tienen como destino .NET Framework, pueden compartir ensamblados entre aplicaciones si los coloca en la caché global de aplicaciones (GAP).",
-        "c": "Proporcionan a Internet Information Services la información necesaria para conocer las versiones de los archivos.",
-        "d": "Solo se cargan en memoria si son necesarios. Si no se usan, no se cargan."
-      },
-      "respuesta_correcta": "d",
-      "texto_respuesta_correcta": "Solo se cargan en memoria si son necesarios. Si no se usan, no se cargan.",
-      "anulada": false
-    },
-    {
-      "id": "primera_parte_50",
-      "seccion": "Primera parte",
-      "es_pregunta_reserva": false,
-      "numero": 50,
-      "pagina_cuestionario": 4,
-      "enunciado": "¿Cuál es la finalidad de WSDL 2.0, según la especificación del W3C?",
-      "opciones": {
-        "a": "Ser un lenguaje XML para describir servicios web, permitiendo describir el servicio a partir de un modelo abstracto de lo que ofrece.",
-        "b": "Ser un protocolo de mensajería que define un “envelope” y reglas de codificación para invocaciones remotas.",
-        "c": "Ser un protocolo de aplicación que define métodos (GET, POST, PUT, DELETE) y códigos de estado para operar sobre recursos.",
-        "d": "Ser un protocolo de comunicación bidireccional con “handshake” y “framing” sobre TCP para tiempo real."
-      },
-      "respuesta_correcta": "a",
-      "texto_respuesta_correcta": "Ser un lenguaje XML para describir servicios web, permitiendo describir el servicio a partir de un modelo abstracto de lo que ofrece.",
-      "anulada": false
-    },
-    {
-      "id": "primera_parte_51",
-      "seccion": "Primera parte",
-      "es_pregunta_reserva": false,
-      "numero": 51,
-      "pagina_cuestionario": 4,
-      "enunciado": "Según la categorización habitual de métodos HTTP , ¿cuál de los siguientes métodos es idempotente pero NO seguro?",
-      "opciones": {
-        "a": "GET",
-        "b": "POST",
-        "c": "PUT",
-        "d": "CONNECT"
-      },
-      "respuesta_correcta": "c",
-      "texto_respuesta_correcta": "PUT",
-      "anulada": false
-    },
-    {
-      "id": "primera_parte_52",
-      "seccion": "Primera parte",
-      "es_pregunta_reserva": false,
-      "numero": 52,
-      "pagina_cuestionario": 5,
-      "enunciado": "Según el HTML Living Standard de WHATWG, ¿en qué posición debe aparecer la declaración DOCTYPE dentro de la estructura de un documento HTML?",
-      "opciones": {
-        "a": "En la primera línea, antes del elemento raíz <html>.",
-        "b": "Dentro del elemento <head>, como primera instrucción antes de cualquier metadato.",
-        "c": "Dentro del elemento raíz <html>, como primera instrucción.",
-        "d": "Al inicio del elemento <body>, antes de cualquier contenido visible."
-      },
-      "respuesta_correcta": "a",
-      "texto_respuesta_correcta": "En la primera línea, antes del elemento raíz <html>.",
-      "anulada": false
-    },
-    {
-      "id": "primera_parte_53",
-      "seccion": "Primera parte",
-      "es_pregunta_reserva": false,
-      "numero": 53,
-      "pagina_cuestionario": 5,
-      "enunciado": "Según la especificación XML del W3C, ¿cuántos elementos raíz puede contener un documento XML bien formado?",
-      "opciones": {
-        "a": "Ninguno, si el documento declara un DTD externo que lo define.",
-        "b": "Varios, siempre que estén separados por instrucciones de procesamiento.",
-        "c": "Solo dos: uno para el prólogo y otro para el contenido del documento.",
-        "d": "Solo uno: el elemento raíz, cuyas etiquetas de apertura y cierre no se encuentran dentro del contenido de ningún otro elemento."
-      },
-      "respuesta_correcta": "d",
-      "texto_respuesta_correcta": "Solo uno: el elemento raíz, cuyas etiquetas de apertura y cierre no se encuentran dentro del contenido de ningún otro elemento.",
-      "anulada": false
-    },
-    {
-      "id": "primera_parte_54",
-      "seccion": "Primera parte",
-      "es_pregunta_reserva": false,
-      "numero": 54,
-      "pagina_cuestionario": 5,
-      "enunciado": "De acuerdo con el artículo 3 del Real Decreto 1112/2018, de 7 de septiembre, sobre accesibilidad de los sitios web y aplicaciones para dispositivos móviles del sector público, indique la opción correcta acerca del contenido accesible de sitios web y apps móviles:",
-      "opciones": {
-        "a": "Incluye la información textual y no textual, documentos y formularios descargables y contenidos multimedia pregrabados, así como el diseño de los dispositivos de interacción como pantallas, teclados y ratones.",
-        "b": "Incluye la información textual y no textual, documentos y formularios descargables, contenidos multimedia pregrabados, interacción bidireccional y la cumplimentación de procesos de identificación, autenticación, firma y pago.",
-        "c": "Los documentos y formularios descargables no están incluidos, por la posibilidad de tratarse de contenidos de terceros que no están bajo el control del sujeto obligado.",
-        "d": "La cumplimentación de procesos de identificación, autenticación, firma y pago no están incluidos, por gestionarse generalmente a través de sistemas de terceros."
-      },
-      "respuesta_correcta": "b",
-      "texto_respuesta_correcta": "Incluye la información textual y no textual, documentos y formularios descargables, contenidos multimedia pregrabados, interacción bidireccional y la cumplimentación de procesos de identificación, autenticación, firma y pago.",
-      "anulada": false
-    },
-    {
-      "id": "primera_parte_55",
-      "seccion": "Primera parte",
-      "es_pregunta_reserva": false,
-      "numero": 55,
-      "pagina_cuestionario": 5,
-      "enunciado": "De acuerdo con el CCN -CERT, ¿cuál de los siguientes NO se considera un mecanismo de Autenticación Multi-Factor (MFA)?",
-      "opciones": {
-        "a": "Contraseña + Token OTP (One Time Password).",
-        "b": "Escáner de Iris + Huella dactilar.",
-        "c": "Contraseña + Escáner de Iris.",
-        "d": "Tarjeta de identificación + Reconocimiento facial."
-      },
-      "respuesta_correcta": "b",
-      "texto_respuesta_correcta": "Escáner de Iris + Huella dactilar.",
-      "anulada": false
-    },
-    {
-      "id": "primera_parte_56",
-      "seccion": "Primera parte",
-      "es_pregunta_reserva": false,
-      "numero": 56,
-      "pagina_cuestionario": 5,
-      "enunciado": "¿Cuál de los siguientes NO es un producto orientado a las pruebas de software?",
-      "opciones": {
-        "a": "Avocado.",
-        "b": "Cucumber.",
-        "c": "TestLink.",
-        "d": "OneTrust."
-      },
-      "respuesta_correcta": "d",
-      "texto_respuesta_correcta": "OneTrust.",
-      "anulada": false
-    },
-    {
-      "id": "primera_parte_57",
-      "seccion": "Primera parte",
-      "es_pregunta_reserva": false,
-      "numero": 57,
-      "pagina_cuestionario": 5,
-      "enunciado": "En el contexto de una plataforma de desarrollo colaborativo, ¿qué describe mejor una “pull request”?",
-      "opciones": {
-        "a": "Un comando de Git que obtiene cambios remotos y los integra en la rama local actual.",
-        "b": "Una propuesta para fusionar un conjunto de cambios de una rama en otra.",
-        "c": "Un mecanismo de Git para crear una etiqueta que marque un punto concreto del historial.",
-        "d": "Un mecanismo para que un desarrollador solicite retirar (“pull”) la versión de código actualmente en producción y volver a la versión anterior estable."
-      },
-      "respuesta_correcta": "b",
-      "texto_respuesta_correcta": "Una propuesta para fusionar un conjunto de cambios de una rama en otra.",
-      "anulada": false
-    },
-    {
-      "id": "primera_parte_58",
-      "seccion": "Primera parte",
-      "es_pregunta_reserva": false,
-      "numero": 58,
-      "pagina_cuestionario": 5,
-      "enunciado": "Señala la respuesta correcta acerca de las pruebas de software:",
-      "opciones": {
-        "a": "Las pruebas de regresión comprueban que los cambios sobre un componente de un sistema de información no introducen un comportamiento no deseado o errores adicionales en otros componentes no modificados.",
-        "b": "Las pruebas de tipo “caja blanca” consideran exclusivamente las entradas y salidas del sistema sin preocuparse por la estructura interna del mismo.",
-        "c": "Las pruebas unitarias sirven para que el usuario del sistema determine su aceptación final, desde el punto de vista de su funcionalidad y rendimiento.",
-        "d": "Las pruebas circunstanciales examinan las interfaces entre grupos de componentes o subsistemas para asegurar que son llamados en las circunstancias adecuadas y que los datos o mensajes que se transmiten son los requeridos."
-      },
-      "respuesta_correcta": "a",
-      "texto_respuesta_correcta": "Las pruebas de regresión comprueban que los cambios sobre un componente de un sistema de información no introducen un comportamiento no deseado o errores adicionales en otros componentes no modificados.",
-      "anulada": false
-    },
-    {
-      "id": "primera_parte_59",
-      "seccion": "Primera parte",
-      "es_pregunta_reserva": false,
-      "numero": 59,
-      "pagina_cuestionario": 5,
-      "enunciado": "¿Qué formato de disco se puede usar de manera nativa tanto en sistemas operativos Windows, en volúmenes de más de 32 GB, como en macOS Tahoe?",
-      "opciones": {
-        "a": "ExFAT",
-        "b": "APFS",
-        "c": "HFS+",
-        "d": "ReFS"
-      },
-      "respuesta_correcta": "a",
-      "texto_respuesta_correcta": "ExFAT",
-      "anulada": false
-    },
-    {
-      "id": "primera_parte_60",
-      "seccion": "Primera parte",
-      "es_pregunta_reserva": false,
-      "numero": 60,
-      "pagina_cuestionario": 5,
-      "enunciado": "En Linux, para ver en tiempo real el contenido de un fichero de registro a medida que crece, se puede usar el comando:",
-      "opciones": {
-        "a": "tail -r",
-        "b": "tail -f",
-        "c": "tail -w",
-        "d": "tail -u"
-      },
-      "respuesta_correcta": "b",
-      "texto_respuesta_correcta": "tail -f",
-      "anulada": false
-    },
-    {
-      "id": "primera_parte_61",
-      "seccion": "Primera parte",
-      "es_pregunta_reserva": false,
-      "numero": 61,
-      "pagina_cuestionario": 5,
-      "enunciado": "Una tarea en el Crontab de Linux con la especificación de tiempo 0 5 8 11 * se ejecutará:",
-      "opciones": {
-        "a": "A las 00:05 del día 11 de agosto.",
-        "b": "A las 05:00 del día 8 de noviembre.",
-        "c": "A las 05:00 del día 11 de agosto.",
-        "d": "A las 00:05 del día 8 de noviembre."
-      },
-      "respuesta_correcta": "b",
-      "texto_respuesta_correcta": "A las 05:00 del día 8 de noviembre.",
-      "anulada": false
-    },
-    {
-      "id": "primera_parte_62",
-      "seccion": "Primera parte",
-      "es_pregunta_reserva": false,
-      "numero": 62,
-      "pagina_cuestionario": 5,
-      "enunciado": "En el ámbito de la virtualización de sistemas, un hipervisor de tipo 1 se caracteriza por:",
-      "opciones": {
-        "a": "Ejecutarse como una aplicación sobre un sistema operativo anfitrión.",
-        "b": "Ejecutarse directamente sobre el hardware físico sin necesidad de un sistema operativo anfitrión.",
-        "c": "Requerir almacenamiento compartido para funcionar correctamente.",
-        "d": "Limitar la ejecución a una única máquina virtual por host."
-      },
-      "respuesta_correcta": "b",
-      "texto_respuesta_correcta": "Ejecutarse directamente sobre el hardware físico sin necesidad de un sistema operativo anfitrión.",
-      "anulada": false
-    },
-    {
-      "id": "primera_parte_63",
-      "seccion": "Primera parte",
-      "es_pregunta_reserva": false,
-      "numero": 63,
-      "pagina_cuestionario": 6,
-      "enunciado": "En sistemas de almacenamiento virtualizado, ¿cuál de las siguientes es una diferencia entre un snapshot y una copia de seguridad?",
-      "opciones": {
-        "a": "El snapshot garantiza la conservación permanente de los datos de un sistema, mientras que la copia de seguridad es temporal.",
-        "b": "El snapshot sustituye completamente a la copia de seguridad cuando existe redundancia en el almacenamiento.",
-        "c": "El snapshot replica los datos en un sistema independiente, mientras que la copia de seguridad se mantiene en el mismo sistema.",
-        "d": "Un snapshot es una captura del estado completo de un sistema o conjunto de datos en un momento específico, mientras que un backup consiste en crear una réplica exacta de los datos originales con el propósito de restaurarlos en caso de pérdida, daño o error."
-      },
-      "respuesta_correcta": "d",
-      "texto_respuesta_correcta": "Un snapshot es una captura del estado completo de un sistema o conjunto de datos en un momento específico, mientras que un backup consiste en crear una réplica exacta de los datos originales con el propósito de restaurarlos en caso de pérdida, daño o error.",
-      "anulada": false
-    },
-    {
-      "id": "primera_parte_64",
-      "seccion": "Primera parte",
-      "es_pregunta_reserva": false,
-      "numero": 64,
-      "pagina_cuestionario": 6,
-      "enunciado": "¿Qué comando de Docker permite crear e iniciar un nuevo contenedor, descargando la imagen si es necesario, y ejecutar en el contenedor un comando especificado?",
-      "opciones": {
-        "a": "docker run",
-        "b": "docker start",
-        "c": "docker exec",
-        "d": "docker play"
-      },
-      "respuesta_correcta": "a",
-      "texto_respuesta_correcta": "docker run",
-      "anulada": false
-    },
-    {
-      "id": "primera_parte_65",
-      "seccion": "Primera parte",
-      "es_pregunta_reserva": false,
-      "numero": 65,
-      "pagina_cuestionario": 6,
-      "enunciado": "De los componentes de Kubernetes que forman el plano de control y que toman decisiones globales sobre el clúster, ¿cuál es responsable de decidir en qué nodo debe ejecutarse un Pod basándose en los recursos disponibles?",
-      "opciones": {
-        "a": "kube-apiserver",
-        "b": "etcd",
-        "c": "kube-scheduler",
-        "d": "kube-controller-manager"
-      },
-      "respuesta_correcta": "c",
-      "texto_respuesta_correcta": "kube-scheduler",
-      "anulada": false
-    },
-    {
-      "id": "primera_parte_66",
-      "seccion": "Primera parte",
-      "es_pregunta_reserva": false,
-      "numero": 66,
-      "pagina_cuestionario": 6,
-      "enunciado": "Al administrar la seguridad de usuarios en Windows Server, ¿qué objeto de Directorio Activo (AD) permite aplicar políticas de contraseña diferentes a usuarios o grupos específicos dentro de un mismo dominio?",
-      "opciones": {
-        "a": "Password Settings Object (PSO).",
-        "b": "Group Policy Container (GPC).",
-        "c": "Fine-Grained Schema Object (FGSO).",
-        "d": "Account Lockout Controller (ALC)."
-      },
-      "respuesta_correcta": "a",
-      "texto_respuesta_correcta": "Password Settings Object (PSO).",
-      "anulada": false
-    },
-    {
-      "id": "primera_parte_67",
-      "seccion": "Primera parte",
-      "es_pregunta_reserva": false,
-      "numero": 67,
-      "pagina_cuestionario": 6,
-      "enunciado": "Dentro de la administración de seguridad en switches, ¿en qué consiste una dirección MAC de tipo \"sticky\"?",
-      "opciones": {
-        "a": "Es una dirección aprendida dinámicamente que se convierte en parte de la configuración en ejecución y puede guardarse de forma permanente.",
-        "b": "Es una dirección que se borra automáticamente de la tabla de direcciones tras un reinicio del dispositivo.",
-        "c": "Es una dirección a través de la cual, si se recibe una BPDU cualquiera, el puerto se apaga automáticamente.",
-        "d": "Es una dirección que permite al puerto del switch entrar en modo \"forwarding\" ignorando el protocolo Spanning Tree."
-      },
-      "respuesta_correcta": "a",
-      "texto_respuesta_correcta": "Es una dirección aprendida dinámicamente que se convierte en parte de la configuración en ejecución y puede guardarse de forma permanente.",
-      "anulada": false
-    },
-    {
-      "id": "primera_parte_68",
-      "seccion": "Primera parte",
-      "es_pregunta_reserva": false,
-      "numero": 68,
-      "pagina_cuestionario": 6,
-      "enunciado": "¿Cuál de las siguientes es una base de datos de vulnerabilidades?",
-      "opciones": {
-        "a": "NVD.",
-        "b": "UTM.",
-        "c": "CVDB.",
-        "d": "SCAP ."
-      },
-      "respuesta_correcta": "a",
-      "texto_respuesta_correcta": "NVD.",
-      "anulada": false
-    },
-    {
-      "id": "primera_parte_69",
-      "seccion": "Primera parte",
-      "es_pregunta_reserva": false,
-      "numero": 69,
-      "pagina_cuestionario": 6,
-      "enunciado": "De acuerdo con las recomendaciones del CCN-CERT, un requisito para una contraseña robusta es:",
-      "opciones": {
-        "a": "Tener al menos 7 caracteres.",
-        "b": "Incluir datos del usuario, como su nombre o fecha de nacimiento.",
-        "c": "Usar frases cortas sin sentido.",
-        "d": "Apuntar la contraseña en un papel guardado en un bolso o cartera personal."
-      },
-      "respuesta_correcta": "c",
-      "texto_respuesta_correcta": "Usar frases cortas sin sentido.",
-      "anulada": false
-    },
-    {
-      "id": "primera_parte_70",
-      "seccion": "Primera parte",
-      "es_pregunta_reserva": false,
-      "numero": 70,
-      "pagina_cuestionario": 6,
-      "enunciado": "Según el estándar ANSI/TIA 942-B, la zona de un Centro de Procesamiento de Datos donde se ubican elementos finales, como un servidor o un mainframe, se denomina:",
-      "opciones": {
-        "a": "MDA (Main Distribution Area).",
-        "b": "EDA (Equipment Distribution Area).",
-        "c": "HDA (Horizontal Distribution Area).",
-        "d": "IDA (Intermediate Distribution Area)."
-      },
-      "respuesta_correcta": "b",
-      "texto_respuesta_correcta": "EDA (Equipment Distribution Area).",
-      "anulada": false
-    },
-    {
-      "id": "primera_parte_71",
-      "seccion": "Primera parte",
-      "es_pregunta_reserva": false,
-      "numero": 71,
-      "pagina_cuestionario": 6,
-      "enunciado": "Dentro del modelo de referencia OSI, ¿qué capa tiene como función principal la negociación de la sintaxis de transferencia y la aplicación de transformaciones de datos tales como el cifrado y la compresión?",
-      "opciones": {
-        "a": "Capa de sesión.",
-        "b": "Capa de presentación.",
-        "c": "Capa de aplicación.",
-        "d": "Capa de transporte."
-      },
-      "respuesta_correcta": "b",
-      "texto_respuesta_correcta": "Capa de presentación.",
-      "anulada": false
-    },
-    {
-      "id": "primera_parte_72",
-      "seccion": "Primera parte",
-      "es_pregunta_reserva": false,
-      "numero": 72,
-      "pagina_cuestionario": 6,
-      "enunciado": "En el contexto de las redes de comunicaciones, ¿cuál es una característica definitoria de la conmutación de circuitos frente a la conmutación de paquetes?",
-      "opciones": {
-        "a": "El aprovechamiento del ancho de banda es más eficiente al ser compartido por múltiples usuarios.",
-        "b": "Cada unidad de información o paquete puede seguir una ruta distinta hacia el destino.",
-        "c": "Se establece un camino físico o lógico dedicado y exclusivo entre los nodos durante la comunicación.",
-        "d": "Los datos se almacenan en los nodos intermedios antes de ser reenviados."
-      },
-      "respuesta_correcta": "c",
-      "texto_respuesta_correcta": "Se establece un camino físico o lógico dedicado y exclusivo entre los nodos durante la comunicación.",
-      "anulada": false
-    },
-    {
-      "id": "primera_parte_73",
-      "seccion": "Primera parte",
-      "es_pregunta_reserva": false,
-      "numero": 73,
-      "pagina_cuestionario": 6,
-      "enunciado": "Dada la red 10.0.0.0/8, se necesitan crear 600 subredes. ¿Cuál es la máscara de subred mínima que satisface este requisito?",
-      "opciones": {
-        "a": "/17",
-        "b": "/18",
-        "c": "/16",
-        "d": "/19"
-      },
-      "respuesta_correcta": "b",
-      "texto_respuesta_correcta": "/18",
-      "anulada": false
-    },
-    {
-      "id": "primera_parte_74",
-      "seccion": "Primera parte",
-      "es_pregunta_reserva": false,
-      "numero": 74,
-      "pagina_cuestionario": 6,
-      "enunciado": "Según establece la RFC 8200, ¿cuál es el propósito del campo \"Hop Limit\" en la cabecera fija de IPv6?",
-      "opciones": {
-        "a": "Determinar la prioridad de la calidad de servicio (QoS) del paquete.",
-        "b": "Indicar el número máximo de saltos que un paquete puede dar antes de ser descartado.",
-        "c": "Especificar el tamaño total de la carga útil del paquete.",
-        "d": "Identificar el tipo de cabecera de extensión que sigue a la cabecera fija."
-      },
-      "respuesta_correcta": "b",
-      "texto_respuesta_correcta": "Indicar el número máximo de saltos que un paquete puede dar antes de ser descartado.",
-      "anulada": false
-    },
-    {
-      "id": "primera_parte_75",
-      "seccion": "Primera parte",
-      "es_pregunta_reserva": false,
-      "numero": 75,
-      "pagina_cuestionario": 6,
-      "enunciado": "¿Cuál es una de las principales ventajas técnicas de TLS 1.3 respecto a TLS 1.2?",
-      "opciones": {
-        "a": "Aumenta el número de pasos de verificación en el handshake para asegurar que la clave sea más larga.",
-        "b": "Elimina el uso de certificados digitales, basándose únicamente en contraseñas de un solo uso (OTP).",
-        "c": "Obliga a que el cliente y el servidor se encuentren en la misma subred física.",
-        "d": "Permite completar el handshake en un solo viaje de ida y vuelta (1-RTT), reduciendo la latencia."
-      },
-      "respuesta_correcta": "d",
-      "texto_respuesta_correcta": "Permite completar el handshake en un solo viaje de ida y vuelta (1-RTT), reduciendo la latencia.",
-      "anulada": false
-    },
-    {
-      "id": "primera_parte_76",
-      "seccion": "Primera parte",
-      "es_pregunta_reserva": false,
-      "numero": 76,
-      "pagina_cuestionario": 6,
-      "enunciado": "En una interacción cliente-servidor mediante HTTP, ¿qué clase de códigos de estado indican que se ha producido un error por parte del cliente?",
-      "opciones": {
-        "a": "Códigos 2xx",
-        "b": "Códigos 3xx",
-        "c": "Códigos 4xx",
-        "d": "Códigos 5xx"
-      },
-      "respuesta_correcta": "c",
-      "texto_respuesta_correcta": "Códigos 4xx",
-      "anulada": false
-    },
-    {
-      "id": "primera_parte_77",
-      "seccion": "Primera parte",
-      "es_pregunta_reserva": false,
-      "numero": 77,
-      "pagina_cuestionario": 7,
-      "enunciado": "Dentro de las amenazas dirigidas al puesto del usuario, ¿en qué consiste la técnica de \"Pharming\" para la obtención ilícita de credenciales?",
-      "opciones": {
-        "a": "En la alteración del proceso de resolución de nombres (fichero hosts o caché DNS) para redirigir al usuario a una página web falsa, incluso si este escribe la dirección correcta en el navegador.",
-        "b": "En el envío masivo de correos electrónicos suplantando la identidad de una entidad financiera para que el usuario pinche en un enlace malicioso.",
-        "c": "En la instalación de un programa malicioso que registra todas las pulsaciones de teclas realizadas en un dispositivo infectado.",
-        "d": "En el uso de técnicas de ingeniería social telefónica con las que se suplanta la identidad de una empresa, organización o persona de confianza, con el fin de obtener información personal y sensible."
-      },
-      "respuesta_correcta": "a",
-      "texto_respuesta_correcta": "En la alteración del proceso de resolución de nombres (fichero hosts o caché DNS) para redirigir al usuario a una página web falsa, incluso si este escribe la dirección correcta en el navegador.",
-      "anulada": false
-    },
-    {
-      "id": "primera_parte_78",
-      "seccion": "Primera parte",
-      "es_pregunta_reserva": false,
-      "numero": 78,
-      "pagina_cuestionario": 7,
-      "enunciado": "En el diseño de una arquitectura de red segura, ¿qué configuración perimetral permite aislar los servidores que ofrecen servicios al exterior, impidiendo que una intrusión en estos comprometa directamente la red interna?",
-      "opciones": {
-        "a": "La implementación de una red privada virtual (VPN) de acceso remoto para todos los usuarios externos.",
-        "b": "La creación de una zona desmilitarizada (DMZ) mediante el uso de cortafuegos que segmenten el tráfico.",
-        "c": "El uso de un único sistema de detección de intrusiones (IDS) configurado en modo promiscuo en el núcleo de la red.",
-        "d": "La asignación de direcciones IP públicas directamente a los terminales de los usuarios internos."
-      },
-      "respuesta_correcta": "b",
-      "texto_respuesta_correcta": "La creación de una zona desmilitarizada (DMZ) mediante el uso de cortafuegos que segmenten el tráfico.",
-      "anulada": false
-    },
-    {
-      "id": "primera_parte_79",
-      "seccion": "Primera parte",
-      "es_pregunta_reserva": false,
-      "numero": 79,
-      "pagina_cuestionario": 7,
-      "enunciado": "¿Cuál es una función de los terminadores en una topología física de bus?",
-      "opciones": {
-        "a": "Amplificar la señal para que llegue a los nodos más lejanos.",
-        "b": "Absorber la energía de la señal al final de la transmisión y evitar interferencias causadas por la reflexión de la señal.",
-        "c": "Asignar automáticamente direcciones IP a los nodos.",
-        "d": "Cifrar el tráfico para que no sea interceptado."
-      },
-      "respuesta_correcta": "b",
-      "texto_respuesta_correcta": "Absorber la energía de la señal al final de la transmisión y evitar interferencias causadas por la reflexión de la señal.",
-      "anulada": false
-    },
-    {
-      "id": "primera_parte_80",
-      "seccion": "Primera parte",
-      "es_pregunta_reserva": false,
-      "numero": 80,
-      "pagina_cuestionario": 7,
-      "enunciado": "El estándar IEEE 802.1Q es un estándar internacional para el etiquetado de VLANs (Virtual LANs) en redes Ethernet. ¿Qué campo de la cabecera 802.1Q (VLAN) permite definir 8 niveles de prioridad de tráfico (Class of Service)?",
-      "opciones": {
-        "a": "VID (VLAN ID).",
-        "b": "CFI (Canonical Format Indicator).",
-        "c": "PCP (Priority Code Point).",
-        "d": "TPID (Tag Protocol Identifier)."
-      },
-      "respuesta_correcta": "c",
-      "texto_respuesta_correcta": "PCP (Priority Code Point).",
-      "anulada": false
-    },
-    {
-      "id": "primera_parte_reserva_1",
-      "seccion": "Primera parte",
-      "es_pregunta_reserva": true,
-      "numero": 1,
-      "pagina_cuestionario": 7,
-      "enunciado": "En relación con la Agenda España Digital 2026, indique la respuesta correcta:",
-      "opciones": {
-        "a": "La Dirección General del Dato es la entidad ejecutora de las iniciativas propuestas en los distintos ejes de acción del Plan de Impulso de los Espacios de Datos Sectoriales.",
-        "b": "Una de las prioridades de la Estrategia de Tecnologías Cuánticas de España es demostrar el impacto de la sensórica y metrología cuánticas.",
-        "c": "La coordinación del Proyecto ALIA está a cargo de la Agencia Española de Supervisión de la Inteligencia Artificial.",
-        "d": "Actúa en dos dimensiones fundamentales: infraestructuras y tecnología, y servicios públicos."
-      },
-      "respuesta_correcta": "b",
-      "texto_respuesta_correcta": "Una de las prioridades de la Estrategia de Tecnologías Cuánticas de España es demostrar el impacto de la sensórica y metrología cuánticas.",
-      "anulada": false
-    },
-    {
-      "id": "primera_parte_reserva_2",
-      "seccion": "Primera parte",
-      "es_pregunta_reserva": true,
-      "numero": 2,
-      "pagina_cuestionario": 7,
-      "enunciado": "De acuerdo con el CCN -CERT, solo se autorizan los métodos de Key Exchange que proporcionen una fortaleza de seguridad de, al menos:",
-      "opciones": {
-        "a": "192 bits.",
-        "b": "128 bits.",
-        "c": "112 bits.",
-        "d": "256 bits."
-      },
-      "respuesta_correcta": "c",
-      "texto_respuesta_correcta": "112 bits.",
-      "anulada": false
-    },
-    {
-      "id": "primera_parte_reserva_3",
-      "seccion": "Primera parte",
-      "es_pregunta_reserva": true,
-      "numero": 3,
-      "pagina_cuestionario": 7,
-      "enunciado": "De conformidad con el artículo 79 de la Ley 4/2023, de 28 de febrero, para la igualdad real y efectiva de las personas trans y para la garantía de los derechos de las personas LGTBI, ¿cuál de las siguientes infracciones se califica como grave?",
-      "opciones": {
-        "a": "La obstrucción o negativa absoluta a la actuación de los servicios de inspección correspondientes en el cumplimiento de los mandatos establecidos en esta ley.",
-        "b": "El acoso discriminatorio, cuando no constituya infracción penal, por razón de orientación e identidad sexual, expresión de género o características sexuales.",
-        "c": "La elaboración, utilización o difusión en centros educativos de libros de texto y materiales didácticos que presenten a las personas como superiores o inferiores en dignidad humana en función de su orientación e identidad sexual, expresión de género o características sexuales.",
-        "d": "La victimización secundaria, entendida como el incumplimiento por parte de las Administraciones públicas de las obligaciones de atención previstas en esta ley que den lugar a un nuevo daño psicológico para la víctima."
-      },
-      "respuesta_correcta": "a",
-      "texto_respuesta_correcta": "La obstrucción o negativa absoluta a la actuación de los servicios de inspección correspondientes en el cumplimiento de los mandatos establecidos en esta ley.",
-      "anulada": false
-    },
-    {
-      "id": "primera_parte_reserva_4",
-      "seccion": "Primera parte",
-      "es_pregunta_reserva": true,
-      "numero": 4,
-      "pagina_cuestionario": 7,
-      "enunciado": "¿Cuál de los siguientes algoritmos de ordenación se ejecuta en tiempo lineal?",
-      "opciones": {
-        "a": "Heapsort.",
-        "b": "Mergesort.",
-        "c": "Radix.",
-        "d": "Quicksort."
-      },
-      "respuesta_correcta": "c",
-      "texto_respuesta_correcta": "Radix.",
-      "anulada": false
-    },
-    {
-      "id": "primera_parte_reserva_5",
-      "seccion": "Primera parte",
-      "es_pregunta_reserva": true,
-      "numero": 5,
-      "pagina_cuestionario": 7,
-      "enunciado": "¿Cuántos canales Bluetooth Low Energy (LE) utiliza el mecanismo Extended Advertising introducido en Bluetooth Core 5.0?",
-      "opciones": {
-        "a": "3 canales.",
-        "b": "22 canales.",
-        "c": "37 canales.",
-        "d": "40 canales."
-      },
-      "respuesta_correcta": "d",
-      "texto_respuesta_correcta": "40 canales.",
-      "anulada": false
-    },
-    {
-      "id": "supuesto_i_1",
-      "seccion": "Supuesto I",
-      "es_pregunta_reserva": false,
-      "numero": 1,
-      "pagina_cuestionario": 8,
-      "enunciado": "Se desea garantizar en la base de datos que el campo DNI de la tabla ALUMNO no contenga valores duplicados, conforme al modelo de datos definido y asegurando el máximo rendimiento en consultas de búsqueda por dicho campo. ¿Cuál es la sentencia correcta en Oracle?",
-      "opciones": {
-        "a": "CREATE INDEX idx_dni ON ALUMNO (dni);",
-        "b": "ALTER TABLE ALUMNO ADD CONSTRAINT dni_unique UNIQUE (dni);",
-        "c": "ALTER TABLE ALUMNO MODIFY dni PRIMARY KEY;",
-        "d": "CREATE VIEW v_alumno AS SELECT DISTINCT dni FROM ALUMNO;"
-      },
-      "respuesta_correcta": "b",
-      "texto_respuesta_correcta": "ALTER TABLE ALUMNO ADD CONSTRAINT dni_unique UNIQUE (dni);",
-      "anulada": false
-    },
-    {
-      "id": "supuesto_i_2",
-      "seccion": "Supuesto I",
-      "es_pregunta_reserva": false,
+  {
+    "numero": 2,
+    "pregunta": "[Primera parte, pregunta 2] Indique cuál de los siguientes principios se garantiza en el artículo 9 de la Constitución Española de 1978:",
+    "opciones": {
+      "A": "La retroactividad de disposiciones sancionadoras no favorables o restrictivas de derechos individuales.",
+      "B": "La retroactividad de disposiciones sancionadoras favorables.",
+      "C": "La interdicción de la arbitrariedad de los poderes públicos.",
+      "D": "La irretroactividad de disposiciones sancionadoras favorables o restrictivas de derechos colectivos."
+    },
+    "respuesta_correcta": "C",
+    "explicacion": null,
+    "tema_numero": null,
+    "fuente_oficial": ""
+  },
+  {
+    "numero": 3,
+    "pregunta": "[Primera parte, pregunta 3] ¿Cuál de las siguientes afirmaciones sobre la Diputación Permanente es correcta, según el artículo 78 de la Constitución Española de 1978?",
+    "opciones": {
+      "A": "Cada Cámara contará con una Diputación Permanente de al menos quince miembros, elegidos por sufragio directo de entre los parlamentarios de cada grupo.",
+      "B": "La Diputación Permanente del Congreso será presidida por el Presidente del Senado, y la del Senado por el Presidente del Congreso.",
+      "C": "En cada Cámara habrá una Diputación Permanente compuesta de un mínimo de veintiún miembros, que representarán a los grupos parlamentarios en proporción a su importancia numérica.",
+      "D": "La Diputación Permanente solo puede ejercer sus funciones durante los períodos entre sesiones ordinarias, quedando suspendidas en caso de disolución de las Cámaras."
+    },
+    "respuesta_correcta": "C",
+    "explicacion": null,
+    "tema_numero": null,
+    "fuente_oficial": ""
+  },
+  {
+    "numero": 4,
+    "pregunta": "[Primera parte, pregunta 4] ¿Cuáles son las funciones que el artículo 66 de la Constitución Española de 1978 atribuye directamente a las Cortes Generales?",
+    "opciones": {
+      "A": "Ejercer la potestad legislativa del Estado, aprobar los Presupuestos y controlar la acción del Gobierno.",
+      "B": "Elegir al Presidente del Gobierno, aprobar los Presupuestos y ratificar los tratados internacionales.",
+      "C": "Dictar decretos-leyes, aprobar los Presupuestos y controlar la acción del Gobierno.",
+      "D": "Ejercer la potestad legislativa del Estado, nombrar al Defensor del Pueblo y elegir a los magistrados del Tribunal Supremo."
+    },
+    "respuesta_correcta": "A",
+    "explicacion": null,
+    "tema_numero": null,
+    "fuente_oficial": ""
+  },
+  {
+    "numero": 5,
+    "pregunta": "[Primera parte, pregunta 5] Conforme al artículo 21 de la Ley 50/1997, de 27 de noviembre, del Gobierno, ¿cuál de las siguientes opciones es una función del Gobierno en funciones?",
+    "opciones": {
+      "A": "Aprobar el Proyecto de Ley de Presupuestos Generales del Estado.",
+      "B": "Presentar Proyectos de Ley al Congreso de los Diputados.",
+      "C": "Proponer al Rey la disolución del Congreso de los Diputados.",
+      "D": "Limitar su gestión al despacho ordinario de los asuntos públicos."
+    },
+    "respuesta_correcta": "D",
+    "explicacion": null,
+    "tema_numero": null,
+    "fuente_oficial": ""
+  },
+  {
+    "numero": 6,
+    "pregunta": "[Primera parte, pregunta 6] Según establece el artículo 99 de la Constitución Española de 1978 que regula el proceso de investidura del Presidente del Gobierno, ¿qué mayoría se exige en la primera votación?",
+    "opciones": {
+      "A": "Mayoría simple del Congreso de los Diputados.",
+      "B": "Mayoría absoluta del Congreso de los Diputados.",
+      "C": "Mayoría absoluta del Senado.",
+      "D": "Mayoría de dos tercios del Congreso de los Diputados."
+    },
+    "respuesta_correcta": "B",
+    "explicacion": null,
+    "tema_numero": null,
+    "fuente_oficial": ""
+  },
+  {
+    "numero": 7,
+    "pregunta": "[Primera parte, pregunta 7] Dentro del marco de la Agenda 2030, señale cuál de los siguientes es el Objetivo de Desarrollo Sostenible número 1:",
+    "opciones": {
+      "A": "Lucha contra el hambre.",
+      "B": "Consumo responsable.",
+      "C": "Paz y justicia.",
+      "D": "Erradicación de la pobreza."
+    },
+    "respuesta_correcta": "D",
+    "explicacion": null,
+    "tema_numero": null,
+    "fuente_oficial": ""
+  },
+  {
+    "numero": 8,
+    "pregunta": "[Primera parte, pregunta 8] Según establece el artículo 78 del Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público, señale cuál de los siguientes NO es uno de los principios de provisión de puestos de trabajo del personal funcionario de carrera:",
+    "opciones": {
+      "A": "Mérito.",
+      "B": "Conocimiento.",
+      "C": "Igualdad.",
+      "D": "Publicidad."
+    },
+    "respuesta_correcta": "B",
+    "explicacion": null,
+    "tema_numero": null,
+    "fuente_oficial": ""
+  },
+  {
+    "numero": 9,
+    "pregunta": "[Primera parte, pregunta 9] Según establece la Ley 19/2013, de 9 de diciembre, de transparencia, acceso a la información pública y buen gobierno, señale cuál de los siguientes es miembro de la Comisión de Transparencia y Buen Gobierno:",
+    "opciones": {
+      "A": "Un representante del Defensor del Pueblo.",
+      "B": "Un representante de la Subsecretaría de Estado del Ministerio de Hacienda.",
+      "C": "Un representante del Tribunal Constitucional.",
+      "D": "Un representante de la Agencia Estatal de Administración Tributaria."
+    },
+    "respuesta_correcta": "A",
+    "explicacion": null,
+    "tema_numero": null,
+    "fuente_oficial": ""
+  },
+  {
+    "numero": 10,
+    "pregunta": "[Primera parte, pregunta 10] De conformidad con el artículo 4 de la Ley Orgánica 1/2004, de 28 de diciembre, de Medidas de Protección Integral contra la Violencia de Género, indique cuál de las siguientes opciones es correcta en relación con los principios y valores del sistema educativo:",
+    "opciones": {
+      "A": "La Educación Infantil contribuirá a desarrollar en el alumnado su capacidad para adquirir habilidades en la resolución pacífica de conflictos y para comprender y respetar la igualdad entre sexos.",
+      "B": "La Educación Primaria contribuirá a desarrollar en el alumnado la capacidad para relacionarse con los demás de forma pacífica y para conocer, valorar y respetar la igualdad de oportunidades de hombres y mujeres.",
+      "C": "La Educación Secundaria Obligatoria contribuirá a desarrollar en el alumnado la capacidad para consolidar su madurez personal, social y moral, que les permita actuar de forma responsable y autónoma y para analizar y valorar críticamente las desigualdades de sexo y fomentar la igualdad real y efectiva entre hombres y mujeres.",
+      "D": "Las Universidades incluirán y fomentarán en todos los ámbitos académicos la formación, docencia e investigación en igualdad de género y no discriminación de forma transversal."
+    },
+    "respuesta_correcta": "D",
+    "explicacion": null,
+    "tema_numero": null,
+    "fuente_oficial": ""
+  },
+  {
+    "numero": 11,
+    "pregunta": "[Primera parte, pregunta 11] De conformidad con el artículo 4.2 del Real Decreto Legislativo 1/2013, de 29 de noviembre, por el que se aprueba el Texto Refundido de la Ley General de derechos de las personas con discapacidad y de su inclusión social, a los efectos de esta ley, ¿cuál es el grado minimo reconocido a partir del cual se tiene la consideración de persona con discapacidad?",
+    "opciones": {
+      "A": "30 por ciento.",
+      "B": "33 por ciento.",
+      "C": "35 por ciento.",
+      "D": "38 por ciento. 2025 - TAI-L (MODELO A) Página 1 de 14"
+    },
+    "respuesta_correcta": "B",
+    "explicacion": null,
+    "tema_numero": null,
+    "fuente_oficial": ""
+  },
+  {
+    "numero": 12,
+    "pregunta": "[Primera parte, pregunta 12] ¿Qué información está almacenada en la zona de seguridad del DNI electrónico, accesible en lectura por el ciudadano en los Puntos de Actualización del DNIe?",
+    "opciones": {
+      "A": "El certificado de Firma (No Repudio).",
+      "B": "El certificado de Autenticación (Digital Signature).",
+      "C": "El certificado CA intermedia emisora.",
+      "D": "La imagen de la fotografía."
+    },
+    "respuesta_correcta": "D",
+    "explicacion": null,
+    "tema_numero": null,
+    "fuente_oficial": ""
+  },
+  {
+    "numero": 13,
+    "pregunta": "[Primera parte, pregunta 13] De conformidad con el Anexo III del Reglamento 910/2014 del Parlamento Europeo y del Consejo de 23 de julio de 2014 relativo a la identificación electrónica y los servicios de confianza para las transacciones electrónicas en el mercado interior y por la que se deroga la Directiva 1999/93/CE, los certificados cualificados de sello electrónico contendrán:",
+    "opciones": {
+      "A": "El nombre o los nombres de dominio explotados por la persona física o jurídica a la que se expida el certificado.",
+      "B": "Al menos, el nombre del creador del sello y, cuando proceda, el número de registro, tal como se recojan en los registros oficiales.",
+      "C": "Los elementos de la dirección, incluyendo al menos la ciudad y el Estado de la persona física o jurídica a quien se expida el certificado, y, cuando proceda, según figure en los registros oficiales.",
+      "D": "Para personas físicas: al menos el nombre de la persona a la que se expida el certificado, o un seudónimo; si se usara un seudónimo, se indicará claramente."
+    },
+    "respuesta_correcta": "B",
+    "explicacion": null,
+    "tema_numero": null,
+    "fuente_oficial": ""
+  },
+  {
+    "numero": 14,
+    "pregunta": "[Primera parte, pregunta 14] En relación con el uso de pseudónimos en los certificados cualificados, la Ley 6/2020, de 11 de noviembre, reguladora de determinados aspectos de los servicios electrónicos de confianza, establece que:",
+    "opciones": {
+      "A": "Está prohibido el uso de pseudónimos para garantizar la transparencia y la gestión del proceso administrativo.",
+      "B": "El prestador debe revelar la identidad real del titular únicamente si este lo autoriza expresamente.",
+      "C": "El prestador está obligado a revelar la identidad real a solicitud de los órganos judiciales y otras autoridades públicas en el ejercicio de sus funciones.",
+      "D": "Solo los certificados de sello electrónico de persona jurídica admiten pseudónimo."
+    },
+    "respuesta_correcta": "C",
+    "explicacion": null,
+    "tema_numero": null,
+    "fuente_oficial": ""
+  },
+  {
+    "numero": 15,
+    "pregunta": "[Primera parte, pregunta 15] De conformidad con el artículo 96 de la Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales, ¿a qué hace referencia el derecho al testamento digital?",
+    "opciones": {
+      "A": "A la transmisión automática de activos financieros digitales de personas fallecidas.",
+      "B": "Al acceso a contenidos gestionados por prestadores de servicios de la sociedad de la información sobre personas fallecidas.",
+      "C": "A la herencia de dispositivos digitales físicos del fallecido.",
+      "D": "A la supresión automática y obligatoria de los datos personales del fallecido."
+    },
+    "respuesta_correcta": "B",
+    "explicacion": null,
+    "tema_numero": null,
+    "fuente_oficial": ""
+  },
+  {
+    "numero": 16,
+    "pregunta": "[Primera parte, pregunta 16] Según el artículo 79 de la Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales, indique cuándo son aplicables los derechos y libertades consagrados en la Constitución y en los Tratados y Convenios Internacionales:",
+    "opciones": {
+      "A": "Solo son aplicables fuera de Internet.",
+      "B": "Son aplicables en Internet únicamente cuando exista tratamiento de datos personales.",
+      "C": "Son plenamente aplicables en Internet, con la colaboración de los prestadores de servicios de la sociedad de la información.",
+      "D": "Se aplican en Internet solo si así lo establece un desarrollo reglamentario posterior."
+    },
+    "respuesta_correcta": "C",
+    "explicacion": null,
+    "tema_numero": null,
+    "fuente_oficial": ""
+  },
+  {
+    "numero": 17,
+    "pregunta": "[Primera parte, pregunta 17] ¿Cuál de las siguientes opciones NO está considerada una norma técnica de interoperabilidad a desarrollar, de obligado cumplimiento por parte de las Administraciones Públicas, según el Real Decreto 4/2010, de 8 de enero, por el que se regula el Esquema Nacional de Interoperabilidad en el ámbito de la Administración Electrónica?",
+    "opciones": {
+      "A": "Norma Técnica de Interoperabilidad de Reutilización de Activos en modo producto y en modo servicio.",
+      "B": "Norma Técnica de Interoperabilidad de Plan de Seguridad para gestión de ciberataques.",
+      "C": "Norma Técnica de Interoperabilidad de Plan de Direccionamiento.",
+      "D": "Norma Técnica de Interoperabilidad de Sistema de Referencia de documentos y repositorios de confianza."
+    },
+    "respuesta_correcta": "B",
+    "explicacion": null,
+    "tema_numero": null,
+    "fuente_oficial": ""
+  },
+  {
+    "numero": 18,
+    "pregunta": "[Primera parte, pregunta 18] Con base en el Real Decreto 311/2022, de 3 de mayo, por el que se regula el Esquema Nacional de Seguridad, indique qué se define como un incidente de seguridad en el que, debido a una violación de las medidas técnicas u organizativas de seguridad, una información o un servicio quedan expuestos, o potencialmente expuestos, a un acceso no autorizado.",
+    "opciones": {
+      "A": "Ciberincidente.",
+      "B": "Ciberataque.",
+      "C": "Compromiso de la seguridad.",
+      "D": "Categoría de seguridad de un sistema."
+    },
+    "respuesta_correcta": "C",
+    "explicacion": null,
+    "tema_numero": null,
+    "fuente_oficial": ""
+  },
+  {
+    "numero": 19,
+    "pregunta": "[Primera parte, pregunta 19] De conformidad con el artículo 13 del Real Decreto 311/2022, de 3 de mayo, por el que se regula el Esquema Nacional de Seguridad, ¿a quién le corresponde, por sí mismo o a través de recursos propios o contratados, encargarse de desarrollar la forma concreta de implementar la seguridad en el sistema y la supervisión de la operación diaria del mismo?",
+    "opciones": {
+      "A": "Al responsable del sistema.",
+      "B": "Al responsable del servicio del sistema.",
+      "C": "Al responsable de la Inspección Técnica de Seguridad.",
+      "D": "Al responsable de la seguridad."
+    },
+    "respuesta_correcta": "A",
+    "explicacion": null,
+    "tema_numero": null,
+    "fuente_oficial": ""
+  },
+  {
+    "numero": 20,
+    "pregunta": "[Primera parte, pregunta 20] De conformidad con el artículo 18 del Real Decreto 209/2003, de 21 de febrero, por el que se regulan los registros y las notificaciones telemáticas, así como la utilización de medios telemáticos para la sustitución de la aportación de certificados por los ciudadanos, indique la sentencia INCORRECTA:",
+    "opciones": {
+      "A": "En los registros telemáticos serán considerados días inhábiles los así declarados para todo el territorio nacional en el calendario anual de días inhábiles.",
+      "B": "La entrada de las solicitudes, escritos y comunicaciones recibidas en un día inhábil para el registro telemático se entenderá efectuada en la primera hora del primer día hábil siguiente.",
+      "C": "Los registros telemáticos realizarán y anotarán entradas y salidas de escritos y comunicaciones en días inhábiles, aunque no compute a efectos de los plazos.",
+      "D": "En lo que respecta a registros telemáticos referentes a trámites cuya instrucción y resolución corresponda a órganos cuya competencia esté territorialmente delimitada a una comunidad autónoma, provincia o municipio, serán días inhábiles los así declarados en el ámbito territorial correspondiente."
+    },
+    "respuesta_correcta": "Anulada",
+    "explicacion": null,
+    "tema_numero": null,
+    "fuente_oficial": ""
+  },
+  {
+    "numero": 21,
+    "pregunta": "[Primera parte, pregunta 21] ¿Cuál de los siguientes NO es uno de los servicios de la Plataforma de Intermediación de Datos?",
+    "opciones": {
+      "A": "Consulta de datos de identidad.",
+      "B": "Consulta de situación actual de prestaciones por desempleo.",
+      "C": "Consulta de datos de patrimonio.",
+      "D": "Consulta de títulos no universitarios por documentación. 2025 - TAI-L (MODELO A) Página 2 de 14"
+    },
+    "respuesta_correcta": "C",
+    "explicacion": null,
+    "tema_numero": null,
+    "fuente_oficial": ""
+  },
+  {
+    "numero": 22,
+    "pregunta": "[Primera parte, pregunta 22] Según el artículo 2 del Real Decreto 203/2021, de 30 de marzo, por el que se aprueba el Reglamento de actuación y funcionamiento del sector público por medios electrónicos, el principio de personalización y proactividad se entiende como la capacidad de las Administraciones Públicas para:",
+    "opciones": {
+      "A": "Proporcionar servicios precumplimentados y anticiparse a las posibles necesidades del usuario final, partiendo del conocimiento adquirido de este último.",
+      "B": "Personalizar la imagen y el diseño de la sede electrónica según las preferencias de cada interesado.",
+      "C": "Compartir datos y posibilitar el intercambio personalizado de información.",
+      "D": "Verificar la identidad del usuario mediante múltiples factores de autenticación personalizados en función del riesgo del trámite."
+    },
+    "respuesta_correcta": "A",
+    "explicacion": null,
+    "tema_numero": null,
+    "fuente_oficial": ""
+  },
+  {
+    "numero": 23,
+    "pregunta": "[Primera parte, pregunta 23] ¿Qué nivel de caché está integrado físicamente dentro del núcleo del procesador, es el más rápido y tiene la menor capacidad de almacenamiento?",
+    "opciones": {
+      "A": "Caché L1.",
+      "B": "Caché L2.",
+      "C": "Caché L3.",
+      "D": "Caché L4."
+    },
+    "respuesta_correcta": "A",
+    "explicacion": null,
+    "tema_numero": null,
+    "fuente_oficial": ""
+  },
+  {
+    "numero": 24,
+    "pregunta": "[Primera parte, pregunta 24] En relación con los componentes de un ordenador, ¿cuál es la función principal del bus del sistema?",
+    "opciones": {
+      "A": "Ejecutar las instrucciones del sistema almacenadas en memoria.",
+      "B": "Suministrar energía eléctrica del sistema a todos los componentes del ordenador.",
+      "C": "Almacenar de forma permanente el sistema operativo y los datos del usuario.",
+      "D": "Transferir datos, direcciones y señales de control entre la CPU, la memoria y los periféricos."
+    },
+    "respuesta_correcta": "D",
+    "explicacion": null,
+    "tema_numero": null,
+    "fuente_oficial": ""
+  },
+  {
+    "numero": 25,
+    "pregunta": "[Primera parte, pregunta 25] ¿Cuál de las siguientes características describe correctamente una unidad de estado sólido (SSD)?",
+    "opciones": {
+      "A": "Almacena datos en discos magnéticos giratorios de alta densidad.",
+      "B": "Utiliza memoria RAM volátil para el almacenamiento persistente de datos.",
+      "C": "Es un dispositivo para almacenar datos en memoria no volátil sin partes móviles.",
+      "D": "Requiere cabezales de lectura mecánicos para acceder a los datos almacenados."
+    },
+    "respuesta_correcta": "C",
+    "explicacion": null,
+    "tema_numero": null,
+    "fuente_oficial": ""
+  },
+  {
+    "numero": 26,
+    "pregunta": "[Primera parte, pregunta 26] ¿Cuál es el ancho de banda máximo de la especificación HDMI 2.1?",
+    "opciones": {
+      "A": "10 Gbps.",
+      "B": "18 Gbps.",
+      "C": "32 Gbps.",
+      "D": "48 Gbps."
+    },
+    "respuesta_correcta": "D",
+    "explicacion": null,
+    "tema_numero": null,
+    "fuente_oficial": ""
+  },
+  {
+    "numero": 27,
+    "pregunta": "[Primera parte, pregunta 27] ¿Cuántos fallos de dispositivo puede tolerar un conjunto RAID 5 sin pérdida de datos?",
+    "opciones": {
+      "A": "Ningún fallo de dispositivo.",
+      "B": "Un fallo de dispositivo.",
+      "C": "Dos fallos de dispositivo.",
+      "D": "Tres fallos de dispositivo."
+    },
+    "respuesta_correcta": "B",
+    "explicacion": null,
+    "tema_numero": null,
+    "fuente_oficial": ""
+  },
+  {
+    "numero": 28,
+    "pregunta": "[Primera parte, pregunta 28] ¿Qué es el Internet Printing Protocol (IPP)?",
+    "opciones": {
+      "A": "Una colección de estándares abiertos que define un protocolo de impresión en red de alto nivel.",
+      "B": "Un protocolo de compresión de datos orientado a la transmisión de documentos a impresoras.",
+      "C": "Un formato de archivo para documentos imprimibles de tipo vectorial.",
+      "D": "Un estándar de conexión física para impresoras mediante cable USB."
+    },
+    "respuesta_correcta": "A",
+    "explicacion": null,
+    "tema_numero": null,
+    "fuente_oficial": ""
+  },
+  {
+    "numero": 29,
+    "pregunta": "[Primera parte, pregunta 29] En el formato de ficheros CSV, descrito en RFC 4180, ¿qué regla es correcta?",
+    "opciones": {
+      "A": "Las comillas dobles están prohibidas, solo se permiten comillas simples.",
+      "B": "Cada registro va en una línea separada por CRLF; y los campos que contengan caracteres coma, comillas o saltos de línea deben ir con comillas dobles.",
+      "C": "Los campos nunca pueden contener comas, aunque estén delimitados por comillas dobles.",
+      "D": "El tipo MIME registrado para CSV es “application/csv”."
+    },
+    "respuesta_correcta": "B",
+    "explicacion": null,
+    "tema_numero": null,
+    "fuente_oficial": ""
+  },
+  {
+    "numero": 30,
+    "pregunta": "[Primera parte, pregunta 30] Según la definición estándar de JSON, RFC 8259, un valor JSON debe pertenecer a uno de estos tipos o literales. ¿Cuál es el conjunto correcto?",
+    "opciones": {
+      "A": "object, array, number, string, date y undefined.",
+      "B": "object, array, number, string, boolean y function.",
+      "C": "object, array, number, string, true, false y null.",
+      "D": "object, array, number, string, boolean y NaN."
+    },
+    "respuesta_correcta": "C",
+    "explicacion": null,
+    "tema_numero": null,
+    "fuente_oficial": ""
+  },
+  {
+    "numero": 31,
+    "pregunta": "[Primera parte, pregunta 31] ¿Cuál es el kernel sobre el que se basa Android?",
+    "opciones": {
+      "A": "Mach Kernel.",
+      "B": "Windows NT Kernel.",
+      "C": "Kernel de Linux.",
+      "D": "Microkernel L4."
+    },
+    "respuesta_correcta": "C",
+    "explicacion": null,
+    "tema_numero": null,
+    "fuente_oficial": ""
+  },
+  {
+    "numero": 32,
+    "pregunta": "[Primera parte, pregunta 32] En el contexto de iOS, ¿cómo se denomina la técnica que garantiza que las aplicaciones solo accedan a sus propios recursos y datos, mejorando la seguridad del sistema?",
+    "opciones": {
+      "A": "Sandboxing.",
+      "B": "Jailbreaking.",
+      "C": "Sideloading.",
+      "D": "Hypervisioning."
+    },
+    "respuesta_correcta": "A",
+    "explicacion": null,
+    "tema_numero": null,
+    "fuente_oficial": ""
+  },
+  {
+    "numero": 33,
+    "pregunta": "[Primera parte, pregunta 33] ¿Cuál de las siguientes bases de datos utiliza Cypher como lenguaje de consulta de información?",
+    "opciones": {
+      "A": "MongoDB.",
+      "B": "CouchDB.",
+      "C": "Cassandra.",
+      "D": "Neo4j."
+    },
+    "respuesta_correcta": "D",
+    "explicacion": null,
+    "tema_numero": null,
+    "fuente_oficial": ""
+  },
+  {
+    "numero": 34,
+    "pregunta": "[Primera parte, pregunta 34] En el contexto de las bases de datos orientadas a objetos, ¿cuál de los siguientes NO es considerado un constructor de tipo de colección?",
+    "opciones": {
+      "A": "Columna.",
+      "B": "Array.",
+      "C": "Bolsa.",
+      "D": "Lista."
+    },
+    "respuesta_correcta": "A",
+    "explicacion": null,
+    "tema_numero": null,
+    "fuente_oficial": ""
+  },
+  {
+    "numero": 35,
+    "pregunta": "[Primera parte, pregunta 35] En el contexto de las bases de datos orientadas a objetos, y en relación con el identificador de objeto único (OID), ¿cuál de las siguientes opciones es correcta?",
+    "opciones": {
+      "A": "Es visible para el usuario externo.",
+      "B": "Puede depender de atributos del objeto.",
+      "C": "Está generado por el sistema.",
+      "D": "Está almacenado en el programa de aplicación que declara el objeto."
+    },
+    "respuesta_correcta": "C",
+    "explicacion": null,
+    "tema_numero": null,
+    "fuente_oficial": ""
+  },
+  {
+    "numero": 36,
+    "pregunta": "[Primera parte, pregunta 36] Indique cuál de las siguientes opciones se corresponde con tipos de bases de datos NoSQL:",
+    "opciones": {
+      "A": "Sistemáticos y documentales.",
+      "B": "Clave-valor y sistemáticos.",
+      "C": "Documentales y clave-valor.",
+      "D": "Grafos y metodológicas. 2025 - TAI-L (MODELO A) Página 3 de 14"
+    },
+    "respuesta_correcta": "C",
+    "explicacion": null,
+    "tema_numero": null,
+    "fuente_oficial": ""
+  },
+  {
+    "numero": 37,
+    "pregunta": "[Primera parte, pregunta 37] En el modelo de datos dimensional de Kimball, una dimensión outrigger es:",
+    "opciones": {
+      "A": "Una tabla de hechos enlazada en otra tabla de hechos.",
+      "B": "Una tabla de dimensión enlazada en otra tabla de dimensión.",
+      "C": "Una tabla de dimensión enlazada en una tabla de hechos.",
+      "D": "Una tabla de hechos enlazada en una tabla de dimensión."
+    },
+    "respuesta_correcta": "B",
+    "explicacion": null,
+    "tema_numero": null,
+    "fuente_oficial": ""
+  },
+  {
+    "numero": 38,
+    "pregunta": "[Primera parte, pregunta 38] En una entidad de base de datos con 4 columnas y 7 filas:",
+    "opciones": {
+      "A": "El grado es 4 y la cardinalidad 7.",
+      "B": "La cardinalidad es 4 y el grado 7.",
+      "C": "El grado es 4 y el dominio 7.",
+      "D": "El dominio es 4 y la cardinalidad 7."
+    },
+    "respuesta_correcta": "A",
+    "explicacion": null,
+    "tema_numero": null,
+    "fuente_oficial": ""
+  },
+  {
+    "numero": 39,
+    "pregunta": "[Primera parte, pregunta 39] Un atributo representado con una elipse discontinua en un diagrama entidad-relación significa que es un atributo:",
+    "opciones": {
+      "A": "Clave primaria.",
+      "B": "Compuesto.",
+      "C": "Multivaluado.",
+      "D": "Derivado."
+    },
+    "respuesta_correcta": "D",
+    "explicacion": null,
+    "tema_numero": null,
+    "fuente_oficial": ""
+  },
+  {
+    "numero": 40,
+    "pregunta": "[Primera parte, pregunta 40] En JavaScript, siendo a = 10, b = 4 y c = 4, la expresión condicional (a + b) % 2 == 0 ? c + 4 : c - 2 da como resultado:",
+    "opciones": {
+      "A": "8",
+      "B": "4",
+      "C": "7",
+      "D": "9"
+    },
+    "respuesta_correcta": "A",
+    "explicacion": null,
+    "tema_numero": null,
+    "fuente_oficial": ""
+  },
+  {
+    "numero": 41,
+    "pregunta": "[Primera parte, pregunta 41] Señale la opción correcta en relación a los árboles rojo-negro:",
+    "opciones": {
+      "A": "Un nodo negro puede tener más de 2 subárboles.",
+      "B": "Si un nodo es rojo, sus hijos son nodos rojos.",
+      "C": "Para cada nodo, el camino de ese nodo a las hojas descendientes contiene la misma cantidad de nodos rojos.",
+      "D": "La raíz es un nodo negro."
+    },
+    "respuesta_correcta": "D",
+    "explicacion": null,
+    "tema_numero": null,
+    "fuente_oficial": ""
+  },
+  {
+    "numero": 42,
+    "pregunta": "[Primera parte, pregunta 42] ¿A qué tipo de comandos SQL pertenece la instrucción DENY en Transact-SQL?",
+    "opciones": {
+      "A": "DCL.",
+      "B": "DQL.",
+      "C": "DML.",
+      "D": "TCL."
+    },
+    "respuesta_correcta": "A",
+    "explicacion": null,
+    "tema_numero": null,
+    "fuente_oficial": ""
+  },
+  {
+    "numero": 43,
+    "pregunta": "[Primera parte, pregunta 43] En SQL, si se quiere restituir todas las modificaciones de datos realizadas desde el inicio de una transacción, o desde un punto de retorno, se debe usar la sentencia:",
+    "opciones": {
+      "A": "SAVEPOINT",
+      "B": "DELETE",
+      "C": "ROLLBACK",
+      "D": "RETURNBACK"
+    },
+    "respuesta_correcta": "C",
+    "explicacion": null,
+    "tema_numero": null,
+    "fuente_oficial": ""
+  },
+  {
+    "numero": 44,
+    "pregunta": "[Primera parte, pregunta 44] En una base de datos relacional existe una tabla \"Departamento\". Si lo que se quiere validar es un cambio antes del evento, indique cuál sería una forma válida de comenzar la creación de un Trigger en el estándar ANSI SQL:",
+    "opciones": {
+      "A": "CREATE TRIGGER Validar_cambio BEFORE UPDATE OF TABLE Departamento",
+      "B": "CREATE NEW TRIGGER Validar_cambio OF Departamento BEFORE UPDATE",
+      "C": "CREATE TRIGGER Validar_cambio ON TABLE Departamento BEFORE UPDATE",
+      "D": "CREATE TRIGGER Validar_cambio BEFORE UPDATE ON Departamento"
+    },
+    "respuesta_correcta": "D",
+    "explicacion": null,
+    "tema_numero": null,
+    "fuente_oficial": ""
+  },
+  {
+    "numero": 45,
+    "pregunta": "[Primera parte, pregunta 45] ¿Qué patrón de diseño de comportamiento se utiliza para notificar automáticamente a múltiples objetos sobre los cambios de estado de un sujeto, manteniendo un acoplamiento débil?",
+    "opciones": {
+      "A": "Singleton.",
+      "B": "Observer.",
+      "C": "Adapter.",
+      "D": "Factory Method."
+    },
+    "respuesta_correcta": "B",
+    "explicacion": null,
+    "tema_numero": null,
+    "fuente_oficial": ""
+  },
+  {
+    "numero": 46,
+    "pregunta": "[Primera parte, pregunta 46] En una arquitectura de herencia simple, si una subclase define un método con la misma lista de parámetros que un método de su superclase para especializar su comportamiento, ¿qué concepto se está aplicando?",
+    "opciones": {
+      "A": "Sobrecarga (Overloading).",
+      "B": "Ocultación de atributos (Field Hiding).",
+      "C": "Sobrescritura (Overriding).",
+      "D": "Agregación (Aggregating)."
+    },
+    "respuesta_correcta": "C",
+    "explicacion": null,
+    "tema_numero": null,
+    "fuente_oficial": ""
+  },
+  {
+    "numero": 47,
+    "pregunta": "[Primera parte, pregunta 47] ¿Cuál es el componente encargado de compilar el código intermedio a código máquina en tiempo de ejecución en la arquitectura Java EE/Jakarta EE?",
+    "opciones": {
+      "A": "El Garbage Collector.",
+      "B": "El bytecode.",
+      "C": "El JIT (Just-In-Time Compiler).",
+      "D": "El SDK (Software Development Kit)."
+    },
+    "respuesta_correcta": "C",
+    "explicacion": null,
+    "tema_numero": null,
+    "fuente_oficial": ""
+  },
+  {
+    "numero": 48,
+    "pregunta": "[Primera parte, pregunta 48] Dentro de la plataforma .NET, ¿cómo se denomina el componente encargado de ejecutar el manejo de excepciones y la recolección de basura?",
+    "opciones": {
+      "A": "MSBuild.",
+      "B": "Kestrel.",
+      "C": "CLR (Common Language Runtime).",
+      "D": "NuGet."
+    },
+    "respuesta_correcta": "C",
+    "explicacion": null,
+    "tema_numero": null,
+    "fuente_oficial": ""
+  },
+  {
+    "numero": 49,
+    "pregunta": "[Primera parte, pregunta 49] Los ensamblados son, entre otras cosas, las unidades fundamentales de implementación para aplicaciones basadas en la plataforma .NET. Señale cuál es una de sus características:",
+    "opciones": {
+      "A": "Se implementan como archivos que tienen \".jpx\" o \".dtl\" como extensión.",
+      "B": "En el caso de las bibliotecas que tienen como destino .NET Framework, pueden compartir ensamblados entre aplicaciones si los coloca en la caché global de aplicaciones (GAP).",
+      "C": "Proporcionan a Internet Information Services la información necesaria para conocer las versiones de los archivos.",
+      "D": "Solo se cargan en memoria si son necesarios. Si no se usan, no se cargan."
+    },
+    "respuesta_correcta": "D",
+    "explicacion": null,
+    "tema_numero": null,
+    "fuente_oficial": ""
+  },
+  {
+    "numero": 50,
+    "pregunta": "[Primera parte, pregunta 50] ¿Cuál es la finalidad de WSDL 2.0, según la especificación del W3C?",
+    "opciones": {
+      "A": "Ser un lenguaje XML para describir servicios web, permitiendo describir el servicio a partir de un modelo abstracto de lo que ofrece.",
+      "B": "Ser un protocolo de mensajería que define un “envelope” y reglas de codificación para invocaciones remotas.",
+      "C": "Ser un protocolo de aplicación que define métodos (GET, POST, PUT, DELETE) y códigos de estado para operar sobre recursos.",
+      "D": "Ser un protocolo de comunicación bidireccional con “handshake” y “framing” sobre TCP para tiempo real."
+    },
+    "respuesta_correcta": "A",
+    "explicacion": null,
+    "tema_numero": null,
+    "fuente_oficial": ""
+  },
+  {
+    "numero": 51,
+    "pregunta": "[Primera parte, pregunta 51] Según la categorización habitual de métodos HTTP, ¿cuál de los siguientes métodos es idempotente pero NO seguro?",
+    "opciones": {
+      "A": "GET",
+      "B": "POST",
+      "C": "PUT",
+      "D": "CONNECT 2025 - TAI-L (MODELO A) Página 4 de 14"
+    },
+    "respuesta_correcta": "C",
+    "explicacion": null,
+    "tema_numero": null,
+    "fuente_oficial": ""
+  },
+  {
+    "numero": 52,
+    "pregunta": "[Primera parte, pregunta 52] Según el HTML Living Standard de WHATWG, ¿en qué posición debe aparecer la declaración DOCTYPE dentro de la estructura de un documento HTML?",
+    "opciones": {
+      "A": "En la primera línea, antes del elemento raíz <html>.",
+      "B": "Dentro del elemento <head>, como primera instrucción antes de cualquier metadato.",
+      "C": "Dentro del elemento raíz <html>, como primera instrucción.",
+      "D": "Al inicio del elemento <body>, antes de cualquier contenido visible."
+    },
+    "respuesta_correcta": "A",
+    "explicacion": null,
+    "tema_numero": null,
+    "fuente_oficial": ""
+  },
+  {
+    "numero": 53,
+    "pregunta": "[Primera parte, pregunta 53] Según la especificación XML del W3C, ¿cuántos elementos raíz puede contener un documento XML bien formado?",
+    "opciones": {
+      "A": "Ninguno, si el documento declara un DTD externo que lo define.",
+      "B": "Varios, siempre que estén separados por instrucciones de procesamiento.",
+      "C": "Solo dos: uno para el prólogo y otro para el contenido del documento.",
+      "D": "Solo uno: el elemento raíz, cuyas etiquetas de apertura y cierre no se encuentran dentro del contenido de ningún otro elemento."
+    },
+    "respuesta_correcta": "D",
+    "explicacion": null,
+    "tema_numero": null,
+    "fuente_oficial": ""
+  },
+  {
+    "numero": 54,
+    "pregunta": "[Primera parte, pregunta 54] De acuerdo con el artículo 3 del Real Decreto 1112/2018, de 7 de septiembre, sobre accesibilidad de los sitios web y aplicaciones para dispositivos móviles del sector público, indique la opción correcta acerca del contenido accesible de sitios web y apps móviles:",
+    "opciones": {
+      "A": "Incluye la información textual y no textual, documentos y formularios descargables y contenidos multimedia pregrabados, así como el diseño de los dispositivos de interacción como pantallas, teclados y ratones.",
+      "B": "Incluye la información textual y no textual, documentos y formularios descargables, contenidos multimedia pregrabados, interacción bidireccional y la cumplimentación de procesos de identificación, autenticación, firma y pago.",
+      "C": "Los documentos y formularios descargables no están incluidos, por la posibilidad de tratarse de contenidos de terceros que no están bajo el control del sujeto obligado.",
+      "D": "La cumplimentación de procesos de identificación, autenticación, firma y pago no están incluidos, por gestionarse generalmente a través de sistemas de terceros."
+    },
+    "respuesta_correcta": "B",
+    "explicacion": null,
+    "tema_numero": null,
+    "fuente_oficial": ""
+  },
+  {
+    "numero": 55,
+    "pregunta": "[Primera parte, pregunta 55] De acuerdo con el CCN-CERT, ¿cuál de los siguientes NO se considera un mecanismo de Autenticación Multi-Factor (MFA)?",
+    "opciones": {
+      "A": "Contraseña + Token OTP (One Time Password).",
+      "B": "Escáner de Iris + Huella dactilar.",
+      "C": "Contraseña + Escáner de Iris.",
+      "D": "Tarjeta de identificación + Reconocimiento facial."
+    },
+    "respuesta_correcta": "B",
+    "explicacion": null,
+    "tema_numero": null,
+    "fuente_oficial": ""
+  },
+  {
+    "numero": 56,
+    "pregunta": "[Primera parte, pregunta 56] ¿Cuál de los siguientes NO es un producto orientado a las pruebas de software?",
+    "opciones": {
+      "A": "Avocado.",
+      "B": "Cucumber.",
+      "C": "TestLink.",
+      "D": "OneTrust."
+    },
+    "respuesta_correcta": "D",
+    "explicacion": null,
+    "tema_numero": null,
+    "fuente_oficial": ""
+  },
+  {
+    "numero": 57,
+    "pregunta": "[Primera parte, pregunta 57] En el contexto de una plataforma de desarrollo colaborativo, ¿qué describe mejor una “pull request”?",
+    "opciones": {
+      "A": "Un comando de Git que obtiene cambios remotos y los integra en la rama local actual.",
+      "B": "Una propuesta para fusionar un conjunto de cambios de una rama en otra.",
+      "C": "Un mecanismo de Git para crear una etiqueta que marque un punto concreto del historial.",
+      "D": "Un mecanismo para que un desarrollador solicite retirar (“pull”) la versión de código actualmente en producción y volver a la versión anterior estable."
+    },
+    "respuesta_correcta": "B",
+    "explicacion": null,
+    "tema_numero": null,
+    "fuente_oficial": ""
+  },
+  {
+    "numero": 58,
+    "pregunta": "[Primera parte, pregunta 58] Señala la respuesta correcta acerca de las pruebas de software:",
+    "opciones": {
+      "A": "Las pruebas de regresión comprueban que los cambios sobre un componente de un sistema de información no introducen un comportamiento no deseado o errores adicionales en otros componentes no modificados.",
+      "B": "Las pruebas de tipo “caja blanca” consideran exclusivamente las entradas y salidas del sistema sin preocuparse por la estructura interna del mismo.",
+      "C": "Las pruebas unitarias sirven para que el usuario del sistema determine su aceptación final, desde el punto de vista de su funcionalidad y rendimiento.",
+      "D": "Las pruebas circunstanciales examinan las interfaces entre grupos de componentes o subsistemas para asegurar que son llamados en las circunstancias adecuadas y que los datos o mensajes que se transmiten son los requeridos."
+    },
+    "respuesta_correcta": "A",
+    "explicacion": null,
+    "tema_numero": null,
+    "fuente_oficial": ""
+  },
+  {
+    "numero": 59,
+    "pregunta": "[Primera parte, pregunta 59] ¿Qué formato de disco se puede usar de manera nativa tanto en sistemas operativos Windows, en volúmenes de más de 32 GB, como en macOS Tahoe?",
+    "opciones": {
+      "A": "ExFAT",
+      "B": "APFS",
+      "C": "HFS+",
+      "D": "ReFS"
+    },
+    "respuesta_correcta": "A",
+    "explicacion": null,
+    "tema_numero": null,
+    "fuente_oficial": ""
+  },
+  {
+    "numero": 60,
+    "pregunta": "[Primera parte, pregunta 60] En Linux, para ver en tiempo real el contenido de un fichero de registro a medida que crece, se puede usar el comando:",
+    "opciones": {
+      "A": "tail -r",
+      "B": "tail -f",
+      "C": "tail -w",
+      "D": "tail -u"
+    },
+    "respuesta_correcta": "B",
+    "explicacion": null,
+    "tema_numero": null,
+    "fuente_oficial": ""
+  },
+  {
+    "numero": 61,
+    "pregunta": "[Primera parte, pregunta 61] Una tarea en el Crontab de Linux con la especificación de tiempo 0 5 8 11 * se ejecutará:",
+    "opciones": {
+      "A": "A las 00:05 del día 11 de agosto.",
+      "B": "A las 05:00 del día 8 de noviembre.",
+      "C": "A las 05:00 del día 11 de agosto.",
+      "D": "A las 00:05 del día 8 de noviembre."
+    },
+    "respuesta_correcta": "B",
+    "explicacion": null,
+    "tema_numero": null,
+    "fuente_oficial": ""
+  },
+  {
+    "numero": 62,
+    "pregunta": "[Primera parte, pregunta 62] En el ámbito de la virtualización de sistemas, un hipervisor de tipo 1 se caracteriza por:",
+    "opciones": {
+      "A": "Ejecutarse como una aplicación sobre un sistema operativo anfitrión.",
+      "B": "Ejecutarse directamente sobre el hardware físico sin necesidad de un sistema operativo anfitrión.",
+      "C": "Requerir almacenamiento compartido para funcionar correctamente.",
+      "D": "Limitar la ejecución a una única máquina virtual por host. 2025 - TAI-L (MODELO A) Página 5 de 14"
+    },
+    "respuesta_correcta": "B",
+    "explicacion": null,
+    "tema_numero": null,
+    "fuente_oficial": ""
+  },
+  {
+    "numero": 63,
+    "pregunta": "[Primera parte, pregunta 63] En sistemas de almacenamiento virtualizado, ¿cuál de las siguientes es una diferencia entre un snapshot y una copia de seguridad?",
+    "opciones": {
+      "A": "El snapshot garantiza la conservación permanente de los datos de un sistema, mientras que la copia de seguridad es temporal.",
+      "B": "El snapshot sustituye completamente a la copia de seguridad cuando existe redundancia en el almacenamiento.",
+      "C": "El snapshot replica los datos en un sistema independiente, mientras que la copia de seguridad se mantiene en el mismo sistema.",
+      "D": "Un snapshot es una captura del estado completo de un sistema o conjunto de datos en un momento específico, mientras que un backup consiste en crear una réplica exacta de los datos originales con el propósito de restaurarlos en caso de pérdida, daño o error."
+    },
+    "respuesta_correcta": "D",
+    "explicacion": null,
+    "tema_numero": null,
+    "fuente_oficial": ""
+  },
+  {
+    "numero": 64,
+    "pregunta": "[Primera parte, pregunta 64] ¿Qué comando de Docker permite crear e iniciar un nuevo contenedor, descargando la imagen si es necesario, y ejecutar en el contenedor un comando especificado?",
+    "opciones": {
+      "A": "docker run",
+      "B": "docker start",
+      "C": "docker exec",
+      "D": "docker play"
+    },
+    "respuesta_correcta": "A",
+    "explicacion": null,
+    "tema_numero": null,
+    "fuente_oficial": ""
+  },
+  {
+    "numero": 65,
+    "pregunta": "[Primera parte, pregunta 65] De los componentes de Kubernetes que forman el plano de control y que toman decisiones globales sobre el clúster, ¿cuál es responsable de decidir en qué nodo debe ejecutarse un Pod basándose en los recursos disponibles?",
+    "opciones": {
+      "A": "kube-apiserver",
+      "B": "etcd",
+      "C": "kube-scheduler",
+      "D": "kube-controller-manager"
+    },
+    "respuesta_correcta": "C",
+    "explicacion": null,
+    "tema_numero": null,
+    "fuente_oficial": ""
+  },
+  {
+    "numero": 66,
+    "pregunta": "[Primera parte, pregunta 66] Al administrar la seguridad de usuarios en Windows Server, ¿qué objeto de Directorio Activo (AD) permite aplicar políticas de contraseña diferentes a usuarios o grupos específicos dentro de un mismo dominio?",
+    "opciones": {
+      "A": "Password Settings Object (PSO).",
+      "B": "Group Policy Container (GPC).",
+      "C": "Fine-Grained Schema Object (FGSO).",
+      "D": "Account Lockout Controller (ALC)."
+    },
+    "respuesta_correcta": "A",
+    "explicacion": null,
+    "tema_numero": null,
+    "fuente_oficial": ""
+  },
+  {
+    "numero": 67,
+    "pregunta": "[Primera parte, pregunta 67] Dentro de la administración de seguridad en switches, ¿en qué consiste una dirección MAC de tipo \"sticky\"?",
+    "opciones": {
+      "A": "Es una dirección aprendida dinámicamente que se convierte en parte de la configuración en ejecución y puede guardarse de forma permanente.",
+      "B": "Es una dirección que se borra automáticamente de la tabla de direcciones tras un reinicio del dispositivo.",
+      "C": "Es una dirección a través de la cual, si se recibe una BPDU cualquiera, el puerto se apaga automáticamente.",
+      "D": "Es una dirección que permite al puerto del switch entrar en modo \"forwarding\" ignorando el protocolo Spanning Tree."
+    },
+    "respuesta_correcta": "A",
+    "explicacion": null,
+    "tema_numero": null,
+    "fuente_oficial": ""
+  },
+  {
+    "numero": 68,
+    "pregunta": "[Primera parte, pregunta 68] ¿Cuál de las siguientes es una base de datos de vulnerabilidades?",
+    "opciones": {
+      "A": "NVD.",
+      "B": "UTM.",
+      "C": "CVDB.",
+      "D": "SCAP."
+    },
+    "respuesta_correcta": "A",
+    "explicacion": null,
+    "tema_numero": null,
+    "fuente_oficial": ""
+  },
+  {
+    "numero": 69,
+    "pregunta": "[Primera parte, pregunta 69] De acuerdo con las recomendaciones del CCN-CERT, un requisito para una contraseña robusta es:",
+    "opciones": {
+      "A": "Tener al menos 7 caracteres.",
+      "B": "Incluir datos del usuario, como su nombre o fecha de nacimiento.",
+      "C": "Usar frases cortas sin sentido.",
+      "D": "Apuntar la contraseña en un papel guardado en un bolso o cartera personal."
+    },
+    "respuesta_correcta": "C",
+    "explicacion": null,
+    "tema_numero": null,
+    "fuente_oficial": ""
+  },
+  {
+    "numero": 70,
+    "pregunta": "[Primera parte, pregunta 70] Según el estándar ANSI/TIA 942-B, la zona de un Centro de Procesamiento de Datos donde se ubican elementos finales, como un servidor o un mainframe, se denomina:",
+    "opciones": {
+      "A": "MDA (Main Distribution Area).",
+      "B": "EDA (Equipment Distribution Area).",
+      "C": "HDA (Horizontal Distribution Area).",
+      "D": "IDA (Intermediate Distribution Area)."
+    },
+    "respuesta_correcta": "B",
+    "explicacion": null,
+    "tema_numero": null,
+    "fuente_oficial": ""
+  },
+  {
+    "numero": 71,
+    "pregunta": "[Primera parte, pregunta 71] Dentro del modelo de referencia OSI, ¿qué capa tiene como función principal la negociación de la sintaxis de transferencia y la aplicación de transformaciones de datos tales como el cifrado y la compresión?",
+    "opciones": {
+      "A": "Capa de sesión.",
+      "B": "Capa de presentación.",
+      "C": "Capa de aplicación.",
+      "D": "Capa de transporte."
+    },
+    "respuesta_correcta": "B",
+    "explicacion": null,
+    "tema_numero": null,
+    "fuente_oficial": ""
+  },
+  {
+    "numero": 72,
+    "pregunta": "[Primera parte, pregunta 72] En el contexto de las redes de comunicaciones, ¿cuál es una característica definitoria de la conmutación de circuitos frente a la conmutación de paquetes?",
+    "opciones": {
+      "A": "El aprovechamiento del ancho de banda es más eficiente al ser compartido por múltiples usuarios.",
+      "B": "Cada unidad de información o paquete puede seguir una ruta distinta hacia el destino.",
+      "C": "Se establece un camino físico o lógico dedicado y exclusivo entre los nodos durante la comunicación.",
+      "D": "Los datos se almacenan en los nodos intermedios antes de ser reenviados."
+    },
+    "respuesta_correcta": "C",
+    "explicacion": null,
+    "tema_numero": null,
+    "fuente_oficial": ""
+  },
+  {
+    "numero": 73,
+    "pregunta": "[Primera parte, pregunta 73] Dada la red 10.0.0.0/8, se necesitan crear 600 subredes. ¿Cuál es la máscara de subred mínima que satisface este requisito?",
+    "opciones": {
+      "A": "/17",
+      "B": "/18",
+      "C": "/16",
+      "D": "/19"
+    },
+    "respuesta_correcta": "B",
+    "explicacion": null,
+    "tema_numero": null,
+    "fuente_oficial": ""
+  },
+  {
+    "numero": 74,
+    "pregunta": "[Primera parte, pregunta 74] Según establece la RFC 8200, ¿cuál es el propósito del campo \"Hop Limit\" en la cabecera fija de IPv6?",
+    "opciones": {
+      "A": "Determinar la prioridad de la calidad de servicio (QoS) del paquete.",
+      "B": "Indicar el número máximo de saltos que un paquete puede dar antes de ser descartado.",
+      "C": "Especificar el tamaño total de la carga útil del paquete.",
+      "D": "Identificar el tipo de cabecera de extensión que sigue a la cabecera fija."
+    },
+    "respuesta_correcta": "B",
+    "explicacion": null,
+    "tema_numero": null,
+    "fuente_oficial": ""
+  },
+  {
+    "numero": 75,
+    "pregunta": "[Primera parte, pregunta 75] ¿Cuál es una de las principales ventajas técnicas de TLS 1.3 respecto a TLS 1.2?",
+    "opciones": {
+      "A": "Aumenta el número de pasos de verificación en el handshake para asegurar que la clave sea más larga.",
+      "B": "Elimina el uso de certificados digitales, basándose únicamente en contraseñas de un solo uso (OTP).",
+      "C": "Obliga a que el cliente y el servidor se encuentren en la misma subred física.",
+      "D": "Permite completar el handshake en un solo viaje de ida y vuelta (1-RTT), reduciendo la latencia."
+    },
+    "respuesta_correcta": "D",
+    "explicacion": null,
+    "tema_numero": null,
+    "fuente_oficial": ""
+  },
+  {
+    "numero": 76,
+    "pregunta": "[Primera parte, pregunta 76] En una interacción cliente-servidor mediante HTTP, ¿qué clase de códigos de estado indican que se ha producido un error por parte del cliente?",
+    "opciones": {
+      "A": "Códigos 2xx",
+      "B": "Códigos 3xx",
+      "C": "Códigos 4xx",
+      "D": "Códigos 5xx 2025 - TAI-L (MODELO A) Página 6 de 14"
+    },
+    "respuesta_correcta": "C",
+    "explicacion": null,
+    "tema_numero": null,
+    "fuente_oficial": ""
+  },
+  {
+    "numero": 77,
+    "pregunta": "[Primera parte, pregunta 77] Dentro de las amenazas dirigidas al puesto del usuario, ¿en qué consiste la técnica de \"Pharming\" para la obtención ilícita de credenciales?",
+    "opciones": {
+      "A": "En la alteración del proceso de resolución de nombres (fichero hosts o caché DNS) para redirigir al usuario a una página web falsa, incluso si este escribe la dirección correcta en el navegador.",
+      "B": "En el envío masivo de correos electrónicos suplantando la identidad de una entidad financiera para que el usuario pinche en un enlace malicioso.",
+      "C": "En la instalación de un programa malicioso que registra todas las pulsaciones de teclas realizadas en un dispositivo infectado.",
+      "D": "En el uso de técnicas de ingeniería social telefónica con las que se suplanta la identidad de una empresa, organización o persona de confianza, con el fin de obtener información personal y sensible."
+    },
+    "respuesta_correcta": "A",
+    "explicacion": null,
+    "tema_numero": null,
+    "fuente_oficial": ""
+  },
+  {
+    "numero": 78,
+    "pregunta": "[Primera parte, pregunta 78] En el diseño de una arquitectura de red segura, ¿qué configuración perimetral permite aislar los servidores que ofrecen servicios al exterior, impidiendo que una intrusión en estos comprometa directamente la red interna?",
+    "opciones": {
+      "A": "La implementación de una red privada virtual (VPN) de acceso remoto para todos los usuarios externos.",
+      "B": "La creación de una zona desmilitarizada (DMZ) mediante el uso de cortafuegos que segmenten el tráfico.",
+      "C": "El uso de un único sistema de detección de intrusiones (IDS) configurado en modo promiscuo en el núcleo de la red.",
+      "D": "La asignación de direcciones IP públicas directamente a los terminales de los usuarios internos."
+    },
+    "respuesta_correcta": "B",
+    "explicacion": null,
+    "tema_numero": null,
+    "fuente_oficial": ""
+  },
+  {
+    "numero": 79,
+    "pregunta": "[Primera parte, pregunta 79] ¿Cuál es una función de los terminadores en una topología física de bus?",
+    "opciones": {
+      "A": "Amplificar la señal para que llegue a los nodos más lejanos.",
+      "B": "Absorber la energía de la señal al final de la transmisión y evitar interferencias causadas por la reflexión de la señal.",
+      "C": "Asignar automáticamente direcciones IP a los nodos.",
+      "D": "Cifrar el tráfico para que no sea interceptado."
+    },
+    "respuesta_correcta": "B",
+    "explicacion": null,
+    "tema_numero": null,
+    "fuente_oficial": ""
+  },
+  {
+    "numero": 80,
+    "pregunta": "[Primera parte, pregunta 80] El estándar IEEE 802.1Q es un estándar internacional para el etiquetado de VLANs (Virtual LANs) en redes Ethernet. ¿Qué campo de la cabecera 802.1Q (VLAN) permite definir 8 niveles de prioridad de tráfico (Class of Service)?",
+    "opciones": {
+      "A": "VID (VLAN ID).",
+      "B": "CFI (Canonical Format Indicator).",
+      "C": "PCP (Priority Code Point).",
+      "D": "TPID (Tag Protocol Identifier)."
+    },
+    "respuesta_correcta": "C",
+    "explicacion": null,
+    "tema_numero": null,
+    "fuente_oficial": ""
+  },
+  {
+    "numero": 81,
+    "pregunta": "[Primera parte, reserva pregunta 1] En relación con la Agenda España Digital 2026, indique la respuesta correcta:",
+    "opciones": {
+      "A": "La Dirección General del Dato es la entidad ejecutora de las iniciativas propuestas en los distintos ejes de acción del Plan de Impulso de los Espacios de Datos Sectoriales.",
+      "B": "Una de las prioridades de la Estrategia de Tecnologías Cuánticas de España es demostrar el impacto de la sensórica y metrología cuánticas.",
+      "C": "La coordinación del Proyecto ALIA está a cargo de la Agencia Española de Supervisión de la Inteligencia Artificial.",
+      "D": "Actúa en dos dimensiones fundamentales: infraestructuras y tecnología, y servicios públicos."
+    },
+    "respuesta_correcta": "B",
+    "explicacion": null,
+    "tema_numero": null,
+    "fuente_oficial": ""
+  },
+  {
+    "numero": 82,
+    "pregunta": "[Primera parte, reserva pregunta 2] De acuerdo con el CCN-CERT, solo se autorizan los métodos de Key Exchange que proporcionen una fortaleza de seguridad de, al menos:",
+    "opciones": {
+      "A": "192 bits.",
+      "B": "128 bits.",
+      "C": "112 bits.",
+      "D": "256 bits."
+    },
+    "respuesta_correcta": "C",
+    "explicacion": null,
+    "tema_numero": null,
+    "fuente_oficial": ""
+  },
+  {
+    "numero": 83,
+    "pregunta": "[Primera parte, reserva pregunta 3] De conformidad con el artículo 79 de la Ley 4/2023, de 28 de febrero, para la igualdad real y efectiva de las personas trans y para la garantía de los derechos de las personas LGTBI, ¿cuál de las siguientes infracciones se califica como grave?",
+    "opciones": {
+      "A": "La obstrucción o negativa absoluta a la actuación de los servicios de inspección correspondientes en el cumplimiento de los mandatos establecidos en esta ley.",
+      "B": "El acoso discriminatorio, cuando no constituya infracción penal, por razón de orientación e identidad sexual, expresión de género o características sexuales.",
+      "C": "La elaboración, utilización o difusión en centros educativos de libros de texto y materiales didácticos que presenten a las personas como superiores o inferiores en dignidad humana en función de su orientación e identidad sexual, expresión de género o características sexuales.",
+      "D": "La victimización secundaria, entendida como el incumplimiento por parte de las Administraciones públicas de las obligaciones de atención previstas en esta ley que den lugar a un nuevo daño psicológico para la víctima."
+    },
+    "respuesta_correcta": "A",
+    "explicacion": null,
+    "tema_numero": null,
+    "fuente_oficial": ""
+  },
+  {
+    "numero": 84,
+    "pregunta": "[Primera parte, reserva pregunta 4] ¿Cuál de los siguientes algoritmos de ordenación se ejecuta en tiempo lineal?",
+    "opciones": {
+      "A": "Heapsort.",
+      "B": "Mergesort.",
+      "C": "Radix.",
+      "D": "Quicksort."
+    },
+    "respuesta_correcta": "C",
+    "explicacion": null,
+    "tema_numero": null,
+    "fuente_oficial": ""
+  },
+  {
+    "numero": 85,
+    "pregunta": "[Primera parte, reserva pregunta 5] ¿Cuántos canales Bluetooth Low Energy (LE) utiliza el mecanismo Extended Advertising introducido en Bluetooth Core 5.0?",
+    "opciones": {
+      "A": "3 canales.",
+      "B": "22 canales.",
+      "C": "37 canales.",
+      "D": "40 canales. 2025 - TAI-L (MODELO A) Página 7 de 14"
+    },
+    "respuesta_correcta": "D",
+    "explicacion": null,
+    "tema_numero": null,
+    "fuente_oficial": ""
+  },
+  {
+    "numero": 86,
+    "pregunta": "[Supuesto I, pregunta 1] Se desea garantizar en la base de datos que el campo DNI de la tabla ALUMNO no contenga valores duplicados, conforme al modelo de datos definido y asegurando el máximo rendimiento en consultas de búsqueda por dicho campo. ¿Cuál es la sentencia correcta en Oracle?",
+    "opciones": {
+      "A": "CREATE INDEX idx_dni ON ALUMNO (dni);",
+      "B": "ALTER TABLE ALUMNO ADD CONSTRAINT dni_unique UNIQUE (dni);",
+      "C": "ALTER TABLE ALUMNO MODIFY dni PRIMARY KEY;",
+      "D": "CREATE VIEW v_alumno AS SELECT DISTINCT dni FROM ALUMNO;"
+    },
+    "respuesta_correcta": "B",
+    "explicacion": null,
+    "tema_numero": null,
+    "fuente_oficial": ""
+  },
+  {
+    "numero": 87,
+    "pregunta": "[Supuesto I, pregunta 2] El equipo técnico desea consultar en la base de datos solamente los datos de todos los alumnos que tienen matrículas asociadas. ¿Cuál de las siguientes consultas SQL en Oracle es correcta conforme al modelo de datos?",
+    "opciones": {
+      "A": "SELECT * FROM ALUMNO, MATRICULA;",
+      "B": "SELECT * FROM ALUMNO INNER JOIN MATRICULA ON ALUMNO.id_alumno = MATRICULA.id_alumno;",
+      "C": "SELECT * FROM ALUMNO WHERE id_alumno IN MATRICULA;",
+      "D": "SELECT * FROM MATRICULA WHERE ALUMNO.id_alumno = MATRICULA.id_alumno; 2025 - TAI-L (MODELO A) Página 8 de 14"
+    },
+    "respuesta_correcta": "B",
+    "explicacion": null,
+    "tema_numero": null,
+    "fuente_oficial": ""
+  },
+  {
+    "numero": 88,
+    "pregunta": "[Supuesto I, pregunta 3] Se quiere obtener de la base de datos el número total de matrículas por programa formativo. ¿Cuál de las siguientes consultas SQL en Oracle cumple correctamente este requisito?",
+    "opciones": {
+      "A": "SELECT COUNT(*) FROM MATRICULA GROUP id_programa;",
+      "B": "SELECT id_programa, COUNT(id_programa) FROM MATRICULA;",
+      "C": "SELECT id_programa, COUNT(*) FROM MATRICULA GROUP BY id_programa;",
+      "D": "SELECT id_programa, SUM(*) FROM MATRICULA GROUP BY id_programa;"
+    },
+    "respuesta_correcta": "C",
+    "explicacion": null,
+    "tema_numero": null,
+    "fuente_oficial": ""
+  },
+  {
+    "numero": 89,
+    "pregunta": "[Supuesto I, pregunta 4] Se le solicita crear un controlador REST que permita obtener todos los alumnos registrados mediante HTTP GET en Spring Boot. ¿Cuál es la implementación correcta?",
+    "opciones": {
+      "A": "@RestController public class AlumnoController { @GetMapping(\"/alumnos\") public List<Alumno> obtenerAlumnos() { return repository.findAll(); } }",
+      "B": "@Controller public class AlumnoController { @Get(\"/alumnos\") public List<Alumno> obtenerAlumnos() { return repository.get(); } }",
+      "C": "@WebController public class AlumnoController { return repository.getAll(); }",
+      "D": "@Rest public class AlumnoController {}"
+    },
+    "respuesta_correcta": "A",
+    "explicacion": null,
+    "tema_numero": null,
+    "fuente_oficial": ""
+  },
+  {
+    "numero": 90,
+    "pregunta": "[Supuesto I, pregunta 5] El sistema incluye un método que lanza una excepción cuando se recibe un valor inválido desde el backend: public class AlumnoService { public int obtenerMatriculas(int matriculas) { if (matriculas < 0) { throw new IllegalArgumentException(); } return matriculas; } } Se le pide verificar mediante JUnit 6 que la excepción se lanza correctamente. ¿Cuál es la prueba correcta?",
+    "opciones": {
+      "A": "@Test void testException() { AlumnoService service = new AlumnoService(); assertEquals(IllegalArgumentException.class, service.obtenerMatriculas(-1)); }",
+      "B": "@Test void testException() { AlumnoService service = new AlumnoService(); assertThrows(IllegalArgumentException.class, () -> service.obtenerMatriculas(-1)); }",
+      "C": "@Test void testException() { AlumnoService service = new AlumnoService(); service.obtenerMatriculas(-1); }",
+      "D": "@Test void testException() { assertThrows(Exception.class); }"
+    },
+    "respuesta_correcta": "B",
+    "explicacion": null,
+    "tema_numero": null,
+    "fuente_oficial": ""
+  },
+  {
+    "numero": 91,
+    "pregunta": "[Supuesto I, pregunta 6] El equipo técnico implementa la siguiente clase Java para comparar el identificador de un alumno con un valor específico recibido desde un servicio REST: public class Alumno { private int idAlumno; public boolean esAlumno(int id) { if (idAlumno.equals(id)) { return true; } return false; } } ¿Qué ocurrirá al ejecutar el comando javac Alumno.java ?",
+    "opciones": {
+      "A": "Se producirá error de compilación porque el tipo int no tiene método equals().",
+      "B": "El código compilará correctamente y funcionará correctamente.",
+      "C": "Se producirá error de ejecución, pero no de compilación.",
+      "D": "Se producirá error porque el método equals() solo funciona en Java 18 o superior."
+    },
+    "respuesta_correcta": "A",
+    "explicacion": null,
+    "tema_numero": null,
+    "fuente_oficial": ""
+  },
+  {
+    "numero": 92,
+    "pregunta": "[Supuesto I, pregunta 7] Se necesita ejecutar la aplicación Spring Boot. ¿Cuál es el comando de Maven correcto?",
+    "opciones": {
+      "A": "mvn spring-boot:launch",
+      "B": "mvn run spring-boot",
+      "C": "mvn spring-boot:run",
+      "D": "mvn launch spring-boot 2025 - TAI-L (MODELO A) Página 9 de 14"
+    },
+    "respuesta_correcta": "C",
+    "explicacion": null,
+    "tema_numero": null,
+    "fuente_oficial": ""
+  },
+  {
+    "numero": 93,
+    "pregunta": "[Supuesto I, pregunta 8] En una primera fase de pruebas se detecta un comportamiento erróneo en la aplicación de .NET y se toma la decisión de incluir trazas en ella. ¿Cuál de las siguientes opciones sería la forma correcta de hacerlo?",
+    "opciones": {
+      "A": "logger.Log(“Ejecución del método finalizada”);",
+      "B": "logger.LogWarn(“Ejecución del método finalizada con errores”);",
+      "C": "logger.LogInformation(“Ejecución del método finalizada correctamente.”);",
+      "D": "logger.Error(“Ejecución del método incorrecta”);"
+    },
+    "respuesta_correcta": "C",
+    "explicacion": null,
+    "tema_numero": null,
+    "fuente_oficial": ""
+  },
+  {
+    "numero": 94,
+    "pregunta": "[Supuesto I, pregunta 9] El equipo técnico ha decidido modificar la aplicación desarrollada en C# y .NET con métodos que empleen programación asíncrona. ¿Cuál sería la forma correcta de definir un método \"DevolverDato\"?",
+    "opciones": {
+      "A": "Thread int DevolverDato()",
+      "B": "async Task DevolverDato()",
+      "C": "async Thread<int> DevolverDato()",
+      "D": "await int DevolverDato()"
+    },
+    "respuesta_correcta": "B",
+    "explicacion": null,
+    "tema_numero": null,
+    "fuente_oficial": ""
+  },
+  {
+    "numero": 95,
+    "pregunta": "[Supuesto I, pregunta 10] El equipo técnico necesita definir una estructura HTML5 válida que incluya un contenedor para mostrar el listado de alumnos, cumpliendo el estándar HTML5 W3C y asegurando compatibilidad con navegadores modernos utilizados en el Ministerio. ¿Cuál de las siguientes estructuras es correcta?",
+    "opciones": {
+      "A": "<html><body><div id=\"alumnos\"></div></body></html>",
+      "B": "<!DOCTYPE html><html><head><title>EducaData</title></head><body><div id=\"alumnos\"></div></body></html>",
+      "C": "<html version=\"5\"><body><container id=\"alumnos\"></container></body></html>",
+      "D": "<!HTML5><body><div id=\"alumnos\"></div></body>"
+    },
+    "respuesta_correcta": "B",
+    "explicacion": null,
+    "tema_numero": null,
+    "fuente_oficial": ""
+  },
+  {
+    "numero": 96,
+    "pregunta": "[Supuesto I, pregunta 11] Se debe garantizar que los documentos XML generados estén bien formados conforme a la especificación XML 1.0 para permitir su procesamiento correcto por sistemas externos. ¿Cuál de los siguientes fragmentos XML está bien formado?",
+    "opciones": {
+      "A": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><alumno><id_alumno>10</nombre><nombre>Juan Pérez</nombre></alumno>",
+      "B": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><alumno><id_alumno>10</id_alumno><nombre>Juan Pérez</nombre></alumno>",
+      "C": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><alumno><id_alumno>10</id_alumno><nombre>Juan Pérez</nombre>",
+      "D": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><alumno><id_alumno>10</id_alumno><nombre>Juan Pérez</id_alumno> </alumno>"
+    },
+    "respuesta_correcta": "B",
+    "explicacion": null,
+    "tema_numero": null,
+    "fuente_oficial": ""
+  },
+  {
+    "numero": 97,
+    "pregunta": "[Supuesto I, pregunta 12] También se le pide incluir un atributo id_alumno en el elemento <alumno>, garantizando que el documento XML sea válido. ¿Cuál de los siguientes fragmentos XML lo implementaría correctamente?",
+    "opciones": {
+      "A": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><alumno id_alumno:\"10\"><nombre>Juan Pérez</nombre></alumno>",
+      "B": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><alumno id_alumno=10><nombre>Juan Pérez</nombre></alumno>",
+      "C": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><alumno id_alumno=\"10\"><nombre>Juan Pérez</nombre></alumno>",
+      "D": "<?xml version=\"1.0\" encoding=\"UTF-8\"?><alumno>id_alumno=\"10\"<nombre>Juan Pérez</nombre></alumno>"
+    },
+    "respuesta_correcta": "C",
+    "explicacion": null,
+    "tema_numero": null,
+    "fuente_oficial": ""
+  },
+  {
+    "numero": 98,
+    "pregunta": "[Supuesto I, pregunta 13] Le piden ejecutar una llamada REST al backend Spring Boot utilizando JavaScript para obtener el listado de alumnos desde el endpoint \"http://localhost:8080/alumnos\". ¿Cuál es el código correcto?",
+    "opciones": {
+      "A": "fetch(\"http://localhost:8080/alumnos\").then(response => response.json()).then(data => console.log(data));",
+      "B": "get(\"http://localhost:8080/alumnos\");",
+      "C": "http.get(\"http://localhost:8080/alumnos\");",
+      "D": "request.fetch(\"/alumnos\");"
+    },
+    "respuesta_correcta": "A",
+    "explicacion": null,
+    "tema_numero": null,
+    "fuente_oficial": ""
+  },
+  {
+    "numero": 99,
+    "pregunta": "[Supuesto I, pregunta 14] Se necesita cargar la librería TensorFlow en Python para poder definir un modelo de red neuronal conforme al diseño del sistema. ¿Cuál es la instrucción correcta?",
+    "opciones": {
+      "A": "import tensorflow as tf",
+      "B": "include tensorflow",
+      "C": "load tensorflow",
+      "D": "using tensorflow"
+    },
+    "respuesta_correcta": "A",
+    "explicacion": null,
+    "tema_numero": null,
+    "fuente_oficial": ""
+  },
+  {
+    "numero": 100,
+    "pregunta": "[Supuesto I, pregunta 15] Se requiere mejorar la experiencia del usuario permitiendo interacción dinámica en EDUCA-DATA 2030. ¿Qué lenguaje permite implementar esta funcionalidad, de forma que los navegadores Google Chrome, Microsoft Edge y Mozilla Firefox la ejecuten de forma nativa?",
+    "opciones": {
+      "A": "Python 3.11",
+      "B": "Oracle SQL",
+      "C": "Java JDK 17",
+      "D": "JavaScript ECMAScript 2022"
+    },
+    "respuesta_correcta": "D",
+    "explicacion": null,
+    "tema_numero": null,
+    "fuente_oficial": ""
+  },
+  {
+    "numero": 101,
+    "pregunta": "[Supuesto I, pregunta 16] El sistema implementa un Web Service REST que permite registrar un nuevo alumno en la base de datos. Lo utiliza una aplicación administrativa que envía una solicitud al backend para crear el nuevo registro. Tras crear correctamente el recurso en la base de datos, el Web Service debe devolver el código HTTP adecuado conforme a los estándares REST. ¿Cuál es el código de estado HTTP que existe específicamente para responder a este caso?",
+    "opciones": {
+      "A": "200 OK",
+      "B": "201 Created",
+      "C": "204 No Content",
+      "D": "202 Accepted"
+    },
+    "respuesta_correcta": "B",
+    "explicacion": null,
+    "tema_numero": null,
+    "fuente_oficial": ""
+  },
+  {
+    "numero": 102,
+    "pregunta": "[Supuesto I, pregunta 17] Se debe implementar correctamente la estructura del contenido principal del aplicativo, garantizando accesibilidad a usuarios que utilizan tecnologías de asistencia como lectores de pantalla. ¿Qué actuación se recomienda en las pautas de accesibilidad WCAG 2.1?",
+    "opciones": {
+      "A": "Utilizar tablas HTML <table> para estructurar todo el contenido.",
+      "B": "Utilizar únicamente etiquetas <div> con atributos class para facilitar el diseño visual.",
+      "C": "Utilizar etiquetas semánticas HTML5 como <main>, <section> y <header> para estructurar el contenido.",
+      "D": "Utilizar únicamente estilos CSS para definir visualmente la estructura del contenido."
+    },
+    "respuesta_correcta": "C",
+    "explicacion": null,
+    "tema_numero": null,
+    "fuente_oficial": ""
+  },
+  {
+    "numero": 103,
+    "pregunta": "[Supuesto I, pregunta 18] Se quiere desarrollar un menú desplegable personalizado para el frontend de la aplicación. ¿Qué atributo es imprescindible para que un lector de pantalla informe al usuario de que el menú está desplegado?",
+    "opciones": {
+      "A": "aria-expanded=\"true\"",
+      "B": "role=\"dropdown-status\"",
+      "C": "alt=\"menu-state\"",
+      "D": "tabindex=\"1\" 2025 - TAI-L (MODELO A) Página 10 de 14"
+    },
+    "respuesta_correcta": "A",
+    "explicacion": null,
+    "tema_numero": null,
+    "fuente_oficial": ""
+  },
+  {
+    "numero": 104,
+    "pregunta": "[Supuesto I, pregunta 19] Se ha incorporado un nuevo miembro al equipo y en la preparación de su entorno de desarrollo local, después de clonar el repositorio, ha ejecutado el comando git fetch. ¿Qué hace este comando?",
+    "opciones": {
+      "A": "Descarga objetos y referencias del remoto y fusiona automáticamente esos cambios en la rama actual.",
+      "B": "Envía (sube) los commits locales al remoto y actualiza la rama remota correspondiente.",
+      "C": "Sustituye el historial local por el del remoto, reescribiendo commits locales para que coincidan con el remoto.",
+      "D": "Descarga objetos y referencias del remoto y actualiza las ramas de seguimiento remoto, registrando lo obtenido en .git/FETCH_HEAD, sin integrar cambios en la rama actual."
+    },
+    "respuesta_correcta": "D",
+    "explicacion": null,
+    "tema_numero": null,
+    "fuente_oficial": ""
+  },
+  {
+    "numero": 105,
+    "pregunta": "[Supuesto I, pregunta 20] ¿Cuál de estas opciones recomienda OWASP para prevenir ataques XSS en la aplicación?",
+    "opciones": {
+      "A": "Validar y escapar correctamente los datos antes de mostrarlos en el navegador.",
+      "B": "Utilizar conexiones HTTP entre cliente y servidor.",
+      "C": "Alojar la aplicación en servidores con redundancia física y tolerancia a fallos.",
+      "D": "Almacenar los datos únicamente en Oracle Database 19c."
+    },
+    "respuesta_correcta": "A",
+    "explicacion": null,
+    "tema_numero": null,
+    "fuente_oficial": ""
+  },
+  {
+    "numero": 106,
+    "pregunta": "[Supuesto I, reserva pregunta 1] Se ha optado por utilizar GitHub como repositorio de código, con vistas a usar workflows de GitHub Actions. ¿Dónde deben almacenarse los ficheros de workflows y qué extensión deben tener?",
+    "opciones": {
+      "A": "En .github/actions y con extensión .yml",
+      "B": "En .github/workflows y con extensión .yml o .yaml",
+      "C": "En workflows/ (raíz del repositorio) y con extensión .json",
+      "D": "En .git/workflows y con extensión .yaml"
+    },
+    "respuesta_correcta": "B",
+    "explicacion": null,
+    "tema_numero": null,
+    "fuente_oficial": ""
+  },
+  {
+    "numero": 107,
+    "pregunta": "[Supuesto I, reserva pregunta 2] Para el mantenimiento de la aplicación, se requiere ejecutar un código de limpieza cuando el motor Catalina de Tomcat se detenga por completo, pero antes de que la máquina virtual de Java finalice. ¿Cuál es la opción correcta para ello?",
+    "opciones": {
+      "A": "Registrar un shutdown hook.",
+      "B": "Usar una anotación @PreDestroy en la clase del código de limpieza.",
+      "C": "Implementar un LifecycleListener y registrarlo en el elemento <server> del fichero \"server.xml\".",
+      "D": "Definir en Tomcat una Valve personalizada en el elemento <Server> con el método de limpieza."
+    },
+    "respuesta_correcta": "Anulada",
+    "explicacion": null,
+    "tema_numero": null,
+    "fuente_oficial": ""
+  },
+  {
+    "numero": 108,
+    "pregunta": "[Supuesto I, reserva pregunta 3] Se va a impartir un taller de formación de Git a los miembros que desconocen su estructura y funcionamiento. ¿Cuál de las siguientes opciones enumera correctamente los 4 tipos de datos que componen el modelo de datos de Git?",
+    "opciones": {
+      "A": "Objects, References, Index y Reflogs.",
+      "B": "Commits, Trees, Blobs, y Tags.",
+      "C": "Objects, References, Trees y Tags.",
+      "D": "File, Directory, Commit y Branch."
+    },
+    "respuesta_correcta": "A",
+    "explicacion": null,
+    "tema_numero": null,
+    "fuente_oficial": ""
+  },
+  {
+    "numero": 109,
+    "pregunta": "[Supuesto I, reserva pregunta 4] Tras un debate sobre cómo resolver un problema en la aplicación, se ha optado por utilizar un algoritmo greedy (voraz). Este algoritmo:",
+    "opciones": {
+      "A": "Siempre alcanza la solución más óptima.",
+      "B": "Siempre toma la decisión que parece más buena en el momento.",
+      "C": "Solo se puede aplicar para resolver problemas de selección de actividades.",
+      "D": "Resuelve el problema dividiéndolo en subproblemas pequeños y combinando sus soluciones."
+    },
+    "respuesta_correcta": "B",
+    "explicacion": null,
+    "tema_numero": null,
+    "fuente_oficial": ""
+  },
+  {
+    "numero": 110,
+    "pregunta": "[Supuesto I, reserva pregunta 5] El equipo técnico necesita crear un usuario en Oracle llamado EDUCA_USER con contraseña segura, conforme a los requisitos del sistema, para que la aplicación pueda conectarse a la base de datos. ¿Cuál es la sentencia correcta en Oracle?",
+    "opciones": {
+      "A": "REGISTER USER EDUCA_USER IDENTIFIED BY password123;",
+      "B": "ADD USER EDUCA_USER PASSWORD password123;",
+      "C": "NEW USER EDUCA_USER IDENTIFIED password123;",
+      "D": "CREATE USER EDUCA_USER IDENTIFIED BY password123; 2025 - TAI-L (MODELO A) Página 11 de 14"
+    },
+    "respuesta_correcta": "D",
+    "explicacion": null,
+    "tema_numero": null,
+    "fuente_oficial": ""
+  },
+  {
+    "numero": 111,
+    "pregunta": "[Supuesto II, pregunta 1] Se le asigna la gestión de la red interna 10.30.16.0/20. Si la VLAN 10 usa la primera subred del rango de direccionamiento de esa red, con 25 bits de máscara de red, ¿cuáles son su dirección de red y broadcast, respectivamente?",
+    "opciones": {
+      "A": "10.30.16.0 y 10.30.16.191",
+      "B": "10.30.16.1 y 10.30.16.191",
+      "C": "10.30.16.1 y 10.30.16.127",
+      "D": "10.30.16.0 y 10.30.16.127"
+    },
+    "respuesta_correcta": "D",
+    "explicacion": null,
+    "tema_numero": null,
+    "fuente_oficial": ""
+  },
+  {
+    "numero": 112,
+    "pregunta": "[Supuesto II, pregunta 2] También se le solicita el número máximo de hosts disponibles de la red interna 10.30.16.0/20, indique la respuesta correcta:",
+    "opciones": {
+      "A": "254",
+      "B": "1022",
+      "C": "4094",
+      "D": "8190"
+    },
+    "respuesta_correcta": "C",
+    "explicacion": null,
+    "tema_numero": null,
+    "fuente_oficial": ""
+  },
+  {
+    "numero": 113,
+    "pregunta": "[Supuesto II, pregunta 3] Se le pide segmentar la subred 10.30.24.0/21 en 4 subredes de igual tamaño. ¿Cuál será la dirección de red y la máscara de la tercera subred?",
+    "opciones": {
+      "A": "10.30.28.0/22",
+      "B": "10.30.26.0/23",
+      "C": "10.30.28.0/23",
+      "D": "10.30.28.0/24 En un momento determinado, la web del Ministerio deja de estar accesible. A continuación, deberá comprobar posibles problemas de servicio, rutas, puertos y/o filtrado entre máquinas."
+    },
+    "respuesta_correcta": "C",
+    "explicacion": null,
+    "tema_numero": null,
+    "fuente_oficial": ""
+  },
+  {
+    "numero": 114,
+    "pregunta": "[Supuesto II, pregunta 4] En la SVI (Switched Virtual Interface) de la VLAN 10 del router de distribución, ¿qué comando de Cisco IOS 15.x habilita el DHCP relay hacia el servidor 10.30.20.5?",
+    "opciones": {
+      "A": "ip helper-address 10.30.20.5",
+      "B": "ip dhcp server 10.30.20.5",
+      "C": "service dhcp forward 10.30.20.5",
+      "D": "relay dhcp 10.30.20.5"
+    },
+    "respuesta_correcta": "A",
+    "explicacion": null,
+    "tema_numero": null,
+    "fuente_oficial": ""
+  },
+  {
+    "numero": 115,
+    "pregunta": "[Supuesto II, pregunta 5] También le preguntan qué comando usaría para ver la tabla de enrutamiento en el servidor web01 (RHEL):",
+    "opciones": {
+      "A": "route print",
+      "B": "netstat -p tcp",
+      "C": "ip route show",
+      "D": "tracert -r"
+    },
+    "respuesta_correcta": "C",
+    "explicacion": null,
+    "tema_numero": null,
+    "fuente_oficial": ""
+  },
+  {
+    "numero": 116,
+    "pregunta": "[Supuesto II, pregunta 6] Para habilitar el servicio nginx automáticamente en el arranque del servidor web01, ¿qué orden de systemd resulta adecuada?",
+    "opciones": {
+      "A": "systemctl enable nginx",
+      "B": "systemctl autostart nginx",
+      "C": "service nginx start-enable",
+      "D": "systemctl run nginx -onboot"
+    },
+    "respuesta_correcta": "A",
+    "explicacion": null,
+    "tema_numero": null,
+    "fuente_oficial": ""
+  },
+  {
+    "numero": 117,
+    "pregunta": "[Supuesto II, pregunta 7] En el servidor web01, un contenedor con ID \"3f7\" está consumiendo demasiados recursos y debe interrumpirse inmediatamente. ¿Cuál es el comando que debe ejecutar?",
+    "opciones": {
+      "A": "docker kill 3f7",
+      "B": "docker end 3f7",
+      "C": "docker interrupt 3f7",
+      "D": "docker block 3f7"
+    },
+    "respuesta_correcta": "A",
+    "explicacion": null,
+    "tema_numero": null,
+    "fuente_oficial": ""
+  },
+  {
+    "numero": 118,
+    "pregunta": "[Supuesto II, pregunta 8] Adicionalmente, habiendo comprobado que ya no es necesario, le solicitan eliminarlo también. ¿Cuál es el comando a ejecutar?",
+    "opciones": {
+      "A": "docker delete 3f7",
+      "B": "docker rm 3f7",
+      "C": "docker eliminate 3f7",
+      "D": "docker excise 3f7 2025 - TAI-L (MODELO A) Página 12 de 14"
+    },
+    "respuesta_correcta": "B",
+    "explicacion": null,
+    "tema_numero": null,
+    "fuente_oficial": ""
+  },
+  {
+    "numero": 119,
+    "pregunta": "[Supuesto II, pregunta 9] Se necesita descargar una imagen desde Docker Hub, ¿qué comando utilizaría para descargar la imagen “ImagenA” al equipo local?",
+    "opciones": {
+      "A": "docker download ImagenA",
+      "B": "docker get ImagenA",
+      "C": "docker images ImagenA",
+      "D": "docker pull ImagenA"
+    },
+    "respuesta_correcta": "D",
+    "explicacion": null,
+    "tema_numero": null,
+    "fuente_oficial": ""
+  },
+  {
+    "numero": 120,
+    "pregunta": "[Supuesto II, pregunta 10] Se quiere comprobar si el servicio HTTPS está permitido en la zona pública del cortafuegos del servidor web01. ¿Qué comando ofrece la verificación correcta?",
+    "opciones": {
+      "A": "firewall-cmd --zone=public --list-services",
+      "B": "firewall-cmd --get-active-zones=public",
+      "C": "firewall-cmd --list-ports",
+      "D": "iptables -L -n nat"
+    },
+    "respuesta_correcta": "A",
+    "explicacion": null,
+    "tema_numero": null,
+    "fuente_oficial": ""
+  },
+  {
+    "numero": 121,
+    "pregunta": "[Supuesto II, pregunta 11] Desde web01 se le pide verificar qué ruta efectiva (interfaz/next hop) usa el kernel para llegar a db01 (10.30.20.30). ¿Qué orden sería la adecuada?",
+    "opciones": {
+      "A": "ip route neigh 10.30.20.30",
+      "B": "ip route get 10.30.20.30",
+      "C": "ip net show 10.30.20.30",
+      "D": "ip route net 10.30.20.30"
+    },
+    "respuesta_correcta": "B",
+    "explicacion": null,
+    "tema_numero": null,
+    "fuente_oficial": ""
+  },
+  {
+    "numero": 122,
+    "pregunta": "[Supuesto II, pregunta 12] Le piden probar conectividad de capa 4 (TCP connect) desde web01 a db01 (10.30.20.30:3306) sin cliente MySQL. ¿Qué sonda simple es adecuada?",
+    "opciones": {
+      "A": "curl -vk https://10.30.20.30:3306",
+      "B": "nc -vz 10.30.20.30 3306",
+      "C": "telnet 10.30.20.30 3306/udp",
+      "D": "ping 10.30.20.30 -p 3306"
+    },
+    "respuesta_correcta": "B",
+    "explicacion": null,
+    "tema_numero": null,
+    "fuente_oficial": ""
+  },
+  {
+    "numero": 123,
+    "pregunta": "[Supuesto II, pregunta 13] Le solicitan listar rápidamente los puertos en escucha del sistema. En RHEL, ¿cuál indicaría que es un comando válido?",
+    "opciones": {
+      "A": "route -n",
+      "B": "arp -an",
+      "C": "hostnamectl",
+      "D": "ss -ltn En los servidores RHEL 8.8 se usa RAID por hardware y LVM para la gestión de volúmenes de datos. Para la gestión de copias de seguridad se usa el producto Veeam Backup y se sigue la política de copias 3-2-1, usando estrategias basadas en snapshots y backups. Los servidores RHEL deberán seguir las recomendaciones de seguridad del CCN-CERT."
+    },
+    "respuesta_correcta": "D",
+    "explicacion": null,
+    "tema_numero": null,
+    "fuente_oficial": ""
+  },
+  {
+    "numero": 124,
+    "pregunta": "[Supuesto II, pregunta 14] ¿Qué opción refleja correctamente la estrategia 3-2-1?",
+    "opciones": {
+      "A": "3 copias de los datos, en 2 soportes fuera de la sede, con 1 copia cifrada.",
+      "B": "3 copias de los datos, en 2 servidores fuera de la sede, con 1 copia en nube.",
+      "C": "3 copias de los datos, en 2 soportes distintos, con 1 copia fuera de la sede.",
+      "D": "3 copias de los datos, en 2 soportes distintos, con 1 copia cifrada."
+    },
+    "respuesta_correcta": "C",
+    "explicacion": null,
+    "tema_numero": null,
+    "fuente_oficial": ""
+  },
+  {
+    "numero": 125,
+    "pregunta": "[Supuesto II, pregunta 15] Se necesita generar una copia de seguridad en formato de compresión .tar.gz, del directorio “/srv/app/config/”, en un fichero llamado “config_backup.tar.gz”. El comando correcto es:",
+    "opciones": {
+      "A": "tar -xzf config_backup.tar.gz /srv/app/config/",
+      "B": "tar -czf config_backup.tar.gz /srv/app/config/",
+      "C": "gzip -cf /srv/app/config/ > config_backup.tar",
+      "D": "zip -r config_backup.tar.gz /srv/app/config/"
+    },
+    "respuesta_correcta": "B",
+    "explicacion": null,
+    "tema_numero": null,
+    "fuente_oficial": ""
+  },
+  {
+    "numero": 126,
+    "pregunta": "[Supuesto II, pregunta 16] Para el cumplimiento de normativas de seguridad, en RHEL se quiere realizar una auditoría detallada que permita monitorizar accesos y modificaciones a archivos o directorios, basándose en reglas de auditoria preconfiguradas. ¿Qué componente del sistema diría que está diseñado para ello?",
+    "opciones": {
+      "A": "traceguardian",
+      "B": "top",
+      "C": "journalctl",
+      "D": "auditd"
+    },
+    "respuesta_correcta": "D",
+    "explicacion": null,
+    "tema_numero": null,
+    "fuente_oficial": ""
+  },
+  {
+    "numero": 127,
+    "pregunta": "[Supuesto II, pregunta 17] Se desea reforzar la seguridad en el correo. Para IMAP seguro (IMAPS), ¿qué puerto estándar, indicado por IANA, debe exponerse?",
+    "opciones": {
+      "A": "143",
+      "B": "110",
+      "C": "995",
+      "D": "993"
+    },
+    "respuesta_correcta": "D",
+    "explicacion": null,
+    "tema_numero": null,
+    "fuente_oficial": ""
+  },
+  {
+    "numero": 128,
+    "pregunta": "[Supuesto II, pregunta 18] En el servidor de Windows Server 2019, se quiere agregar un usuario a un grupo global desde el Controlador de Dominio (DC), ¿qué herramienta gráfica nativa usaría?",
+    "opciones": {
+      "A": "Active Directory Users and Computers (dsa.msc).",
+      "B": "Local Users and Groups en el DC (lusrmgr.msc).",
+      "C": "Panel de control de cuentas de usuario (netplwiz).",
+      "D": "Administrador de certificados (certmgr.msc) del equipo."
+    },
+    "respuesta_correcta": "A",
+    "explicacion": null,
+    "tema_numero": null,
+    "fuente_oficial": ""
+  },
+  {
+    "numero": 129,
+    "pregunta": "[Supuesto II, pregunta 19] Se necesita instalar un nuevo controlador de dominio en un servidor Windows Server 2019, ¿qué comando cmdlet de PowerShell permite instalar el rol de Servicios de Dominio de Active Directory (AD)?",
+    "opciones": {
+      "A": "Add-ADDSRole AD-Domain-Services -IncludeManagementTools",
+      "B": "Install-ADDSForest -IncludeManagementTools",
+      "C": "Install-WindowsFeature -name AD-Domain-Services -IncludeManagementTools",
+      "D": "New-ADDomainService -IncludeManagementTools"
+    },
+    "respuesta_correcta": "C",
+    "explicacion": null,
+    "tema_numero": null,
+    "fuente_oficial": ""
+  },
+  {
+    "numero": 130,
+    "pregunta": "[Supuesto II, pregunta 20] En Windows 11, le piden copiar todo el contenido de un directorio de origen, “C:\\DirectorioA”, en un directorio de destino existente, “C:\\DirectorioB”, de forma recursiva. ¿Qué comando cmdlet de PowerShell le permite hacer lo solicitado?",
+    "opciones": {
+      "A": "Copy-Item “C:\\DirectorioA\\*” “C:\\DirectorioB” -Recursive",
+      "B": "Copy-Path “C:\\DirectorioA\\*” “C:\\DirectorioB” -Recurse",
+      "C": "Copy-Item -Path “C:\\DirectorioA\\*” -Destination “C:\\DirectorioB” -Recurse",
+      "D": "Copy-Path “C:\\DirectorioA\\*” -Destination “C:\\DirectorioB” -Recursive 2025 - TAI-L (MODELO A) Página 13 de 14"
+    },
+    "respuesta_correcta": "C",
+    "explicacion": null,
+    "tema_numero": null,
+    "fuente_oficial": ""
+  },
+  {
+    "numero": 131,
+    "pregunta": "[Supuesto II, reserva pregunta 1] En el servidor db01 (RHEL 8.8), se desea añadir de forma persistente una regla que permita el acceso al puerto 3306/TCP solo desde la DMZ 172.19.50.0/27. La zona efectiva del servidor es public. La activación en tiempo de ejecución se realizará posteriormente según el procedimiento estándar. ¿Qué comando añade la regla persistente correcta en la zona public?",
+    "opciones": {
+      "A": "firewall-cmd --permanent --zone=public --add-rich-rule='rule family=\"ipv4\" address=\"172.19.50.0/27\" port protocol=\"tcp\" port number=\"3306\" accept'",
+      "B": "firewall-cmd --permanent-direct --zone=public --add-rich-rule='rule ip=\"ipv4\" address=\"172.19.50.0/27\" protocol=\"tcp\" port=\"3306\" accept'",
+      "C": "firewall-cmd --permanent-direct --add-rule='rule ip=\"ipv4\" source address=\"172.19.50.0/27\" protocol=\"tcp\" port number=\"3306\" accept'",
+      "D": "firewall-cmd --permanent --zone=public --add-rich-rule='rule family=\"ipv4\" source address=\"172.19.50.0/27\" port protocol=\"tcp\" port=\"3306\" accept'"
+    },
+    "respuesta_correcta": "D",
+    "explicacion": null,
+    "tema_numero": null,
+    "fuente_oficial": ""
+  },
+  {
+    "numero": 132,
+    "pregunta": "[Supuesto II, reserva pregunta 2] ¿Qué ajuste de sysctl del kernel resulta adecuado para mitigar ataques de suplantación de IP (IP spoofing) mediante filtrado de ruta inversa en RHEL 8.8?",
+    "opciones": {
+      "A": "Activar net.ipv4.ip_forward",
+      "B": "Configurar net.ipv4.conf.all.rp_filter=1",
+      "C": "Deshabilitar net.ipv4.tcp_syncookies",
+      "D": "Activar net.ipv4.conf.all.accept_ra=1"
+    },
+    "respuesta_correcta": "B",
+    "explicacion": null,
+    "tema_numero": null,
+    "fuente_oficial": ""
+  },
+  {
+    "numero": 133,
+    "pregunta": "[Supuesto II, reserva pregunta 3] En un equipo Windows 11 de la red de usuarios, necesita añadir una regla de firewall de Windows Defender llamada \"Puerto8443\" para permitir conexiones entrantes TCP al puerto 8443. ¿Cuál es el comando correcto que ejecutaría desde la línea de comandos con privilegios de administrador?",
+    "opciones": {
+      "A": "netsh advfirewall firewall create rule name=\"Puerto8443\" dir=in action=permit protocol=TCP localport=8443",
+      "B": "netsh firewall add portopening TCP 8443 \"Puerto8443\" dir=in action=permit",
+      "C": "netsh advfirewall set rule name=\"Puerto8443\" dir=in action=allow protocol=TCP localport=8443",
+      "D": "netsh advfirewall firewall add rule name=\"Puerto8443\" dir=in action=allow protocol=TCP localport=8443"
+    },
+    "respuesta_correcta": "D",
+    "explicacion": null,
+    "tema_numero": null,
+    "fuente_oficial": ""
+  },
+  {
+    "numero": 134,
+    "pregunta": "[Supuesto II, reserva pregunta 4] Tras la instalación del nuevo controlador de dominio en Windows Server 2019, se observa que presenta errores de replicación. ¿Qué comando le permitiría obtener un resumen del estado de replicación entre controladores de dominio?",
+    "opciones": {
+      "A": "dcdiag /q",
+      "B": "netdom query fsmo",
+      "C": "repadmin /replsummary",
+      "D": "nltest /sc_verify"
+    },
+    "respuesta_correcta": "C",
+    "explicacion": null,
+    "tema_numero": null,
+    "fuente_oficial": ""
+  },
+  {
+    "numero": 135,
+    "pregunta": "[Supuesto II, reserva pregunta 5] En db01 (RHEL 8.8) existe un grupo de volúmenes LVM2 llamado vg_datos con 200 GiB libres. El volumen lógico lv_contenido (actualmente 500 GiB) contiene un sistema de ficheros XFS montado en /contenido. No hay snapshots activos. Se requiere ampliar la capacidad disponible en /contenido hasta 600 GiB, sin cambiar el punto de montaje ni la estructura del volumen y sin añadir discos nuevos. ¿Cuál es la secuencia de acciones correcta a nivel lógico para realizar la ampliación?",
+    "opciones": {
+      "A": "Crear un volumen lógico nuevo de 600 GiB, formatearlo y sustituir el actual en /etc/fstab.",
+      "B": "Crear un snapshot del volumen lógico, montar el snapshot y ejecutar la ampliación sobre el snapshot.",
+      "C": "Extender el volumen lógico a 600 GiB y, a continuación, ampliar en línea el sistema de ficheros XFS sobre /contenido.",
+      "D": "Añadir un PV nuevo al grupo vg_datos y ejecutar fsck sobre /contenido antes de ampliar el sistema de ficheros. 2025 - TAI-L (MODELO A) Página 14 de 14"
+    },
+    "respuesta_correcta": "C",
+    "explicacion": null,
+    "tema_numero": null,
+    "fuente_oficial": ""
+  }
+]

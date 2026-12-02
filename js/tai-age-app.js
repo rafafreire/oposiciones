@@ -5,6 +5,57 @@
   const topics = DATA.blocks.flatMap(block => block.topics.map(topic => ({ ...topic, blockId: block.id, blockTitle: block.title })));
   let activeFilter = 'all';
   let quiz = { questions: [], index: 0, right: 0, wrong: 0 };
+  let officialBankPromise = null;
+
+  function officialExamPath(year) {
+    return `OPOSICIONES/TAI AGE/EXAMENES/JSON/EXAMEN_TAIAGE_${year}.json`;
+  }
+
+  function normalizeOfficialQuestion(record, year, index) {
+    const rawOptions = record.opciones || {};
+    const normalizedOptions = ['A', 'B', 'C', 'D'].map(letter =>
+      record.opciones?.[letter] ?? record.opciones?.[letter.toLowerCase()] ?? ''
+    );
+    const rawAnswer = record.respuesta_correcta ?? record.respuesta_correcta?.toString();
+    const answer = String(rawAnswer || '').trim().toUpperCase();
+    const correct = ['A', 'B', 'C', 'D'].includes(answer) ? answer.charCodeAt(0) - 65 : null;
+    const topicNumber = Number(record.tema_numero);
+    return {
+      id: `tai-official-${year}-${record.numero ?? record.id ?? index}`,
+      q: record.pregunta || record.enunciado || 'Enunciado no disponible',
+      opts: normalizedOptions,
+      correct,
+      why: record.explicacion || record.texto_respuesta_correcta || (record.anulada ? 'Pregunta anulada.' : 'Consulta la plantilla oficial para confirmar la respuesta.'),
+      topicNumber: Number.isInteger(topicNumber) && topicNumber >= 1 && topicNumber <= 34 ? topicNumber : null,
+      topicTitle: record.seccion || `Convocatoria ${year}`,
+      source: officialExamPath(year),
+      year,
+      annulled: answer === 'ANULADA' || record.anulada === true || record.respuesta_correcta == null
+    };
+  }
+
+  async function loadOfficialBank(year) {
+    if (!officialBankPromise) {
+      officialBankPromise = {};
+    }
+    if (officialBankPromise[year]) return officialBankPromise[year];
+    const response = await fetch(officialExamPath(year), { cache: 'no-store' });
+    if (!response.ok) throw new Error(`No se pudo cargar el examen de ${year}`);
+    const data = await response.json();
+    const records = Array.isArray(data) ? data : (Array.isArray(data.preguntas) ? data.preguntas : []);
+    officialBankPromise[year] = records
+      .map((record, index) => normalizeOfficialQuestion(record, year, index))
+      .filter(record => record.opts.every(option => option) && !record.annulled);
+    return officialBankPromise[year];
+  }
+
+  async function loadAllOfficialBanks() {
+    const banks = await Promise.all(DATA.exams.map(exam => loadOfficialBank(exam.year).catch(error => {
+      console.error(error);
+      return [];
+    })));
+    return banks.flat();
+  }
 
   function escapeHtml(value) {
     return String(value).replace(/[&<>"']/g, character => ({
@@ -232,11 +283,18 @@
       <div class="panel-heading"><div><p class="eyebrow">CUESTIONARIO Y PLANTILLA</p><h2>Convocatoria ${exam.year}</h2></div></div>
       <p class="panel-description">Material PDF archivado en la carpeta TAI AGE.</p>
       <div class="source-links"><a href="${examPath(exam.question)}" target="_blank" rel="noopener">Abrir cuestionario ↗</a><a href="${examPath(exam.answers)}" target="_blank" rel="noopener">Abrir respuestas ↗</a></div>
+      <button type="button" class="primary-button" data-tai-exam-test="${exam.year}" style="margin-top:14px">Hacer test de ${exam.year} →</button>
     </article>`).join('');
+    document.querySelectorAll('[data-tai-exam-test]').forEach(button => button.addEventListener('click', () => {
+      showView('test');
+      $('#tai-test-topic').value = `year-${button.dataset.taiExamTest}`;
+      startTest();
+    }));
   }
 
   function renderTestSelect() {
-    $('#tai-test-topic').innerHTML = '<option value="all">Todos los temas · 34 preguntas</option>'
+    $('#tai-test-topic').innerHTML = '<option value="all-official">Banco oficial completo · todos los años</option><option value="all">Preguntas didácticas por tema · 34 preguntas</option>'
+      + `<optgroup label="Exámenes oficiales">${DATA.exams.map(exam => `<option value="year-${exam.year}">Convocatoria ${exam.year}</option>`).join('')}</optgroup>`
       + DATA.blocks.map(block => `<optgroup label="Bloque ${escapeHtml(block.id)} · ${escapeHtml(block.title)}"><option value="block-${escapeHtml(block.id)}">Todo el bloque · ${block.topics.length} preguntas</option>${block.topics.map(topic => `<option value="topic-${topic.n}">Tema ${String(topic.n).padStart(2, '0')} · ${escapeHtml(topic.title)}</option>`).join('')}</optgroup>`).join('');
   }
 
@@ -249,20 +307,36 @@
     return shuffled;
   }
 
-  function startTest() {
+  async function startTest() {
     const selection = $('#tai-test-topic').value;
     const size = $('#tai-test-size').value;
-    let pool = topics.flatMap(topic => topic.qs.map((item, index) => ({
-      ...item,
-      id: `tai-${topic.n}-${index}`,
-      topicNumber: topic.n,
-      topicTitle: topic.title,
-      source: topic.path
-    })));
-    if (selection.startsWith('topic-')) pool = pool.filter(item => item.topicNumber === Number(selection.slice(6)));
-    else if (selection.startsWith('block-')) pool = pool.filter(item => topics.find(topic => topic.n === item.topicNumber)?.blockId === selection.slice(6));
+    let pool;
+    if (selection === 'all-official') {
+      pool = await loadAllOfficialBanks();
+    } else if (selection.startsWith('year-')) {
+      pool = await loadOfficialBank(selection.slice(5));
+    } else {
+      pool = topics.flatMap(topic => topic.qs.map((item, index) => ({
+        ...item,
+        id: `tai-${topic.n}-${index}`,
+        topicNumber: topic.n,
+        topicTitle: topic.title,
+        source: topic.path
+      })));
+      if (selection.startsWith('topic-')) {
+        const topicNumber = Number(selection.slice(6));
+        const official = (await loadAllOfficialBanks()).filter(item => item.topicNumber === topicNumber);
+        pool = official.length ? official : pool.filter(item => item.topicNumber === topicNumber);
+      } else if (selection.startsWith('block-')) pool = pool.filter(item => topics.find(topic => topic.n === item.topicNumber)?.blockId === selection.slice(6));
+    }
+    if (!pool.length) {
+      $('#tai-quiz-source').innerHTML = '<span>No se pudieron cargar preguntas oficiales</span>';
+      $('#tai-quiz-area').innerHTML = '<div class="empty-review panel"><h2>No hay preguntas disponibles</h2><p>Comprueba que los archivos JSON estén publicados y vuelve a intentarlo desde un servidor web.</p></div>';
+      return;
+    }
     quiz = { questions: shuffle(pool).slice(0, size === 'all' ? pool.length : Number(size)), index: 0, right: 0, wrong: 0 };
-    $('#tai-quiz-source').innerHTML = `<span>Banco didáctico · ${quiz.questions.length} pregunta${quiz.questions.length === 1 ? '' : 's'} · no oficial</span>`;
+    const officialMode = selection === 'all-official' || selection.startsWith('year-') || (selection.startsWith('topic-') && quiz.questions.some(question => question.year));
+    $('#tai-quiz-source').innerHTML = `<span>${officialMode ? 'Banco oficial TAI · respuestas de plantilla' : 'Banco didáctico'} · ${quiz.questions.length} pregunta${quiz.questions.length === 1 ? '' : 's'}${officialMode ? '' : ' · no oficial'}</span>`;
     renderQuestion();
   }
 
@@ -276,7 +350,7 @@
     }
     const item = quiz.questions[quiz.index];
     area.innerHTML = `<div class="quiz-card panel">
-      <div class="quiz-meta"><span>TEMA ${String(item.topicNumber).padStart(2, '0')} · ${escapeHtml(item.topicTitle)} · ${quiz.index + 1} / ${quiz.questions.length}</span><span>PREGUNTA DE PRÁCTICA</span></div>
+      <div class="quiz-meta"><span>${item.topicNumber ? `TEMA ${String(item.topicNumber).padStart(2, '0')} · ` : ''}${escapeHtml(item.topicTitle)} · ${quiz.index + 1} / ${quiz.questions.length}</span><span>${item.year ? `EXAMEN OFICIAL ${item.year}` : 'PREGUNTA DE PRÁCTICA'}</span></div>
       <div class="quiz-progress"><span style="width:${(quiz.index + 1) / quiz.questions.length * 100}%"></span></div>
       <div class="quiz-question"><h2>${escapeHtml(item.q)}</h2><button class="secondary-button read-question" type="button" data-read-question aria-pressed="false" ${window.quizSpeechAvailable() ? '' : 'disabled title="La lectura en voz alta no está disponible en este navegador"'}>🔊 Escuchar pregunta y respuestas</button></div>
       <div class="answers">${item.opts.map((option, index) => `<button class="answer" data-tai-answer="${index}"><b>${String.fromCharCode(65 + index)}</b>${escapeHtml(option)}</button>`).join('')}</div>
