@@ -129,6 +129,68 @@
     }
   }
 
+  async function exportTaiQuestionBank(format, scope, topicNumber, statusNode) {
+    if (statusNode) statusNode.textContent = 'Preparando preguntas...';
+    const bank = (await Promise.all(DATA.exams.map(exam => loadOfficialBank(exam.year)))).flat();
+    const records = scope === 'topic'
+      ? bank.filter(question => question.topicNumber === Number(topicNumber))
+      : bank;
+    const topic = topics.find(item => item.n === Number(topicNumber));
+    const title = scope === 'topic' && topic
+      ? `Tema ${String(topic.n).padStart(2, '0')} — ${topic.title}`
+      : 'Banco de preguntas — TAI AGE';
+    const filename = scope === 'topic'
+      ? `OpoTAI-tema-${String(topicNumber).padStart(2, '0')}-preguntas`
+      : 'OpoTAI-preguntas-examenes';
+    const answerFor = question => question.correct === null
+      ? 'Anulada'
+      : String.fromCharCode(65 + question.correct);
+    const plain = value => String(value ?? '').replace(/\[\[HIGHLIGHT\]\]|\[\[\/HIGHLIGHT\]\]/g, '').trim();
+    const markdown = [`# ${title}`, '', `${records.length} preguntas oficiales.`, ''];
+    const text = [title.toUpperCase(), '', `${records.length} preguntas oficiales.`, ''];
+    const html = [];
+
+    records.forEach(question => {
+      const questionTitle = `Pregunta ${question.questionNumber || ''} · ${question.year}`;
+      const options = question.opts.map((option, index) => [String.fromCharCode(65 + index), plain(option)]);
+      const studyReference = question.studyReference || 'Sin referencia de artículo';
+      markdown.push(`## ${questionTitle}`, '', plain(question.q), '', ...options.map(([letter, option]) => `- **${letter}:** ${option}`), '', `**Respuesta correcta:** ${answerFor(question)}`, '', `**Explicación:** ${plain(question.why)}`, '', `**Artículo o apartado para estudiar:** ${studyReference}`, '');
+      text.push('', questionTitle, plain(question.q), ...options.map(([letter, option]) => `${letter}) ${option}`), '', `Respuesta correcta: ${answerFor(question)}`, `Explicación: ${plain(question.why)}`, `Artículo o apartado para estudiar: ${studyReference}`, '-'.repeat(72));
+      html.push(`<article><h2>${escapeHtml(questionTitle)}</h2><p>${escapeHtml(question.q)}</p><ul>${options.map(([letter, option]) => `<li><strong>${letter}.</strong> ${escapeHtml(option)}</li>`).join('')}</ul><p><strong>Respuesta correcta:</strong> ${escapeHtml(answerFor(question))}</p><p><strong>Explicación:</strong> ${escapeHtml(question.why)}</p><p><strong>Artículo o apartado para estudiar:</strong> ${escapeHtml(studyReference)}</p></article>`);
+    });
+
+    let content;
+    let mime;
+    let extension;
+    if (format === 'md') {
+      content = markdown.join('\n');
+      mime = 'text/markdown;charset=utf-8';
+      extension = 'md';
+    } else if (format === 'txt') {
+      content = `\uFEFF${text.join('\n')}`;
+      mime = 'text/plain;charset=utf-8';
+      extension = 'txt';
+    } else if (format === 'doc') {
+      content = `\uFEFF<!doctype html><html lang="es"><head><meta charset="utf-8"><title>${escapeHtml(title)}</title><style>body{font:11pt/1.5 Arial,sans-serif;color:#222}h1{font-size:20pt}article{margin:18px 0 25px;page-break-inside:avoid}li{margin:4px 0}</style></head><body><h1>${escapeHtml(title)}</h1>${html.join('')}</body></html>`;
+      mime = 'application/msword;charset=utf-8';
+      extension = 'doc';
+    } else {
+      throw new Error('Formato de exportación no válido.');
+    }
+
+    const url = URL.createObjectURL(new Blob([content], { type: mime }));
+    const link = document.createElement('a');
+    link.href = url;
+    link.download = `${filename}.${extension}`;
+    document.body.appendChild(link);
+    link.click();
+    link.remove();
+    setTimeout(() => URL.revokeObjectURL(url), 60000);
+    if (statusNode) statusNode.textContent = `${records.length} preguntas preparadas.`;
+  }
+
+  window.exportTaiQuestionBank = exportTaiQuestionBank;
+
   async function openTopicOfficialQuestions(topicNumber) {
     const topic = topics.find(item => item.n === topicNumber);
     const popup = window.open('', '_blank');
@@ -139,10 +201,25 @@
 
     popup.document.open();
     popup.document.write(`<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Preguntas · Tema ${String(topicNumber).padStart(2, '0')}</title><style>
-      *{box-sizing:border-box}body{margin:0;background:#f5f7f2;color:#263328;font:15px/1.65 system-ui,-apple-system,"Segoe UI",sans-serif}.bar{position:sticky;top:0;z-index:10;background:#fff;border-bottom:1px solid #e5ebe3;padding:10px max(18px,calc((100vw - 900px)/2));display:flex;justify-content:flex-end;gap:12px}.bar button{border:1px solid #dce8da;background:#f5f8f3;color:#286342;border-radius:7px;padding:8px 11px;font-weight:600;cursor:pointer}main{max-width:900px;margin:30px auto;padding:0 18px 50px}.eyebrow{color:#718071;font-size:10px;font-weight:700;letter-spacing:1px;text-transform:uppercase}h1{font-size:30px;line-height:1.2;margin:6px 0}header p:last-child{color:#718071}.question{background:#fff;border:1px solid #e5ebe3;border-radius:12px;padding:20px;margin:12px 0}.meta{font-size:10px;color:#718071;letter-spacing:.5px}.question h2{font-size:16px;line-height:1.5;margin:10px 0 14px}.options{list-style:none;padding:0;margin:0;display:grid;gap:7px}.options li{padding:10px 12px;border:1px solid #e7ebe4;border-radius:8px}.letter{display:inline-grid;place-items:center;width:22px;height:22px;margin-right:7px;border-radius:6px;background:#f0f5ee;color:#34764d;font-weight:700;font-size:11px}.answer{margin-top:12px;border-top:1px solid #eff1ec;padding-top:10px}.answer summary{cursor:pointer;color:#286342;font-size:12px;font-weight:700}.answer p{margin:8px 0 0;font-size:13px;color:#566256}.empty{padding:16px;background:#fff5ee;border-radius:9px;color:#805b34}.study-reference{display:block;width:100%;margin-top:12px;padding:10px 12px;border:1px solid #dce8da;border-left:3px solid #78a47b;border-radius:7px;background:#f1f6ef;color:#405943;text-align:left;font:inherit;cursor:pointer}.study-reference strong{display:block;color:#286342;font-size:10px;text-transform:uppercase;letter-spacing:.45px}.study-reference small{display:block;margin-top:4px;color:#708572;font-size:10px}.study-reference:hover{background:#e9f2e8}.article-tooltip{position:fixed;z-index:20;max-width:calc(100vw - 24px);max-height:min(60vh,520px);overflow:auto;padding:14px 16px;border:1px solid #cbdcc9;border-radius:10px;background:#fff;box-shadow:0 10px 32px #2633282b;color:#334336;font-size:13px;line-height:1.65}.article-tooltip[hidden]{display:none}.article-tooltip>strong{display:block;margin-bottom:8px;color:#286342;font-size:12px}.article-tooltip p{margin:7px 0}@media(max-width:600px){.bar{padding:10px 12px}main{margin:20px auto;padding:0 12px 35px}h1{font-size:24px}.question{padding:15px}}
-    </style></head><body><div class="bar"><button type="button" id="close-topic-questions">Cerrar y volver al temario</button></div><main><header><p class="eyebrow">BLOQUE ${escapeHtml(topic?.blockId || '')} · Tema ${String(topicNumber).padStart(2, '0')}</p><h1>${escapeHtml(topic?.title || `Tema ${topicNumber}`)}</h1><p id="status">Recopilando preguntas oficiales de todos los exámenes...</p></header><div id="questions"></div></main></body></html>`);
+      *{box-sizing:border-box}body{margin:0;background:#f5f7f2;color:#263328;font:15px/1.65 system-ui,-apple-system,"Segoe UI",sans-serif}.bar{position:sticky;top:0;z-index:10;background:#fff;border-bottom:1px solid #e5ebe3;padding:10px max(18px,calc((100vw - 900px)/2));display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;color:#55705a;font-size:12px}.bar button{border:1px solid #dce8da;background:#f5f8f3;color:#286342;border-radius:7px;padding:8px 11px;font-weight:600;cursor:pointer}main{max-width:900px;margin:30px auto;padding:0 18px 50px}.eyebrow{color:#718071;font-size:10px;font-weight:700;letter-spacing:1px;text-transform:uppercase}h1{font-size:30px;line-height:1.2;margin:6px 0}header p:last-child{color:#718071}.question{background:#fff;border:1px solid #e5ebe3;border-radius:12px;padding:20px;margin:12px 0}.meta{font-size:10px;color:#718071;letter-spacing:.5px}.question h2{font-size:16px;line-height:1.5;margin:10px 0 14px}.options{list-style:none;padding:0;margin:0;display:grid;gap:7px}.options li{padding:10px 12px;border:1px solid #e7ebe4;border-radius:8px}.letter{display:inline-grid;place-items:center;width:22px;height:22px;margin-right:7px;border-radius:6px;background:#f0f5ee;color:#34764d;font-weight:700;font-size:11px}.answer{margin-top:12px;border-top:1px solid #eff1ec;padding-top:10px}.answer summary{cursor:pointer;color:#286342;font-size:12px;font-weight:700}.answer p{margin:8px 0 0;font-size:13px;color:#566256}.empty{padding:16px;background:#fff5ee;border-radius:9px;color:#805b34}.study-reference{display:block;width:100%;margin-top:12px;padding:10px 12px;border:1px solid #dce8da;border-left:3px solid #78a47b;border-radius:7px;background:#f1f6ef;color:#405943;text-align:left;font:inherit;cursor:pointer}.study-reference strong{display:block;color:#286342;font-size:10px;text-transform:uppercase;letter-spacing:.45px}.study-reference small{display:block;margin-top:4px;color:#708572;font-size:10px}.study-reference:hover{background:#e9f2e8}.article-tooltip{position:fixed;z-index:20;max-width:calc(100vw - 24px);max-height:min(60vh,520px);overflow:auto;padding:14px 16px;border:1px solid #cbdcc9;border-radius:10px;background:#fff;box-shadow:0 10px 32px #2633282b;color:#334336;font-size:13px;line-height:1.65}.article-tooltip[hidden]{display:none}.article-tooltip>strong{display:block;margin-bottom:8px;color:#286342;font-size:12px}.article-tooltip p{margin:7px 0}.question-export-tools{display:flex;align-items:end;gap:9px;flex-wrap:wrap;margin:0}.question-export-tools label{display:grid;gap:4px;color:#6d7b6e;font-size:10px}.question-export-tools select,.question-export-tools button{min-height:36px;border:1px solid #dce8da;border-radius:7px;background:#f5f8f3;color:#286342;padding:7px 10px;font:600 11px system-ui}.question-export-tools button{cursor:pointer}.question-export-tools button:disabled{opacity:.55;cursor:wait}#question-export-status{min-height:17px;color:#708572;font-size:10px}@media(max-width:600px){.bar{padding:10px 12px}.question-export-tools{order:3;width:100%}main{margin:20px auto;padding:0 12px 35px}h1{font-size:24px}.question{padding:15px}}
+    </style></head><body><div class="bar"><span>OpoTAI · Preguntas del temario</span><div class="question-export-tools"><label>Contenido<select id="question-export-scope"><option value="topic">Este tema</option><option value="all">Todo el temario</option></select></label><label>Formato<select id="question-export-format"><option value="md">Markdown (.md)</option><option value="doc">Word (.doc)</option><option value="txt">Texto (.txt)</option></select></label><button type="button" id="question-export-submit">Exportar</button></div><button onclick="if(window.opener&&!window.opener.closed){window.opener.focus();window.close()}else{window.close()}">Volver al temario</button></div><main><header><p class="eyebrow">BLOQUE ${escapeHtml(topic?.blockId || '')} · Tema ${String(topicNumber).padStart(2, '0')}</p><h1>${escapeHtml(topic?.title || `Tema ${topicNumber}`)}</h1><p id="status">Recopilando preguntas oficiales de todos los exámenes...</p><p id="question-export-status" aria-live="polite"></p></header><div id="questions"></div></main></body></html>`);
     popup.document.close();
-    popup.document.querySelector('#close-topic-questions')?.addEventListener('click', () => popup.close());
+    const exportButton = popup.document.querySelector('#question-export-submit');
+    exportButton?.addEventListener('click', () => {
+      const format = popup.document.querySelector('#question-export-format').value;
+      const scope = popup.document.querySelector('#question-export-scope').value;
+      const status = popup.document.querySelector('#question-export-status');
+      const exportTask = popup.opener?.exportTaiQuestionBank?.(format, scope, topicNumber, status);
+      if (!exportTask?.finally) {
+        if (status) status.textContent = 'No se pudo iniciar la exportación.';
+        return;
+      }
+      exportButton.disabled = true;
+      exportTask.catch(error => {
+        console.error('No se pudieron exportar las preguntas TAI.', error);
+        if (status) status.textContent = error.message;
+      }).finally(() => { exportButton.disabled = false; });
+    });
 
     try {
       const bank = await loadAllOfficialBanks();
@@ -165,7 +242,7 @@
           const studyReference = question.studyReference
             ? `<button type="button" class="study-reference" data-tai-study-article="${escapeHtml(question.studyReference)}" aria-haspopup="true"><strong>Artículo para estudiar:</strong>${escapeHtml(question.studyReference)}<small>Pulsar para leerlo</small></button>`
             : '';
-          return `<article class="question"><div class="meta">EXAMEN OFICIAL ${escapeHtml(question.year)}${originalNumber}</div><h2>${escapeHtml(question.q)}</h2><ul class="options">${options}</ul>${studyReference}<details class="answer"><summary>Ver solución ↗</summary><p><strong>Respuesta correcta: ${escapeHtml(answerLetter)}</strong></p>${explanation}</details></article>`;
+          return `<article class="question"><div class="meta">${escapeHtml(question.year)} · ${escapeHtml(question.topicTitle)}${originalNumber}</div><h2>${escapeHtml(question.q)}</h2><ul class="options">${options}</ul>${studyReference}<details class="answer"><summary>Ver respuesta y explicación</summary><p><strong>Respuesta correcta: ${escapeHtml(answerLetter)}</strong></p>${explanation}</details></article>`;
         }).join('');
 
       const tooltip = popup.document.createElement('aside');
