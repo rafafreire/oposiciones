@@ -1,0 +1,1332 @@
+[
+  {
+    "numero": 1,
+    "pregunta": "¿Qué función usarías en Excel para saber el número de días entre dos fechas?",
+    "opciones": {
+      "A": "DIAS(fecha_final, fecha_inicial)",
+      "B": "DIF.DIAS(fecha_final, fecha_inicial)",
+      "C": "CALC.DIAS(fecha_final, fecha_inicial)",
+      "D": "FECHA.DIAS(fecha_final, fecha_inicial)"
+    },
+    "respuesta_correcta": "A",
+    "explicacion": "Respuesta correcta según la plantilla oficial: opción A.",
+    "tema_numero": 23,
+    "fuente_oficial": "https://dogv.gva.es/datos/2026/03/27/pdf/2026_8071_es.pdf"
+  },
+  {
+    "numero": 2,
+    "pregunta": "El Decreto 30/2025, de 25 de febrero, del Consell, por el que se regula la atención a la ciudadanía y las oficinas de asistencia en materia de registro en la Administración y el sector público instrumental de la Generalitat, conceptúa un principio de atención a la ciudadanía como: «Debe garantizarse a la ciudadanía ________________ en el acceso a la información y los servicios públicos independientemente de su lugar de residencia, de la disponibilidad de medios y nivel de conocimientos tecnológicos o de la lengua oficial que utilice.» Las palabras omitidas son:",
+    "opciones": {
+      "A": "la equidad",
+      "B": "la accesibilidad",
+      "C": "la proximidad",
+      "D": "la facilidad"
+    },
+    "respuesta_correcta": "A",
+    "explicacion": "Respuesta correcta según la plantilla oficial: opción A.",
+    "tema_numero": 20,
+    "fuente_oficial": "https://dogv.gva.es/datos/2025/02/28/pdf/2025_3723_es.pdf"
+  },
+  {
+    "numero": 3,
+    "pregunta": "Según la Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, los contratos privados que celebren las Administraciones Públicas:",
+    "opciones": {
+      "A": "Tendrán carácter administrativo si se elevan a escritura pública y se inscriben en el registro.",
+      "B": "Se rigen por derecho privado, en todos sus aspectos.",
+      "C": "Tendrán carácter reservado y no serán objeto de publicidad.",
+      "D": "Competen al orden jurisdiccional contencioso-administrativo o civil, según la cuestión que se trate."
+    },
+    "respuesta_correcta": "D",
+    "explicacion": "Respuesta correcta según la plantilla oficial: opción D.",
+    "tema_numero": 14,
+    "fuente_oficial": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902"
+  },
+  {
+    "numero": 4,
+    "pregunta": "Según la Orden 19/2013, de 3 de diciembre, de la Conselleria de Hacienda y Administración Pública, por la que se establece las normas sobre el uso seguro de medios tecnológicos en la Administración de la Generalitat, la definición «eventos que pueden desencadenar un incidente en la organización, produciendo daños materiales o pérdidas inmateriales en sus activos» se corresponde con el término:",
+    "opciones": {
+      "A": "Riesgo.",
+      "B": "Ciberataque.",
+      "C": "Amenaza.",
+      "D": "Vulnerabilidad."
+    },
+    "respuesta_correcta": "C",
+    "explicacion": "Respuesta correcta según la plantilla oficial: opción C.",
+    "tema_numero": 24,
+    "fuente_oficial": "https://dogv.gva.es/datos/2013/12/10/pdf/2013_11769.pdf"
+  },
+  {
+    "numero": 5,
+    "pregunta": "Según la Ley 4/2021, de 16 de abril, de la Generalitat, de la Función Pública Valenciana, la sanción disciplinaria de demérito:",
+    "opciones": {
+      "A": "Sólo está prevista para faltas muy graves.",
+      "B": "Sólo está prevista para faltas graves o muy graves.",
+      "C": "En el caso de faltas muy graves, consistirá en la pérdida, durante un máximo de dos años, de las retribuciones correspondientes a la carrera profesional horizontal reconocida.",
+      "D": "En caso de falta leve, puede consistir en una penalización a efectos de la movilidad voluntaria."
+    },
+    "respuesta_correcta": "B",
+    "explicacion": "Respuesta correcta según la plantilla oficial: opción B.",
+    "tema_numero": 15,
+    "fuente_oficial": "https://dogv.gva.es/datos/2021/04/20/pdf/2021_4192.pdf"
+  },
+  {
+    "numero": 6,
+    "pregunta": "Según el artículo 22 del Decreto 54/2025, de 15 de abril, del Consell, de simplificación administrativa y transformación digital, en el momento de presentación de una solicitud en el Registro electrónico de la Generalitat, se expedirá un justificante acreditativo de presentación firmado por el órgano responsable funcional del Registro, que contendrá, entre otras cosas:",
+    "opciones": {
+      "A": "Resumen o extracto de la solicitud presentada.",
+      "B": "Localidad desde la que se presenta la solicitud.",
+      "C": "Código de identificación del órgano al que se dirige la solicitud presentada.",
+      "D": "Código de identificación del tipo de solicitud presentada. Cuestionario 1 3 / 16"
+    },
+    "respuesta_correcta": "C",
+    "explicacion": "Respuesta correcta según la plantilla oficial: opción C.",
+    "tema_numero": 19,
+    "fuente_oficial": "https://dogv.gva.es/datos/2025/04/17/pdf/2025_11071_es.pdf"
+  },
+  {
+    "numero": 7,
+    "pregunta": "Según la Ley 1/2015, de 6 de febrero, de Hacienda Pública, del Sector Público Instrumental y de Subvenciones, los Presupuestos de la Generalitat:",
+    "opciones": {
+      "A": "Constituyen la expresión cifrada y separada de los derechos y obligaciones a liquidar durante el ejercicio de cada uno de los sujetos que forman parte de la Generalitat.",
+      "B": "Se adecuarán a los principios que rigen la programación presupuestaria, a los escenarios presupuestarios plurianuales y a la consecución de los objetivos de los programas de gasto.",
+      "C": "Constituyen la expresión cifrada, conjunta y sistemática de los cobros y pagos que se prevén realizar durante el ejercicio por cada uno de los sujetos que forman parte del sector público de la Generalitat.",
+      "D": "Se adecuarán a los principios que rigen la programación presupuestaria, a los escenarios presupuestarios anuales y a la consecución de los objetivos del partido político gobernante."
+    },
+    "respuesta_correcta": "B",
+    "explicacion": "Respuesta correcta según la plantilla oficial: opción B.",
+    "tema_numero": 17,
+    "fuente_oficial": "https://dogv.gva.es/datos/2015/02/12/pdf/2015_1091.pdf"
+  },
+  {
+    "numero": 8,
+    "pregunta": "Según el Decreto 30/2025, de 25 de febrero, del Consell, por el que se regula la atención a la ciudadanía y las oficinas de asistencia en materia de registro en la Administración y el sector público instrumental de la Generalitat, se exigirá que tengan la condición de persona interesada a quienes soliciten información:",
+    "opciones": {
+      "A": "General.",
+      "B": "Particular.",
+      "C": "Privada.",
+      "D": "Especializada."
+    },
+    "respuesta_correcta": "B",
+    "explicacion": "Respuesta correcta según la plantilla oficial: opción B.",
+    "tema_numero": 20,
+    "fuente_oficial": "https://dogv.gva.es/datos/2025/02/28/pdf/2025_3723_es.pdf"
+  },
+  {
+    "numero": 9,
+    "pregunta": "Según el artículo 62.1 de la Ley 1/2015, de 6 de febrero, de Hacienda Pública, del Sector Público Instrumental y de Subvenciones, se entiende por pago indebido el realizado:",
+    "opciones": {
+      "A": "Por error material, aritmético o de hecho.",
+      "B": "Fuera de plazo.",
+      "C": "Sin crédito existente.",
+      "D": "Sin fiscalización previa."
+    },
+    "respuesta_correcta": "A",
+    "explicacion": "Respuesta correcta según la plantilla oficial: opción A.",
+    "tema_numero": 18,
+    "fuente_oficial": "https://dogv.gva.es/datos/2015/02/12/pdf/2015_1091.pdf"
+  },
+  {
+    "numero": 10,
+    "pregunta": "Entre las clases de personal empleado público que recoge la Ley 4/2021, de 16 de abril, de la Generalitat, de la Función Pública Valenciana, NO está:",
+    "opciones": {
+      "A": "El personal laboral eventual.",
+      "B": "El personal laboral por tiempo indefinido.",
+      "C": "El personal laboral temporal.",
+      "D": "El personal eventual."
+    },
+    "respuesta_correcta": "A",
+    "explicacion": "Respuesta correcta según la plantilla oficial: opción A.",
+    "tema_numero": 15,
+    "fuente_oficial": "https://dogv.gva.es/datos/2021/04/20/pdf/2021_4192.pdf"
+  },
+  {
+    "numero": 11,
+    "pregunta": "¿Cuál de estos es un principio al que responderán los puntos de acceso electrónico de la Generalitat, según el Decreto 54/2025, de 15 de abril, del Consell, de simplificación administrativa y transformación digital?",
+    "opciones": {
+      "A": "Utilidad.",
+      "B": "Trazabilidad.",
+      "C": "Sostenibilidad.",
+      "D": "Disponibilidad."
+    },
+    "respuesta_correcta": "D",
+    "explicacion": "Respuesta correcta según la plantilla oficial: opción D.",
+    "tema_numero": 19,
+    "fuente_oficial": "https://dogv.gva.es/datos/2025/04/17/pdf/2025_11071_es.pdf"
+  },
+  {
+    "numero": 12,
+    "pregunta": "Según la Ley 4/2021, de 16 de abril, de la Generalitat, de la Función Pública Valenciana, cumplida la edad legalmente establecida, podrá solicitarse la prolongación en el servicio activo:",
+    "opciones": {
+      "A": "Como máximo, hasta que se cumplan los setenta años de edad.",
+      "B": "Como máximo, hasta que se cumplan los setenta y cinco años de edad.",
+      "C": "Como máximo, hasta que se cumplan los setenta y dos años de edad.",
+      "D": "Hasta que se haya completado el periodo mínimo de cotización exigido legalmente para causar derecho a la pensión íntegra de jubilación, sin límite de edad. Cuestionario 1 4 / 16"
+    },
+    "respuesta_correcta": "A",
+    "explicacion": "Respuesta correcta según la plantilla oficial: opción A.",
+    "tema_numero": 15,
+    "fuente_oficial": "https://dogv.gva.es/datos/2021/04/20/pdf/2021_4192.pdf"
+  },
+  {
+    "numero": 13,
+    "pregunta": "Según el artículo 119 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, la resolución de un recurso puede consistir en:",
+    "opciones": {
+      "A": "Su estimación parcial o imparcial.",
+      "B": "Su desestimación cautelar.",
+      "C": "Su inadmisión.",
+      "D": "Su estimación provisional."
+    },
+    "respuesta_correcta": "C",
+    "explicacion": "Respuesta correcta según la plantilla oficial: opción C.",
+    "tema_numero": 12,
+    "fuente_oficial": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565"
+  },
+  {
+    "numero": 14,
+    "pregunta": "A los efectos de lo previsto en el Decreto 42/2019, de 22 de marzo, del Consell, de regulación de las condiciones de trabajo del personal funcionario de la Administración de la Generalitat, se considerarán como «cuidado directo» los supuestos de:",
+    "opciones": {
+      "A": "Relación de dependencia que implique convivencia.",
+      "B": "Relación paterno-filial o de guarda legal.",
+      "C": "Relación de dependencia que no implique convivencia.",
+      "D": "Necesidad de atención, con o sin hospitalización, cuando sea acreditada por el facultativo responsable del paciente."
+    },
+    "respuesta_correcta": "A",
+    "explicacion": "Respuesta correcta según la plantilla oficial: opción A.",
+    "tema_numero": 16,
+    "fuente_oficial": "https://dogv.gva.es/datos/2019/03/31/pdf/2019_3214.pdf"
+  },
+  {
+    "numero": 15,
+    "pregunta": "Según el artículo 5.2 del Decreto 30/2025, de 25 de febrero, del Consell, por el que se regula la atención a la ciudadanía y las oficinas de asistencia en materia de registro en la Administración y el sector público instrumental de la Generalitat, el sistema de atención a la ciudadanía garantizará a las personas usuarias, en sus relaciones con el mismo:",
+    "opciones": {
+      "A": "Posibilidad de acceso a los datos personales de las personas que realizan las funciones de asistencia y atención ciudadana.",
+      "B": "Atención de acuerdo con sus características personales.",
+      "C": "Eficacia en la resolución de sus solicitudes.",
+      "D": "Un trato ventajoso y complaciente."
+    },
+    "respuesta_correcta": "B",
+    "explicacion": "Respuesta correcta según la plantilla oficial: opción B.",
+    "tema_numero": 20,
+    "fuente_oficial": "https://dogv.gva.es/datos/2025/02/28/pdf/2025_3723_es.pdf"
+  },
+  {
+    "numero": 16,
+    "pregunta": "¿Cuál es el sistema de selección de personal que la Ley 4/2021, de 16 de abril, de la Generalitat, de la Función Pública Valenciana, establece como ordinario y preferente?",
+    "opciones": {
+      "A": "La oferta de empleo público.",
+      "B": "El concurso de méritos.",
+      "C": "La oposición.",
+      "D": "El concurso-oposición."
+    },
+    "respuesta_correcta": "C",
+    "explicacion": "Respuesta correcta según la plantilla oficial: opción C.",
+    "tema_numero": 15,
+    "fuente_oficial": "https://dogv.gva.es/datos/2021/04/20/pdf/2021_4192.pdf"
+  },
+  {
+    "numero": 17,
+    "pregunta": "Según el artículo 65 de la Ley 1/2015, de 6 de febrero, de Hacienda Pública, del Sector Público Instrumental y de Subvenciones, la gestión del presupuesto de ingresos se realizará en las siguientes fases sucesivas o simultáneas:",
+    "opciones": {
+      "A": "a) Reconocimiento del derecho; b) Propuesta de ingreso.",
+      "B": "a) Propuesta de ingreso; b) Reconocimiento del derecho; c) Aprobación del ingreso.",
+      "C": "a) Propuesta de ingreso; b) Reconocimiento del derecho.",
+      "D": "a) Propuesta de ingreso; b) Reconocimiento del derecho; c) Cobro."
+    },
+    "respuesta_correcta": "A",
+    "explicacion": "Respuesta correcta según la plantilla oficial: opción A.",
+    "tema_numero": 18,
+    "fuente_oficial": "https://dogv.gva.es/datos/2015/02/12/pdf/2015_1091.pdf"
+  },
+  {
+    "numero": 18,
+    "pregunta": "Según la Ley 1/2015, de 6 de febrero, de Hacienda Pública, del Sector Público Instrumental y de Subvenciones, la gestión presupuestaria del sector público de la Generalitat está sometida:",
+    "opciones": {
+      "A": "Al régimen de presupuesto único y anual, aprobado por Les Corts.",
+      "B": "Al régimen de presupuesto único y plurianual, aprobado por Les Corts.",
+      "C": "Al régimen de presupuesto único y anual, aprobado por el Consell.",
+      "D": "Al régimen de presupuesto único y plurianual, aprobado por el Consell."
+    },
+    "respuesta_correcta": "A",
+    "explicacion": "Respuesta correcta según la plantilla oficial: opción A.",
+    "tema_numero": 17,
+    "fuente_oficial": "https://dogv.gva.es/datos/2015/02/12/pdf/2015_1091.pdf"
+  },
+  {
+    "numero": 19,
+    "pregunta": "Según la Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, los contratos de adquisición de programas de ordenador desarrollados a medida se considerarán:",
+    "opciones": {
+      "A": "Contratos de servicios.",
+      "B": "Contratos de informática.",
+      "C": "Contratos mixtos.",
+      "D": "Contratos de suministro. Cuestionario 1 5 / 16"
+    },
+    "respuesta_correcta": "A",
+    "explicacion": "Respuesta correcta según la plantilla oficial: opción A.",
+    "tema_numero": 14,
+    "fuente_oficial": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902"
+  },
+  {
+    "numero": 20,
+    "pregunta": "¿Cuál de estos aspectos NO se exige justificar en el expediente de contratación, según el artículo 116 de la Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público?",
+    "opciones": {
+      "A": "La clasificación que se exija a los participantes.",
+      "B": "Las condiciones especiales de ejecución del contrato.",
+      "C": "En los contratos de servicios, el informe de insuficiencia de medios.",
+      "D": "Los motivos por los que no se hiciese una consulta preliminar del mercado."
+    },
+    "respuesta_correcta": "D",
+    "explicacion": "Respuesta correcta según la plantilla oficial: opción D.",
+    "tema_numero": 14,
+    "fuente_oficial": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902"
+  },
+  {
+    "numero": 21,
+    "pregunta": "Según lo dispuesto en el Decreto 42/2019, de 22 de marzo, del Consell, de regulación de las condiciones de trabajo del personal funcionario de la Administración de la Generalitat, las empleadas públicas en estado de gestación disfrutarán de un permiso retribuido:",
+    "opciones": {
+      "A": "A partir del día siguiente al cumplimiento de la semana 37 de embarazo.",
+      "B": "A partir del día primero de la semana 37 de embarazo.",
+      "C": "A partir del día siguiente al cumplimiento de la semana 33 de embarazo.",
+      "D": "A partir del día primero de la semana 33 de embarazo."
+    },
+    "respuesta_correcta": "B",
+    "explicacion": "Respuesta correcta según la plantilla oficial: opción B.",
+    "tema_numero": 16,
+    "fuente_oficial": "https://dogv.gva.es/datos/2019/03/31/pdf/2019_3214.pdf"
+  },
+  {
+    "numero": 22,
+    "pregunta": "En la ventana de Opciones de Outlook, ¿en qué pestaña está el botón Firmas (que es para crear o modificar firmas para los mensajes)?",
+    "opciones": {
+      "A": "General.",
+      "B": "Configurar.",
+      "C": "Correo.",
+      "D": "Personalizar."
+    },
+    "respuesta_correcta": "C",
+    "explicacion": "Respuesta correcta según la plantilla oficial: opción C.",
+    "tema_numero": 22,
+    "fuente_oficial": "https://support.microsoft.com/es-es/office"
+  },
+  {
+    "numero": 23,
+    "pregunta": "¿Cuál de estos es un principio rector de la programación presupuestaria de la Generalitat, según la Ley 1/2015, de 6 de febrero, de Hacienda Pública, del Sector Público Instrumental y de Subvenciones?",
+    "opciones": {
+      "A": "Lealtad institucional.",
+      "B": "Progresividad.",
+      "C": "Devengo.",
+      "D": "Prudencia."
+    },
+    "respuesta_correcta": "A",
+    "explicacion": "Respuesta correcta según la plantilla oficial: opción A.",
+    "tema_numero": 17,
+    "fuente_oficial": "https://dogv.gva.es/datos/2015/02/12/pdf/2015_1091.pdf"
+  },
+  {
+    "numero": 24,
+    "pregunta": "Según el Decreto 42/2019, de 22 de marzo, del Consell, de regulación de las condiciones de trabajo del personal funcionario de la Administración de la Generalitat, por tener a su cargo a un familiar hasta el segundo grado de consanguinidad o afinidad que requiera especial dedicación se tendrá derecho a una reducción de la jornada:",
+    "opciones": {
+      "A": "Hasta un 70% de la misma, con disminución proporcional de retribuciones.",
+      "B": "Hasta un 50% de la misma, con disminución proporcional de retribuciones.",
+      "C": "Hasta un 50% de la misma, sin disminución de retribuciones.",
+      "D": "Hasta un 30% de la misma, sin disminución de retribuciones."
+    },
+    "respuesta_correcta": "B",
+    "explicacion": "Respuesta correcta según la plantilla oficial: opción B.",
+    "tema_numero": 16,
+    "fuente_oficial": "https://dogv.gva.es/datos/2019/03/31/pdf/2019_3214.pdf"
+  },
+  {
+    "numero": 25,
+    "pregunta": "Según el artículo 62.4 de la Ley 1/2015, de 6 de febrero, de Hacienda Pública, del Sector Público Instrumental y de Subvenciones, en el reintegro de pagos indebidos o declarados inválidos NO se devengará interés cuando:",
+    "opciones": {
+      "A": "El perceptor de un pago indebido proceda a la efectiva devolución voluntaria de los fondos percibidos sin el previo requerimiento de la Administración.",
+      "B": "La devolución se tramite por la Administración mediante el procedimiento de apremio abreviado.",
+      "C": "El perceptor de un pago indebido pertenezca a uno de los colectivos vulnerables previstos en el artículo 66.",
+      "D": "El tipo de interés legal sea igual o inferior al 1% en el momento de efectuarse la devolución. Cuestionario 1 6 / 16"
+    },
+    "respuesta_correcta": "A",
+    "explicacion": "Respuesta correcta según la plantilla oficial: opción A.",
+    "tema_numero": 18,
+    "fuente_oficial": "https://dogv.gva.es/datos/2015/02/12/pdf/2015_1091.pdf"
+  },
+  {
+    "numero": 26,
+    "pregunta": "Según el artículo 80 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, salvo disposición expresa en contrario, los informes serán:",
+    "opciones": {
+      "A": "Potestativos y vinculantes.",
+      "B": "No vinculantes y facultativos.",
+      "C": "Predictivos y no vinculantes.",
+      "D": "Vinculantes y potestativos."
+    },
+    "respuesta_correcta": "B",
+    "explicacion": "Respuesta correcta según la plantilla oficial: opción B.",
+    "tema_numero": 12,
+    "fuente_oficial": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565"
+  },
+  {
+    "numero": 27,
+    "pregunta": "Según el artículo 5 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas:",
+    "opciones": {
+      "A": "Los interesados actuarán siempre por medio de representante, salvo que ostenten la condición de funcionarios.",
+      "B": "La representación deberá acreditarse mediante acta notarial o por poder otorgado apud acta ante funcionario habilitado nacional.",
+      "C": "La representación se presumirá en los procedimientos iniciados a solicitud de los interesados, pero no en los iniciados de oficio.",
+      "D": "Las personas jurídicas, siempre que ello esté previsto en sus Estatutos, podrán actuar en representación de otras ante las Administraciones Públicas."
+    },
+    "respuesta_correcta": "D",
+    "explicacion": "Respuesta correcta según la plantilla oficial: opción D.",
+    "tema_numero": 11,
+    "fuente_oficial": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565"
+  },
+  {
+    "numero": 28,
+    "pregunta": "Según la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público, cuando un órgano superior decide conocer de uno o varios asuntos cuya resolución corresponda ordinariamente a sus órganos administrativos dependientes, se denomina:",
+    "opciones": {
+      "A": "Delegación inversa.",
+      "B": "Avocación.",
+      "C": "Elevación.",
+      "D": "Retroacción."
+    },
+    "respuesta_correcta": "B",
+    "explicacion": "Respuesta correcta según la plantilla oficial: opción B.",
+    "tema_numero": 13,
+    "fuente_oficial": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566"
+  },
+  {
+    "numero": 29,
+    "pregunta": "Señale la afirmación CORRECTA de acuerdo con la Ley 1/2015, de 6 de febrero, de Hacienda Pública, del Sector Público Instrumental y de Subvenciones:",
+    "opciones": {
+      "A": "Los «anticipos de caja fija» son provisiones de fondos de carácter extrapresupuestario y temporal que se realizan a las habilitaciones para la atención inmediata de gastos periódicos o repetitivos y posterior aplicación al presupuesto.",
+      "B": "Las órdenes de pago que, excepcionalmente, en el momento de su expedición no puedan ir acompañadas de los documentos acreditativos del derecho de la persona acreedora, tendrán el carácter de «a justificar».",
+      "C": "Los «pagos a justificar» son provisiones de fondos de carácter extrapresupuestario y permanente que se realizan a las habilitaciones para la atención inmediata de gastos periódicos o repetitivos y posterior aplicación al presupuesto.",
+      "D": "Las órdenes de pago que, excepcionalmente, en el momento de su expedición no puedan ir acompañadas de los documentos acreditativos del derecho de la persona acreedora, tendrán el carácter de «anticipos de caja fija»."
+    },
+    "respuesta_correcta": "B",
+    "explicacion": "Respuesta correcta según la plantilla oficial: opción B.",
+    "tema_numero": 17,
+    "fuente_oficial": "https://dogv.gva.es/datos/2015/02/12/pdf/2015_1091.pdf"
+  },
+  {
+    "numero": 30,
+    "pregunta": "Según el Decreto 30/2025, de 25 de febrero, del Consell, por el que se regula la atención a la ciudadanía y las oficinas de asistencia en materia de registro en la Administración y el sector público instrumental de la Generalitat, la convocatoria y los modelos normalizados de subvenciones, es información administrativa de tipo:",
+    "opciones": {
+      "A": "General.",
+      "B": "Particular.",
+      "C": "Específica.",
+      "D": "Especializada. Cuestionario 1 7 / 16"
+    },
+    "respuesta_correcta": "A",
+    "explicacion": "Respuesta correcta según la plantilla oficial: opción A.",
+    "tema_numero": 20,
+    "fuente_oficial": "https://dogv.gva.es/datos/2025/02/28/pdf/2025_3723_es.pdf"
+  },
+  {
+    "numero": 31,
+    "pregunta": "Según el artículo 118.4 de la Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, en el expediente de contratación menor de obras debe añadirse, entre otras cosas:",
+    "opciones": {
+      "A": "El informe de insuficiencia de medios.",
+      "B": "La garantía provisional.",
+      "C": "La garantía definitiva.",
+      "D": "El presupuesto de las obras."
+    },
+    "respuesta_correcta": "D",
+    "explicacion": "Respuesta correcta según la plantilla oficial: opción D.",
+    "tema_numero": 14,
+    "fuente_oficial": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902"
+  },
+  {
+    "numero": 32,
+    "pregunta": "En Windows 11, si copiamos un archivo de la carpeta A a la carpeta B, ¿qué ocurre normalmente con el archivo de la carpeta A?",
+    "opciones": {
+      "A": "Se elimina de la carpeta A.",
+      "B": "Cambia de nombre, ya que no puede haber dos archivos con el mismo nombre.",
+      "C": "Permanece en la carpeta A.",
+      "D": "Se traslada automáticamente a la Papelera."
+    },
+    "respuesta_correcta": "C",
+    "explicacion": "Respuesta correcta según la plantilla oficial: opción C.",
+    "tema_numero": 21,
+    "fuente_oficial": "https://support.microsoft.com/es-es/windows"
+  },
+  {
+    "numero": 33,
+    "pregunta": "En Windows 11, si se pulsa F2 sobre una carpeta seleccionada, ¿qué operación podrá realizarse?",
+    "opciones": {
+      "A": "Imprimirla.",
+      "B": "Copiarla al Portapapeles.",
+      "C": "Eliminarla definitivamente.",
+      "D": "Cambiar su nombre."
+    },
+    "respuesta_correcta": "D",
+    "explicacion": "Respuesta correcta según la plantilla oficial: opción D.",
+    "tema_numero": 21,
+    "fuente_oficial": "https://support.microsoft.com/es-es/windows"
+  },
+  {
+    "numero": 34,
+    "pregunta": "Según el art. 70 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, los expedientes administrativos:",
+    "opciones": {
+      "A": "Tendrán formato electrónico o en papel, dependiendo del asunto tramitado.",
+      "B": "Son el conjunto ordenado de documentos y actas que sirven de motivación y fundamento de la regulación administrativa, así como las diligencias de archivo encaminadas a publicarla.",
+      "C": "Tendrán formato electrónico o analógico, dependiendo del asunto tramitado.",
+      "D": "Se formarán mediante la agregación ordenada de cuantos documentos, pruebas, dictámenes, informes, acuerdos, notificaciones y demás diligencias deban integrarlos, así como un índice numerado de todos los documentos que contenga cuando se remita."
+    },
+    "respuesta_correcta": "D",
+    "explicacion": "Respuesta correcta según la plantilla oficial: opción D.",
+    "tema_numero": 11,
+    "fuente_oficial": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565"
+  },
+  {
+    "numero": 35,
+    "pregunta": "Según el artículo 14.1 de la Ley 40/2015, de 1 de octubre, de régimen jurídico del sector público, el órgano administrativo que se estime incompetente para la resolución de un asunto:",
+    "opciones": {
+      "A": "Lo archivará sin más trámite.",
+      "B": "Lo tramitará únicamente hasta la propuesta de resolución.",
+      "C": "Remitirá directamente las actuaciones al órgano que considere competente.",
+      "D": "Lo pondrá en conocimiento de su superior jerárquico."
+    },
+    "respuesta_correcta": "C",
+    "explicacion": "Respuesta correcta según la plantilla oficial: opción C.",
+    "tema_numero": 13,
+    "fuente_oficial": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566"
+  },
+  {
+    "numero": 36,
+    "pregunta": "La Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público, regula, entre otras cosas:",
+    "opciones": {
+      "A": "Las bases del acceso a la función pública.",
+      "B": "Los requisitos de validez y eficacia de los actos administrativos.",
+      "C": "Los principios del sistema de responsabilidad de las Administraciones Públicas y de la potestad sancionadora.",
+      "D": "Los principios a los que se ha de ajustar el ejercicio de la potestad reglamentaria."
+    },
+    "respuesta_correcta": "C",
+    "explicacion": "Respuesta correcta según la plantilla oficial: opción C.",
+    "tema_numero": 13,
+    "fuente_oficial": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566"
+  },
+  {
+    "numero": 37,
+    "pregunta": "Según la Ley 4/2021, de 16 de abril, de la Generalitat, de la Función Pública Valenciana, ¿cuál de los siguientes tipos de personal tendrá una parte de sus retribuciones fija y una parte variable vinculada a la consecución de los objetivos fijados?",
+    "opciones": {
+      "A": "El personal alto cargo.",
+      "B": "El personal directivo público profesional.",
+      "C": "El personal de libre designación.",
+      "D": "El personal de cuerpos especiales. Cuestionario 1 8 / 16"
+    },
+    "respuesta_correcta": "B",
+    "explicacion": "Respuesta correcta según la plantilla oficial: opción B.",
+    "tema_numero": 15,
+    "fuente_oficial": "https://dogv.gva.es/datos/2021/04/20/pdf/2021_4192.pdf"
+  },
+  {
+    "numero": 38,
+    "pregunta": "Según el artículo 24 de la Ley 1/2015, de 6 de febrero, de Hacienda Pública, del Sector Público Instrumental y de Subvenciones, los contratos y los convenios de colaboración se supeditarán al cumplimiento de las exigencias de los principios de:",
+    "opciones": {
+      "A": "Anualidad, devengo y no compensación.",
+      "B": "Determinación financiera y no confiscatoriedad.",
+      "C": "Equilibrio entre gastos e ingresos.",
+      "D": "Estabilidad presupuestaria y sostenibilidad financiera."
+    },
+    "respuesta_correcta": "D",
+    "explicacion": "Respuesta correcta según la plantilla oficial: opción D.",
+    "tema_numero": 17,
+    "fuente_oficial": "https://dogv.gva.es/datos/2015/02/12/pdf/2015_1091.pdf"
+  },
+  {
+    "numero": 39,
+    "pregunta": "Según la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, los actos necesarios para la determinación, conocimiento y comprobación de los hechos en virtud de los cuales deba pronunciarse la resolución de un procedimiento administrativo, se denominan:",
+    "opciones": {
+      "A": "De investigación.",
+      "B": "Probatorios.",
+      "C": "De instrucción.",
+      "D": "Medidas cautelares."
+    },
+    "respuesta_correcta": "C",
+    "explicacion": "Respuesta correcta según la plantilla oficial: opción C.",
+    "tema_numero": 12,
+    "fuente_oficial": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565"
+  },
+  {
+    "numero": 40,
+    "pregunta": "¿En cuál de estas actuaciones es obligatoria la firma de los interesados, según el artículo 11.2 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas?",
+    "opciones": {
+      "A": "Presentar declaraciones responsables o comunicaciones.",
+      "B": "Remitir documentos probatorios.",
+      "C": "Pedir cita previa a servicios públicos.",
+      "D": "Desistir o renunciar a hechos."
+    },
+    "respuesta_correcta": "A",
+    "explicacion": "Respuesta correcta según la plantilla oficial: opción A.",
+    "tema_numero": 11,
+    "fuente_oficial": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565"
+  },
+  {
+    "numero": 41,
+    "pregunta": "De acuerdo con la Ley 4/2021, de 16 de abril, de la Generalitat, de la Función Pública Valenciana, la persona que adquiera la condición de personal funcionario de carrera y que estuviere desempeñando un puesto de trabajo mediante un nombramiento como personal temporal, ¿con qué efectos deberá cesar en el puesto que ocupa como temporal?",
+    "opciones": {
+      "A": "Con efectos del día anterior a la toma de posesión como funcionaria o funcionario de carrera.",
+      "B": "Con efectos del mismo día de la toma de posesión como funcionaria o funcionario de carrera.",
+      "C": "Dentro del plazo que establezca la convocatoria, que en ningún caso podrá ser superior a un mes anterior al nombramiento como funcionaria o funcionario de carrera.",
+      "D": "Dentro del plazo que establezca la convocatoria, que en ningún caso podrá ser superior a un mes desde el nombramiento como funcionaria o funcionario de carrera."
+    },
+    "respuesta_correcta": "A",
+    "explicacion": "Respuesta correcta según la plantilla oficial: opción A.",
+    "tema_numero": 15,
+    "fuente_oficial": "https://dogv.gva.es/datos/2021/04/20/pdf/2021_4192.pdf"
+  },
+  {
+    "numero": 42,
+    "pregunta": "Según la Ley 1/2015, de 6 de febrero, de Hacienda Pública, del Sector Público Instrumental y de Subvenciones, los Presupuestos de la Generalitat, respecto a las ampliaciones de crédito:",
+    "opciones": {
+      "A": "Son traspasos de dotaciones entre créditos.",
+      "B": "Sólo podrán realizarse cuando se hayan efectuado los correspondientes ingresos que las justifican.",
+      "C": "La cuantía de dichos créditos podrá ser incrementada hasta el importe que alcancen las respectivas obligaciones.",
+      "D": "Tendrán esta condición los créditos destinados a atender las obligaciones que se relacionen en Ley 1/2015, de 6 de febrero, de Hacienda Pública, del Sector Público Instrumental y de Subvenciones."
+    },
+    "respuesta_correcta": "C",
+    "explicacion": "Respuesta correcta según la plantilla oficial: opción C.",
+    "tema_numero": 17,
+    "fuente_oficial": "https://dogv.gva.es/datos/2015/02/12/pdf/2015_1091.pdf"
+  },
+  {
+    "numero": 43,
+    "pregunta": "Según el Decreto 54/2025, de 15 de abril, del Consell, de simplificación administrativa y transformación digital, el Canal Empresa es:",
+    "opciones": {
+      "A": "El portal institucional del departamento del Consell competente en materia de economía y emprendimiento.",
+      "B": "Una app móvil específica de la Generalitat.",
+      "C": "Un portal de internet específico de la Generalitat.",
+      "D": "Un canal de televisión pública, de ámbito autonómico, de carácter informativo para las personas emprendedoras. Cuestionario 1 9 / 16"
+    },
+    "respuesta_correcta": "C",
+    "explicacion": "Respuesta correcta según la plantilla oficial: opción C.",
+    "tema_numero": 19,
+    "fuente_oficial": "https://dogv.gva.es/datos/2025/04/17/pdf/2025_11071_es.pdf"
+  },
+  {
+    "numero": 44,
+    "pregunta": "¿Cuál de estas afirmaciones relativas a las fases de ejecución del gasto NO se ajusta a la Ley 1/2015, de 6 de febrero, de Hacienda Pública, del Sector Público Instrumental y de Subvenciones?",
+    "opciones": {
+      "A": "«Aprobación del gasto» es el acto por el cual se autoriza la realización de un gasto por cuantía cierta o aproximada.",
+      "B": "«Compromiso o disposición del gasto» es el acto mediante el cual se acuerda, previos los trámites legales procedentes, la realización de gastos previamente aprobados, por un importe determinado o determinable.",
+      "C": "«Reconocimiento de la obligación» es el acto mediante el que se declara la existencia de un crédito exigible.",
+      "D": "No se acumularán en un solo acto fases de ejecución del presupuesto."
+    },
+    "respuesta_correcta": "D",
+    "explicacion": "Respuesta correcta según la plantilla oficial: opción D.",
+    "tema_numero": 18,
+    "fuente_oficial": "https://dogv.gva.es/datos/2015/02/12/pdf/2015_1091.pdf"
+  },
+  {
+    "numero": 45,
+    "pregunta": "En Word, ¿qué opción alinea el texto a ambos márgenes de la página?",
+    "opciones": {
+      "A": "Cuadrado.",
+      "B": "En línea con el texto.",
+      "C": "Centrado.",
+      "D": "Justificado."
+    },
+    "respuesta_correcta": "D",
+    "explicacion": "Respuesta correcta según la plantilla oficial: opción D.",
+    "tema_numero": 23,
+    "fuente_oficial": "https://support.microsoft.com/es-es/office"
+  },
+  {
+    "numero": 46,
+    "pregunta": "¿Cuál de estas condiciones NO se adecua al régimen previsto para el permiso por matrimonio o unión de hecho previsto en el Decreto 42/2019, de 22 de marzo, del Consell, de regulación de las condiciones de trabajo del personal funcionario de la Administración de la Generalitat?",
+    "opciones": {
+      "A": "Deberá haber sido autorizado con carácter previo a su disfrute.",
+      "B": "Puede acumularse al periodo vacacional y a los días de asuntos propios.",
+      "C": "No es necesario que se disfrute a continuación del hecho causante, pero sí dentro de los 6 meses siguientes.",
+      "D": "El personal que disfrute de este permiso por inscripción en un registro de uniones de hecho no podrá disfrutarlo de nuevo en caso de contraer matrimonio posteriormente con la misma persona."
+    },
+    "respuesta_correcta": "A",
+    "explicacion": "Respuesta correcta según la plantilla oficial: opción A.",
+    "tema_numero": 16,
+    "fuente_oficial": "https://dogv.gva.es/datos/2019/03/31/pdf/2019_3214.pdf"
+  },
+  {
+    "numero": 47,
+    "pregunta": "¿Cuál de estos NO es un punto de acceso electrónico de la Generalitat, según el artículo 8.2 del Decreto 54/2025, de 15 de abril, del Consell, de simplificación administrativa y transformación digital?",
+    "opciones": {
+      "A": "La cuenta oficial de la Generalitat en las redes sociales.",
+      "B": "Los portales de las instituciones de autogobierno de la Generalitat.",
+      "C": "Las apps móviles específicas de la Generalitat.",
+      "D": "Los portales específicos."
+    },
+    "respuesta_correcta": "A",
+    "explicacion": "Respuesta correcta según la plantilla oficial: opción A.",
+    "tema_numero": 19,
+    "fuente_oficial": "https://dogv.gva.es/datos/2025/04/17/pdf/2025_11071_es.pdf"
+  },
+  {
+    "numero": 48,
+    "pregunta": "Son contratos del sector público celebrados por las entidades del ámbito subjetivo de la Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, según su artículo 2:",
+    "opciones": {
+      "A": "Los contratos ostentosos.",
+      "B": "Los contratos onerosos.",
+      "C": "Los contratos a título lucrativo.",
+      "D": "Los contratos a tanto alzado."
+    },
+    "respuesta_correcta": "B",
+    "explicacion": "Respuesta correcta según la plantilla oficial: opción B.",
+    "tema_numero": 14,
+    "fuente_oficial": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902"
+  },
+  {
+    "numero": 49,
+    "pregunta": "Según el artículo 13.2 de la Ley 40/2015, de 1 de octubre, de régimen jurídico del sector público, ¿cuál de las siguientes afirmaciones es correcta respecto de la suplencia de los titulares de los órganos administrativos?",
+    "opciones": {
+      "A": "Implicará una alteración temporal de la competencia y no será necesaria su publicación.",
+      "B": "No implicará alteración de la competencia, pero será necesaria su publicación para que produzca efectos.",
+      "C": "No implicará alteración de la competencia y para su validez no será necesaria su publicación.",
+      "D": "Implicará una modificación de la titularidad del órgano, sin necesidad de modificar su estructura orgánica. Cuestionario 1 10 / 16"
+    },
+    "respuesta_correcta": "C",
+    "explicacion": "Respuesta correcta según la plantilla oficial: opción C.",
+    "tema_numero": 13,
+    "fuente_oficial": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566"
+  },
+  {
+    "numero": 50,
+    "pregunta": "Según el artículo 17 del Decreto 54/2025, de 15 de abril, del Consell, de simplificación administrativa y transformación digital, el acceso a la carpeta ciudadana se llevará a cabo mediante la identificación de la persona interesada y dispondrá, al menos, de:",
+    "opciones": {
+      "A": "Una zona de espera, mientras se carga la página.",
+      "B": "El acceso a certificados, tarjetas y carnés expedidos por la Administración y los organismos autónomos de la Generalitat.",
+      "C": "Instrucciones, guías, manuales y otro tipo de material para la formación.",
+      "D": "Servicios de tramitación guiada de trámites y procedimientos."
+    },
+    "respuesta_correcta": "B",
+    "explicacion": "Respuesta correcta según la plantilla oficial: opción B.",
+    "tema_numero": 19,
+    "fuente_oficial": "https://dogv.gva.es/datos/2025/04/17/pdf/2025_11071_es.pdf"
+  },
+  {
+    "numero": 51,
+    "pregunta": "En Windows 11, ¿qué tecla se utiliza habitualmente junto con clics del ratón para seleccionar varios archivos no consecutivos?",
+    "opciones": {
+      "A": "Esc",
+      "B": "Ctrl",
+      "C": "F1",
+      "D": "Enter"
+    },
+    "respuesta_correcta": "B",
+    "explicacion": "Respuesta correcta según la plantilla oficial: opción B.",
+    "tema_numero": 21,
+    "fuente_oficial": "https://support.microsoft.com/es-es/windows"
+  },
+  {
+    "numero": 52,
+    "pregunta": "Según la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, es causa de inadmisión de un recurso, en todo caso:",
+    "opciones": {
+      "A": "El error en la calificación del recurso.",
+      "B": "La ausencia de la calificación del recurso.",
+      "C": "Carecer de competencia el recurrente.",
+      "D": "Haber transcurrido el plazo para la interposición del recurso."
+    },
+    "respuesta_correcta": "D",
+    "explicacion": "Respuesta correcta según la plantilla oficial: opción D.",
+    "tema_numero": 12,
+    "fuente_oficial": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565"
+  },
+  {
+    "numero": 53,
+    "pregunta": "Según la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, si nadie se hiciera cargo de una notificación en papel practicada en el domicilio del interesado, se hará constar esta circunstancia en el expediente, junto con el día y la hora en que se intentó la notificación, intento que:",
+    "opciones": {
+      "A": "Se repetirá por una sola vez y en una hora distinta dentro de los tres días siguientes.",
+      "B": "Se repetirá por una sola vez y en una hora distinta pasados tres días.",
+      "C": "Se repetirá por una sola vez y en una hora distinta dentro de los cinco días siguientes.",
+      "D": "Se repetirá al menos otra vez y en una hora distinta del mismo u otro día."
+    },
+    "respuesta_correcta": "A",
+    "explicacion": "Respuesta correcta según la plantilla oficial: opción A.",
+    "tema_numero": 11,
+    "fuente_oficial": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565"
+  },
+  {
+    "numero": 54,
+    "pregunta": "¿Cuál de estos es un principio de las relaciones interadministrativas recogido en el artículo 140.1 de la Ley 40/2015, de 1 de octubre, de régimen jurídico del sector público?",
+    "opciones": {
+      "A": "Subordinación.",
+      "B": "Lealtad institucional.",
+      "C": "Homogeneidad.",
+      "D": "Unidad de acción."
+    },
+    "respuesta_correcta": "B",
+    "explicacion": "Respuesta correcta según la plantilla oficial: opción B.",
+    "tema_numero": 13,
+    "fuente_oficial": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566"
+  },
+  {
+    "numero": 55,
+    "pregunta": "Estamos redactando un mensaje en Outlook y queremos enviar junto a él un documento almacenado en nuestro ordenador. ¿Qué debemos hacer?",
+    "opciones": {
+      "A": "Utilizar la opción para adjuntar un archivo y seleccionar el documento.",
+      "B": "Utilizar Responder con todo.",
+      "C": "Introducir el nombre del archivo en el campo Asunto.",
+      "D": "Mover el documento a la Carpeta compartida."
+    },
+    "respuesta_correcta": "A",
+    "explicacion": "Respuesta correcta según la plantilla oficial: opción A.",
+    "tema_numero": 22,
+    "fuente_oficial": "https://support.microsoft.com/es-es/office"
+  },
+  {
+    "numero": 56,
+    "pregunta": "Según el artículo 2.3 de la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público, tienen consideración de Administraciones Públicas:",
+    "opciones": {
+      "A": "Las organizaciones empresariales y sindicatos más representativos.",
+      "B": "Los organismos públicos y entidades de derecho público vinculados o dependientes de las Administraciones Públicas.",
+      "C": "Los partidos políticos.",
+      "D": "Las Universidades públicas y privadas. Cuestionario 1 11 / 16"
+    },
+    "respuesta_correcta": "B",
+    "explicacion": "Respuesta correcta según la plantilla oficial: opción B.",
+    "tema_numero": 13,
+    "fuente_oficial": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10566"
+  },
+  {
+    "numero": 57,
+    "pregunta": "¿Cuál de estos recursos se regula en la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas?",
+    "opciones": {
+      "A": "Recurso de apelación.",
+      "B": "Recurso extraordinario de revisión.",
+      "C": "Recurso contencioso-administrativo.",
+      "D": "Recurso de casación."
+    },
+    "respuesta_correcta": "B",
+    "explicacion": "Respuesta correcta según la plantilla oficial: opción B.",
+    "tema_numero": 12,
+    "fuente_oficial": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565"
+  },
+  {
+    "numero": 58,
+    "pregunta": "Según la Ley 4/2021, de 16 de abril, de la Generalitat, de la Función Pública Valenciana, el complemento del puesto de trabajo se desglosa en:",
+    "opciones": {
+      "A": "Complemento de carrera administrativa y complemento de actividad profesional.",
+      "B": "Complemento de destino y complemento específico.",
+      "C": "Componente competencial, componente de desempeño y componente de actividad profesional.",
+      "D": "El complemento de destino y los componentes de desempeño y de actividad profesional."
+    },
+    "respuesta_correcta": "B",
+    "explicacion": "Respuesta correcta según la plantilla oficial: opción B.",
+    "tema_numero": 15,
+    "fuente_oficial": "https://dogv.gva.es/datos/2021/04/20/pdf/2021_4192.pdf"
+  },
+  {
+    "numero": 59,
+    "pregunta": "Según el art. 76 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, ¿en qué momento del procedimiento administrativo pueden los interesados aducir alegaciones y aportar documentos u otros elementos de juicio?",
+    "opciones": {
+      "A": "En cualquier momento anterior al trámite de audiencia.",
+      "B": "Solo en la solicitud y en el trámite de audiencia.",
+      "C": "En cualquier momento anterior a la resolución del procedimiento.",
+      "D": "En cualquier momento posterior a la instrucción del procedimiento."
+    },
+    "respuesta_correcta": "A",
+    "explicacion": "Respuesta correcta según la plantilla oficial: opción A.",
+    "tema_numero": 12,
+    "fuente_oficial": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565"
+  },
+  {
+    "numero": 60,
+    "pregunta": "Según el Decreto 30/2025, de 25 de febrero, del Consell, por el que se regula la atención a la ciudadanía y las oficinas de asistencia en materia de registro en la Administración y el sector público instrumental de la Generalitat, ¿cuál de estos es un canal digital de atención e información a la ciudadanía?",
+    "opciones": {
+      "A": "Bandeja ciudadana.",
+      "B": "Servicios de videollamada.",
+      "C": "Revista electrónica de la Generalitat.",
+      "D": "Pantallas interactivas de las oficinas PROP."
+    },
+    "respuesta_correcta": "B",
+    "explicacion": "Respuesta correcta según la plantilla oficial: opción B.",
+    "tema_numero": 20,
+    "fuente_oficial": "https://dogv.gva.es/datos/2025/02/28/pdf/2025_3723_es.pdf"
+  },
+  {
+    "numero": 61,
+    "pregunta": "El artículo 6.4 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, establece las tipologías de poderes inscribibles en los registros electrónicos generales y particulares de apoderamientos. ¿Cuál de estas NO es una de ellas?",
+    "opciones": {
+      "A": "Un poder para que el apoderado pueda actuar en nombre del poderdante únicamente para la realización de determinados trámites especificados en el poder.",
+      "B": "Un poder para que el apoderado pueda actuar en nombre del poderdante en cualquier actuación administrativa ante una Administración u Organismo concreto.",
+      "C": "Un poder general para que el apoderado pueda actuar en nombre del poderdante sin capacidad de obrar ante una Administración u Organismo concreto.",
+      "D": "Un poder general para que el apoderado pueda actuar en nombre del poderdante en cualquier actuación administrativa y ante cualquier Administración."
+    },
+    "respuesta_correcta": "C",
+    "explicacion": "Respuesta correcta según la plantilla oficial: opción C.",
+    "tema_numero": 11,
+    "fuente_oficial": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565"
+  },
+  {
+    "numero": 62,
+    "pregunta": "Según la Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, el expediente de contratación se aprobará por:",
+    "opciones": {
+      "A": "El responsable del contrato.",
+      "B": "El órgano de contratación.",
+      "C": "El órgano superior jerárquico.",
+      "D": "El órgano interventor. Cuestionario 1 12 / 16"
+    },
+    "respuesta_correcta": "B",
+    "explicacion": "Respuesta correcta según la plantilla oficial: opción B.",
+    "tema_numero": 14,
+    "fuente_oficial": "https://www.boe.es/buscar/act.php?id=BOE-A-2017-12902"
+  },
+  {
+    "numero": 63,
+    "pregunta": "Señale la opción INCORRECTA. Según la Orden 19/2013, de 3 de diciembre, de la Conselleria de Hacienda y Administración Pública, por la que se establece las normas sobre el uso seguro de medios tecnológicos en la Administración de la Generalitat, los dispositivos de almacenamiento removibles autorizados serán:",
+    "opciones": {
+      "A": "Los proporcionados por la Administración de la Generalitat.",
+      "B": "Conformes a las normas de seguridad de la organización.",
+      "C": "Destinados a un uso exclusivamente profesional.",
+      "D": "Utilizados como herramienta de almacenamiento, y no como herramienta de transporte de ficheros."
+    },
+    "respuesta_correcta": "D",
+    "explicacion": "Respuesta correcta según la plantilla oficial: opción D.",
+    "tema_numero": 24,
+    "fuente_oficial": "https://dogv.gva.es/datos/2013/12/10/pdf/2013_11769.pdf"
+  },
+  {
+    "numero": 64,
+    "pregunta": "¿En qué pestaña del menú principal de Word está la opción de Marcas de agua?",
+    "opciones": {
+      "A": "Insertar.",
+      "B": "Opciones.",
+      "C": "Inicio.",
+      "D": "Diseño."
+    },
+    "respuesta_correcta": "D",
+    "explicacion": "Respuesta correcta según la plantilla oficial: opción D.",
+    "tema_numero": 23,
+    "fuente_oficial": "https://support.microsoft.com/es-es/office"
+  },
+  {
+    "numero": 65,
+    "pregunta": "Según el artículo 53 de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, los interesados tienen derecho a:",
+    "opciones": {
+      "A": "Conocer, en cualquier momento, la resolución de los procedimientos en los que tengan la condición de interesados.",
+      "B": "Ser jurídicamente asistidos por el personal funcionario cuando lo consideren conveniente en defensa de sus intereses.",
+      "C": "Identificar a las autoridades y al personal al servicio de las Administraciones Públicas bajo cuya responsabilidad se tramiten los procedimientos.",
+      "D": "No presentar documentos exigidos por las normas aplicables al procedimiento de que se trate, cuando hayan sido elaborados por ellos."
+    },
+    "respuesta_correcta": "C",
+    "explicacion": "Respuesta correcta según la plantilla oficial: opción C.",
+    "tema_numero": 11,
+    "fuente_oficial": "https://www.boe.es/buscar/act.php?id=BOE-A-2015-10565"
+  },
+  {
+    "numero": 66,
+    "pregunta": "El artículo 28 de la Constitución prevé que la ley que regule el derecho a la huelga establecerá las garantías precisas para:",
+    "opciones": {
+      "A": "Asegurar el orden público.",
+      "B": "La continuidad de los servicios públicos.",
+      "C": "El mantenimiento de los servicios esenciales de la comunidad.",
+      "D": "La defensa de la productividad en la economía de mercado."
+    },
+    "respuesta_correcta": "C",
+    "explicacion": "Respuesta correcta según la plantilla oficial: opción C.",
+    "tema_numero": 1,
+    "fuente_oficial": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229"
+  },
+  {
+    "numero": 67,
+    "pregunta": "Según el Tratado de Funcionamiento de la Unión Europea, las directivas:",
+    "opciones": {
+      "A": "Se adoptan conjuntamente por el Parlamento Europeo y la Comisión, a propuesta del Consejo.",
+      "B": "Obligan en cuanto al resultado que deba conseguirse.",
+      "C": "Se adoptan conjuntamente por el Parlamento Europeo y los Estados miembros, a propuesta del Consejo.",
+      "D": "Tendrán alcance general."
+    },
+    "respuesta_correcta": "B",
+    "explicacion": "Respuesta correcta según la plantilla oficial: opción B.",
+    "tema_numero": 7,
+    "fuente_oficial": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:12012E/TXT"
+  },
+  {
+    "numero": 68,
+    "pregunta": "Según la Ley 19/2013, de 9 de diciembre, de transparencia, acceso a la información pública y buen gobierno, se inadmitirán a trámite, mediante resolución motivada, las solicitudes de acceso a la información:",
+    "opciones": {
+      "A": "Cuyo volumen exceda la capacidad de almacenamiento de la carpeta ciudadana.",
+      "B": "Que sean manifiestamente recreativas o tengan un carácter invasivo.",
+      "C": "Relativas a información para cuya divulgación sea necesaria una acción previa de reelaboración.",
+      "D": "Que no expongan los motivos de la solicitud. Cuestionario 1 13 / 16"
+    },
+    "respuesta_correcta": "C",
+    "explicacion": "Respuesta correcta según la plantilla oficial: opción C.",
+    "tema_numero": 9,
+    "fuente_oficial": "https://www.boe.es/buscar/act.php?id=BOE-A-2013-12887"
+  },
+  {
+    "numero": 69,
+    "pregunta": "Según la Ley Orgánica 3/2007, de 22 de marzo, para la igualdad efectiva de mujeres y hombres, los actos y las cláusulas de los negocios jurídicos que constituyan o causen discriminación por razón de sexo:",
+    "opciones": {
+      "A": "Se considerarán anulables.",
+      "B": "Darán lugar a responsabilidad.",
+      "C": "Constituirán delito.",
+      "D": "Se corregirán mediante un sistema disuasorio de infracciones."
+    },
+    "respuesta_correcta": "B",
+    "explicacion": "Respuesta correcta según la plantilla oficial: opción B.",
+    "tema_numero": 8,
+    "fuente_oficial": "https://www.boe.es/buscar/act.php?id=BOE-A-2007-6115"
+  },
+  {
+    "numero": 70,
+    "pregunta": "Según el Tratado de Funcionamiento de la Unión Europea, NO es un acto jurídico de la Unión:",
+    "opciones": {
+      "A": "La Orientación.",
+      "B": "La Recomendación.",
+      "C": "La Decisión.",
+      "D": "El Dictamen."
+    },
+    "respuesta_correcta": "A",
+    "explicacion": "Respuesta correcta según la plantilla oficial: opción A.",
+    "tema_numero": 7,
+    "fuente_oficial": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:12012E/TXT"
+  },
+  {
+    "numero": 71,
+    "pregunta": "Según el Estatuto de Autonomía de la Comunitat Valenciana, la Generalitat tiene competencia exclusiva en materia de:",
+    "opciones": {
+      "A": "Alteraciones de los términos municipales y topónimos.",
+      "B": "Régimen minero y energético.",
+      "C": "Fondos europeo y estatal de garantía agraria en la Comunitat Valenciana.",
+      "D": "Gestión del catastro."
+    },
+    "respuesta_correcta": "A",
+    "explicacion": "Respuesta correcta según la plantilla oficial: opción A.",
+    "tema_numero": 4,
+    "fuente_oficial": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-6472"
+  },
+  {
+    "numero": 72,
+    "pregunta": "Según la Ley 4/2023, de 28 de febrero, para la igualdad real y efectiva de las personas trans y para la garantía de los derechos de las personas LGTBI, las Administraciones públicas competentes adoptarán las medidas necesarias para procurar que la documentación administrativa y los formularios sean adecuados:",
+    "opciones": {
+      "A": "A la diversidad familiar.",
+      "B": "A la actitud sexual.",
+      "C": "A la igualdad sexual.",
+      "D": "A la discriminación sexual."
+    },
+    "respuesta_correcta": "A",
+    "explicacion": "Respuesta correcta según la plantilla oficial: opción A.",
+    "tema_numero": 8,
+    "fuente_oficial": "https://www.boe.es/buscar/act.php?id=BOE-A-2023-5366"
+  },
+  {
+    "numero": 73,
+    "pregunta": "Según el artículo 60 de la Ley 5/1983, de 30 de diciembre, del Consell, la Administración Pública de la Generalitat se organiza y actúa:",
+    "opciones": {
+      "A": "Con personalidad jurídica única.",
+      "B": "Conforme a criterios de eficiencia, proximidad, jerarquía, descoordinación, oportunidad y equidad.",
+      "C": "Con sometimiento a los principios de mérito y capacidad.",
+      "D": "Dentro de la menor economía de recursos que permita la obtención de resultados."
+    },
+    "respuesta_correcta": "A",
+    "explicacion": "Respuesta correcta según la plantilla oficial: opción A.",
+    "tema_numero": 6,
+    "fuente_oficial": "https://dogv.gva.es/datos/1983/12/30/pdf/1983_803153.pdf"
+  },
+  {
+    "numero": 74,
+    "pregunta": "Según el artículo 46 de la Ley 5/1983, de 30 de diciembre, del Consell, la responsabilidad del Consell es exigible ante Les Corts:",
+    "opciones": {
+      "A": "En el debate anual sobre el estado de la Comunitat Valenciana.",
+      "B": "Mediante la acción de responsabilidad parlamentaria.",
+      "C": "En ningún caso, pues solo le es exigible al President.",
+      "D": "Por medio de la cuestión de confianza y de la moción de censura."
+    },
+    "respuesta_correcta": "D",
+    "explicacion": "Respuesta correcta según la plantilla oficial: opción D.",
+    "tema_numero": 6,
+    "fuente_oficial": "https://dogv.gva.es/datos/1983/12/30/pdf/1983_803153.pdf"
+  },
+  {
+    "numero": 75,
+    "pregunta": "Según la Constitución, la responsabilidad criminal del Presidente del Gobierno será exigible:",
+    "opciones": {
+      "A": "Sólo por delito de traición.",
+      "B": "Sólo por delitos contra la seguridad del Estado cometidos en el ejercicio de sus funciones.",
+      "C": "Ante la Sala de lo Penal del Tribunal Supremo.",
+      "D": "Ante el Tribunal Constitucional. Cuestionario 1 14 / 16"
+    },
+    "respuesta_correcta": "C",
+    "explicacion": "Respuesta correcta según la plantilla oficial: opción C.",
+    "tema_numero": 3,
+    "fuente_oficial": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229"
+  },
+  {
+    "numero": 76,
+    "pregunta": "Según el Tratado de la Unión Europea:",
+    "opciones": {
+      "A": "Las competencias de la Unión y su ejercicio se rigen por los principios de atribución, subsidiariedad y proporcionalidad.",
+      "B": "Los Estados miembros de la Unión adoptarán el euro como moneda de curso legal.",
+      "C": "Este tendrá valor jurídico superior al Tratado de Funcionamiento de la Unión Europea.",
+      "D": "Toda competencia no atribuida a los Estados miembros en los Tratados corresponde a la Unión."
+    },
+    "respuesta_correcta": "A",
+    "explicacion": "Respuesta correcta según la plantilla oficial: opción A.",
+    "tema_numero": 7,
+    "fuente_oficial": "https://eur-lex.europa.eu/legal-content/ES/TXT/?uri=CELEX:12012E/TXT"
+  },
+  {
+    "numero": 77,
+    "pregunta": "La violencia de género a que se refiere la Ley Orgánica 1/2004, de 28 de diciembre, de Medidas de Protección Integral contra la Violencia de Género, NO comprende:",
+    "opciones": {
+      "A": "La enemistad manifiesta.",
+      "B": "Las amenazas.",
+      "C": "La privación arbitraria de libertad.",
+      "D": "La violencia psicológica."
+    },
+    "respuesta_correcta": "A",
+    "explicacion": "Respuesta correcta según la plantilla oficial: opción A.",
+    "tema_numero": 8,
+    "fuente_oficial": "https://www.boe.es/buscar/act.php?id=BOE-A-2004-21760"
+  },
+  {
+    "numero": 78,
+    "pregunta": "Según el artículo 82 de la Constitución, ¿cómo deberá otorgarse la delegación legislativa cuando su objeto sea la formación de un texto articulado?",
+    "opciones": {
+      "A": "Mediante una ley básica.",
+      "B": "Mediante una ley de bases.",
+      "C": "Mediante una ley marco de delegación.",
+      "D": "Mediante una ley orgánica."
+    },
+    "respuesta_correcta": "B",
+    "explicacion": "Respuesta correcta según la plantilla oficial: opción B.",
+    "tema_numero": 2,
+    "fuente_oficial": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229"
+  },
+  {
+    "numero": 79,
+    "pregunta": "Según la Constitución, el ejercicio de la potestad jurisdiccional corresponde exclusivamente a:",
+    "opciones": {
+      "A": "Los Juzgados y Tribunales determinados por las leyes.",
+      "B": "La Administración Pública dependiente del Gobierno.",
+      "C": "El Consejo General del Poder Judicial.",
+      "D": "Funcionarios públicos integrados en la Administración y sometidos a la Ley y al Derecho."
+    },
+    "respuesta_correcta": "A",
+    "explicacion": "Respuesta correcta según la plantilla oficial: opción A.",
+    "tema_numero": 3,
+    "fuente_oficial": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229"
+  },
+  {
+    "numero": 80,
+    "pregunta": "Según la Constitución, el planteamiento de la cuestión de confianza corresponde:",
+    "opciones": {
+      "A": "A una décima parte del Congreso o del Senado.",
+      "B": "Al Congreso de los Diputados, por mayoría simple.",
+      "C": "Al Gobierno.",
+      "D": "Al Presidente del Gobierno, previa deliberación del Consejo de Ministros."
+    },
+    "respuesta_correcta": "D",
+    "explicacion": "Respuesta correcta según la plantilla oficial: opción D.",
+    "tema_numero": 2,
+    "fuente_oficial": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229"
+  },
+  {
+    "numero": 81,
+    "pregunta": "Según la Constitución, ¿a qué órgano le corresponde asumir las funciones que les corresponden a las Cámaras cuando hubiere expirado su mandato y hasta la constitución de nuevas Cortes Generales?",
+    "opciones": {
+      "A": "A la Comisión Permanente de las Cortes Generales.",
+      "B": "A la Diputación Permanente de cada Cámara.",
+      "C": "Al Gobierno.",
+      "D": "A ninguno."
+    },
+    "respuesta_correcta": "B",
+    "explicacion": "Respuesta correcta según la plantilla oficial: opción B.",
+    "tema_numero": 2,
+    "fuente_oficial": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229"
+  },
+  {
+    "numero": 82,
+    "pregunta": "¿Cuál de estos NO es un principio de acción preventiva, según el artículo 15.1 de la Ley 31/1995, de 8 de noviembre, de Prevención de Riesgos Laborales?",
+    "opciones": {
+      "A": "Tener en cuenta la evolución de la técnica.",
+      "B": "Evaluar la salud de los trabajadores con carácter previo.",
+      "C": "Sustituir lo peligroso por lo que entrañe poco o ningún peligro.",
+      "D": "Adoptar medidas que antepongan la protección colectiva a la individual."
+    },
+    "respuesta_correcta": "B",
+    "explicacion": "Respuesta correcta según la plantilla oficial: opción B.",
+    "tema_numero": 10,
+    "fuente_oficial": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292"
+  },
+  {
+    "numero": 83,
+    "pregunta": "Según la Ley 9/2003, de 2 de abril, de la Generalitat, para la Igualdad entre Mujeres y Hombres:",
+    "opciones": {
+      "A": "Toda desigualdad es constitutiva de discriminación.",
+      "B": "Las distintas administraciones públicas se abstendrán de adoptar medidas de acción positiva.",
+      "C": "Son contrarios al ordenamiento jurídico los comportamientos privados que sean discriminatorios.",
+      "D": "Los proyectos normativos incorporarán un informe de neutralidad por razón de género. Cuestionario 1 15 / 16"
+    },
+    "respuesta_correcta": "C",
+    "explicacion": "Respuesta correcta según la plantilla oficial: opción C.",
+    "tema_numero": 8,
+    "fuente_oficial": "https://dogv.gva.es/datos/2003/04/04/pdf/2003_3695.pdf"
+  },
+  {
+    "numero": 84,
+    "pregunta": "Según el artículo 88 de la Constitución, los proyectos de ley serán aprobados:",
+    "opciones": {
+      "A": "En Consejo de Ministros.",
+      "B": "Por el Congreso de los Diputados y por el Senado.",
+      "C": "Por las Cortes Generales.",
+      "D": "Por la Mesa del Congreso de los Diputados."
+    },
+    "respuesta_correcta": "A",
+    "explicacion": "Respuesta correcta según la plantilla oficial: opción A.",
+    "tema_numero": 2,
+    "fuente_oficial": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229"
+  },
+  {
+    "numero": 85,
+    "pregunta": "Según la Ley 5/1983, de 30 de diciembre, del Consell, compete al Consell:",
+    "opciones": {
+      "A": "Elegir al President de la Generalitat.",
+      "B": "Aprobar el presupuesto de la Generalitat.",
+      "C": "Ejercer la potestad parlamentaria.",
+      "D": "Dictar decretos legislativos."
+    },
+    "respuesta_correcta": "D",
+    "explicacion": "Respuesta correcta según la plantilla oficial: opción D.",
+    "tema_numero": 6,
+    "fuente_oficial": "https://dogv.gva.es/datos/1983/12/30/pdf/1983_803153.pdf"
+  },
+  {
+    "numero": 86,
+    "pregunta": "Según el artículo 137 de la Constitución, el Estado se organiza territorialmente en:",
+    "opciones": {
+      "A": "Diputaciones provinciales y Comunidades Autónomas.",
+      "B": "Delegaciones provinciales.",
+      "C": "Gobiernos Civiles, Ayuntamientos y Comunidades Autónomas.",
+      "D": "Municipios, provincias y las comunidades autónomas que se constituyan."
+    },
+    "respuesta_correcta": "D",
+    "explicacion": "Respuesta correcta según la plantilla oficial: opción D.",
+    "tema_numero": 1,
+    "fuente_oficial": "https://www.boe.es/buscar/act.php?id=BOE-A-1978-31229"
+  },
+  {
+    "numero": 87,
+    "pregunta": "¿Cuál de estas normas es consecuencia del ejercicio de la potestad reglamentaria, según la Ley 5/1983, de 30 de diciembre, del Consell?",
+    "opciones": {
+      "A": "Decreto-ley.",
+      "B": "Decreto del President.",
+      "C": "Decreto legislativo.",
+      "D": "Decreto de Conselleria."
+    },
+    "respuesta_correcta": "B",
+    "explicacion": "Respuesta correcta según la plantilla oficial: opción B.",
+    "tema_numero": 6,
+    "fuente_oficial": "https://dogv.gva.es/datos/1983/12/30/pdf/1983_803153.pdf"
+  },
+  {
+    "numero": 88,
+    "pregunta": "¿Cuál de las siguientes NO es una institución de la Generalitat, según el Estatuto de Autonomía de la Comunitat Valenciana?",
+    "opciones": {
+      "A": "El President.",
+      "B": "El Tribunal de las Aguas de la Vega de Valencia.",
+      "C": "El Comité Econòmic i Social.",
+      "D": "El Consell Valencià de Cultura."
+    },
+    "respuesta_correcta": "B",
+    "explicacion": "Respuesta correcta según la plantilla oficial: opción B.",
+    "tema_numero": 4,
+    "fuente_oficial": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-6472"
+  },
+  {
+    "numero": 89,
+    "pregunta": "Según el Estatuto de Autonomía de la Comunitat Valenciana, el President de la Generalitat:",
+    "opciones": {
+      "A": "Responde políticamente ante el Consell.",
+      "B": "También lo es de Les Corts.",
+      "C": "Podrá ordenar mediante Decreto la disolución de Les Corts, excepto cuando se encuentre en tramitación una cuestión de confianza.",
+      "D": "Coordina las funciones del Consell."
+    },
+    "respuesta_correcta": "D",
+    "explicacion": "Respuesta correcta según la plantilla oficial: opción D.",
+    "tema_numero": 4,
+    "fuente_oficial": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-6472"
+  },
+  {
+    "numero": 90,
+    "pregunta": "¿Cuál de estos NO es un nivel en el que se estructura la organización de las Consellerias, según la Ley 5/1983, de 30 de diciembre, del Consell?",
+    "opciones": {
+      "A": "Órganos inferiores.",
+      "B": "Órganos superiores.",
+      "C": "Nivel directivo.",
+      "D": "Nivel administrativo."
+    },
+    "respuesta_correcta": "A",
+    "explicacion": "Respuesta correcta según la plantilla oficial: opción A.",
+    "tema_numero": 6,
+    "fuente_oficial": "https://dogv.gva.es/datos/1983/12/30/pdf/1983_803153.pdf"
+  },
+  {
+    "numero": 91,
+    "pregunta": "Entre los derechos de las personas recogidos en la Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales, está el derecho:",
+    "opciones": {
+      "A": "A la reversión del tratamiento.",
+      "B": "A la extensión del tratamiento.",
+      "C": "A la trazabilidad.",
+      "D": "A la portabilidad. Cuestionario 1 16 / 16"
+    },
+    "respuesta_correcta": "D",
+    "explicacion": "Respuesta correcta según la plantilla oficial: opción D.",
+    "tema_numero": 9,
+    "fuente_oficial": "https://www.boe.es/buscar/act.php?id=BOE-A-2018-16673"
+  },
+  {
+    "numero": 92,
+    "pregunta": "La Ley 31/1995, de 8 de noviembre, de Prevención de Riesgos Laborales, define «daños derivados del trabajo» como:",
+    "opciones": {
+      "A": "La exposición a agentes susceptibles de causar daños graves a la salud de los trabajadores.",
+      "B": "Aquellos que, en ausencia de medidas preventivas específicas, originen riesgos para la seguridad y la salud de los trabajadores que los desarrollan o utilizan.",
+      "C": "El que resulte probable racionalmente que se materialice en un futuro inmediato y pueda suponer un daño grave para la salud de los trabajadores.",
+      "D": "Las enfermedades, patologías o lesiones sufridas con motivo u ocasión del trabajo."
+    },
+    "respuesta_correcta": "D",
+    "explicacion": "Respuesta correcta según la plantilla oficial: opción D.",
+    "tema_numero": 10,
+    "fuente_oficial": "https://www.boe.es/buscar/act.php?id=BOE-A-1995-24292"
+  },
+  {
+    "numero": 93,
+    "pregunta": "Según el artículo 3 del Estatuto de Autonomía de la Comunitat Valenciana, gozan de la condición política de valencianos:",
+    "opciones": {
+      "A": "Todas las personas nacidas en la Comunitat Valenciana.",
+      "B": "Todos los españoles titulares de algún bien inmueble radicado en la Comunitat Valenciana.",
+      "C": "Todos los ciudadanos españoles que tengan o adquieran vecindad administrativa en cualquiera de los municipios de la Comunitat Valenciana.",
+      "D": "Toda persona que participe, colabore y comparta la vida social y cultural del pueblo valenciano."
+    },
+    "respuesta_correcta": "C",
+    "explicacion": "Respuesta correcta según la plantilla oficial: opción C.",
+    "tema_numero": 4,
+    "fuente_oficial": "https://www.boe.es/buscar/act.php?id=BOE-A-2006-6472"
+  },
+  {
+    "numero": 94,
+    "pregunta": "Según la Ley 5/1983, de 30 de diciembre, del Consell, el President de la Generalitat:",
+    "opciones": {
+      "A": "No puede compatibilizar su cargo con ninguna actividad profesional o mercantil.",
+      "B": "Puede dictar decretos-leyes.",
+      "C": "Goza del tratamiento de muy notable señor o señora.",
+      "D": "Cesa en caso de aprobación de una cuestión de confianza."
+    },
+    "respuesta_correcta": "A",
+    "explicacion": "Respuesta correcta según la plantilla oficial: opción A.",
+    "tema_numero": 5,
+    "fuente_oficial": "https://dogv.gva.es/datos/1983/12/30/pdf/1983_803153.pdf"
+  },
+  {
+    "numero": 95,
+    "pregunta": "Según la Ley 19/2013, de 9 de diciembre, de transparencia, acceso a la información pública y buen gobierno, el derecho de acceso podrá ser limitado cuando acceder a la información suponga un perjuicio para:",
+    "opciones": {
+      "A": "La imagen pública de la Administración.",
+      "B": "La eficacia en la prestación de los servicios públicos.",
+      "C": "Los intereses económicos y comerciales.",
+      "D": "Los grupos de interés. CONVOCATÒRIA PROVES SELECTIVES D’ACCÉS AL COS AUXILIAR, C2-01, COS GENERAL TORN LLIURE CONVOCATÒRIA 70/26 QÜESTIONARI 1 EXERCICI ÚNIC TEMPS DE REALITZACIÓ: 2 hores (120 minuts) Qüestionari 1 2 / 16"
+    },
+    "respuesta_correcta": "C",
+    "explicacion": "Respuesta correcta según la plantilla oficial: opción C.",
+    "tema_numero": 9,
+    "fuente_oficial": "https://www.boe.es/buscar/act.php?id=BOE-A-2013-12887"
+  }
+]

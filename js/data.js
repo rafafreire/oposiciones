@@ -27,3 +27,13 @@ const topics=[
 {n:23,b:'especial',title:'Word, Excel e inteligencia artificial de usuario',detail:'Documentos, formato, tablas e impresión; hojas, fórmulas, ordenación y filtros; uso de IA con revisión humana.',src:['program'],qs:[Q('En Excel, ¿qué identifica la intersección de una fila y una columna?',['Celda','Diapositiva','Carpeta'],0,'Una celda es la intersección de una fila y una columna.'),Q('¿Qué debe hacerse con un borrador creado con una herramienta de IA?',['Revisarlo, validarlo y ajustarlo','Publicarlo sin leer','Considerarlo automáticamente correcto'],0,'El temario exige revisión, validación y ajuste por la persona usuaria.')]},
 {n:24,b:'especial',title:'Seguridad digital y uso responsable de la IA',detail:'Orden 19/2013: medios tecnológicos y glosario; uso responsable de herramientas de inteligencia artificial.',src:['sec','program'],qs:[Q('¿Qué principio debe guiar el uso de herramientas de IA?',['Uso responsable','Compartir datos sensibles sin comprobar','Delegar toda decisión sin revisión'],0,'El programa incluye expresamente el uso responsable de herramientas de IA.'),Q('¿Qué conviene comprobar antes de compartir datos con una herramienta digital?',['Que su uso respeta las reglas de seguridad y protección de datos','Que los datos se publiquen','Que se envíen también las contraseñas'],0,'La seguridad exige proteger la información y evitar compartir credenciales o datos sin autorización.')]}
 ];
+
+window.oppositionConfig={
+  examYears:['2018','2021','2022','2023','2026'],
+  examDirectory:'OPOSICIONES/AUX ADM GVA/EXAMENES',
+  examQuestionDirectory:'OPOSICIONES/AUX ADM GVA/EXAMENES/JSON',
+  examPrefix:'EXAMEN_AUXADMGVA_',
+  examPdfPrefix:'EXAMEN_AUXADMGVA_',
+  examPdfSuffix:'_L.pdf',
+  progressKey:'opogva-progress-v2'
+};

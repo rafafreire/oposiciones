@@ -107,8 +107,8 @@ function finishTestAttempt(){
 
 function beginTest(){const pick=$('#test-topic').value;if(pick.startsWith('exam-'))return beginPastExam(pick.slice(5),'#quiz-area',$('#test-size').value,'#quiz-source');let pool=topics.filter(t=>pick==='all'||t.n===Number(pick)).flatMap(t=>t.qs.map((q,i)=>({id:`${t.n}-${i}`,n:t.n,title:t.title,q:q.q,opts:q.opts,correct:q.correct,why:q.why,source:sourceList(t)[0]})));pool.sort(()=>Math.random()-.5);const size=$('#test-size').value;questions=pool.slice(0,size==='all'?pool.length:Number(size));idx=0;session={right:0,wrong:0};$('#exam-area').innerHTML='';$('#exam-source').innerHTML='';$('#quiz-source').innerHTML='';const scope=pick==='all'?'Todos los temas':`Tema ${pick}`;startTestAttempt('Test',scope,questions.map(q=>q.n));renderQuestion()}
 const examPdf=CONFIG.examYears
- ?Object.fromEntries(CONFIG.examYears.map(year=>[year,`${CONFIG.examPrefix}${year}.pdf`]))
- :{2018:'EXAMEN_AUXADMGVA_2018_L.pdf',2021:'EXAMEN_AUXADMGVA_2021_L.pdf',2022:'EXAMEN_AUXADMGVA_2022_L.pdf',2023:'EXAMEN_AUXADMGVA_2023_L.pdf'};
+ ?Object.fromEntries(CONFIG.examYears.map(year=>[year,`${CONFIG.examPdfPrefix||CONFIG.examPrefix}${year}${CONFIG.examPdfSuffix||'.pdf'}`]))
+ :{2018:'EXAMEN_AUXADMGVA_2018_L.pdf',2021:'EXAMEN_AUXADMGVA_2021_L.pdf',2022:'EXAMEN_AUXADMGVA_2022_L.pdf',2023:'EXAMEN_AUXADMGVA_2023_L.pdf',2026:'EXAMEN_AUXADMGVA_2026_L.pdf'};
 function questionReferences(q){const topic=q.topicNumber?`<a class="material-link" href="#tema-${String(q.topicNumber).padStart(2,'0')}" data-topic-link="${q.topicNumber}">Consultar Tema ${String(q.topicNumber).padStart(2,'0')} en el temario</a>`:'';const official=q.officialSource?`<a class="material-link" href="${q.officialSource}" target="_blank" rel="noopener">Abrir norma oficial \u2197</a>`:'';return `<div class="answer-references">${topic}${official}</div>`}
 async function beginPastExam(year=$('#exam-year').value,target='#exam-area',sizeValue=$('#exam-size').value,sourceSelector='#exam-source'){
  const years=String(year)==='all'?Object.keys(examPdf):[String(year)],letters=['A','B','C','D'];
@@ -120,7 +120,7 @@ async function beginPastExam(year=$('#exam-year').value,target='#exam-area',size
    const response=await fetch(new URL(path,location.href),{cache:'no-store'});
    if(!response.ok)throw new Error(`No se pudo cargar el examen ${examYear}`);
    const records=await response.json();
-   return records.map(item=>({number:item.numero,question:item.pregunta||item.enunciado,options:item.opciones,correct:item.respuesta_correcta,explanation:item.explicacion}));
+   return records.map(item=>({number:item.numero,question:item.pregunta||item.enunciado,options:item.opciones,correct:item.respuesta_correcta,explanation:item.explicacion,topicNumber:item.tema_numero||item.topicNumber||null,officialSource:item.fuente_oficial||item.officialSource||null}));
   }));
  }catch(error){
   $(target).innerHTML=`<div class="panel">No se pudieron cargar los exámenes oficiales: ${escapeHtml(error.message)}</div>`;
@@ -264,6 +264,28 @@ window.getStudyArticleText = function(topicNumber, reference) {
   return bodies.join('\n\n');
 };
 
+function auxGva2026QuestionRecords(records){
+  return records.map(item=>({
+    tema_numero:Number(item.tema_numero),
+    anio:2026,
+    examen_origen:'EXAMEN_AUXADMGVA_2026',
+    numero_original:item.numero,
+    enunciado:item.pregunta,
+    opciones:item.opciones,
+    respuesta_correcta:item.respuesta_correcta,
+    explicacion:item.explicacion,
+    fuente_oficial:item.fuente_oficial
+  }));
+}
+function addAuxGva2026Questions(temas,records){
+  const questions=auxGva2026QuestionRecords(records);
+  temas.forEach(topic=>{
+    const additional=questions.filter(question=>question.tema_numero===Number(topic.tema_numero));
+    topic.preguntas=[...(topic.preguntas||[]),...additional];
+    topic.numero_preguntas=topic.preguntas.length;
+  });
+  return questions;
+}
 function openTopicQuestions(number) {
   const popup = window.open('', '_blank');
   if (!popup) return;
@@ -356,15 +378,28 @@ function openTopicQuestions(number) {
     popup.document.addEventListener('keydown',event=>{if(event.key==='Escape')hideTooltip(true)});
     return;
   }
-  fetch(new URL('OPOSICIONES/AUX ADM GVA/EXAMENES/banco_agrupado_por_temario.json', location.href), {cache:'no-store'})
-    .then(response => { if (!response.ok) throw new Error('No se pudo cargar el banco'); return response.json(); })
-    .then(bank => {
+  Promise.all([
+    fetch(new URL('OPOSICIONES/AUX ADM GVA/EXAMENES/banco_agrupado_por_temario.json', location.href), {cache:'no-store'}),
+    fetch(new URL('OPOSICIONES/AUX ADM GVA/EXAMENES/JSON/EXAMEN_AUXADMGVA_2026.json', location.href), {cache:'no-store'})
+  ])
+    .then(async([bankResponse,examResponse])=>{
+      if(!bankResponse.ok)throw new Error('No se pudo cargar el banco de preguntas.');
+      if(!examResponse.ok)throw new Error('No se pudieron cargar las preguntas del examen 2026.');
+      const [bank,examQuestions]=await Promise.all([bankResponse.json(),examResponse.json()]);
+      if(Array.isArray(bank.temas))addAuxGva2026Questions(bank.temas,examQuestions);
+      return {bank,examQuestions};
+    })
+    .then(({bank,examQuestions}) => {
       const group = Array.isArray(bank.temas) ? bank.temas.find(item => Number(item.tema_numero) === number) : null;
-      const questions = group?.preguntas || (Array.isArray(bank) ? bank.filter(item => Number(item.tema_numero) === number) : []);
+      const legacyQuestions = group?.preguntas || (Array.isArray(bank) ? bank.filter(item => Number(item.tema_numero) === number) : []);
+      const questions = Array.isArray(bank.temas)
+        ? legacyQuestions
+        : [...legacyQuestions,...auxGva2026QuestionRecords(examQuestions).filter(item=>item.tema_numero===number)];
+      const addedCount=questions.filter(question=>Number(question.anio)===2026).length;
       const status = popup.document.querySelector('#status');
       const container = popup.document.querySelector('#questions');
       if (!status || !container) return;
-      status.textContent = `${questions.length} pregunta${questions.length === 1 ? '' : 's'} ordenadas por norma y art\u00EDculo`;
+      status.textContent = `${questions.length} pregunta${questions.length === 1 ? '' : 's'} · ${addedCount} del examen 2026 incluidas`;
       if (!questions.length) {
         container.innerHTML = '<p class="empty">Todav\u00EDa no hay preguntas asignadas a este tema en el banco.</p>';
         return;
@@ -376,7 +411,8 @@ function openTopicQuestions(number) {
         const reference = question.referencia_tematica ? (question.referencia_tematica_tipo === 'articulo'
           ? `<button type="button" class="study-reference" data-study-article="${number}" data-reference="${escape(question.referencia_tematica)}" aria-haspopup="true"><strong>Art\u00EDculo para estudiar:</strong> ${escape(question.referencia_tematica)}<small>Pasa el cursor para leerlo</small></button>`
           : `<div class="study-reference"><strong>Apartado para estudiar:</strong> ${escape(question.referencia_tematica)}</div>`) : '';
-        return `<article class="question"><div class="meta">${escape(question.anio || '')} \u00B7 ${escape(question.examen_origen || '')} \u00B7 Pregunta ${escape(question.numero_original || index + 1)}</div><h2>${escape(question.enunciado || 'Enunciado no disponible')}</h2><ul class="options">${options}</ul>${reference}<details class="answer"><summary>Ver respuesta y explicaci\u00F3n</summary><p><strong>Respuesta correcta: ${answer}</strong></p>${explanation}</details></article>`;
+        const officialSource=question.fuente_oficial?`<a class="study-reference" href="${escape(question.fuente_oficial)}" target="_blank" rel="noopener"><strong>Fuente oficial</strong>Consulta la norma vinculada ↗</a>`:'';
+        return `<article class="question"><div class="meta">${escape(question.anio || '')} \u00B7 ${escape(question.examen_origen || '')} \u00B7 Pregunta ${escape(question.numero_original || index + 1)}</div><h2>${escape(question.enunciado || 'Enunciado no disponible')}</h2><ul class="options">${options}</ul>${reference}${officialSource}<details class="answer"><summary>Ver respuesta y explicaci\u00F3n</summary><p><strong>Respuesta correcta: ${answer}</strong></p>${explanation}</details></article>`;
       }).join('');
       const tooltip = popup.document.createElement('aside');
       tooltip.className = 'article-tooltip';
@@ -429,11 +465,11 @@ function openTopicQuestions(number) {
         }
       });
     })
-    .catch(() => {
-      const status = popup.document.querySelector('#status');
-      const container = popup.document.querySelector('#questions');
-      if (status) status.textContent = 'No se pudo cargar el banco de preguntas.';
-      if (container) container.innerHTML = '<p class="empty">Abre la aplicaci\u00F3n desde su servidor o GitHub Pages para acceder al archivo JSON.</p>';
+    .catch(error=>{
+      console.error('No se pudieron cargar las preguntas del tema.',error);
+      const status=popup.document.querySelector('#status'),container=popup.document.querySelector('#questions');
+      if(status)status.textContent='No se pudieron cargar las preguntas.';
+      if(container)container.innerHTML=`<p class="empty">${escape(error.message)} Abre la aplicación desde su servidor o GitHub Pages para acceder al banco.</p>`;
     });
 }
 
@@ -489,8 +525,18 @@ function exportQuestionBank(format, scope='all', topicNumber=null, statusNode=nu
     printWindow.document.close();
   }
   if(status)status.textContent='Preparando preguntas...';
-  return fetch(new URL('OPOSICIONES/AUX ADM GVA/EXAMENES/banco_agrupado_por_temario.json',location.href),{cache:'no-store'})
-    .then(response=>{if(!response.ok)throw new Error('No se pudo cargar el banco de preguntas.');return response.json()})
+  return Promise.all([
+    fetch(new URL('OPOSICIONES/AUX ADM GVA/EXAMENES/banco_agrupado_por_temario.json',location.href),{cache:'no-store'}),
+    fetch(new URL('OPOSICIONES/AUX ADM GVA/EXAMENES/JSON/EXAMEN_AUXADMGVA_2026.json',location.href),{cache:'no-store'})
+  ])
+    .then(async([bankResponse,examResponse])=>{
+      if(!bankResponse.ok)throw new Error('No se pudo cargar el banco de preguntas.');
+      if(!examResponse.ok)throw new Error('No se pudieron cargar las preguntas del examen 2026.');
+      const [bank,examQuestions]=await Promise.all([bankResponse.json(),examResponse.json()]);
+      if(!Array.isArray(bank.temas))throw new Error('El banco de preguntas no contiene temas.');
+      addAuxGva2026Questions(bank.temas,examQuestions);
+      return bank;
+    })
     .then(bank=>{
       const selectedTopics=scope==='topic'?(bank.temas||[]).filter(topic=>Number(topic.tema_numero)===Number(topicNumber)):(bank.temas||[]);
       const records=selectedTopics.flatMap(topic=>(topic.preguntas||[]).map(question=>({topic,question,articleText:question.referencia_tematica_tipo==='articulo'?window.getStudyArticleText(topic.tema_numero,question.referencia_tematica):''})));
