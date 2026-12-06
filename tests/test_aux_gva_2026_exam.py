@@ -49,6 +49,19 @@ class AuxGva2026ExamTests(unittest.TestCase):
         self.assertIn("EXAMEN_AUXADMGVA_2026_L.pdf", app)
         self.assertIn("2026 · Convocatoria 70/26", html)
 
+    def test_quiz_supports_timing_marking_and_saved_resume(self):
+        app = (self.root / "js" / "app.js").read_text(encoding="utf-8")
+
+        self.assertIn("const EXAM_DURATION_MS=120*60*1000", app)
+        self.assertIn("function showResumePrompt()", app)
+        self.assertIn("function resumeActiveTest()", app)
+        self.assertIn("data-clock-available", app)
+        self.assertIn("data-clock-elapsed", app)
+        self.assertIn("data-clock-remaining", app)
+        self.assertIn("data-mark-question", app)
+        self.assertIn("markedQuestionIds", app)
+        self.assertIn("st.activeTest={attemptId:id,mode,scope,questions", app)
+
 
 if __name__ == "__main__":
     unittest.main()
