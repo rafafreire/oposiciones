@@ -4,8 +4,29 @@
   const PROGRESS_KEY = 'opogva-progress-tai-age-v1';
   const topics = DATA.blocks.flatMap(block => block.topics.map(topic => ({ ...topic, blockId: block.id, blockTitle: block.title })));
   let activeFilter = 'all';
+  let audioAvailable = new Set();
   let quiz = { questions: [], index: 0, right: 0, wrong: 0 };
   let officialBankPromise = null;
+
+  function topicAudioPath(number) {
+    return `assets/audio/tai-tema-${String(number).padStart(2, '0')}.mp3`;
+  }
+
+  async function refreshTaiAudioLibrary() {
+    try {
+      const response = await fetch(new URL('assets/audio/tai-manifest.json', location.href), { cache: 'no-store' });
+      if (!response.ok) throw new Error('No se pudo leer el manifiesto de audio TAI.');
+      const manifest = await response.json();
+      audioAvailable = new Set((Array.isArray(manifest.available) ? manifest.available : [])
+        .map(Number)
+        .filter(number => Number.isInteger(number) && number >= 1 && number <= 34));
+    } catch (error) {
+      audioAvailable = new Set();
+      console.error('No se pudo consultar la disponibilidad de los audios TAI.', error);
+    }
+    renderAudioList();
+    renderTopics(activeFilter);
+  }
 
   function officialExamPath(year) {
     return `OPOSICIONES/TAI AGE/EXAMENES/JSON/EXAMEN_TAIAGE_${year}.json`;
@@ -421,10 +442,56 @@
       })
       .then(markdown => {
         const sections = studySections(markdown, topic);
-        const content = sections.map((section, index) => `<article class="section"><span>${String(index + 1).padStart(2, '0')}</span><div><h2>${escapeHtml(section.title)}</h2>${mode === 'summary' && section.text.length ? `<p>${escapeHtml(section.text.join(' ').slice(0, 420))}</p>` : ''}</div></article>`).join('');
+        const routeParts = sections
+          .filter(section => !/^(?:fuentes?|actualizado|configurar|escuchar)$/i.test(section.title))
+          .slice(0, 8)
+          .map(section => section.title);
+        if (!routeParts.length) routeParts.push(topic.title);
+        const cards = sections.slice(0, 24).map((section, index) =>
+          `<article class="point"><span class="point-number">${String(index + 1).padStart(2, '0')}</span><div><h3>${escapeHtml(section.title)}</h3>${section.text.length ? `<p>${escapeHtml(section.text.join(' ').slice(0, 420))}</p>` : '<p>Consulta este apartado en el tema completo para ver el desarrollo.</p>'}</div></article>`
+        ).join('');
+        const mapGroups = sections.slice(0, 12);
+        const map = `<div class="map-center">${escapeHtml(topic.title)}</div><div class="map-branches">${mapGroups.map((section, index) =>
+          `<div class="map-node tone-${index % 5}"><strong>${escapeHtml(section.title)}</strong><small>${escapeHtml(section.text.join(' ').slice(0, 110) || 'Apartado del temario')}</small></div>`
+        ).join('')}</div>`;
+        const route = routeParts.map((title, index) =>
+          `<div class="route-step tone-${index % 5}"><span>${String(index + 1).padStart(2, '0')}</span><strong>${escapeHtml(title)}</strong></div>${index < routeParts.length - 1 ? '<span class="route-arrow" aria-hidden="true">↓</span>' : ''}`
+        ).join('');
+        const wrapSvg = (text, max = 74) => {
+          const words = String(text).split(/\s+/);
+          const lines = [];
+          let line = '';
+          words.forEach(word => {
+            if ((line + ' ' + word).trim().length > max && line) {
+              lines.push(line);
+              line = word;
+            } else {
+              line = (line + ' ' + word).trim();
+            }
+          });
+          if (line) lines.push(line);
+          return lines;
+        };
+        const svgRows = routeParts.map((title, index) => {
+          const y = 142 + index * 118;
+          const fills = ['#edf6ef', '#eff6fa', '#fff8e9', '#f6f2fa', '#eef7f5'];
+          const borders = ['#a8c9ad', '#aec5d5', '#dfc77e', '#c4b2d6', '#a8cdc2'];
+          const lines = wrapSvg(title, 80);
+          return `<rect x="40" y="${y}" width="840" height="86" rx="16" fill="${fills[index % 5]}" stroke="${borders[index % 5]}" stroke-width="2"/><circle cx="86" cy="${y + 43}" r="24" fill="#245f45"/><text x="86" y="${y + 48}" text-anchor="middle" font-size="14" font-weight="700" fill="#fff">${String(index + 1).padStart(2, '0')}</text>${lines.slice(0, 3).map((line, lineIndex) => `<text x="130" y="${y + 37 + lineIndex * 22}" font-size="18" font-weight="600" fill="#294b37">${escapeHtml(line)}</text>`).join('')}${index < routeParts.length - 1 ? `<path d="M460 ${y + 87} v24 m-7 -7 7 7 7 -7" fill="none" stroke="#6a9674" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>` : ''}`;
+        }).join('');
+        const infographic = `<svg xmlns="http://www.w3.org/2000/svg" width="920" height="${160 + routeParts.length * 118}" viewBox="0 0 920 ${160 + routeParts.length * 118}"><rect width="100%" height="100%" rx="20" fill="#f8faf6"/><text x="40" y="55" font-family="Arial,sans-serif" font-size="13" font-weight="700" letter-spacing="2" fill="#718879">MATERIALES VISUALES · TEMA ${String(topic.n).padStart(2, '0')}</text><text x="40" y="96" font-family="Arial,sans-serif" font-size="21" font-weight="700" fill="#173d2e">${escapeHtml(topic.title)}</text>${svgRows}</svg>`;
+        const sourceLinks = [...markdown.matchAll(/(?:^|\n)(?:[-*]\s*)?[^\n]*?\b(?:https?:\/\/[^\s)]+)/g)]
+          .map(match => match[0].trim().replace(/^[-*]\s*/, '').match(/(https?:\/\/[^\s]+)/)?.[1])
+          .filter((url, index, urls) => url && urls.indexOf(url) === index)
+          .slice(0, 12)
+          .map(url => `<a href="${escapeHtml(url)}" target="_blank" rel="noopener">${escapeHtml(url)} ↗</a>`)
+          .join('');
+        const content = mode === 'outline'
+          ? sections.map((section, index) => `<article class="section"><span>${String(index + 1).padStart(2, '0')}</span><div><h2>${escapeHtml(section.title)}</h2></div></article>`).join('')
+          : cards;
         const heading = mode === 'outline' ? 'Esquema' : 'Resumen';
         popup.document.open();
-        popup.document.write(`<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${heading} · Tema ${String(topic.n).padStart(2, '0')}</title><style>*{box-sizing:border-box}body{margin:0;background:#f5f7f2;color:#263328;font:15px/1.65 system-ui,-apple-system,"Segoe UI",sans-serif}main{max-width:900px;margin:32px auto;padding:0 20px 48px}.panel{background:#fff;border:1px solid #e3eae1;border-radius:14px;padding:22px;margin-bottom:14px}.eyebrow{margin:0 0 7px;color:#718879;font-size:10px;font-weight:700;letter-spacing:.12em;text-transform:uppercase}h1{margin:0;color:#173d2e;font-size:clamp(24px,4vw,34px);line-height:1.25}.subtitle{margin:8px 0 0;color:#66776b;font-size:13px}.sections{display:grid;gap:9px}.section{display:flex;gap:13px;align-items:flex-start;padding:15px;border:1px solid #e5ebe3;border-radius:11px;background:#fff}.section>span{display:grid;place-items:center;flex:none;width:30px;height:30px;border-radius:9px;background:#edf5ee;color:#286342;font-size:11px;font-weight:700}.section h2{margin:2px 0 5px;color:#245c43;font-size:15px;line-height:1.4}.section p{margin:0;color:#4f6053;font-size:13px}.note{margin-top:15px;color:#758378;font-size:12px}@media(max-width:600px){main{margin:18px auto;padding:0 12px 30px}.panel{padding:17px}.section{padding:12px}}</style></head><body><main><header class="panel"><p class="eyebrow">${heading} · TEMA ${String(topic.n).padStart(2, '0')}</p><h1>${escapeHtml(topic.title)}</h1><p class="subtitle">${mode === 'outline' ? 'Apartados detectados en los apuntes del tema.' : 'Puntos clave extraídos de los apuntes del tema.'}</p></header><div class="sections">${content}</div><p class="note">Material de orientación generado a partir de los apuntes locales; consulta el tema completo para estudiar todos los detalles.</p></main></body></html>`);
+        popup.document.write(`<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${heading} · Tema ${String(topic.n).padStart(2, '0')}</title><style>*{box-sizing:border-box}body{margin:0;background:#f4f7f2;color:#263328;font:15px/1.65 system-ui,-apple-system,"Segoe UI",sans-serif}.bar{position:sticky;top:0;z-index:2;background:#fff;border-bottom:1px solid #e3eae1;padding:11px max(16px,calc((100vw - 1040px)/2))}.bar button{border:1px solid #dce8da;background:#f5f8f3;color:#286342;border-radius:8px;padding:9px 12px;font:600 13px system-ui;cursor:pointer}main{max-width:1040px;margin:28px auto;padding:0 20px 50px}.hero,.panel{background:#fff;border:1px solid #e3eae1;border-radius:16px;padding:24px;margin-bottom:18px}.eyebrow{color:#718879;text-transform:uppercase;letter-spacing:.14em;font-size:10px;font-weight:700;margin:0 0 8px}h1{font-size:clamp(24px,4vw,36px);line-height:1.2;color:#173d2e;margin:0 0 8px}.subtitle{color:#66776b;margin:0}.map{background:#f8faf6;border:1px solid #e3eae1;border-radius:13px;padding:22px}.map-center{max-width:480px;margin:0 auto 22px;padding:14px 18px;border-radius:12px;background:#245f45;color:#fff;text-align:center;font-weight:700}.map-branches{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:10px}.map-node{border:1px solid #dbe7dc;border-left:4px solid #7aab87;border-radius:10px;background:#fff;padding:13px;color:#294b37}.map-node strong{font-size:13px}.map-node small{display:block;margin-top:6px;color:#697a6d;font-weight:400;font-size:11px}.tone-1{background:#f1f7fb;border-color:#dce8f0;border-left-color:#85a9c0}.tone-2{background:#fff9ed;border-color:#efe5cd;border-left-color:#d6b765}.tone-3{background:#f7f3fb;border-color:#e8e0f1;border-left-color:#a28cba}.tone-4{background:#eff7f5;border-color:#dcebe7;border-left-color:#79a99c}.points,.sections{display:grid;gap:10px}.point,.section{display:flex;gap:13px;align-items:flex-start;padding:15px;border:1px solid #e5ebe3;border-radius:11px;background:#fff}.point-number,.section>span{flex:none;display:grid;place-items:center;width:30px;height:30px;border-radius:9px;background:#edf5ee;color:#286342;font-size:11px;font-weight:700}.point h3,.section h2{font-size:15px;line-height:1.4;color:#245c43;margin:2px 0 5px}.point p{margin:0;color:#4f6053;font-size:13px}.source-links{display:flex;flex-wrap:wrap;gap:8px}.source-links a{max-width:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;padding:8px 11px;border:1px solid #dce8da;border-radius:8px;color:#286342;text-decoration:none;font-size:12px}.note{color:#758378;font-size:12px}.route{display:flex;flex-direction:column;align-items:stretch;max-width:760px;margin:4px auto}.route-step{display:flex;align-items:center;gap:14px;padding:15px 17px;border:1px solid #dbe7dc;border-left:5px solid #7aab87;border-radius:12px;background:#edf6ef;color:#294b37}.route-step span{flex:none;display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:#245f45;color:#fff;font-size:11px;font-weight:700}.route-step strong{font-size:14px;line-height:1.5}.route-arrow{text-align:center;color:#719a78;font-size:22px;font-weight:700;line-height:1.2}.route-download{display:inline-block;margin-top:12px;padding:9px 12px;border:1px solid #dce8da;border-radius:8px;color:#286342;text-decoration:none;font-size:12px;font-weight:650}.infographic-preview{display:block;width:100%;height:auto;margin-top:16px;border:1px solid #e2eae0;border-radius:10px;background:#f8faf6}@media(max-width:600px){main{margin:14px auto;padding:0 12px 30px}.hero,.panel{padding:17px;border-radius:12px}.map{padding:14px}.map-branches{grid-template-columns:1fr}.bar{padding:10px 12px}.route-step{padding:12px}.route-step strong{font-size:13px}}</style></head><body><div class="bar"><button onclick="if(window.opener&&!window.opener.closed){window.opener.focus();window.close()}else if(history.length>1){history.back()}else{window.close()}">← Volver al temario</button></div><main><header class="hero"><p class="eyebrow">${heading} · Tema ${String(topic.n).padStart(2, '0')}</p><h1>${escapeHtml(topic.title)}</h1><p class="subtitle">${mode === 'outline' ? 'Estructura visual de los apartados detectados en los apuntes.' : 'Esquema visual y puntos clave extraídos de los apuntes locales.'}</p></header><section class="panel"><p class="eyebrow">Ruta de estudio</p><div class="route">${route}</div><img class="infographic-preview" alt="Infografía del Tema ${String(topic.n).padStart(2, '0')}" src="data:image/svg+xml;charset=utf-8,${encodeURIComponent(infographic)}"><a class="route-download" download="OpoTAI-Tema-${String(topic.n).padStart(2, '0')}-infografia.svg" href="data:image/svg+xml;charset=utf-8,${encodeURIComponent(infographic)}">Descargar infografía SVG</a></section><section class="panel"><p class="eyebrow">Mapa jerárquico de los apuntes</p><div class="map">${map}</div></section><section class="panel"><p class="eyebrow">${mode === 'outline' ? 'Apartados del tema' : 'Puntos clave por apartado'}</p><div class="${mode === 'outline' ? 'sections' : 'points'}">${content}</div></section>${sourceLinks ? `<section class="panel"><p class="eyebrow">Fuentes enlazadas en los apuntes</p><div class="source-links">${sourceLinks}</div></section>` : ''}<p class="note">Material de orientación generado a partir de los apuntes locales; consulta el tema completo para estudiar todos los detalles.</p></main></body></html>`);
         popup.document.close();
       })
       .catch(error => {
@@ -435,11 +502,118 @@
       });
   }
 
+  function renderStudyMarkdown(markdown) {
+    const escape = value => String(value)
+      .replace(/&/g, '&amp;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;')
+      .replace(/"/g, '&quot;');
+    const inline = value => escape(value)
+      .replace(/\[([^\]]+)\]\((https?:\/\/[^\s)]+)\)/g, '<a href="$2" target="_blank" rel="noopener">$1</a>')
+      .replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')
+      .replace(/\*(.+?)\*/g, '<em>$1</em>')
+      .replace(/`([^`]+)`/g, '<code>$1</code>');
+    const output = [];
+    let paragraph = [];
+    let listType = '';
+    const flush = () => {
+      if (paragraph.length) output.push(`<p>${inline(paragraph.join(' '))}</p>`);
+      paragraph = [];
+      if (listType) output.push(`</${listType}>`);
+      listType = '';
+    };
+
+    markdown.replace(/\r/g, '').split('\n').forEach(line => {
+      const text = line.trim();
+      if (!text) {
+        flush();
+        return;
+      }
+      if (/^(?:Escuchar|Configurar|Subir|Elegir cuántas|Hacer test\b|AA$|🔧|Actualizado a?\b|Temario de este tema actualizado\b|Regístrate para recibir actualizaciones\b|\d+\s+(?:ley|artículos?)\b|\d+\s+de\s+\d+\s+artículos?\b)/i.test(text)) return;
+      const heading = text.match(/^(#{1,6})\s+(.+)$/);
+      const plainHeading = !heading && text.length <= 90 && (
+        /^(?:Art(?:í|i)culo\.?\s*\d+|Título\b|Capítulo\b|Sección\b|Parte\b|Estructura\b)/i.test(text)
+        || (/^[A-ZÁÉÍÓÚÜÑ0-9][A-ZÁÉÍÓÚÜÑ0-9 .,:;()/-]{7,}$/.test(text) && !/[,.!?;]$/.test(text))
+        || (text.length >= 9 && text.length <= 70 && /^[A-ZÁÉÍÓÚÜÑ]/.test(text) && !/[.,!?;:]$/.test(text) && !/\b(?:y|o|de|a|el|la|los|las|un|una|en|por|con)$/i.test(text))
+      );
+      if (heading || plainHeading) {
+        flush();
+        const level = heading ? Number(heading[1].length) : 2;
+        output.push(`<h${level}>${inline(heading ? heading[2] : text)}</h${level}>`);
+        return;
+      }
+      const bullet = text.match(/^[-*+]\s+(.+)$/);
+      const numbered = text.match(/^\d+[.)]\s+(.+)$/);
+      if (bullet || numbered) {
+        if (paragraph.length) {
+          output.push(`<p>${inline(paragraph.join(' '))}</p>`);
+          paragraph = [];
+        }
+        const nextType = bullet ? 'ul' : 'ol';
+        if (listType !== nextType) {
+          if (listType) output.push(`</${listType}>`);
+          listType = nextType;
+          output.push(`<${listType}>`);
+        }
+        output.push(`<li>${inline((bullet || numbered)[1])}</li>`);
+        return;
+      }
+      if (listType) flush();
+      paragraph.push(text);
+    });
+    flush();
+    return output.join('');
+  }
+
+  function openTopicReader(topic) {
+    const reader = window.open('', '_blank');
+    if (!reader) {
+      alert('El navegador ha bloqueado la ventana. Permite las ventanas emergentes para abrir el tema.');
+      return;
+    }
+
+    reader.document.write('<!doctype html><html lang="es"><meta charset="utf-8"><title>Cargando tema…</title><p style="font:16px sans-serif;padding:24px">Cargando los apuntes del tema…</p></html>');
+    fetch(topic.path)
+      .then(response => {
+        if (!response.ok) throw new Error(`No se pudo cargar el archivo (${response.status})`);
+        return response.text();
+      })
+      .then(markdown => {
+        if (reader.closed) return;
+        const title = escapeHtml(topic.title);
+        const number = String(topic.n).padStart(2, '0');
+        const progress = topicProgress(state(), topic.n);
+        const audio = audioAvailable.has(topic.n)
+          ? `<audio controls preload="none" src="${escapeHtml(topicAudioPath(topic.n))}">Tu navegador no admite audio HTML5.</audio><a class="download" href="${escapeHtml(topicAudioPath(topic.n))}" download="OpoTAI-Tema-${number}.mp3">Descargar MP3</a>`
+          : '<span class="audio-status">MP3 todavía no generado</span>';
+        const markdownUrl = encodeURI(topic.path);
+        const speechScript = new URL('js/topic-reader-speech.js', location.href).href;
+        reader.document.open();
+        reader.document.write(`<!doctype html><html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Tema ${number} · TAI AGE</title><style>*{box-sizing:border-box}body{margin:0;background:#f4f7f2;color:#263328;font:16px/1.8 system-ui,sans-serif}.bar{position:sticky;top:0;z-index:2;background:#fff;border-bottom:1px solid #e5ebe3;padding:10px 18px}.bar-inner{max-width:980px;margin:auto;display:flex;align-items:center;gap:10px;flex-wrap:wrap}.bar button,.download{border:1px solid #dce8da;border-radius:7px;padding:8px 11px;background:#f5f8f3;color:#286342;font:600 12px system-ui;cursor:pointer;text-decoration:none}.reader-title{font-size:12px;color:#55705a}.speech-controls{display:flex;align-items:center;gap:7px;flex-wrap:wrap}.speech-status{font-size:11px;color:#657665}.speech-speed-label{display:flex;align-items:center;gap:5px;color:#55705a;font-size:11px}.speech-speed{border:1px solid #dce8da;border-radius:6px;background:#fff;color:#286342;padding:6px;font:12px system-ui}.speech-progress{max-width:980px;margin:9px auto 0;display:flex;align-items:center;gap:10px}.speech-progress label{font-size:11px;white-space:nowrap}.speech-progress input{flex:1;min-width:70px;accent-color:#286342;cursor:pointer}.speech-progress output{color:#55705a;font-size:11px;white-space:nowrap}.bar audio{max-width:220px;height:34px}.audio-status{font-size:11px;color:#718071}.read-toggle{font-size:11px;color:#55705a;white-space:nowrap}main{max-width:980px;margin:24px auto;padding:30px 42px;background:#fff;border:1px solid #e7ebe4;border-radius:14px}h1{font:700 28px/1.4 system-ui;color:#245c43}h2,h3,h4{color:#286342;line-height:1.45}h2{font-size:21px}h3{font-size:18px}p{margin:10px 0}li{margin:7px 0}table{width:100%;border-collapse:collapse;margin:15px 0;font-size:14px}th,td{border:1px solid #dfe7dd;padding:8px 10px;text-align:left}th{background:#f2f7f1;color:#286342}a{color:#286342;overflow-wrap:anywhere}code{background:#f2f5f0;padding:2px 5px;border-radius:4px}.speech-highlight{border-radius:3px;background:#fff2b8!important;color:#263328;box-shadow:inset 0 0 0 1px #e8c94e}::selection{background:#ffe27a;color:#263328}@media(max-width:700px){main{margin:12px;padding:18px 15px}.bar{padding:9px 11px}.bar-inner{align-items:flex-start}.speech-controls{width:100%}.reader-title{width:100%}.speech-progress{margin:8px 11px 0;gap:7px;flex-wrap:wrap}.speech-progress label{width:100%}.speech-progress output{font-size:10px}}</style></head><body><header class="bar"><div class="bar-inner"><button type="button" id="back">← Volver a TAI</button><span class="reader-title">TAI AGE · Tema ${number} · ${title}</span><div class="speech-controls"><button type="button" id="speak-start">▶ Escuchar tema</button><label class="speech-speed-label" for="speak-speed">Velocidad<select class="speech-speed" id="speak-speed"><option value="0.7">0,7×</option><option value="0.85">0,85×</option><option value="1" selected>1×</option><option value="1.25">1,25×</option><option value="1.5">1,5×</option><option value="2">2×</option></select></label><button type="button" id="speak-pause" disabled>⏸ Pausar</button><button type="button" id="speak-stop" disabled>■ Detener</button><span id="speak-status" class="speech-status" aria-live="polite"></span><span id="speak-duration" class="speech-status" aria-live="polite"></span><label class="read-toggle"><input type="checkbox" ${progress.read ? 'checked' : ''} id="mark-read"> He leído el tema</label><a class="download" href="${escapeHtml(markdownUrl)}" download="OpoTAI-Tema-${number}.md">Descargar apuntes</a>${audio}</div></div><div class="speech-progress"><label for="speak-progress">Progreso de lectura</label><input id="speak-progress" type="range" min="0" max="1000" value="0" aria-label="Elegir el punto del tema que quieres escuchar"><output id="speak-position" for="speak-progress">0:00 / 0:00 aprox.</output></div></header><main id="reader-content"><h1>${title}</h1>${renderStudyMarkdown(markdown)}</main><script src="${escapeHtml(speechScript)}"></script><script>document.getElementById('back').addEventListener('click',()=>{if(window.opener)window.close();else history.back()});document.getElementById('mark-read').addEventListener('change',event=>window.opener?.markTaiTopicRead?.(${topic.n},event.target.checked));</script></body></html>`);
+        reader.document.close();
+      })
+      .catch(error => {
+        console.error('No se pudo cargar el tema TAI.', error);
+        if (reader.closed) return;
+        reader.document.open();
+        reader.document.write(`<!doctype html><html lang="es"><meta charset="utf-8"><title>Error al cargar el tema</title><p style="font:16px/1.5 sans-serif;padding:24px">No se pudo cargar el material de este tema. Comprueba que has abierto la aplicación desde un servidor web e inténtalo de nuevo.</p></html>`);
+        reader.document.close();
+      });
+  }
+
+  window.markTaiTopicRead = function(topicNumber, read) {
+    const value = state();
+    value.topicProgress[topicNumber] = { ...topicProgress(value, topicNumber), read };
+    saveState(value);
+    renderTopics(activeFilter);
+  };
+
   function showView(name) {
     document.querySelectorAll('.view').forEach(section => section.classList.remove('active-view'));
     $(`#tai-view-${name}`).classList.add('active-view');
     document.querySelectorAll('[data-tai-view]').forEach(button => button.classList.toggle('active', button.dataset.taiView === name));
     if (name === 'fallos') renderReview();
+    if (name === 'audios') refreshTaiAudioLibrary();
     window.scrollTo({ top: 0, behavior: 'smooth' });
   }
 
@@ -496,11 +670,11 @@
       const url = encodeURI(topic.path);
       return `<details class="topic-card">
         <summary><span class="topic-number">${String(topic.n).padStart(2, '0')}</span><span class="topic-title"><small>BLOQUE ${escapeHtml(topic.blockId)} · ${escapeHtml(topic.blockTitle).toUpperCase()}</small><strong>${escapeHtml(topic.title)}</strong></span><span class="topic-state ${progress.status === 'done' ? 'is-done' : ''}">${label} · ${escapeHtml(ratingLabel)}</span></summary>
-        <div class="topic-body"><p>Apuntes completos disponibles en el archivo Markdown del tema.</p>
+        <div class="topic-body"><p>Lee el tema con velocidad ajustable y progreso de lectura, consulta el esquema o descarga los apuntes y el MP3 cuando esté disponible.</p>
           <div class="study-controls"><label>Progreso<select data-tai-status="${topic.n}"><option value="pending" ${progress.status === 'pending' ? 'selected' : ''}>Pendiente</option><option value="progress" ${progress.status === 'progress' ? 'selected' : ''}>En curso</option><option value="done" ${progress.status === 'done' ? 'selected' : ''}>Estudiado</option></select></label>
           <label>Autoevaluación<select data-tai-rating="${topic.n}"><option value="0" ${!progress.rating ? 'selected' : ''}>Sin valorar</option>${[1, 2, 3, 4, 5].map(rating => `<option value="${rating}" ${Number(progress.rating) === rating ? 'selected' : ''}>${rating} · ${['', 'Inicial', 'Básico', 'En progreso', 'Buen dominio', 'Lo domino'][rating]}</option>`).join('')}</select></label></div>
           <div class="gva-study-checks"><label class="study-check"><input type="checkbox" data-tai-read="${topic.n}" ${progress.read ? 'checked' : ''}><span>He leído el tema</span></label><label class="study-check"><input type="checkbox" data-tai-complete="${topic.n}" ${progress.status === 'done' ? 'checked' : ''}><span>Temario completado</span></label></div>
-          <div class="gva-topic-actions"><button type="button" class="secondary-button" data-tai-outline="${topic.n}">Esquema ↗</button><button type="button" class="secondary-button" data-tai-summary="${topic.n}">Resumen ↗</button><button type="button" class="secondary-button" data-tai-practice="${topic.n}" data-tai-practice-count="${topic.n}">Preguntas ↗</button>${topic.n === 1 ? '<a class="secondary-button" href="ilustraciones-constitucion.html" target="_blank" rel="noopener">Ilustraciones ↗</a>' : ''}<a class="secondary-button" href="${url}" target="_blank" rel="noopener">Tema completo ↗</a></div>
+          <div class="gva-topic-actions"><button type="button" class="secondary-button" data-tai-read-topic="${topic.n}">Leer tema ↗</button><button type="button" class="secondary-button" data-tai-outline="${topic.n}">Esquema ↗</button><button type="button" class="secondary-button" data-tai-summary="${topic.n}">Resumen ↗</button><button type="button" class="secondary-button" data-tai-practice="${topic.n}" data-tai-practice-count="${topic.n}">Preguntas ↗</button>${topic.n === 1 ? '<a class="secondary-button" href="ilustraciones-constitucion.html" target="_blank" rel="noopener">Ilustraciones ↗</a>' : ''}${audioAvailable.has(topic.n) ? `<a class="secondary-button" href="${escapeHtml(topicAudioPath(topic.n))}" download="OpoTAI-Tema-${String(topic.n).padStart(2, '0')}.mp3">Descargar MP3</a>` : ''}<a class="secondary-button" href="${url}" target="_blank" rel="noopener">Tema completo ↗</a></div>
         </div>
       </details>`;
     }).join('');
@@ -525,6 +699,10 @@
       const topic = topics.find(item => item.n === Number(button.dataset.taiOutline || button.dataset.taiSummary));
       if (topic) openTopicStudyPage(topic, button.dataset.taiOutline ? 'outline' : 'summary');
     }));
+    $('#tai-topic-list').querySelectorAll('[data-tai-read-topic]').forEach(button => button.addEventListener('click', () => {
+      const topic = topics.find(item => item.n === Number(button.dataset.taiReadTopic));
+      if (topic) openTopicReader(topic);
+    }));
     $('#tai-topic-list').querySelectorAll('[data-tai-practice]').forEach(button => button.addEventListener('click', () => {
         openTopicOfficialQuestions(Number(button.dataset.taiPractice));
     }));
@@ -534,8 +712,16 @@
   function renderAudioList() {
     $('#tai-audio-list').innerHTML = DATA.blocks.map(block => `<section class="panel">
       <div class="panel-heading"><div><p class="eyebrow">BLOQUE ${escapeHtml(block.id)}</p><h2>${escapeHtml(block.title)}</h2></div></div>
-      <div class="source-links">${block.topics.map(topic => `<span class="audio-card-copy"><span class="audio-topic-number">${String(topic.n).padStart(2, '0')}</span><span>${escapeHtml(topic.title)}</span><button class="audio-download is-unavailable" type="button" disabled>MP3 no generado</button></span>`).join('')}</div>
+      <div class="audio-list">${block.topics.map(topic => {
+        const number = String(topic.n).padStart(2, '0');
+        const available = audioAvailable.has(topic.n);
+        return `<article class="audio-card"><div class="audio-card-copy"><span class="audio-topic-number">${number}</span><div><strong>${escapeHtml(topic.title)}</strong><span class="audio-status ${available ? 'is-available' : ''}">${available ? 'MP3 disponible' : 'MP3 no generado'}</span></div></div>${available ? `<a class="audio-download" href="${escapeHtml(topicAudioPath(topic.n))}" download="OpoTAI-Tema-${number}.mp3">Descargar MP3</a>` : '<button class="audio-download is-unavailable" type="button" disabled>MP3 no generado</button>'}</article>`;
+      }).join('')}</div>
     </section>`).join('');
+    const notice = document.querySelector('#tai-view-audios .notice p');
+    if (notice) notice.textContent = `${audioAvailable.size} de 34 audios MP3 disponibles. Los demás aparecerán aquí cuando se generen con el script de audio TAI.`;
+    const count = document.querySelector('#tai-audio-count');
+    if (count) count.textContent = `${audioAvailable.size}/34`;
   }
 
   function examPath(filename) {
@@ -704,6 +890,7 @@
   renderStructure();
   renderTopics();
   renderAudioList();
+  refreshTaiAudioLibrary();
   renderExams();
   renderTestSelect();
   renderStats();

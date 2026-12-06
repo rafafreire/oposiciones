@@ -19,7 +19,7 @@
         <button class="nav-item active" data-tai-view="inicio"><span>⌂</span> Resumen</button>
         <button class="nav-item" data-tai-view="estructura"><span>▦</span> Estructura</button>
         <button class="nav-item" data-tai-view="temario"><span>▤</span> Temario</button>
-        <button class="nav-item" data-tai-view="audios"><span>♫</span> Audios MP3</button>
+        <button class="nav-item" data-tai-view="audios"><span>♫</span> Audios MP3 <b class="audio-count" id="tai-audio-count">0/34</b></button>
         <button class="nav-item" data-tai-view="test"><span>☷</span> Hacer test</button>
         <button class="nav-item" data-tai-view="examenes"><span>▣</span> Exámenes previos</button>
         <button class="nav-item" data-tai-view="fallos"><span>↻</span> Repasar fallos <b class="error-badge" id="tai-error-badge">0</b></button>
@@ -69,14 +69,14 @@
 
       <section id="tai-view-temario" class="view">
         <div class="page-heading"><p class="eyebrow">PROGRAMA · CUATRO BLOQUES</p><h1>Temario <em>completo.</em></h1><p class="subtitle">34 temas de organización, tecnología, desarrollo, sistemas y comunicaciones.</p></div>
-        <div class="notice"><span>ⓘ</span><p>Abre cada tema para consultar el archivo Markdown de apuntes y actualizar tu progreso. Contrasta siempre el programa y la normativa con la convocatoria vigente. <a href="OPOSICIONES/TAI%20AGE/TEMARIO/Temario%20TAI%20LIBRE.pdf" target="_blank" rel="noopener">Abrir programa oficial archivado ↗</a></p></div>
+        <div class="notice"><span>ⓘ</span><p>Abre cada tema para leer los apuntes en formato accesible, ajustar la velocidad de lectura, marcarlo como leído y descargar el Markdown o el MP3 cuando esté generado. Contrasta siempre el programa y la normativa con la convocatoria vigente. <a href="OPOSICIONES/TAI%20AGE/TEMARIO/Temario%20TAI%20LIBRE.pdf" target="_blank" rel="noopener">Abrir programa oficial archivado ↗</a></p></div>
         <div id="tai-topic-filters" class="topic-filters"></div>
         <div id="tai-topic-list" class="topic-list"></div>
       </section>
 
       <section id="tai-view-audios" class="view">
         <div class="page-heading"><p class="eyebrow">DESCARGA PARA ESTUDIAR SIN CONEXIÓN</p><h1>Audios <em>MP3.</em></h1><p class="subtitle">Consulta la disponibilidad de audio por tema.</p></div>
-        <div class="notice"><span>ⓘ</span><p>Los audios de TAI todavía no se han generado. La lista muestra los 34 temas para facilitar su incorporación cuando estén disponibles.</p></div>
+        <div class="notice"><span>ⓘ</span><p>Los MP3 se pueden generar desde los apuntes locales. Cuando estén generados y publicados, aparecerán aquí para escucharlos y descargarlos. Mientras tanto, cada tema permite lectura en voz alta con control de velocidad y progreso.</p></div>
         <div id="tai-audio-list" class="audio-list"></div>
       </section>
 

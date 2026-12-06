@@ -57,6 +57,22 @@ python scripts/generate_age_topic_mp3.py --tema 1
 
 También admite `--voz` y `--velocidad`, igual que el generador de GVA. La lectura en voz alta de AGE funciona en el navegador sin MP3; la descarga solo aparece para los temas cuyo audio se haya generado. El tema 26 usa la ficha local de Access porque BLOQUE II no contiene su apunte completo.
 
+### Temas TAI AGE (1–34)
+
+El mismo generador admite TAI. Genera los 34 archivos MP3 con:
+
+```powershell
+python scripts/generate_topic_mp3.py --oposicion tai-age
+```
+
+Para generar un tema concreto:
+
+```powershell
+python scripts/generate_topic_mp3.py --oposicion tai-age --tema 1
+```
+
+Los archivos se guardan como `assets/audio/tai-tema-01.mp3` hasta `tai-tema-34.mp3`, con un manifiesto independiente `assets/audio/tai-manifest.json`. La página TAI muestra los controles de reproducción y descarga al encontrar los archivos. `--voz` y `--velocidad` permiten personalizar la síntesis; se requiere conexión a Internet y `edge-tts`.
+
 ## Publicarlos en GitHub Pages
 
 Sube a GitHub los MP3 generados y su manifiesto correspondiente (`manifest.json` para GVA o `age-manifest.json` para AGE). GitHub Pages publica la carpeta `assets`; al desplegar los archivos, se activarán los botones de descarga de esos temas.

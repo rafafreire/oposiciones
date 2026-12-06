@@ -40,7 +40,7 @@ Consulta la [comparativa de funciones por oposición](./COMPARATIVA_VARIANTES_Y_
 | **Administrativo AGE (C1)** | [`admin-age.html`](./admin-age.html) | 45 temas en seis bloques para la convocatoria 2026 y selector del programa archivado de 2025; avance, autoevaluación, lectura y notas por tema; exámenes interactivos de 2025 (modelos A y B) con plantillas provisionales; archivo histórico y recursos locales. |
 | **Auxiliar administrativo · Ayuntamiento de València** | [`valencia.html`](./valencia.html) | 21 temas de los bloques I y II; banco de 208 preguntas de práctica, tests, examen PDF de 2025, progreso y repaso de fallos; lector de temas y materiales locales. |
 | **Gestión de Sistemas e Informática AGE (GSI, A2)** | [`gsi-age.html`](./gsi-age.html) | Programa de 57 temas en cuatro bloques; doce cuestionarios históricos en JSON, documentación oficial y enlaces a cuestionarios y plantillas INAP; tests y seguimiento por tema. |
-| **Técnico Auxiliar de Informática AGE (TAI, C1)** | [`tai-age.html`](./tai-age.html) | 34 temas en cuatro bloques (9, 6, 9 y 10); apuntes Markdown, programa oficial archivado, estructura, tests didácticos y enlaces a cuestionarios y respuestas PDF de 2018, 2019, 2022, 2024 y 2025. |
+| **Técnico Auxiliar de Informática AGE (TAI, C1)** | [`tai-age.html`](./tai-age.html) | 34 temas en cuatro bloques (9, 6, 9 y 10); lector de apuntes con voz, velocidad ajustable, pausa, progreso y resaltado, descargas Markdown y MP3 (cuando se generan), esquema y resumen visual con infografía SVG, programa oficial archivado, tests didácticos y exámenes PDF históricos. |
 
 ### Funciones de estudio
 
