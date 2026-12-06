@@ -698,10 +698,6 @@
       const topic = topics.find(item => item.n === Number(button.dataset.taiOutline || button.dataset.taiSummary));
       if (topic) openTopicStudyPage(topic, button.dataset.taiOutline ? 'outline' : 'summary');
     }));
-    $('#tai-topic-list').querySelectorAll('[data-tai-read-topic]').forEach(button => button.addEventListener('click', () => {
-      const topic = topics.find(item => item.n === Number(button.dataset.taiReadTopic));
-      if (topic) openTopicReader(topic);
-    }));
     $('#tai-topic-list').querySelectorAll('[data-tai-practice]').forEach(button => button.addEventListener('click', () => {
         openTopicOfficialQuestions(Number(button.dataset.taiPractice));
     }));
@@ -876,6 +872,14 @@
 
   document.querySelectorAll('[data-tai-view]').forEach(button => button.addEventListener('click', () => showView(button.dataset.taiView)));
   document.querySelectorAll('[data-tai-go]').forEach(button => button.addEventListener('click', () => showView(button.dataset.taiGo)));
+  document.addEventListener('click', event => {
+    const button = event.target.closest('[data-tai-read-topic]');
+    if (!button) return;
+    event.preventDefault();
+    event.stopPropagation();
+    const topic = topics.find(item => item.n === Number(button.dataset.taiReadTopic));
+    if (topic) openTopicReader(topic);
+  });
   $('#opposition-switch-tai').addEventListener('change', event => {
     const destinations = {
       gva: 'index.html', 'admin-gva': 'admin-gva.html', age: 'age.html',

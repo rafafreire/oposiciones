@@ -34,6 +34,8 @@ class TaiTopicPageTests(unittest.TestCase):
         self.assertIn("Descargar apuntes", app)
         self.assertIn('data-tai-read-topic="${topic.n}">Tema completo ↗</button>', app)
         self.assertNotIn('href="${url}" target="_blank" rel="noopener">Tema completo', app)
+        self.assertIn("event.stopPropagation()", app)
+        self.assertIn("js/tai-age-app.js?v=20261206-reader", html)
 
     def test_mp3_generator_resolves_tai_topics_in_each_block(self):
         self.assertEqual(topic_path(1, "tai-age"), self.temario / "BLOQUE I" / "Tema 01.md")
