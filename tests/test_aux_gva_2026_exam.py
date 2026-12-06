@@ -61,6 +61,9 @@ class AuxGva2026ExamTests(unittest.TestCase):
         self.assertIn("data-mark-question", app)
         self.assertIn("markedQuestionIds", app)
         self.assertIn("st.activeTest={attemptId:id,mode,scope,questions", app)
+        html = (self.root / "index.html").read_text(encoding="utf-8")
+        self.assertIn("js/app.js?v=20261206-exam-clock", html)
+        self.assertIn("css/styles.css?v=20261206-exam-clock", html)
 
 
 if __name__ == "__main__":
