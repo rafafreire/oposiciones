@@ -1,27 +1,12 @@
-Tema 1: La Constitución Española de 1978. La Corona
-La Constitución Española de 1978. Derechos y deberes fundamentales. Su garantía y suspensión. La Corona: funciones constitucionales del Rey.
+# Tema 1: La Constitución Española de 1978. La Corona
 
-1 ley
-67 artículos de tu programa
-5 artículos con preguntas de examen
-Temario de este tema actualizado el 11 de septiembre de 2026. Regístrate para recibir actualizaciones cuando la legislación cambie.
+> **Programa:** La Constitución Española de 1978. Derechos y deberes fundamentales. Su garantía y suspensión. La Corona: funciones constitucionales del Rey.
 
+> **Actualizado:** 11 de septiembre de 2026
 
-CE
-Constitución Española (1978)
+## Constitución Española (1978)
 
-65 de 169 artículos (65 entran en este tema conforme a tu programa · 169 tiene la ley entera)
-5 artículos cayeron en examen
-¿Quieres verla completa? Lee la ley entera en Teoría →
-Escuchar
-
-Configurar
-🔊 Aprovecha el transporte, conducción, gimnasio, paseos, deporte y rutinas diarias para escuchar las leyes — todo suma
-
-AA
-Hacer test de CE →
-🔧 Elegir qué artículos entran
-Art. preámbulo
+### Preámbulo
 Preámbulo
 DON JUAN CARLOS I, REY DE ESPAÑA, A TODOS LOS QUE LA PRESENTE VIEREN Y ENTENDIEREN,
 
@@ -45,15 +30,9 @@ Colaborar en el fortalecimiento de unas relaciones pacíficas y de eficaz cooper
 
 En consecuencia, las Cortes aprueban y el pueblo español ratifica la siguiente
 
-CONSTITUCIÓN
+## CONSTITUCIÓN
 
-Subir
-
-Elegir cuántas
-Hacer test Art. preámbulo
-Art. 0
 Estructura de la Constitucion CE
-Título ESTRUCTURA
 ANTECEDENTES Y ELABORACIÓN DE LA CONSTITUCIÓN ESPAÑOLA DE 1978:
 
 Tras la muerte de Franco (1975) y la aprobación de la Ley para la Reforma Política (1976), se celebran las primeras elecciones democráticas.
@@ -96,9 +75,9 @@ La Constitución consta de un Preámbulo, un Título Preliminar y diez Títulos 
 
 PREÁMBULO
 
-TÍTULO PRELIMINAR (Arts. 1-9): Principios generales, valores superiores, lenguas, símbolos, partidos políticos, sindicatos, Fuerzas Armadas.
+#### TÍTULO PRELIMINAR (Arts. 1-9): Principios generales, valores superiores, lenguas, símbolos, partidos políticos, sindicatos, Fuerzas Armadas.
 
-TÍTULO I - DE LOS DERECHOS Y DEBERES FUNDAMENTALES (Arts. 10-55):
+#### TÍTULO I - DE LOS DERECHOS Y DEBERES FUNDAMENTALES (Arts. 10-55):
 
 • Cap. I - Españoles y extranjeros (Arts. 11-13)
 
@@ -106,9 +85,9 @@ TÍTULO I - DE LOS DERECHOS Y DEBERES FUNDAMENTALES (Arts. 10-55):
 
 Art. 14: Igualdad ante la ley
 
-Sección 1.ª: Derechos fundamentales (Arts. 15-29)
+#### Sección 1.ª: Derechos fundamentales (Arts. 15-29)
 
-Sección 2.ª: Derechos y deberes ciudadanos (Arts. 30-38)
+#### Sección 2.ª: Derechos y deberes ciudadanos (Arts. 30-38)
 
 • Cap. III - Principios rectores (Arts. 39-52)
 
@@ -116,9 +95,9 @@ Sección 2.ª: Derechos y deberes ciudadanos (Arts. 30-38)
 
 • Cap. V - Suspensión de derechos (Art. 55)
 
-TÍTULO II - DE LA CORONA (Arts. 56-65): Rey, sucesión, regencias, funciones.
+#### TÍTULO II - DE LA CORONA (Arts. 56-65): Rey, sucesión, regencias, funciones.
 
-TÍTULO III - DE LAS CORTES GENERALES (Arts. 66-96):
+#### TÍTULO III - DE LAS CORTES GENERALES (Arts. 66-96):
 
 • Cap. I - De las Cámaras (Arts. 66-80)
 
@@ -126,15 +105,15 @@ TÍTULO III - DE LAS CORTES GENERALES (Arts. 66-96):
 
 • Cap. III - Tratados internacionales (Arts. 93-96)
 
-TÍTULO IV - DEL GOBIERNO Y LA ADMINISTRACIÓN (Arts. 97-107)
+#### TÍTULO IV - DEL GOBIERNO Y LA ADMINISTRACIÓN (Arts. 97-107)
 
-TÍTULO V - RELACIONES GOBIERNO-CORTES (Arts. 108-116)
+#### TÍTULO V - RELACIONES GOBIERNO-CORTES (Arts. 108-116)
 
-TÍTULO VI - DEL PODER JUDICIAL (Arts. 117-127)
+#### TÍTULO VI - DEL PODER JUDICIAL (Arts. 117-127)
 
-TÍTULO VII - ECONOMÍA Y HACIENDA (Arts. 128-136)
+#### TÍTULO VII - ECONOMÍA Y HACIENDA (Arts. 128-136)
 
-TÍTULO VIII - ORGANIZACIÓN TERRITORIAL (Arts. 137-158):
+#### TÍTULO VIII - ORGANIZACIÓN TERRITORIAL (Arts. 137-158):
 
 • Cap. I - Principios generales (Arts. 137-139)
 
@@ -142,9 +121,9 @@ TÍTULO VIII - ORGANIZACIÓN TERRITORIAL (Arts. 137-158):
 
 • Cap. III - Comunidades Autónomas (Arts. 143-158)
 
-TÍTULO IX - DEL TRIBUNAL CONSTITUCIONAL (Arts. 159-165)
+#### TÍTULO IX - DEL TRIBUNAL CONSTITUCIONAL (Arts. 159-165)
 
-TÍTULO X - DE LA REFORMA CONSTITUCIONAL (Arts. 166-169)
+#### TÍTULO X - DE LA REFORMA CONSTITUCIONAL (Arts. 166-169)
 
 DISPOSICIONES:
 
@@ -290,171 +269,136 @@ Fuente: BOE, títulos oficiales BOE-A-1992-20403, BOE-A-2011-15210, BOE-A-2024-3
 
 RÚBRICAS OFICIALES DE TÍTULOS, CAPÍTULOS Y SECCIONES (texto del BOE, BOE-A-1978-31229):
 
-TÍTULO PRELIMINAR (arts. 1 a 9)
+#### TÍTULO PRELIMINAR (arts. 1 a 9)
 
-TÍTULO I. De los derechos y deberes fundamentales (arts. 10 a 55)
+#### TÍTULO I. De los derechos y deberes fundamentales (arts. 10 a 55)
 
-CAPÍTULO PRIMERO. De los españoles y los extranjeros (arts. 11 a 13)
+#### CAPÍTULO PRIMERO. De los españoles y los extranjeros (arts. 11 a 13)
 
-CAPÍTULO SEGUNDO. Derechos y libertades (arts. 14 a 38)
+#### CAPÍTULO SEGUNDO. Derechos y libertades (arts. 14 a 38)
 
-Sección 1.ª De los derechos fundamentales y de las libertades públicas (arts. 15 a 29)
+#### Sección 1.ª De los derechos fundamentales y de las libertades públicas (arts. 15 a 29)
 
-Sección 2.ª De los derechos y deberes de los ciudadanos (arts. 30 a 38)
+#### Sección 2.ª De los derechos y deberes de los ciudadanos (arts. 30 a 38)
 
-CAPÍTULO TERCERO. De los principios rectores de la política social y económica (arts. 39 a 52)
+#### CAPÍTULO TERCERO. De los principios rectores de la política social y económica (arts. 39 a 52)
 
-CAPÍTULO CUARTO. De las garantías de las libertades y derechos fundamentales (arts. 53 a 54)
+#### CAPÍTULO CUARTO. De las garantías de las libertades y derechos fundamentales (arts. 53 a 54)
 
-CAPÍTULO QUINTO. De la suspensión de los derechos y libertades (art. 55)
+#### CAPÍTULO QUINTO. De la suspensión de los derechos y libertades (art. 55)
 
-TÍTULO II. De la Corona (arts. 56 a 65)
+#### TÍTULO II. De la Corona (arts. 56 a 65)
 
-TÍTULO III. De las Cortes Generales (arts. 66 a 96)
+#### TÍTULO III. De las Cortes Generales (arts. 66 a 96)
 
-CAPÍTULO PRIMERO. De las Cámaras (arts. 66 a 80)
+#### CAPÍTULO PRIMERO. De las Cámaras (arts. 66 a 80)
 
-CAPÍTULO SEGUNDO. De la elaboración de las leyes (arts. 81 a 92)
+#### CAPÍTULO SEGUNDO. De la elaboración de las leyes (arts. 81 a 92)
 
-CAPÍTULO TERCERO. De los Tratados Internacionales (arts. 93 a 96)
+#### CAPÍTULO TERCERO. De los Tratados Internacionales (arts. 93 a 96)
 
-TÍTULO IV. Del Gobierno y de la Administración (arts. 97 a 107)
+#### TÍTULO IV. Del Gobierno y de la Administración (arts. 97 a 107)
 
-TÍTULO V. De las relaciones entre el Gobierno y las Cortes Generales (arts. 108 a 116)
+#### TÍTULO V. De las relaciones entre el Gobierno y las Cortes Generales (arts. 108 a 116)
 
-TÍTULO VI. Del Poder Judicial (arts. 117 a 127)
+#### TÍTULO VI. Del Poder Judicial (arts. 117 a 127)
 
-TÍTULO VII. Economía y Hacienda (arts. 128 a 136)
+#### TÍTULO VII. Economía y Hacienda (arts. 128 a 136)
 
-TÍTULO VIII. De la Organización Territorial del Estado (arts. 137 a 158)
+#### TÍTULO VIII. De la Organización Territorial del Estado (arts. 137 a 158)
 
-CAPÍTULO PRIMERO. Principios generales (arts. 137 a 139)
+#### CAPÍTULO PRIMERO. Principios generales (arts. 137 a 139)
 
-CAPÍTULO SEGUNDO. De la Administración Local (arts. 140 a 142)
+#### CAPÍTULO SEGUNDO. De la Administración Local (arts. 140 a 142)
 
-CAPÍTULO TERCERO. De las Comunidades Autónomas (arts. 143 a 158)
+#### CAPÍTULO TERCERO. De las Comunidades Autónomas (arts. 143 a 158)
 
-TÍTULO IX. Del Tribunal Constitucional (arts. 159 a 165)
+#### TÍTULO IX. Del Tribunal Constitucional (arts. 159 a 165)
 
-TÍTULO X. De la reforma constitucional (arts. 166 a 169)
+#### TÍTULO X. De la reforma constitucional (arts. 166 a 169)
 
-Elegir cuántas
-Hacer test Art. 0
-Art. 1
-1. España se constituye en un Estado social y democrático de Derecho, que propugna como valores superiores de su…
-Título Preliminar · Artículos 1 a 9
+### Artículo 1
+#### Título Preliminar · Artículos 1 a 9
 España se constituye en un Estado social y democrático de Derecho, que propugna como valores superiores de su ordenamiento jurídico la libertad, la justicia, la igualdad y el pluralismo político.
 
 La soberanía nacional reside en el pueblo español, del que emanan los poderes del Estado.
 
 La forma política del Estado español es la Monarquía parlamentaria.
 
-Elegir cuántas
-Hacer test Art. 1
-Art. 2
+### Artículo 2
 La Constitución se fundamenta en la indisoluble unidad de la Nación española
-Título Preliminar · Artículos 1 a 9
+#### Título Preliminar · Artículos 1 a 9
 La Constitución se fundamenta en la indisoluble unidad de la Nación española, patria común e indivisible de todos los españoles, y reconoce y garantiza el derecho a la autonomía de las nacionalidades y regiones que la integran y la solidaridad entre todas ellas.
 
-Elegir cuántas
-Hacer test Art. 2
-Art. 3
-1. El castellano es la lengua española oficial del Estado. Todos los españoles tienen el deber de conocerla y el…
-Título Preliminar · Artículos 1 a 9
+### Artículo 3
+#### Título Preliminar · Artículos 1 a 9
 El castellano es la lengua española oficial del Estado. Todos los españoles tienen el deber de conocerla y el derecho a usarla.
 
 Las demás lenguas españolas serán también oficiales en las respectivas Comunidades Autónomas de acuerdo con sus Estatutos.
 
 La riqueza de las distintas modalidades lingüísticas de España es un patrimonio cultural que será objeto de especial respeto y protección.
 
-Elegir cuántas
-Hacer test Art. 3
-Art. 4
-1. La bandera de España está formada por tres franjas horizontales, roja, amarilla y roja, siendo la amarilla de doble…
-Título Preliminar · Artículos 1 a 9
+### Artículo 4
+#### Título Preliminar · Artículos 1 a 9
 La bandera de España está formada por tres franjas horizontales, roja, amarilla y roja, siendo la amarilla de doble anchura que cada una de las rojas.
 
 Los Estatutos podrán reconocer banderas y enseñas propias de las Comunidades Autónomas. Estas se utilizarán junto a la bandera de España en sus edificios públicos y en sus actos oficiales.
 
-Elegir cuántas
-Hacer test Art. 4
-Art. 5
+### Artículo 5
 La capital del Estado es la villa de Madrid.
-Título Preliminar · Artículos 1 a 9
+#### Título Preliminar · Artículos 1 a 9
 La capital del Estado es la villa de Madrid.
 
-Elegir cuántas
-Hacer test Art. 5
-Art. 6
+### Artículo 6
 Los partidos políticos expresan el pluralismo político
-Título Preliminar · Artículos 1 a 9
+#### Título Preliminar · Artículos 1 a 9
 Los partidos políticos expresan el pluralismo político, concurren a la formación y manifestación de la voluntad popular y son instrumento fundamental para la participación política. Su creación y el ejercicio de su actividad son libres dentro del respeto a la Constitución y a la ley. Su estructura interna y funcionamiento deberán ser democráticos.
 
-Elegir cuántas
-Hacer test Art. 6
-Art. 7
+### Artículo 7
 Los sindicatos de trabajadores y las asociaciones empresariales
-Título Preliminar · Artículos 1 a 9
+#### Título Preliminar · Artículos 1 a 9
 Los sindicatos de trabajadores y las asociaciones empresariales contribuyen a la defensa y promoción de los intereses económicos y sociales que les son propios. Su creación y el ejercicio de su actividad son libres dentro del respeto a la Constitución y a la ley. Su estructura interna y funcionamiento deberán ser democráticos.
 
-Elegir cuántas
-Hacer test Art. 7
-Art. 8
-1. Las Fuerzas Armadas, constituidas por el Ejército de Tierra, la Armada y el Ejército del Aire, tienen como misión…
-Título Preliminar · Artículos 1 a 9
+### Artículo 8
+#### Título Preliminar · Artículos 1 a 9
 Las Fuerzas Armadas, constituidas por el Ejército de Tierra, la Armada y el Ejército del Aire, tienen como misión garantizar la soberanía e independencia de España, defender su integridad territorial y el ordenamiento constitucional.
 
 Una ley orgánica regulará las bases de la organización militar conforme a los principios de la presente Constitución.
 
-Elegir cuántas
-Hacer test Art. 8
-Art. 9
-1. Los ciudadanos y los poderes públicos están sujetos a la Constitución y al resto del ordenamiento jurídico. 2.…
+### Artículo 9
 
-Cayó en examen
-· 1
-Título Preliminar · Artículos 1 a 9
+> **Examen:** relacionado con 1 preguntas oficiales.
+#### Título Preliminar · Artículos 1 a 9
 Los ciudadanos y los poderes públicos están sujetos a la Constitución y al resto del ordenamiento jurídico.
 
 Corresponde a los poderes públicos promover las condiciones para que la libertad y la igualdad del individuo y de los grupos en que se integra sean reales y efectivas; remover los obstáculos que impidan o dificulten su plenitud y facilitar la participación de todos los ciudadanos en la vida política, económica, cultural y social.
 
 La Constitución garantiza el principio de legalidad, la jerarquía normativa, la publicidad de las normas, la irretroactividad de las disposiciones sancionadoras no favorables o restrictivas de derechos individuales, la seguridad jurídica, la responsabilidad y la interdicción de la arbitrariedad de los poderes públicos.
 
-Elegir cuántas
-Hacer test Art. 9
-Art. 10
-1. La dignidad de la persona, los derechos inviolables que le son inherentes, el libre desarrollo de la personalidad,…
-Título I. De los derechos y deberes fundamentales · Artículos 10 a 55
+### Artículo 10
+#### Título I. De los derechos y deberes fundamentales · Artículos 10 a 55
 La dignidad de la persona, los derechos inviolables que le son inherentes, el libre desarrollo de la personalidad, el respeto a la ley y a los derechos de los demás son fundamento del orden político y de la paz social.
 
 Las normas relativas a los derechos fundamentales y a las libertades que la Constitución reconoce se interpretarán de conformidad con la Declaración Universal de Derechos Humanos y los tratados y acuerdos internacionales sobre las mismas materias ratificados por España.
 
-Elegir cuántas
-Hacer test Art. 10
-Art. 11
-1. La nacionalidad española se adquiere, se conserva y se pierde de acuerdo con lo establecido por la ley. 2. Ningún…
-Título I. De los derechos y deberes fundamentales · Artículos 10 a 55
-Capítulo I. De los españoles y los extranjeros · Artículos 11 a 13
+### Artículo 11
+#### Título I. De los derechos y deberes fundamentales · Artículos 10 a 55
+#### Capítulo I. De los españoles y los extranjeros · Artículos 11 a 13
 La nacionalidad española se adquiere, se conserva y se pierde de acuerdo con lo establecido por la ley.
 
 Ningún español de origen podrá ser privado de su nacionalidad.
 
 El Estado podrá concertar tratados de doble nacionalidad con los países iberoamericanos o con aquellos que hayan tenido o tengan una particular vinculación con España. En estos mismos países, aun cuando no reconozcan a sus ciudadanos un derecho recíproco, podrán naturalizarse los españoles sin perder su nacionalidad de origen.
 
-Elegir cuántas
-Hacer test Art. 11
-Art. 12
+### Artículo 12
 Los españoles son mayores de edad a los dieciocho años
-Título I. De los derechos y deberes fundamentales · Artículos 10 a 55
-Capítulo I. De los españoles y los extranjeros · Artículos 11 a 13
+#### Título I. De los derechos y deberes fundamentales · Artículos 10 a 55
+#### Capítulo I. De los españoles y los extranjeros · Artículos 11 a 13
 Los españoles son mayores de edad a los dieciocho años.
 
-Elegir cuántas
-Hacer test Art. 12
-Art. 13
-1. Los extranjeros gozarán en España de las libertades públicas que garantiza el presente Título en los términos que…
-Título I. De los derechos y deberes fundamentales · Artículos 10 a 55
-Capítulo I. De los españoles y los extranjeros · Artículos 11 a 13
+### Artículo 13
+#### Título I. De los derechos y deberes fundamentales · Artículos 10 a 55
+#### Capítulo I. De los españoles y los extranjeros · Artículos 11 a 13
 Los extranjeros gozarán en España de las libertades públicas que garantiza el presente Título en los términos que establezcan los tratados y la ley.
 
 Solamente los españoles serán titulares de los derechos reconocidos en el artículo 23, salvo lo que, atendiendo a criterios de reciprocidad, pueda establecerse por tratado o ley para el derecho de sufragio activo y pasivo en las elecciones municipales.
@@ -463,40 +407,30 @@ La extradición sólo se concederá en cumplimiento de un tratado o de la ley, a
 
 La ley establecerá los términos en que los ciudadanos de otros países y los apátridas podrán gozar del derecho de asilo en España.
 
-Elegir cuántas
-Hacer test Art. 13
-Art. 14
+### Artículo 14
 Los españoles son iguales ante la ley
-Título I. De los derechos y deberes fundamentales · Artículos 10 a 55
-Capítulo II. Derechos y libertades · Artículos 14 a 38
+#### Título I. De los derechos y deberes fundamentales · Artículos 10 a 55
+#### Capítulo II. Derechos y libertades · Artículos 14 a 38
 Los españoles son iguales ante la ley, sin que pueda prevalecer discriminación alguna por razón de nacimiento, raza, sexo, religión, opinión o cualquier otra condición o circunstancia personal o social.
 
-Elegir cuántas
-Hacer test Art. 14
-Art. 15
+### Artículo 15
 Todos tienen derecho a la vida y a la integridad física y moral
-Título I. De los derechos y deberes fundamentales · Artículos 10 a 55
-Capítulo II. Derechos y libertades · Artículos 14 a 38
+#### Título I. De los derechos y deberes fundamentales · Artículos 10 a 55
+#### Capítulo II. Derechos y libertades · Artículos 14 a 38
 Todos tienen derecho a la vida y a la integridad física y moral, sin que, en ningún caso, puedan ser sometidos a tortura ni a penas o tratos inhumanos o degradantes. Queda abolida la pena de muerte, salvo lo que puedan disponer las leyes penales militares para tiempos de guerra.
 
-Elegir cuántas
-Hacer test Art. 15
-Art. 16
-1. Se garantiza la libertad ideológica, religiosa y de culto de los individuos y las comunidades sin más limitación, en…
-Título I. De los derechos y deberes fundamentales · Artículos 10 a 55
-Capítulo II. Derechos y libertades · Artículos 14 a 38
+### Artículo 16
+#### Título I. De los derechos y deberes fundamentales · Artículos 10 a 55
+#### Capítulo II. Derechos y libertades · Artículos 14 a 38
 Se garantiza la libertad ideológica, religiosa y de culto de los individuos y las comunidades sin más limitación, en sus manifestaciones, que la necesaria para el mantenimiento del orden público protegido por la ley.
 
 Nadie podrá ser obligado a declarar sobre su ideología, religión o creencias.
 
 Ninguna confesión tendrá carácter estatal. Los poderes públicos tendrán en cuenta las creencias religiosas de la sociedad española y mantendrán las consiguientes relaciones de cooperación con la Iglesia Católica y las demás confesiones.
 
-Elegir cuántas
-Hacer test Art. 16
-Art. 17
-1. Toda persona tiene derecho a la libertad y a la seguridad. Nadie puede ser privado de su libertad, sino con la…
-Título I. De los derechos y deberes fundamentales · Artículos 10 a 55
-Capítulo II. Derechos y libertades · Artículos 14 a 38
+### Artículo 17
+#### Título I. De los derechos y deberes fundamentales · Artículos 10 a 55
+#### Capítulo II. Derechos y libertades · Artículos 14 a 38
 Toda persona tiene derecho a la libertad y a la seguridad. Nadie puede ser privado de su libertad, sino con la observancia de lo establecido en este artículo y en los casos y en la forma previstos en la ley.
 
 La detención preventiva no podrá durar más del tiempo estrictamente necesario para la realización de las averiguaciones tendentes al esclarecimiento de los hechos, y, en todo caso, en el plazo máximo de setenta y dos horas, el detenido deberá ser puesto en libertad o a disposición de la autoridad judicial.
@@ -505,12 +439,9 @@ Toda persona detenida debe ser informada de forma inmediata, y de modo que le se
 
 La ley regulará un procedimiento de «habeas corpus» para producir la inmediata puesta a disposición judicial de toda persona detenida ilegalmente. Asimismo, por ley se determinará el plazo máximo de duración de la prisión provisional.
 
-Elegir cuántas
-Hacer test Art. 17
-Art. 18
-1. Se garantiza el derecho al honor, a la intimidad personal y familiar y a la propia imagen. 2. El domicilio es…
-Título I. De los derechos y deberes fundamentales · Artículos 10 a 55
-Capítulo II. Derechos y libertades · Artículos 14 a 38
+### Artículo 18
+#### Título I. De los derechos y deberes fundamentales · Artículos 10 a 55
+#### Capítulo II. Derechos y libertades · Artículos 14 a 38
 Se garantiza el derecho al honor, a la intimidad personal y familiar y a la propia imagen.
 
 El domicilio es inviolable. Ninguna entrada o registro podrá hacerse en él sin consentimiento del titular o resolución judicial, salvo en caso de flagrante delito.
@@ -519,22 +450,16 @@ Se garantiza el secreto de las comunicaciones y, en especial, de las postales, t
 
 La ley limitará el uso de la informática para garantizar el honor y la intimidad personal y familiar de los ciudadanos y el pleno ejercicio de sus derechos.
 
-Elegir cuántas
-Hacer test Art. 18
-Art. 19
-Los españoles tienen derecho a elegir libremente su residencia y a circular por el territorio nacional. Asimismo,…
-Título I. De los derechos y deberes fundamentales · Artículos 10 a 55
-Capítulo II. Derechos y libertades · Artículos 14 a 38
+### Artículo 19
+#### Título I. De los derechos y deberes fundamentales · Artículos 10 a 55
+#### Capítulo II. Derechos y libertades · Artículos 14 a 38
 Los españoles tienen derecho a elegir libremente su residencia y a circular por el territorio nacional.
 
 Asimismo, tienen derecho a entrar y salir libremente de España en los términos que la ley establezca. Este derecho no podrá ser limitado por motivos políticos o ideológicos.
 
-Elegir cuántas
-Hacer test Art. 19
-Art. 20
-1. Se reconocen y protegen los derechos: a) A expresar y difundir libremente los pensamientos, ideas y opiniones…
-Título I. De los derechos y deberes fundamentales · Artículos 10 a 55
-Capítulo II. Derechos y libertades · Artículos 14 a 38
+### Artículo 20
+#### Título I. De los derechos y deberes fundamentales · Artículos 10 a 55
+#### Capítulo II. Derechos y libertades · Artículos 14 a 38
 Se reconocen y protegen los derechos:
 a) A expresar y difundir libremente los pensamientos, ideas y opiniones mediante la palabra, el escrito o cualquier otro medio de reproducción.
 
@@ -552,22 +477,16 @@ Estas libertades tienen su límite en el respeto a los derechos reconocidos en e
 
 Sólo podrá acordarse el secuestro de publicaciones, grabaciones y otros medios de información en virtud de resolución judicial.
 
-Elegir cuántas
-Hacer test Art. 20
-Art. 21
-1. Se reconoce el derecho de reunión pacífica y sin armas. El ejercicio de este derecho no necesitará autorización…
-Título I. De los derechos y deberes fundamentales · Artículos 10 a 55
-Capítulo II. Derechos y libertades · Artículos 14 a 38
+### Artículo 21
+#### Título I. De los derechos y deberes fundamentales · Artículos 10 a 55
+#### Capítulo II. Derechos y libertades · Artículos 14 a 38
 Se reconoce el derecho de reunión pacífica y sin armas. El ejercicio de este derecho no necesitará autorización previa.
 
 En los casos de reuniones en lugares de tránsito público y manifestaciones se dará comunicación previa a la autoridad, que sólo podrá prohibirlas cuando existan razones fundadas de alteración del orden público, con peligro para personas o bienes.
 
-Elegir cuántas
-Hacer test Art. 21
-Art. 22
-1. Se reconoce el derecho de asociación. 2. Las asociaciones que persigan fines o utilicen medios tipificados como…
-Título I. De los derechos y deberes fundamentales · Artículos 10 a 55
-Capítulo II. Derechos y libertades · Artículos 14 a 38
+### Artículo 22
+#### Título I. De los derechos y deberes fundamentales · Artículos 10 a 55
+#### Capítulo II. Derechos y libertades · Artículos 14 a 38
 Se reconoce el derecho de asociación.
 
 Las asociaciones que persigan fines o utilicen medios tipificados como delito son ilegales.
@@ -578,54 +497,40 @@ Las asociaciones sólo podrán ser disueltas o suspendidas en sus actividades en
 
 Se prohíben las asociaciones secretas y las de carácter paramilitar.
 
-Elegir cuántas
-Hacer test Art. 22
-Art. 23
-1. Los ciudadanos tienen el derecho a participar en los asuntos públicos, directamente o por medio de representantes,…
-Título I. De los derechos y deberes fundamentales · Artículos 10 a 55
-Capítulo II. Derechos y libertades · Artículos 14 a 38
+### Artículo 23
+#### Título I. De los derechos y deberes fundamentales · Artículos 10 a 55
+#### Capítulo II. Derechos y libertades · Artículos 14 a 38
 Los ciudadanos tienen el derecho a participar en los asuntos públicos, directamente o por medio de representantes, libremente elegidos en elecciones periódicas por sufragio universal.
 
 Asimismo, tienen derecho a acceder en condiciones de igualdad a las funciones y cargos públicos, con los requisitos que señalen las leyes.
 
-Elegir cuántas
-Hacer test Art. 23
-Art. 24
-1. Todas las personas tienen derecho a obtener la tutela efectiva de los jueces y tribunales en el ejercicio de sus…
-Título I. De los derechos y deberes fundamentales · Artículos 10 a 55
-Capítulo II. Derechos y libertades · Artículos 14 a 38
+### Artículo 24
+#### Título I. De los derechos y deberes fundamentales · Artículos 10 a 55
+#### Capítulo II. Derechos y libertades · Artículos 14 a 38
 Todas las personas tienen derecho a obtener la tutela efectiva de los jueces y tribunales en el ejercicio de sus derechos e intereses legítimos, sin que, en ningún caso, pueda producirse indefensión.
 
 Asimismo, todos tienen derecho al Juez ordinario predeterminado por la ley, a la defensa y a la asistencia de letrado, a ser informados de la acusación formulada contra ellos, a un proceso público sin dilaciones indebidas y con todas las garantías, a utilizar los medios de prueba pertinentes para su defensa, a no declarar contra sí mismos, a no confesarse culpables y a la presunción de inocencia.
 
 La ley regulará los casos en que, por razón de parentesco o de secreto profesional, no se estará obligado a declarar sobre hechos presuntamente delictivos.
 
-Elegir cuántas
-Hacer test Art. 24
-Art. 25
-1. Nadie puede ser condenado o sancionado por acciones u omisiones que en el momento de producirse no constituyan…
-Título I. De los derechos y deberes fundamentales · Artículos 10 a 55
-Capítulo II. Derechos y libertades · Artículos 14 a 38
+### Artículo 25
+#### Título I. De los derechos y deberes fundamentales · Artículos 10 a 55
+#### Capítulo II. Derechos y libertades · Artículos 14 a 38
 Nadie puede ser condenado o sancionado por acciones u omisiones que en el momento de producirse no constituyan delito, falta o infracción administrativa, según la legislación vigente en aquel momento.
 
 Las penas privativas de libertad y las medidas de seguridad estarán orientadas hacia la reeducación y reinserción social y no podrán consistir en trabajos forzados. El condenado a pena de prisión que estuviere cumpliendo la misma gozará de los derechos fundamentales de este Capítulo, a excepción de los que se vean expresamente limitados por el contenido del fallo condenatorio, el sentido de la pena y la ley penitenciaria. En todo caso, tendrá derecho a un trabajo remunerado y a los beneficios correspondientes de la Seguridad Social, así como al acceso a la cultura y al desarrollo integral de su personalidad.
 
 La Administración civil no podrá imponer sanciones que, directa o subsidiariamente, impliquen privación de libertad.
 
-Elegir cuántas
-Hacer test Art. 25
-Art. 26
+### Artículo 26
 Se prohíben los Tribunales de Honor en el ámbito de la Administración civil
-Título I. De los derechos y deberes fundamentales · Artículos 10 a 55
-Capítulo II. Derechos y libertades · Artículos 14 a 38
+#### Título I. De los derechos y deberes fundamentales · Artículos 10 a 55
+#### Capítulo II. Derechos y libertades · Artículos 14 a 38
 Se prohíben los Tribunales de Honor en el ámbito de la Administración civil y de las organizaciones profesionales.
 
-Elegir cuántas
-Hacer test Art. 26
-Art. 27
-1. Todos tienen el derecho a la educación. Se reconoce la libertad de enseñanza. 2. La educación tendrá por objeto el…
-Título I. De los derechos y deberes fundamentales · Artículos 10 a 55
-Capítulo II. Derechos y libertades · Artículos 14 a 38
+### Artículo 27
+#### Título I. De los derechos y deberes fundamentales · Artículos 10 a 55
+#### Capítulo II. Derechos y libertades · Artículos 14 a 38
 Todos tienen el derecho a la educación. Se reconoce la libertad de enseñanza.
 
 La educación tendrá por objeto el pleno desarrollo de la personalidad humana en el respeto a los principios democráticos de convivencia y a los derechos y libertades fundamentales.
@@ -646,32 +551,23 @@ Los poderes públicos ayudarán a los centros docentes que reúnan los requisito
 
 Se reconoce la autonomía de las Universidades, en los términos que la ley establezca.
 
-Elegir cuántas
-Hacer test Art. 27
-Art. 28
-1. Todos tienen derecho a sindicarse libremente. La ley podrá limitar o exceptuar el ejercicio de este derecho a las…
-Título I. De los derechos y deberes fundamentales · Artículos 10 a 55
-Capítulo II. Derechos y libertades · Artículos 14 a 38
+### Artículo 28
+#### Título I. De los derechos y deberes fundamentales · Artículos 10 a 55
+#### Capítulo II. Derechos y libertades · Artículos 14 a 38
 Todos tienen derecho a sindicarse libremente. La ley podrá limitar o exceptuar el ejercicio de este derecho a las Fuerzas o Institutos armados o a los demás Cuerpos sometidos a disciplina militar y regulará las peculiaridades de su ejercicio para los funcionarios públicos. La libertad sindical comprende el derecho a fundar sindicatos y a afiliarse al de su elección, así como el derecho de los sindicatos a formar confederaciones y a fundar organizaciones sindicales internacionales o a afiliarse a las mismas. Nadie podrá ser obligado a afiliarse a un sindicato.
 
 Se reconoce el derecho a la huelga de los trabajadores para la defensa de sus intereses. La ley que regule el ejercicio de este derecho establecerá las garantías precisas para asegurar el mantenimiento de los servicios esenciales de la comunidad.
 
-Elegir cuántas
-Hacer test Art. 28
-Art. 29
-1. Todos los españoles tendrán el derecho de petición individual y colectiva, por escrito, en la forma y con los…
-Título I. De los derechos y deberes fundamentales · Artículos 10 a 55
-Capítulo II. Derechos y libertades · Artículos 14 a 38
+### Artículo 29
+#### Título I. De los derechos y deberes fundamentales · Artículos 10 a 55
+#### Capítulo II. Derechos y libertades · Artículos 14 a 38
 Todos los españoles tendrán el derecho de petición individual y colectiva, por escrito, en la forma y con los efectos que determine la ley.
 
 Los miembros de las Fuerzas o Institutos armados o de los Cuerpos sometidos a disciplina militar podrán ejercer este derecho sólo individualmente y con arreglo a lo dispuesto en su legislación específica.
 
-Elegir cuántas
-Hacer test Art. 29
-Art. 30
-1. Los españoles tienen el derecho y el deber de defender a España. 2. La ley fijará las obligaciones militares de los…
-Título I. De los derechos y deberes fundamentales · Artículos 10 a 55
-Capítulo II. Derechos y libertades · Artículos 14 a 38
+### Artículo 30
+#### Título I. De los derechos y deberes fundamentales · Artículos 10 a 55
+#### Capítulo II. Derechos y libertades · Artículos 14 a 38
 Los españoles tienen el derecho y el deber de defender a España.
 
 La ley fijará las obligaciones militares de los españoles y regulará, con las debidas garantías, la objeción de conciencia, así como las demás causas de exención del servicio militar obligatorio, pudiendo imponer, en su caso, una prestación social sustitutoria.
@@ -680,95 +576,69 @@ Podrá establecerse un servicio civil para el cumplimiento de fines de interés 
 
 Mediante ley podrán regularse los deberes de los ciudadanos en los casos de grave riesgo, catástrofe o calamidad pública.
 
-Elegir cuántas
-Hacer test Art. 30
-Art. 31
-1. Todos contribuirán al sostenimiento de los gastos públicos de acuerdo con su capacidad económica mediante un sistema…
-Título I. De los derechos y deberes fundamentales · Artículos 10 a 55
-Capítulo II. Derechos y libertades · Artículos 14 a 38
+### Artículo 31
+#### Título I. De los derechos y deberes fundamentales · Artículos 10 a 55
+#### Capítulo II. Derechos y libertades · Artículos 14 a 38
 Todos contribuirán al sostenimiento de los gastos públicos de acuerdo con su capacidad económica mediante un sistema tributario justo inspirado en los principios de igualdad y progresividad que, en ningún caso, tendrá alcance confiscatorio.
 
 El gasto público realizará una asignación equitativa de los recursos públicos, y su programación y ejecución responderán a los criterios de eficiencia y economía.
 
 Sólo podrán establecerse prestaciones personales o patrimoniales de carácter público con arreglo a la ley.
 
-Elegir cuántas
-Hacer test Art. 31
-Art. 32
-1. El hombre y la mujer tienen derecho a contraer matrimonio con plena igualdad jurídica. 2. La ley regulará las formas…
-Título I. De los derechos y deberes fundamentales · Artículos 10 a 55
-Capítulo II. Derechos y libertades · Artículos 14 a 38
+### Artículo 32
+#### Título I. De los derechos y deberes fundamentales · Artículos 10 a 55
+#### Capítulo II. Derechos y libertades · Artículos 14 a 38
 El hombre y la mujer tienen derecho a contraer matrimonio con plena igualdad jurídica.
 
 La ley regulará las formas de matrimonio, la edad y capacidad para contraerlo, los derechos y deberes de los cónyuges, las causas de separación y disolución y sus efectos.
 
-Elegir cuántas
-Hacer test Art. 32
-Art. 33
-1. Se reconoce el derecho a la propiedad privada y a la herencia. 2. La función social de estos derechos delimitará su…
+### Artículo 33
 
-Cayó en examen
-· 1
-Título I. De los derechos y deberes fundamentales · Artículos 10 a 55
-Capítulo II. Derechos y libertades · Artículos 14 a 38
+> **Examen:** relacionado con 1 preguntas oficiales.
+#### Título I. De los derechos y deberes fundamentales · Artículos 10 a 55
+#### Capítulo II. Derechos y libertades · Artículos 14 a 38
 Se reconoce el derecho a la propiedad privada y a la herencia.
 
 La función social de estos derechos delimitará su contenido, de acuerdo con las leyes.
 
 Nadie podrá ser privado de sus bienes y derechos sino por causa justificada de utilidad pública o interés social, mediante la correspondiente indemnización y de conformidad con lo dispuesto por las leyes.
 
-Elegir cuántas
-Hacer test Art. 33
-Art. 34
-1. Se reconoce el derecho de fundación para fines de interés general, con arreglo a la ley. 2. Regirá también para las…
-Título I. De los derechos y deberes fundamentales · Artículos 10 a 55
-Capítulo II. Derechos y libertades · Artículos 14 a 38
+### Artículo 34
+#### Título I. De los derechos y deberes fundamentales · Artículos 10 a 55
+#### Capítulo II. Derechos y libertades · Artículos 14 a 38
 Se reconoce el derecho de fundación para fines de interés general, con arreglo a la ley.
 
 Regirá también para las fundaciones lo dispuesto en los apartados 2 y 4 del artículo 22.
 
-Elegir cuántas
-Hacer test Art. 34
-Art. 35
-1. Todos los españoles tienen el deber de trabajar y el derecho al trabajo, a la libre elección de profesión u oficio,…
-Título I. De los derechos y deberes fundamentales · Artículos 10 a 55
-Capítulo II. Derechos y libertades · Artículos 14 a 38
+### Artículo 35
+#### Título I. De los derechos y deberes fundamentales · Artículos 10 a 55
+#### Capítulo II. Derechos y libertades · Artículos 14 a 38
 Todos los españoles tienen el deber de trabajar y el derecho al trabajo, a la libre elección de profesión u oficio, a la promoción a través del trabajo y a una remuneración suficiente para satisfacer sus necesidades y las de su familia, sin que en ningún caso pueda hacerse discriminación por razón de sexo.
 
 La ley regulará un estatuto de los trabajadores.
 
-Elegir cuántas
-Hacer test Art. 35
-Art. 36
+### Artículo 36
 La ley regulará las peculiaridades propias del régimen jurídico de los Colegios Profesionales
-Título I. De los derechos y deberes fundamentales · Artículos 10 a 55
-Capítulo II. Derechos y libertades · Artículos 14 a 38
+#### Título I. De los derechos y deberes fundamentales · Artículos 10 a 55
+#### Capítulo II. Derechos y libertades · Artículos 14 a 38
 La ley regulará las peculiaridades propias del régimen jurídico de los Colegios Profesionales y el ejercicio de las profesiones tituladas. La estructura interna y el funcionamiento de los Colegios deberán ser democráticos.
 
-Elegir cuántas
-Hacer test Art. 36
-Art. 37
-1. La ley garantizará el derecho a la negociación colectiva laboral entre los representantes de los trabajadores y…
-Título I. De los derechos y deberes fundamentales · Artículos 10 a 55
-Capítulo II. Derechos y libertades · Artículos 14 a 38
+### Artículo 37
+#### Título I. De los derechos y deberes fundamentales · Artículos 10 a 55
+#### Capítulo II. Derechos y libertades · Artículos 14 a 38
 La ley garantizará el derecho a la negociación colectiva laboral entre los representantes de los trabajadores y empresarios, así como la fuerza vinculante de los convenios.
 
 Se reconoce el derecho de los trabajadores y empresarios a adoptar medidas de conflicto colectivo. La ley que regule el ejercicio de este derecho, sin perjuicio de las limitaciones que puedan establecer, incluirá las garantías precisas para asegurar el funcionamiento de los servicios esenciales de la comunidad.
 
-Elegir cuántas
-Hacer test Art. 37
-Art. 38
+### Artículo 38
 Se reconoce la libertad de empresa en el marco de la economía de mercado
-Título I. De los derechos y deberes fundamentales · Artículos 10 a 55
-Capítulo II. Derechos y libertades · Artículos 14 a 38
+#### Título I. De los derechos y deberes fundamentales · Artículos 10 a 55
+#### Capítulo II. Derechos y libertades · Artículos 14 a 38
 Se reconoce la libertad de empresa en el marco de la economía de mercado. Los poderes públicos garantizan y protegen su ejercicio y la defensa de la productividad, de acuerdo con las exigencias de la economía general y, en su caso, de la planificación.
 
-Elegir cuántas
-Hacer test Art. 38
-Art. 39
-1. Los poderes públicos aseguran la protección social, económica y jurídica de la familia. 2. Los poderes públicos…
-Título I. De los derechos y deberes fundamentales · Artículos 10 a 55
-Capítulo III. De los principios rectores de la política social y económica · Artículos 39 a 52
+### Artículo 39
+#### Título I. De los derechos y deberes fundamentales · Artículos 10 a 55
+#### Capítulo III. De los principios rectores de la política social y económica · Artículos 39 a 52
 Los poderes públicos aseguran la protección social, económica y jurídica de la familia.
 
 Los poderes públicos aseguran, asimismo, la protección integral de los hijos, iguales éstos ante la ley con independencia de su filiación, y de las madres, cualquiera que sea su estado civil. La ley posibilitará la investigación de la paternidad.
@@ -777,182 +647,134 @@ Los padres deben prestar asistencia de todo orden a los hijos habidos dentro o f
 
 Los niños gozarán de la protección prevista en los acuerdos internacionales que velan por sus derechos.
 
-Elegir cuántas
-Hacer test Art. 39
-Art. 40
-1. Los poderes públicos promoverán las condiciones favorables para el progreso social y económico y para una…
-Título I. De los derechos y deberes fundamentales · Artículos 10 a 55
-Capítulo III. De los principios rectores de la política social y económica · Artículos 39 a 52
+### Artículo 40
+#### Título I. De los derechos y deberes fundamentales · Artículos 10 a 55
+#### Capítulo III. De los principios rectores de la política social y económica · Artículos 39 a 52
 Los poderes públicos promoverán las condiciones favorables para el progreso social y económico y para una distribución de la renta regional y personal más equitativa, en el marco de una política de estabilidad económica. De manera especial realizarán una política orientada al pleno empleo.
 
 Asimismo, los poderes públicos fomentarán una política que garantice la formación y readaptación profesionales; velarán por la seguridad e higiene en el trabajo y garantizarán el descanso necesario, mediante la limitación de la jornada laboral, las vacaciones periódicas retribuidas y la promoción de centros adecuados.
 
-Elegir cuántas
-Hacer test Art. 40
-Art. 41
+### Artículo 41
 Los poderes públicos mantendrán un régimen público de Seguridad Social
-Título I. De los derechos y deberes fundamentales · Artículos 10 a 55
-Capítulo III. De los principios rectores de la política social y económica · Artículos 39 a 52
+#### Título I. De los derechos y deberes fundamentales · Artículos 10 a 55
+#### Capítulo III. De los principios rectores de la política social y económica · Artículos 39 a 52
 Los poderes públicos mantendrán un régimen público de Seguridad Social para todos los ciudadanos, que garantice la asistencia y prestaciones sociales suficientes ante situaciones de necesidad, especialmente en caso de desempleo. La asistencia y prestaciones complementarias serán libres.
 
-Elegir cuántas
-Hacer test Art. 41
-Art. 42
+### Artículo 42
 El Estado velará especialmente por la salvaguardia de los derechos económicos y sociales de los trabajadores españoles en el extranjero
-Título I. De los derechos y deberes fundamentales · Artículos 10 a 55
-Capítulo III. De los principios rectores de la política social y económica · Artículos 39 a 52
+#### Título I. De los derechos y deberes fundamentales · Artículos 10 a 55
+#### Capítulo III. De los principios rectores de la política social y económica · Artículos 39 a 52
 El Estado velará especialmente por la salvaguardia de los derechos económicos y sociales de los trabajadores españoles en el extranjero y orientará su política hacia su retorno.
 
-Elegir cuántas
-Hacer test Art. 42
-Art. 43
-1. Se reconoce el derecho a la protección de la salud. 2. Compete a los poderes públicos organizar y tutelar la salud…
-Título I. De los derechos y deberes fundamentales · Artículos 10 a 55
-Capítulo III. De los principios rectores de la política social y económica · Artículos 39 a 52
+### Artículo 43
+#### Título I. De los derechos y deberes fundamentales · Artículos 10 a 55
+#### Capítulo III. De los principios rectores de la política social y económica · Artículos 39 a 52
 Se reconoce el derecho a la protección de la salud.
 
 Compete a los poderes públicos organizar y tutelar la salud pública a través de medidas preventivas y de las prestaciones y servicios necesarios. La ley establecerá los derechos y deberes de todos al respecto.
 
 Los poderes públicos fomentarán la educación sanitaria, la educación física y el deporte. Asimismo facilitarán la adecuada utilización del ocio.
 
-Elegir cuántas
-Hacer test Art. 43
-Art. 44
-1. Los poderes públicos promoverán y tutelarán el acceso a la cultura, a la que todos tienen derecho. 2. Los poderes…
-Título I. De los derechos y deberes fundamentales · Artículos 10 a 55
-Capítulo III. De los principios rectores de la política social y económica · Artículos 39 a 52
+### Artículo 44
+#### Título I. De los derechos y deberes fundamentales · Artículos 10 a 55
+#### Capítulo III. De los principios rectores de la política social y económica · Artículos 39 a 52
 Los poderes públicos promoverán y tutelarán el acceso a la cultura, a la que todos tienen derecho.
 
 Los poderes públicos promoverán la ciencia y la investigación científica y técnica en beneficio del interés general.
 
-Elegir cuántas
-Hacer test Art. 44
-Art. 45
-1. Todos tienen el derecho a disfrutar de un medio ambiente adecuado para el desarrollo de la persona, así como el…
-Título I. De los derechos y deberes fundamentales · Artículos 10 a 55
-Capítulo III. De los principios rectores de la política social y económica · Artículos 39 a 52
+### Artículo 45
+#### Título I. De los derechos y deberes fundamentales · Artículos 10 a 55
+#### Capítulo III. De los principios rectores de la política social y económica · Artículos 39 a 52
 Todos tienen el derecho a disfrutar de un medio ambiente adecuado para el desarrollo de la persona, así como el deber de conservarlo.
 
 Los poderes públicos velarán por la utilización racional de todos los recursos naturales, con el fin de proteger y mejorar la calidad de la vida y defender y restaurar el medio ambiente, apoyándose en la indispensable solidaridad colectiva.
 
 Para quienes violen lo dispuesto en el apartado anterior, en los términos que la ley fije se establecerán sanciones penales o, en su caso, administrativas, así como la obligación de reparar el daño causado.
 
-Elegir cuántas
-Hacer test Art. 45
-Art. 46
+### Artículo 46
 Los poderes públicos garantizarán la conservación y promoverán el enriquecimiento del patrimonio histórico
-Título I. De los derechos y deberes fundamentales · Artículos 10 a 55
-Capítulo III. De los principios rectores de la política social y económica · Artículos 39 a 52
+#### Título I. De los derechos y deberes fundamentales · Artículos 10 a 55
+#### Capítulo III. De los principios rectores de la política social y económica · Artículos 39 a 52
 Los poderes públicos garantizarán la conservación y promoverán el enriquecimiento del patrimonio histórico, cultural y artístico de los pueblos de España y de los bienes que lo integran, cualquiera que sea su régimen jurídico y su titularidad. La ley penal sancionará los atentados contra este patrimonio.
 
-Elegir cuántas
-Hacer test Art. 46
-Art. 47
+### Artículo 47
 Todos los españoles tienen derecho a disfrutar de una vivienda digna y adecuada
-Título I. De los derechos y deberes fundamentales · Artículos 10 a 55
-Capítulo III. De los principios rectores de la política social y económica · Artículos 39 a 52
+#### Título I. De los derechos y deberes fundamentales · Artículos 10 a 55
+#### Capítulo III. De los principios rectores de la política social y económica · Artículos 39 a 52
 Todos los españoles tienen derecho a disfrutar de una vivienda digna y adecuada. Los poderes públicos promoverán las condiciones necesarias y establecerán las normas pertinentes para hacer efectivo este derecho, regulando la utilización del suelo de acuerdo con el interés general para impedir la especulación. La comunidad participará en las plusvalías que genere la acción urbanística de los entes públicos.
 
-Elegir cuántas
-Hacer test Art. 47
-Art. 48
+### Artículo 48
 Los poderes públicos promoverán las condiciones para la participación libre y eficaz de la juventud
-Título I. De los derechos y deberes fundamentales · Artículos 10 a 55
-Capítulo III. De los principios rectores de la política social y económica · Artículos 39 a 52
+#### Título I. De los derechos y deberes fundamentales · Artículos 10 a 55
+#### Capítulo III. De los principios rectores de la política social y económica · Artículos 39 a 52
 Los poderes públicos promoverán las condiciones para la participación libre y eficaz de la juventud en el desarrollo político, social, económico y cultural.
 
-Elegir cuántas
-Hacer test Art. 48
-Art. 49
-1. Las personas con discapacidad ejercen los derechos previstos en este Título en condiciones de libertad e igualdad…
-Título I. De los derechos y deberes fundamentales · Artículos 10 a 55
-Capítulo III. De los principios rectores de la política social y económica · Artículos 39 a 52
+### Artículo 49
+#### Título I. De los derechos y deberes fundamentales · Artículos 10 a 55
+#### Capítulo III. De los principios rectores de la política social y económica · Artículos 39 a 52
 Las personas con discapacidad ejercen los derechos previstos en este Título en condiciones de libertad e igualdad reales y efectivas. Se regulará por ley la protección especial que sea necesaria para dicho ejercicio.
 
 Los poderes públicos impulsarán las políticas que garanticen la plena autonomía personal y la inclusión social de las personas con discapacidad, en entornos universalmente accesibles. Asimismo, fomentarán la participación de sus organizaciones, en los términos que la ley establezca. Se atenderán particularmente las necesidades específicas de las mujeres y los menores con discapacidad.
 
-Elegir cuántas
-Hacer test Art. 49
-Art. 50
+### Artículo 50
 Los poderes públicos garantizarán, mediante pensiones adecuadas y periódicamente actualizadas, la suficiencia económica a los ciudadanos durante la tercera edad
-Título I. De los derechos y deberes fundamentales · Artículos 10 a 55
-Capítulo III. De los principios rectores de la política social y económica · Artículos 39 a 52
+#### Título I. De los derechos y deberes fundamentales · Artículos 10 a 55
+#### Capítulo III. De los principios rectores de la política social y económica · Artículos 39 a 52
 Los poderes públicos garantizarán, mediante pensiones adecuadas y periódicamente actualizadas, la suficiencia económica a los ciudadanos durante la tercera edad. Asimismo, y con independencia de las obligaciones familiares, promoverán su bienestar mediante un sistema de servicios sociales que atenderán sus problemas específicos de salud, vivienda, cultura y ocio.
 
-Elegir cuántas
-Hacer test Art. 50
-Art. 51
-1. Los poderes públicos garantizarán la defensa de los consumidores y usuarios, protegiendo, mediante procedimientos…
-Título I. De los derechos y deberes fundamentales · Artículos 10 a 55
-Capítulo III. De los principios rectores de la política social y económica · Artículos 39 a 52
+### Artículo 51
+#### Título I. De los derechos y deberes fundamentales · Artículos 10 a 55
+#### Capítulo III. De los principios rectores de la política social y económica · Artículos 39 a 52
 Los poderes públicos garantizarán la defensa de los consumidores y usuarios, protegiendo, mediante procedimientos eficaces, la seguridad, la salud y los legítimos intereses económicos de los mismos.
 
 Los poderes públicos promoverán la información y la educación de los consumidores y usuarios, fomentarán sus organizaciones y oirán a éstas en las cuestiones que puedan afectar a aquéllos, en los términos que la ley establezca.
 
 En el marco de lo dispuesto por los apartados anteriores, la ley regulará el comercio interior y el régimen de autorización de productos comerciales.
 
-Elegir cuántas
-Hacer test Art. 51
-Art. 52
+### Artículo 52
 La ley regulará las organizaciones profesionales que contribuyan a la defensa de los intereses económicos que les sean propios
-Título I. De los derechos y deberes fundamentales · Artículos 10 a 55
-Capítulo III. De los principios rectores de la política social y económica · Artículos 39 a 52
+#### Título I. De los derechos y deberes fundamentales · Artículos 10 a 55
+#### Capítulo III. De los principios rectores de la política social y económica · Artículos 39 a 52
 La ley regulará las organizaciones profesionales que contribuyan a la defensa de los intereses económicos que les sean propios. Su estructura interna y funcionamiento deberán ser democráticos.
 
-Elegir cuántas
-Hacer test Art. 52
-Art. 53
-1. Los derechos y libertades reconocidos en el Capítulo segundo del presente Título vinculan a todos los poderes…
-Título I. De los derechos y deberes fundamentales · Artículos 10 a 55
-Capítulo IV. De las garantías de las libertades y derechos fundamentales · Artículos 53 a 54
+### Artículo 53
+#### Título I. De los derechos y deberes fundamentales · Artículos 10 a 55
+#### Capítulo IV. De las garantías de las libertades y derechos fundamentales · Artículos 53 a 54
 Los derechos y libertades reconocidos en el Capítulo segundo del presente Título vinculan a todos los poderes públicos. Sólo por ley, que en todo caso deberá respetar su contenido esencial, podrá regularse el ejercicio de tales derechos y libertades, que se tutelarán de acuerdo con lo previsto en el artículo 161, 1, a).
 
 Cualquier ciudadano podrá recabar la tutela de las libertades y derechos reconocidos en el artículo 14 y la Sección primera del Capítulo segundo ante los Tribunales ordinarios por un procedimiento basado en los principios de preferencia y sumariedad y, en su caso, a través del recurso de amparo ante el Tribunal Constitucional. Este último recurso será aplicable a la objeción de conciencia reconocida en el artículo 30.
 
 El reconocimiento, el respeto y la protección de los principios reconocidos en el Capítulo tercero informarán la legislación positiva, la práctica judicial y la actuación de los poderes públicos. Sólo podrán ser alegados ante la Jurisdicción ordinaria de acuerdo con lo que dispongan las leyes que los desarrollen.
 
-Elegir cuántas
-Hacer test Art. 53
-Art. 54
+### Artículo 54
 Una ley orgánica regulará la institución del Defensor del Pueblo
 
-Cayó en examen
-· 1
-Título I. De los derechos y deberes fundamentales · Artículos 10 a 55
-Capítulo IV. De las garantías de las libertades y derechos fundamentales · Artículos 53 a 54
+> **Examen:** relacionado con 1 preguntas oficiales.
+#### Título I. De los derechos y deberes fundamentales · Artículos 10 a 55
+#### Capítulo IV. De las garantías de las libertades y derechos fundamentales · Artículos 53 a 54
 Una ley orgánica regulará la institución del Defensor del Pueblo, como alto comisionado de las Cortes Generales, designado por éstas para la defensa de los derechos comprendidos en este Título, a cuyo efecto podrá supervisar la actividad de la Administración, dando cuenta a las Cortes Generales.
 
-Elegir cuántas
-Hacer test Art. 54
-Art. 55
-1. Los derechos reconocidos en los artículos 17, 18, apartados 2 y 3, artículos 19, 20, apartados 1, a) y d), y 5,…
-Título I. De los derechos y deberes fundamentales · Artículos 10 a 55
-Capítulo V. De la suspensión de los derechos y libertades · Artículo 55
+### Artículo 55
+#### Título I. De los derechos y deberes fundamentales · Artículos 10 a 55
+#### Capítulo V. De la suspensión de los derechos y libertades · Artículo 55
 Los derechos reconocidos en los artículos 17, 18, apartados 2 y 3, artículos 19, 20, apartados 1, a) y d), y 5, artículos 21, 28, apartado 2, y artículo 37, apartado 2, podrán ser suspendidos cuando se acuerde la declaración del estado de excepción o de sitio en los términos previstos en la Constitución. Se exceptúa de lo establecido anteriormente el apartado 3 del artículo 17 para el supuesto de declaración de estado de excepción.
 
 Una ley orgánica podrá determinar la forma y los casos en los que, de forma individual y con la necesaria intervención judicial y el adecuado control parlamentario, los derechos reconocidos en los artículos 17, apartado 2, y 18, apartados 2 y 3, pueden ser suspendidos para personas determinadas, en relación con las investigaciones correspondientes a la actuación de bandas armadas o elementos terroristas.
 
 La utilización injustificada o abusiva de las facultades reconocidas en dicha ley orgánica producirá responsabilidad penal, como violación de los derechos y libertades reconocidos por las leyes.
 
-Elegir cuántas
-Hacer test Art. 55
-Art. 56
-1. El Rey es el Jefe del Estado, símbolo de su unidad y permanencia, arbitra y modera el funcionamiento regular de las…
-Título II. De la Corona · Artículos 56 a 65
+### Artículo 56
+#### Título II. De la Corona · Artículos 56 a 65
 El Rey es el Jefe del Estado, símbolo de su unidad y permanencia, arbitra y modera el funcionamiento regular de las instituciones, asume la más alta representación del Estado español en las relaciones internacionales, especialmente con las naciones de su comunidad histórica, y ejerce las funciones que le atribuyen expresamente la Constitución y las leyes.
 
 Su título es el de Rey de España y podrá utilizar los demás que correspondan a la Corona.
 
 La persona del Rey es inviolable y no está sujeta a responsabilidad. Sus actos estarán siempre refrendados en la forma establecida en el artículo 64, careciendo de validez sin dicho refrendo, salvo lo dispuesto en el artículo 65, 2.
 
-Elegir cuántas
-Hacer test Art. 56
-Art. 57
-1. La Corona de España es hereditaria en los sucesores de S. M. Don Juan Carlos I de Borbón, legítimo heredero de la…
+### Artículo 57
 
-Cayó en examen
-· 1
-Título II. De la Corona · Artículos 56 a 65
+> **Examen:** relacionado con 1 preguntas oficiales.
+#### Título II. De la Corona · Artículos 56 a 65
 La Corona de España es hereditaria en los sucesores de S. M. Don Juan Carlos I de Borbón, legítimo heredero de la dinastía histórica. La sucesión en el trono seguirá el orden regular de primogenitura y representación, siendo preferida siempre la línea anterior a las posteriores; en la misma línea, el grado más próximo al más remoto; en el mismo grado, el varón a la mujer, y en el mismo sexo, la persona de más edad a la de menos.
 
 El Príncipe heredero, desde su nacimiento o desde que se produzca el hecho que origine el llamamiento, tendrá la dignidad de Príncipe de Asturias y los demás títulos vinculados tradicionalmente al sucesor de la Corona de España.
@@ -963,18 +785,13 @@ Aquellas personas que teniendo derecho a la sucesión en el trono contrajeren ma
 
 Las abdicaciones y renuncias y cualquier duda de hecho o de derecho que ocurra en el orden de sucesión a la Corona se resolverán por una ley orgánica.
 
-Elegir cuántas
-Hacer test Art. 57
-Art. 58
+### Artículo 58
 La Reina consorte o el consorte de la Reina no podrán asumir funciones constitucionales
-Título II. De la Corona · Artículos 56 a 65
+#### Título II. De la Corona · Artículos 56 a 65
 La Reina consorte o el consorte de la Reina no podrán asumir funciones constitucionales, salvo lo dispuesto para la Regencia.
 
-Elegir cuántas
-Hacer test Art. 58
-Art. 59
-1. Cuando el Rey fuere menor de edad, el padre o la madre del Rey y, en su defecto, el pariente mayor de edad más…
-Título II. De la Corona · Artículos 56 a 65
+### Artículo 59
+#### Título II. De la Corona · Artículos 56 a 65
 Cuando el Rey fuere menor de edad, el padre o la madre del Rey y, en su defecto, el pariente mayor de edad más próximo a suceder en la Corona, según el orden establecido en la Constitución, entrará a ejercer inmediatamente la Regencia y la ejercerá durante el tiempo de la minoría de edad del Rey.
 
 Si el Rey se inhabilitare para el ejercicio de su autoridad y la imposibilidad fuere reconocida por las Cortes Generales, entrará a ejercer inmediatamente la Regencia el Príncipe heredero de la Corona, si fuere mayor de edad. Si no lo fuere, se procederá de la manera prevista en el apartado anterior, hasta que el Príncipe heredero alcance la mayoría de edad.
@@ -985,32 +802,22 @@ Para ejercer la Regencia es preciso ser español y mayor de edad.
 
 La Regencia se ejercerá por mandato constitucional y siempre en nombre del Rey.
 
-Elegir cuántas
-Hacer test Art. 59
-Art. 60
-1. Será tutor del Rey menor la persona que en su testamento hubiese nombrado el Rey difunto, siempre que sea mayor de…
-Título II. De la Corona · Artículos 56 a 65
+### Artículo 60
+#### Título II. De la Corona · Artículos 56 a 65
 Será tutor del Rey menor la persona que en su testamento hubiese nombrado el Rey difunto, siempre que sea mayor de edad y español de nacimiento; si no lo hubiese nombrado, será tutor el padre o la madre mientras permanezcan viudos. En su defecto, lo nombrarán las Cortes Generales, pero no podrán acumularse los cargos de Regente y de tutor sino en el padre, madre o ascendientes directos del Rey.
 
 El ejercicio de la tutela es también incompatible con el de todo cargo o representación política.
 
-Elegir cuántas
-Hacer test Art. 60
-Art. 61
-1. El Rey, al ser proclamado ante las Cortes Generales, prestará juramento de desempeñar fielmente sus funciones,…
-Título II. De la Corona · Artículos 56 a 65
+### Artículo 61
+#### Título II. De la Corona · Artículos 56 a 65
 El Rey, al ser proclamado ante las Cortes Generales, prestará juramento de desempeñar fielmente sus funciones, guardar y hacer guardar la Constitución y las leyes y respetar los derechos de los ciudadanos y de las Comunidades Autónomas.
 
 El Príncipe heredero, al alcanzar la mayoría de edad, y el Regente o Regentes al hacerse cargo de sus funciones, prestarán el mismo juramento, así como el de fidelidad al Rey.
 
-Elegir cuántas
-Hacer test Art. 61
-Art. 62
-Corresponde al Rey: a) Sancionar y promulgar las leyes. b) Convocar y disolver las Cortes Generales y convocar…
+### Artículo 62
 
-Cayó en examen
-· 1
-Título II. De la Corona · Artículos 56 a 65
+> **Examen:** relacionado con 1 preguntas oficiales.
+#### Título II. De la Corona · Artículos 56 a 65
 Corresponde al Rey:
 
 a) Sancionar y promulgar las leyes.
@@ -1033,34 +840,22 @@ i) Ejercer el derecho de gracia con arreglo a la ley, que no podrá autorizar in
 
 j) El Alto Patronazgo de las Reales Academias.
 
-Elegir cuántas
-Hacer test Art. 62
-Art. 63
-1. El Rey acredita a los embajadores y otros representantes diplomáticos. Los representantes extranjeros en España…
-Título II. De la Corona · Artículos 56 a 65
+### Artículo 63
+#### Título II. De la Corona · Artículos 56 a 65
 El Rey acredita a los embajadores y otros representantes diplomáticos. Los representantes extranjeros en España están acreditados ante él.
 
 Al Rey corresponde manifestar el consentimiento del Estado para obligarse internacionalmente por medio de tratados, de conformidad con la Constitución y las leyes.
 
 Al Rey corresponde, previa autorización de las Cortes Generales, declarar la guerra y hacer la paz.
 
-Elegir cuántas
-Hacer test Art. 63
-Art. 64
-1. Los actos del Rey serán refrendados por el Presidente del Gobierno y, en su caso, por los Ministros competentes. La…
-Título II. De la Corona · Artículos 56 a 65
+### Artículo 64
+#### Título II. De la Corona · Artículos 56 a 65
 Los actos del Rey serán refrendados por el Presidente del Gobierno y, en su caso, por los Ministros competentes. La propuesta y el nombramiento del Presidente del Gobierno, y la disolución prevista en el artículo 99, serán refrendados por el Presidente del Congreso.
 
 De los actos del Rey serán responsables las personas que los refrenden.
 
-Elegir cuántas
-Hacer test Art. 64
-Art. 65
-1. El Rey recibe de los Presupuestos del Estado una cantidad global para el sostenimiento de su Familia y Casa, y…
-Título II. De la Corona · Artículos 56 a 65
+### Artículo 65
+#### Título II. De la Corona · Artículos 56 a 65
 El Rey recibe de los Presupuestos del Estado una cantidad global para el sostenimiento de su Familia y Casa, y distribuye libremente la misma.
 
 El Rey nombra y releva libremente a los miembros civiles y militares de su Casa.
-
-Elegir cuántas
-Hacer test Art. 65

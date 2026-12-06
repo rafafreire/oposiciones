@@ -1,72 +1,46 @@
-Tema 6: Sociedad de la información. Identidad y firma electrónica. DNI-e
-La sociedad de la información. Identidad y firma electrónica: régimen jurídico. El DNI electrónico. La Agenda Digital para España.
+# Tema 6: Sociedad de la información. Identidad y firma electrónica. DNI-e
 
-6 leyes
-157 artículos de tu programa
-5 artículos con preguntas de examen
-Temario de este tema actualizado el 15 de noviembre de 2026. Regístrate para recibir actualizaciones cuando la legislación cambie.
+> **Programa:** La sociedad de la información. Identidad y firma electrónica: régimen jurídico. El DNI electrónico. La Agenda Digital para España.
 
-🆕 Qué ha cambiado en este tema (últimos 30 días)
-15 de noviembre de 2026 · Añadidos a Reglamento eIDAS: arts. 5, 5 bis, 5 quater, 5 quinquies, 5 septies, 5 sexies, 5 ter, 6-11, 11 bis, 12, 12 bis, 12 ter, 24, 24 bis, 25, 27-29, 29 bis, 30-32, 32 bis, 33-39, 39 bis, 40, 40 bis, Anexo_II
-2 de noviembre de 2026 · Añadidos a Reglamento eIDAS: arts. 3, 26, 46, Anexo_I
-Son cambios en qué artículos forman parte de este tema. Si una reforma cambia el texto de un artículo, se avisa aparte, en el propio artículo.
+> **Actualizado:** 15 de noviembre de 2026
 
+## Cambios recientes
+- 15 de noviembre de 2026 · Añadidos a Reglamento eIDAS: arts. 5, 5 bis, 5 quater, 5 quinquies, 5 septies, 5 sexies, 5 ter, 6-11, 11 bis, 12, 12 bis, 12 ter, 24, 24 bis, 25, 27-29, 29 bis, 30-32, 32 bis, 33-39, 39 bis, 40, 40 bis, Anexo_II
+- 2 de noviembre de 2026 · Añadidos a Reglamento eIDAS: arts. 3, 26, 46, Anexo_I
 
-Ley 6/2020
-Ley 6/2020, de 11 de noviembre, reguladora de determinados aspectos de los servicios electrónicos de confianza (2020)
+## Ley 6/2020
+## Ley 6/2020, de 11 de noviembre, reguladora de determinados aspectos de los servicios electrónicos de confianza (2020)
 
-35 artículos
-1 artículo cayó en examen
-Audio:
-Esta ley
-Todo el tema
-Escuchar
-
-Configurar
-🔊 Aprovecha el transporte, conducción, gimnasio, paseos, deporte y rutinas diarias para escuchar las leyes — todo suma
-
-AA
-Hacer test de Ley 6/2020 →
-🔧 Elegir qué artículos entran
-Art. 1
+### Artículo 1
 Objeto de la Ley
-Título I. Disposiciones generales · Artículos 1 a 3
+#### Título I. Disposiciones generales · Artículos 1 a 3
 La presente Ley tiene por objeto regular determinados aspectos de los servicios electrónicos de confianza, como complemento del Reglamento (UE) n.º 910/2014 del Parlamento Europeo y del Consejo, de 23 de julio de 2014, relativo a la identificación electrónica y los servicios de confianza para las transacciones electrónicas en el mercado interior y por el que se deroga la Directiva 1999/93/CE.
 
-Elegir cuántas
-Hacer test Art. 1
-Art. 2
+### Artículo 2
 Ámbito de aplicación
-Título I. Disposiciones generales · Artículos 1 a 3
-Esta Ley se aplicará a los prestadores públicos y privados de servicios electrónicos de confianza establecidos en España.
+#### Título I. Disposiciones generales · Artículos 1 a 3
 
 Así mismo, se aplicará a los prestadores residentes o domiciliados en otro Estado que tengan un establecimiento permanente situado en España, siempre que ofrezcan servicios no supervisados por la autoridad competente de otro país de la Unión Europea.
 
-Elegir cuántas
-Hacer test Art. 2
-Art. 3
+### Artículo 3
 Efectos jurídicos de los documentos electrónicos
-Título I. Disposiciones generales · Artículos 1 a 3
+#### Título I. Disposiciones generales · Artículos 1 a 3
 Los documentos electrónicos públicos, administrativos y privados, tienen el valor y la eficacia jurídica que corresponda a su respectiva naturaleza, de conformidad con la legislación que les resulte aplicable.
 
 La prueba de los documentos electrónicos privados en los que se hubiese utilizado un servicio de confianza no cualificado se regirá por lo dispuesto en el apartado 3 del artículo 326 de la Ley 1/2000, de 7 de enero, de Enjuiciamiento Civil. Si el servicio fuese cualificado, se estará a lo previsto en el apartado 4 del mismo precepto.
 
-Elegir cuántas
-Hacer test Art. 3
-Art. 4
+### Artículo 4
 Vigencia y caducidad de los certificados electrónicos
-Título II. Certificados electrónicos · Artículos 4 a 7
+#### Título II. Certificados electrónicos · Artículos 4 a 7
 Los certificados electrónicos se extinguen por caducidad a la expiración de su período de vigencia, o mediante revocación por los prestadores de servicios electrónicos de confianza en los supuestos previstos en el artículo siguiente.
 
 El período de vigencia de los certificados cualificados no será superior a cinco años.
 
 Dicho período se fijará en atención a las características y tecnología empleada para generar los datos de creación de firma, sello, o autenticación de sitio web.
 
-Elegir cuántas
-Hacer test Art. 4
-Art. 5
+### Artículo 5
 Revocación y suspensión de los certificados electrónicos
-Título II. Certificados electrónicos · Artículos 4 a 7
+#### Título II. Certificados electrónicos · Artículos 4 a 7
 Los prestadores de servicios electrónicos de confianza extinguirán la vigencia de los certificados electrónicos mediante revocación en los siguientes supuestos:
 a) Solicitud formulada por el firmante, la persona física o jurídica representada por este, un tercero autorizado, el creador del sello o el titular del certificado de autenticación de sitio web.
 
@@ -92,22 +66,18 @@ En su caso, y de manera previa o simultánea a la indicación de la revocación 
 
 En los casos de suspensión, la vigencia del certificado se extinguirá si transcurrido el plazo de duración de la suspensión, el prestador no la hubiera levantado.
 
-Elegir cuántas
-Hacer test Art. 5
-Art. 6
+### Artículo 6
 Identidad y atributos de los titulares de certificados cualificados
-Título II. Certificados electrónicos · Artículos 4 a 7
+#### Título II. Certificados electrónicos · Artículos 4 a 7
 La identidad del titular en los certificados cualificados se consignará de la siguiente forma:
 a) En el supuesto de certificados de firma electrónica y de autenticación de sitio web expedidos a personas físicas, por su nombre y apellidos y su número de Documento Nacional de Identidad, número de identidad de extranjero o número de identificación fiscal, o a través de un pseudónimo que conste como tal de manera inequívoca. Los números anteriores podrán sustituirse por otro código o número identificativo únicamente en caso de que el titular carezca de todos ellos por causa lícita, siempre que le identifique de forma unívoca y permanente en el tiempo.
 
 b) En el supuesto de certificados de sello electrónico y de autenticación de sitio web expedidos a personas jurídicas, por su denominación o razón social y su número de identificación fiscal. En defecto de este, deberá indicarse otro código identificativo que le identifique de forma unívoca y permanente en el tiempo, tal como se recoja en los registros oficiales.
 
 Si los certificados admiten una relación de representación incluirán la identidad de la persona física o jurídica representada en las formas previstas en el apartado anterior, así como una indicación del documento, público si resulta exigible, que acredite de forma fehaciente las facultades del firmante para actuar en nombre de la persona o entidad a la que represente y, en caso de ser obligatoria la inscripción, de los datos registrales.
-Elegir cuántas
-Hacer test Art. 6
-Art. 7
+### Artículo 7
 Comprobación de la identidad y otras circunstancias de los solicitantes de un certificado cualificado
-Título II. Certificados electrónicos · Artículos 4 a 7
+#### Título II. Certificados electrónicos · Artículos 4 a 7
 La identificación de la persona física que solicite un certificado cualificado exigirá su personación ante los encargados de verificarla y se acreditará mediante el Documento Nacional de Identidad, pasaporte u otros medios admitidos en Derecho. Podrá prescindirse de la personación de la persona física que solicite un certificado cualificado si su firma en la solicitud de expedición de un certificado cualificado ha sido legitimada en presencia notarial.
 
 Reglamentariamente, mediante Orden de la persona titular del Ministerio de Asuntos Económicos y Transformación Digital, se determinarán otras condiciones y requisitos técnicos de verificación de la identidad a distancia y, si procede, otros atributos específicos de la persona solicitante de un certificado cualificado, mediante otros métodos de identificación como videoconferencia o vídeo-identificación que aporten una seguridad equivalente en términos de fiabilidad a la presencia física según su evaluación por un organismo de evaluación de la conformidad. La determinación de dichas condiciones y requisitos técnicos se realizará a partir de los estándares que, en su caso, hayan sido determinados a nivel comunitario.
@@ -124,25 +94,20 @@ Lo dispuesto en los apartados anteriores podrá no ser exigible cuando la identi
 
 El Ministerio de Asuntos Económicos y Transformación Digital velará por que los prestadores cualificados de servicios electrónicos de confianza puedan contribuir a la elaboración de la norma reglamentaria prevista en el apartado 2 del presente artículo, de acuerdo con lo previsto en el artículo 26.6 de la Ley 50/1997, de 27 de noviembre, del Gobierno.
 
-Elegir cuántas
-Hacer test Art. 7
-Art. 8
+### Artículo 8
 Protección de los datos personales
 
-Cayó en examen
-· 1
-Título III. Obligaciones y responsabilidad de los prestadores de servicios electrónicos de confianza · Artículos 8 a 13
+> **Examen:** relacionado con 1 preguntas oficiales.
+#### Título III. Obligaciones y responsabilidad de los prestadores de servicios electrónicos de confianza · Artículos 8 a 13
 El tratamiento de los datos personales que precisen los prestadores de servicios electrónicos de confianza para el desarrollo de su actividad y los órganos administrativos para el ejercicio de las funciones atribuidas por esta Ley se sujetará a lo dispuesto en la legislación aplicable en materia de protección de datos de carácter personal.
 
 Los prestadores de servicios electrónicos de confianza que consignen un pseudónimo en un certificado electrónico deberán constatar la verdadera identidad del titular del certificado y conservar la documentación que la acredite.
 
 Dichos prestadores de servicios de confianza estarán obligados a revelar la citada identidad cuando lo soliciten los órganos judiciales y otras autoridades públicas en el ejercicio de funciones legalmente atribuidas, con sujeción a lo dispuesto en la legislación aplicable en materia de protección de datos personales.
 
-Elegir cuántas
-Hacer test Art. 8
-Art. 9
+### Artículo 9
 Obligaciones de los prestadores de servicios electrónicos de confianza
-Título III. Obligaciones y responsabilidad de los prestadores de servicios electrónicos de confianza · Artículos 8 a 13
+#### Título III. Obligaciones y responsabilidad de los prestadores de servicios electrónicos de confianza · Artículos 8 a 13
 Los prestadores de servicios electrónicos de confianza deberán:
 a) Publicar información veraz y acorde con esta Ley y el Reglamento (UE) 910/2014.
 
@@ -170,18 +135,14 @@ Igualmente, comunicará al órgano de supervisión cualquier otra circunstancia 
 
 d) Enviar el informe de evaluación de la conformidad al Ministerio de Asuntos Económicos y Transformación Digital en los términos previstos en el artículo 20.1 del Reglamento (UE) 910/2014. El incumplimiento de esta obligación conllevará la retirada de la cualificación al prestador y al servicio que este presta, y su eliminación de la lista de confianza prevista en el artículo 22 del citado Reglamento, previo requerimiento al prestador del servicio para que cese en el citado incumplimiento.
 
-Elegir cuántas
-Hacer test Art. 9
-Art. 10
+### Artículo 10
 Responsabilidad de los prestadores de servicios electrónicos de confianza
-Título III. Obligaciones y responsabilidad de los prestadores de servicios electrónicos de confianza · Artículos 8 a 13
+#### Título III. Obligaciones y responsabilidad de los prestadores de servicios electrónicos de confianza · Artículos 8 a 13
 Los prestadores de servicios electrónicos de confianza asumirán toda la responsabilidad frente a terceros por la actuación de las personas u otros prestadores en los que deleguen la ejecución de alguna o algunas de las funciones necesarias para la prestación de servicios electrónicos de confianza, incluyendo las actuaciones de comprobación de identidad previas a la expedición de un certificado cualificado.
 
-Elegir cuántas
-Hacer test Art. 10
-Art. 11
+### Artículo 11
 Limitaciones de responsabilidad de los prestadores de servicios electrónicos de confianza
-Título III. Obligaciones y responsabilidad de los prestadores de servicios electrónicos de confianza · Artículos 8 a 13
+#### Título III. Obligaciones y responsabilidad de los prestadores de servicios electrónicos de confianza · Artículos 8 a 13
 El prestador de servicios electrónicos de confianza no será responsable de los daños y perjuicios ocasionados a la persona a la que ha prestado sus servicios o a terceros de buena fe, si esta incurre en alguno de los supuestos previstos en el Reglamento (UE) 910/2014 o en los siguientes:
 a) No haber proporcionado al prestador de servicios de confianza información veraz, completa y exacta para la prestación del servicio de confianza, en particular, sobre los datos que deban constar en el certificado electrónico o que sean necesarios para su expedición o para la extinción o suspensión de su vigencia, cuando su inexactitud no haya podido ser detectada, actuando con la debida diligencia, por el prestador de servicios.
 
@@ -197,64 +158,52 @@ El prestador de servicios de confianza tampoco será responsable por los daños 
 
 El prestador de servicios de confianza no será responsable por los daños y perjuicios en caso de inexactitud de los datos que consten en el certificado electrónico si estos le han sido acreditados mediante documento público u oficial, inscrito en un registro público si así resulta exigible.
 
-Elegir cuántas
-Hacer test Art. 11
-Art. 12
+### Artículo 12
 Inicio de la prestación de servicios electrónicos de confianza no cualificados
-Título III. Obligaciones y responsabilidad de los prestadores de servicios electrónicos de confianza · Artículos 8 a 13
+#### Título III. Obligaciones y responsabilidad de los prestadores de servicios electrónicos de confianza · Artículos 8 a 13
 Los prestadores de servicios de confianza no cualificados no necesitan verificación administrativa previa de cumplimiento de requisitos para iniciar su actividad, pero deberán comunicar su actividad al Ministerio de Asuntos Económicos y Transformación Digital en el plazo de tres meses desde que la inicien, que publicará en su página web el listado de prestadores de servicios de confianza no cualificados en una lista diferente a la de los prestadores de servicios de confianza cualificados, con la descripción detallada y clara de las características propias y diferenciales de los prestadores cualificados y de los prestadores no cualificados.
 
 En el mismo plazo deberán comunicar la modificación de los datos inicialmente transmitidos y el cese de su actividad.
 
-Elegir cuántas
-Hacer test Art. 12
-Art. 13
+### Artículo 13
 Obligaciones de seguridad de la información
-Título III. Obligaciones y responsabilidad de los prestadores de servicios electrónicos de confianza · Artículos 8 a 13
+#### Título III. Obligaciones y responsabilidad de los prestadores de servicios electrónicos de confianza · Artículos 8 a 13
 Los prestadores cualificados y no cualificados de servicios electrónicos de confianza notificarán al Ministerio de Asuntos Económicos y Transformación Digital las violaciones de seguridad o pérdidas de la integridad señaladas en el artículo 19.2 del Reglamento (UE) 910/2014, sin perjuicio de su notificación a la Agencia Española de Protección de Datos, a otros organismos relevantes o a las personas afectadas.
 
 Los prestadores de servicios tienen la obligación de tomar las medidas necesarias para resolver los incidentes de seguridad que les afecten.
 
 Los prestadores de servicios ampliarán, en un plazo máximo de un mes tras la notificación del incidente y, de haber tenido lugar, tras su resolución, la información suministrada en la notificación inicial con arreglo a las directrices y formularios que pueda establecer el Ministerio de Asuntos Económicos y Transformación Digital.
 
-Elegir cuántas
-Hacer test Art. 13
-Art. 14
+### Artículo 14
 Órgano de supervisión
-Título IV. Supervisión y control · Artículos 14 a 17
+#### Título IV. Supervisión y control · Artículos 14 a 17
 El Ministerio de Asuntos Económicos y Transformación Digital, como órgano de supervisión, controlará el cumplimiento por los prestadores de servicios electrónicos de confianza cualificados y no cualificados que ofrezcan sus servicios al público de las obligaciones establecidas en el Reglamento (UE) 910/2014 y en esta Ley.
 
 El Ministerio de Asuntos Económicos y Transformación Digital podrá acordar las medidas apropiadas para el cumplimiento del Reglamento (UE) 910/2014 y de esta Ley.
 
 En particular, podrá dictar directrices para la elaboración y comunicación de informes y documentos, así como recomendaciones para el cumplimiento de las obligaciones técnicas y de seguridad exigibles a los servicios de confianza, así como sobre requisitos y normas técnicas de auditoría y certificación para la evaluación de la conformidad de los prestadores cualificados de servicios de confianza. Al efecto, se tendrán en consideración las normas, instrucciones, guías y recomendaciones emitidas por el Centro Criptológico Nacional en el marco de sus competencias, así como informes, especificaciones o normas elaboradas por la Agencia de Seguridad de las Redes y de la Información de la Unión Europea (ENISA) o por organismos de estandarización europeos e internacionales.
 
-Elegir cuántas
-Hacer test Art. 14
-Art. 15
+### Artículo 15
 Actuaciones inspectoras
-Título IV. Supervisión y control · Artículos 14 a 17
+#### Título IV. Supervisión y control · Artículos 14 a 17
 El Ministerio de Asuntos Económicos y Transformación Digital realizará las actuaciones inspectoras que sean precisas para el ejercicio de su función de supervisión y control. Los funcionarios adscritos al Ministerio de Asuntos Económicos y Transformación Digital que realicen la inspección tendrán la consideración de autoridad pública en el desempeño de sus cometidos.
 
 El Ministerio de Asuntos Económicos y Transformación Digital podrá recurrir a entidades independientes y técnicamente cualificadas para que le asistan en las labores de supervisión y control sobre los prestadores de servicios de confianza que le asigna el Reglamento (UE) 910/2014 y esta Ley.
 
 Podrá requerirse la realización de pruebas en laboratorios o entidades especializadas para acreditar el cumplimiento de determinados requisitos. En este caso, los prestadores de servicios correrán con los gastos que ocasione esta evaluación.
 
-Elegir cuántas
-Hacer test Art. 15
-Art. 16
+### Artículo 16
 Mantenimiento de la lista de confianza
-Título IV. Supervisión y control · Artículos 14 a 17
+#### Título IV. Supervisión y control · Artículos 14 a 17
 El Ministerio de Asuntos Económicos y Transformación Digital establecerá, mantendrá y publicará la lista de confianza con información relativa a los prestadores cualificados de servicios de confianza sujetos a esta Ley, junto con la información relacionada con los servicios de confianza cualificados prestados por ellos, según lo previsto en el artículo 22 del Reglamento (UE) 910/2014.
 
 El plazo máximo para dictar y notificar resolución en el procedimiento de verificación previa de cumplimiento de los requisitos establecidos en el citado Reglamento será de 6 meses, transcurridos los cuales se podrá entender desestimada la solicitud.
 
 La revocación de la cualificación a un prestador o a un servicio mediante su retirada de la lista de confianza es independiente de la aplicación del régimen sancionador.
 
-Elegir cuántas
-Hacer test Art. 16
-Art. 17
+### Artículo 17
 Información y colaboración
-Título IV. Supervisión y control · Artículos 14 a 17
+#### Título IV. Supervisión y control · Artículos 14 a 17
 Los prestadores de servicios de confianza, la entidad nacional de acreditación, los organismos de evaluación de la conformidad, los organismos de certificación y cualquier otra persona o entidad relacionada con el prestador de servicios de confianza, tienen la obligación de facilitar al Ministerio de Asuntos Económicos y Transformación Digital toda la información y colaboración precisas para el ejercicio de sus funciones.
 Si el organismo de certificación perteneciera a la Autoridad Nacional de Certificación de la Ciberseguridad o estuviese supervisado por ella, se acordarán con dicha Autoridad los mecanismos de colaboración y el contenido de la información necesaria.
 
@@ -266,11 +215,9 @@ A más tardar el 1 de febrero de cada año, los prestadores cualificados de serv
 
 El Ministerio de Asuntos Económicos y Transformación Digital informará a la Agencia Española de Protección de Datos en caso de resultar infringidas las normas sobre protección de datos de carácter personal, así como sobre los incidentes en materia de seguridad que impliquen violaciones de los datos de carácter personal.
 
-Elegir cuántas
-Hacer test Art. 17
-Art. 18
+### Artículo 18
 Infracciones
-Título V. Infracciones y sanciones · Artículos 18 a 20
+#### Título V. Infracciones y sanciones · Artículos 18 a 20
 Las infracciones de los preceptos del Reglamento (UE) 910/2014 y de esta Ley se clasifican en muy graves, graves y leves.
 
 Son infracciones muy graves:
@@ -323,11 +270,9 @@ e) El incumplimiento del deber de comunicación establecido en el artículo 9.3.
 
 f) La falta o deficiente presentación de información solicitada por parte del Ministerio de Asuntos Económicos y Transformación Digital en su función de inspección y control.
 
-Elegir cuántas
-Hacer test Art. 18
-Art. 19
+### Artículo 19
 Sanciones
-Título V. Infracciones y sanciones · Artículos 18 a 20
+#### Título V. Infracciones y sanciones · Artículos 18 a 20
 Por la comisión de infracciones recogidas en el artículo anterior, se impondrán al infractor las siguientes sanciones:
 a) Por la comisión de infracciones muy graves, una multa por importe de 150.001 hasta 300.000 euros.
 
@@ -353,26 +298,20 @@ g) La gravedad del riesgo generado por la conducta.
 h) Las acciones realizadas por el prestador encaminadas a paliar los efectos o consecuencias de la infracción.
 
 Las resoluciones sancionadoras por la comisión de infracciones muy graves serán publicadas en el sitio de Internet del Ministerio de Asuntos Económicos y Transformación Digital, con indicación, en su caso, de los recursos interpuestos contra ellas.
-Elegir cuántas
-Hacer test Art. 19
 Art. 19 bis
 Apercibimiento
-Título V. Infracciones y sanciones · Artículos 18 a 20
+#### Título V. Infracciones y sanciones · Artículos 18 a 20
 Los órganos con competencia sancionadora, atendida la naturaleza de los hechos y la concurrencia significativa de los criterios establecidos en el artículo anterior, podrán acordar no iniciar la apertura del procedimiento sancionador y, en su lugar, apercibir al sujeto responsable, a fin de que en el plazo que el órgano sancionador determine, acredite la adopción de las medidas correctoras que, en cada caso, resulten pertinentes, siempre que los hechos fuesen constitutivos de infracción leve o grave conforme a lo dispuesto en esta ley.
 
 Si el apercibimiento no fuera atendido en el plazo que el órgano sancionador hubiera determinado, procederá la apertura del correspondiente procedimiento sancionador por dicho incumplimiento.
 
-Elegir cuántas
-Hacer test Art. 19 bis
-Art. 20
+### Artículo 20
 Potestad sancionadora
-Título V. Infracciones y sanciones · Artículos 18 a 20
+#### Título V. Infracciones y sanciones · Artículos 18 a 20
 La imposición de sanciones por el incumplimiento de lo previsto en esta ley corresponderá, en el caso de infracciones muy graves, a la persona titular del Ministerio de Asuntos Económicos y Transformación Digital, y en el de infracciones graves y leves, a la persona titular de la Secretaría de Estado de Digitalización e Inteligencia Artificial.
 
 La potestad sancionadora regulada en esta ley se ejercerá de conformidad con lo establecido al respecto en la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, y en sus normas de desarrollo. El procedimiento tendrá una duración máxima de nueve meses a contar desde la fecha del acuerdo de iniciación. El plazo máximo de duración del procedimiento simplificado será de tres meses.
 
-Elegir cuántas
-Hacer test Art. 20
 Art. DA1
 Fe pública y servicios electrónicos de confianza
 Lo dispuesto en esta Ley no sustituye ni modifica las normas que regulan las funciones que corresponden a los funcionarios que tengan legalmente atribuida la facultad de dar fe en documentos en lo que se refiere al ámbito de sus competencias.
@@ -391,8 +330,6 @@ Los órganos competentes del Ministerio del Interior para la expedición del Doc
 
 Sin perjuicio de la aplicación de la normativa vigente en materia del Documento Nacional de Identidad en todo aquello que se adecúe a sus características particulares, el Documento Nacional de Identidad se regirá por su normativa específica.
 
-Elegir cuántas
-Hacer test Art. DA3
 Art. DA4
 Secreto de la identidad de los miembros del Centro Nacional de Inteligencia
 Lo dispuesto en los artículos 7 y 8 de esta Ley se entenderá sin perjuicio de lo dispuesto en la Ley 11/2002, de 6 de mayo, reguladora del Centro Nacional de Inteligencia, en relación con la obligación de guardar secreto sobre la identidad de sus miembros.
@@ -536,8 +473,7 @@ Se introduce una nueva disposición adicional séptima con el siguiente contenid
 El incumplimiento de la prohibición de discriminación prevista en el artículo 16.3 de esta Ley y el Reglamento (UE) 2018/302 del Parlamento Europeo y del Consejo, de 28 de febrero de 2018, sobre medidas destinadas a impedir el bloqueo geográfico injustificado y otras formas de discriminación por razón de la nacionalidad, del lugar de residencia o del lugar de establecimiento de los clientes en el mercado interior y por el que se modifican los Reglamentos (CE) 2006/2004 y (UE) 2017/2394 y la Directiva 2009/22/CE, se reputará desleal a los efectos de la Ley 3/1991, de 10 de enero, de Competencia Desleal, sin perjuicio del régimen de infracciones y sanciones contenido en el Texto Refundido de la Ley General para la Defensa de los Consumidores y Usuarios y otras leyes complementarias.»
 
 Art. DF5
-Título competencial
-Esta Ley se dicta al amparo de las competencias exclusivas que corresponden al Estado en materia de legislación civil, telecomunicaciones y seguridad pública, conforme a lo dispuesto en el artículo 149.1.8.ª, 21.ª y 29.ª de la Constitución Española.
+#### Título competencial
 
 El artículo 3 y la disposición final segunda se dictan, además, al amparo de lo previsto en el artículo 149.1.6.ª de la Constitución, el cual atribuye al Estado competencia exclusiva en materia de legislación procesal. Por su parte la disposición adicional segunda se dicta al amparo de lo previsto en el artículo 149.1.18.ª de la Constitución, en relación con la competencia estatal exclusiva sobre las bases del régimen jurídico de las Administraciones públicas y el procedimiento administrativo común.
 
@@ -549,50 +485,33 @@ Art. DF7
 Entrada en vigor
 La presente Ley entrará en vigor al día siguiente al de su publicación en el «Boletín Oficial del Estado».
 
-
 RD 255/2025 (DNI)
-Real Decreto 255/2025, de 1 de abril, por el que se regula el Documento Nacional de Identidad (2025)
+## Real Decreto 255/2025, de 1 de abril, por el que se regula el Documento Nacional de Identidad (2025)
 
-27 artículos
-1 artículo cayó en examen
-Escuchar
-
-Configurar
-🔊 Aprovecha el transporte, conducción, gimnasio, paseos, deporte y rutinas diarias para escuchar las leyes — todo suma
-
-AA
-Hacer test de RD 255/2025 (DNI) →
-🔧 Elegir qué artículos entran
-Art. 1
+### Artículo 1
 Objeto
-Capítulo I. Disposiciones generales · Artículos 1 a 3
+#### Capítulo I. Disposiciones generales · Artículos 1 a 3
 Este real decreto tiene como objeto la regulación del proceso de expedición, gestión y desarrollo del Documento Nacional de Identidad, en sus versiones física y digital.
 
-Elegir cuántas
-Hacer test Art. 1
-Art. 2
+### Artículo 2
 Naturaleza y funciones
-Capítulo I. Disposiciones generales · Artículos 1 a 3
+#### Capítulo I. Disposiciones generales · Artículos 1 a 3
 El Documento Nacional de Identidad es un documento personal e intransferible emitido por el Ministerio del Interior, a través de la Dirección General de la Policía, que goza de la protección que a los documentos públicos y oficiales otorgan las leyes.
 
 A cada Documento Nacional de Identidad se le asignará un número personal que tendrá la consideración de identificador numérico personal de carácter general.
 
 El Documento Nacional de Identidad consiste en una tarjeta inteligente certificada que permite a la ciudadanía la identificación física mediante la exhibición del documento y la identificación digital, por un procedimiento seguro a través de un dispositivo móvil para acreditar electrónicamente la identidad de las personas, ya sea de manera presencial o remota.
 
-Elegir cuántas
-Hacer test Art. 2
-Art. 3
+### Artículo 3
 Fines
-Capítulo I. Disposiciones generales · Artículos 1 a 3
+#### Capítulo I. Disposiciones generales · Artículos 1 a 3
 El Documento Nacional de Identidad es el único documento con suficiente valor por sí solo para la acreditación, a todos los efectos, de la identidad y los datos personales de su titular. Permite la identificación electrónica de su titular, así como la firma electrónica de documentos, en los términos previstos en la legislación específica.
 
 Todas las personas físicas o jurídicas, públicas o privadas, reconocerán la eficacia del Documento Nacional de Identidad, a los efectos de acreditar la identidad y los demás datos personales del titular que consten en el mismo, así como su firma y la integridad de los documentos firmados con sus certificados electrónicos.
 
-Elegir cuántas
-Hacer test Art. 3
-Art. 4
+### Artículo 4
 Derechos y obligaciones
-Capítulo II. Sobre derechos, obligaciones y órganos competentes · Artículos 4 a 5
+#### Capítulo II. Sobre derechos, obligaciones y órganos competentes · Artículos 4 a 5
 Todas las personas con nacionalidad española tienen derecho a que se les expida el Documento Nacional de Identidad.
 
 Su obtención es obligatoria para las personas mayores de catorce años residentes en España y para las de igual edad que, residiendo en el extranjero, se trasladen a España por tiempo no inferior a seis meses.
@@ -603,20 +522,16 @@ Ninguna persona con nacionalidad española podrá ser privada del Documento Naci
 
 Todas las personas obligadas a obtener el Documento Nacional de Identidad lo están también a exhibirlo cuando fueren requeridas para ello por la autoridad, sus agentes y funcionarios públicos en el desempeño de sus funciones, para permitir comprobar los datos contenidos en él, independientemente de su formato físico o digital, así como las condiciones de calidad e inalterabilidad del mismo. De su sustracción o extravío deberá darse cuenta, tan pronto como sea posible, a la comisaría de Policía o puesto de las Fuerzas y Cuerpos de Seguridad más próximo. La denuncia policial o administrativa, será requisito necesario en la obtención de un duplicado, de conformidad con lo expuesto en el artículo 9.1.
 
-Elegir cuántas
-Hacer test Art. 4
-Art. 5
+### Artículo 5
 Órgano competente para la tramitación
-Capítulo II. Sobre derechos, obligaciones y órganos competentes · Artículos 4 a 5
+#### Capítulo II. Sobre derechos, obligaciones y órganos competentes · Artículos 4 a 5
 Corresponde al Ministerio del Interior la competencia exclusiva para la dirección, organización, desarrollo, administración y gestión de todos los aspectos referentes al Documento Nacional de Identidad.
 
 Dicha competencia será ejercida por la Dirección General de la Policía, gestionando la custodia y responsabilidad de la actividad del tratamiento de los datos personales en conformidad con la legislación en materia de protección de datos.
 
-Elegir cuántas
-Hacer test Art. 5
-Art. 6
+### Artículo 6
 Tramitación y requisitos
-Capítulo III. Sobre tramitación, expedición, validez y renovación · Artículos 6 a 12
+#### Capítulo III. Sobre tramitación, expedición, validez y renovación · Artículos 6 a 12
 El Documento Nacional de Identidad se tramitará, en su formato físico y digital, conforme a la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas. El Ministro de Interior, a través de la Dirección General de la Policía, recibirá la asistencia y colaboración requerida para su cumplimiento.
 
 En este proceso se cumplirán los siguientes requisitos:
@@ -647,11 +562,9 @@ f) El Documento Nacional de Identidad incluirá un medio de almacenamiento de al
 
 g) Se recogerá igualmente, la firma manuscrita digitalizada que constará al menos de alguno de los siguientes elementos, nombre, apellidos, letras contenidas en estos y la rúbrica. Quedan excluidas las firmas que reflejen dibujos, pictogramas, figuras, caricaturas, acrónimos, leyendas o cualquier elemento que no guarde relación con su identidad, con los datos que figuren en el DNI ni sirvan para su identificación.
 
-Elegir cuántas
-Hacer test Art. 6
-Art. 7
+### Artículo 7
 Validez
-Capítulo III. Sobre tramitación, expedición, validez y renovación · Artículos 6 a 12
+#### Capítulo III. Sobre tramitación, expedición, validez y renovación · Artículos 6 a 12
 Con carácter general el Documento Nacional de Identidad tendrá un período de validez, a contar desde la fecha de la expedición o de cada una de sus renovaciones, de:
 a) Dos años cuando la persona titular no haya cumplido los cinco años de edad.
 
@@ -666,41 +579,32 @@ a) Cuando sea físicamente imposible, con carácter temporal, tomar las impresio
 
 b) En los supuestos del artículo 6.2.e), una vez aportada y verificada la documentación necesaria se le modificará la validez a la vigencia correspondiente según su edad.
 
-Elegir cuántas
-Hacer test Art. 7
-Art. 8
+### Artículo 8
 Renovación
-Capítulo III. Sobre tramitación, expedición, validez y renovación · Artículos 6 a 12
+#### Capítulo III. Sobre tramitación, expedición, validez y renovación · Artículos 6 a 12
 Transcurrido el período de validez del Documento Nacional de Identidad se considerará caducado, revocándose las atribuciones y efectos que le reconoce el ordenamiento jurídico. Su titular estará obligado a proceder a su renovación.
 
 La renovación del Documento Nacional de Identidad podrá tramitarse dentro de los últimos 180 días de su vigencia. Se llevará a cabo mediante la presencia física de la persona titular del documento, que deberá abonar la tasa correspondiente, sin perjuicio de las exenciones establecidas, y aportar una fotografía con las características señaladas en el artículo 6.2.d). También se le recogerán las impresiones dactilares que se refieren en el párrafo f) del mismo artículo.
 
 También se deberá proceder a la renovación del Documento Nacional de Identidad en los supuestos de variación de los datos que se recogen en el mismo, en cuyo caso será preciso recabar los documentos justificativos que acrediten dicha variación.
 
-Elegir cuántas
-Hacer test Art. 8
-Art. 9
+### Artículo 9
 Expedición de duplicados
-Capítulo III. Sobre tramitación, expedición, validez y renovación · Artículos 6 a 12
+#### Capítulo III. Sobre tramitación, expedición, validez y renovación · Artículos 6 a 12
 El extravío, sustracción, destrucción o deterioro del Documento Nacional de Identidad, conllevará la obligación de su titular de proveerse inmediatamente de un duplicado, que será expedido de forma que se garantice la seguridad jurídica del titular, debiendo presentar denuncia policial o administrativa en caso de extravío y sustracción. La validez de estos duplicados será la misma que tenían los documentos de identidad a los que sustituyen, salvo que estos se hallen dentro de los últimos 90 días de su vigencia, en cuyo caso se expedirán con la misma validez que si se tratara de una renovación.
 
 Los documentos sustituidos perderán el carácter de Documento Nacional de Identidad, así como los efectos que el ordenamiento jurídico atribuye a este con respecto a su titular.
 
-Elegir cuántas
-Hacer test Art. 9
-Art. 10
+### Artículo 10
 Entrega del Documento Nacional de Identidad
-Capítulo III. Sobre tramitación, expedición, validez y renovación · Artículos 6 a 12
+#### Capítulo III. Sobre tramitación, expedición, validez y renovación · Artículos 6 a 12
 La entrega del Documento Nacional de Identidad deberá realizarse personalmente a su titular. Cuando la persona titular sea menor de 14 años o una persona con una medida de apoyo para el pleno ejercicio de su capacidad jurídica, el acto de entrega se llevará a cabo a quien tenga encomendada la patria potestad, tutela, medida de apoyo, o persona apoderada por estas últimas.
 
-Elegir cuántas
-Hacer test Art. 10
-Art. 11
+### Artículo 11
 Características de la tarjeta soporte
 
-Cayó en examen
-· 1
-Capítulo III. Sobre tramitación, expedición, validez y renovación · Artículos 6 a 12
+> **Examen:** relacionado con 1 preguntas oficiales.
+#### Capítulo III. Sobre tramitación, expedición, validez y renovación · Artículos 6 a 12
 El material, formato y diseño de la tarjeta soporte del Documento Nacional de Identidad se determinará por orden de la persona titular del Ministerio del Interior, teniendo en cuenta en su elaboración la utilización de procedimientos y productos tendentes a la consecución de condiciones de calidad, inalterabilidad y máximas garantías para impedir su falsificación y manipulaciones fraudulentas de que pueda ser objeto, conforme al Reglamento (UE) 2019/1157 del Parlamento Europeo y del Consejo, de 20 de junio de 2019, sobre el refuerzo de la seguridad de los documentos de identidad de los ciudadanos de la Unión y de los documentos de residencia expedidos a los ciudadanos de la Unión y a sus familiares que ejercen su derecho a la libre circulación.
 
 La tarjeta soporte contiene un chip, como medio de almacenamiento de alta seguridad, donde se integran de forma separada:
@@ -713,11 +617,9 @@ El plazo de validez de los certificados electrónicos contenidos en el Documento
 
 El Ministro de Interior, a través de la Dirección General de la Policía, formulará una Declaración de Prácticas y Políticas de Certificación, que podrán ser consultadas de manera pública en la web de la Policía Nacional, de conformidad con la legislación vigente en materia de accesibilidad universal.
 
-Elegir cuántas
-Hacer test Art. 11
-Art. 12
+### Artículo 12
 Contenido del Documento Nacional de Identidad
-Capítulo III. Sobre tramitación, expedición, validez y renovación · Artículos 6 a 12
+#### Capítulo III. Sobre tramitación, expedición, validez y renovación · Artículos 6 a 12
 El Documento Nacional de Identidad, además de lo específicamente dispuesto por el Reglamento (UE) 2019/1157 del Parlamento Europeo y del Consejo, de 20 de junio de 2019, contendrá la siguiente información:
 
 a) En el anverso:
@@ -756,11 +658,9 @@ Tres líneas MRZ que contienen 30 caracteres OCR-B cada una.
 
 Chip electrónico.
 
-Elegir cuántas
-Hacer test Art. 12
-Art. 13
+### Artículo 13
 Versión digital del Documento Nacional de Identidad
-Capítulo IV. Sobre las especificidades de la versión digital del Documento Nacional de Identidad · Artículo 13
+#### Capítulo IV. Sobre las especificidades de la versión digital del Documento Nacional de Identidad · Artículo 13
 El Ministerio del Interior, a través de la Dirección General de la Policía, será el responsable de la versión digital del Documento Nacional de Identidad, que se realizará a través de una infraestructura de identificación electrónica con un dispositivo móvil.
 
 La Dirección General de la Policía establecerá una actuación administrativa automatizada para la obtención de la versión digital del Documento Nacional de Identidad, de manera electrónica, telemática o presencial, teniendo de forma alternativa la misma finalidad que el formato físico para la identificación de las personas.
@@ -771,14 +671,10 @@ La utilización del Documento Nacional de Identidad en su versión digital tendr
 
 El funcionamiento de la versión digital consiste en virtualizar el Documento Nacional de Identidad en el dispositivo móvil, a través de una comunicación segura, sin que se comprometa la garantía de la identidad segura que la legislación vigente atribuye al Documento Nacional de Identidad.
 
-Elegir cuántas
-Hacer test Art. 13
-Art. 14
+### Artículo 14
 Tratamiento de los datos personales
-Capítulo V. Sobre la protección en el tratamiento de los datos personales · Artículo 14
+#### Capítulo V. Sobre la protección en el tratamiento de los datos personales · Artículo 14
 Al tratamiento de los datos personales del Documento Nacional de Identidad le será de aplicación lo dispuesto en el Reglamento (UE) 2016/679 del Parlamento Europeo y del Consejo, de 27 de abril de 2016, relativo a la protección de las personas físicas en lo que respecto al tratamiento de datos personales y a la libre circulación de estos datos y por el que se deroga la Directiva 95/46/CE (Reglamento General de Protección de Datos) y en la Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales, o en su caso, la Ley Orgánica 7/2021, de 26 de mayo, de protección de datos personales tratados para fines de prevención, detección, investigación y enjuiciamiento de infracciones penales y la ejecución de sanciones penales, el resto de normativa de aplicación, así como los criterios que se establezcan por la Agencia Española de Protección de Datos.
-Elegir cuántas
-Hacer test Art. 14
 Art. DA1
 Documento de sustitución del Documento Nacional de Identidad en supuestos de retirada
 En los supuestos en que, de acuerdo con las previsiones establecidas en las leyes, sea acordada por la autoridad competente la retirada temporal de Documento Nacional de Identidad por los órganos encargados de su expedición, se facilitará a la persona interesada un documento identificador que tendrá las características y funcionalidades que determine el Ministerio del Interior, atendiendo a las causas de su retirada.
@@ -844,7 +740,7 @@ Dos. El apartado 1 del artículo 28 queda redactado del siguiente modo:
 «1. Los sistemas de clave concertada o cualquier otro sistema que las Administraciones Públicas consideren válidos, admitidos para la identificación electrónica de persona física de conformidad con el artículo 9.2.c) de la Ley 39/2015, de 1 de octubre, deberán ajustarse a lo previsto en el Esquema Nacional de Seguridad y contener, como mínimo, el nombre y apellidos y el número de Documento Nacional de Identidad, Número de Identificación de Extranjero, Número de Identificación Consular Central o Número de Identificación Fiscal y, para los casos en que así se establezca en la definición del sistema, el número de pasaporte.»
 
 Art. DF3
-Título competencial
+#### Título competencial
 Este real decreto se dicta al amparo de lo dispuesto en el artículo 149.1.8.ª, 18.ª, 21.ª y 29.ª de la Constitución, que atribuye al Estado la competencia exclusiva en materia de legislación civil, bases del régimen jurídico de las administraciones públicas, telecomunicaciones y seguridad pública.
 
 Art. DF4
@@ -855,25 +751,13 @@ Art. DF5
 Entrada en vigor
 El presente real decreto entrará en vigor el mismo día de su publicación en el «Boletín Oficial del Estado».
 
-
 Agenda Digital España
 Agenda España Digital 2026 (2022)
 
-1 artículos
-1 artículo cayó en examen
-Escuchar
-
-Configurar
-🔊 Aprovecha el transporte, conducción, gimnasio, paseos, deporte y rutinas diarias para escuchar las leyes — todo suma
-
-AA
-Hacer test de Agenda Digital España →
-🔧 Elegir qué artículos entran
-Art. 1
+### Artículo 1
 España Digital 2026: dimensiones, ejes y objetivos
 
-Cayó en examen
-· 1
+> **Examen:** relacionado con 1 preguntas oficiales.
 La Agenda España Digital (España Digital 2026) es la hoja de ruta del Gobierno de España para la transformación digital del país. Presentada en julio de 2020 como "España Digital 2025" y actualizada en julio de 2022 al horizonte 2026.
 
 Se estructura en tres dimensiones: (1) Infraestructuras y tecnología, (2) Economía y (3) Personas.
@@ -892,36 +776,21 @@ Plan de Impulso de los Espacios de Datos Sectoriales: contribuye al eje de econo
 
 Proyecto ALIA: familia de modelos de inteligencia artificial entrenados en castellano y en las lenguas cooficiales. Está coordinado por el Barcelona Supercomputing Center-Centro Nacional de Supercomputación (BSC-CNS), con el impulso y liderazgo de la Secretaría de Estado de Digitalización e Inteligencia Artificial. La Agencia Española de Supervisión de la Inteligencia Artificial (AESIA) verifica sus modelos, pero no coordina el proyecto.
 
-Elegir cuántas
-Hacer test Art. 1
+## Ley 34/2002
+## Ley 34/2002, de 11 de julio, de servicios de la sociedad de la información (2002)
 
-Ley 34/2002
-Ley 34/2002, de 11 de julio, de servicios de la sociedad de la información (2002)
-
-49 artículos
-Escuchar
-
-Configurar
-🔊 Aprovecha el transporte, conducción, gimnasio, paseos, deporte y rutinas diarias para escuchar las leyes — todo suma
-
-AA
-Hacer test de Ley 34/2002 →
-🔧 Elegir qué artículos entran
-Art. 1
+### Artículo 1
 Objeto
-Título I. Disposiciones generales · Artículos 1 a 5
-Capítulo I. Objeto · Artículo 1
+#### Título I. Disposiciones generales · Artículos 1 a 5
+#### Capítulo I. Objeto · Artículo 1
 Es objeto de la presente Ley la regulación del régimen jurídico de los servicios de la sociedad de la información y de la contratación por vía electrónica, en lo referente a las obligaciones de los prestadores de servicios incluidos los que actúan como intermediarios en la transmisión de contenidos por las redes de telecomunicaciones, las comunicaciones comerciales por vía electrónica, la información previa y posterior a la celebración de contratos electrónicos, las condiciones relativas a su validez y eficacia y el régimen sancionador aplicable a los prestadores de servicios de la sociedad de la información.
 
 Las disposiciones contenidas en esta Ley se entenderán sin perjuicio de lo dispuesto en otras normas estatales o autonómicas ajenas al ámbito normativo coordinado, o que tengan como finalidad la protección de la salud y seguridad pública, incluida la salvaguarda de la defensa nacional, los intereses del consumidor, el régimen tributario aplicable a los servicios de la sociedad de la información, la protección de datos personales y la normativa reguladora de defensa de la competencia.
 
-Elegir cuántas
-Hacer test Art. 1
-Art. 2
+### Artículo 2
 Prestadores de servicios establecidos en España
-Título I. Disposiciones generales · Artículos 1 a 5
-Capítulo II. Ámbito de aplicación · Artículos 2 a 5
-Esta Ley será de aplicación a los prestadores de servicios de la sociedad de la información establecidos en España y a los servicios prestados por ellos.
+#### Título I. Disposiciones generales · Artículos 1 a 5
+#### Capítulo II. Ámbito de aplicación · Artículos 2 a 5
 Se entenderá que un prestador de servicios está establecido en España cuando su residencia o domicilio social se encuentren en territorio español, siempre que éstos coincidan con el lugar en que esté efectivamente centralizada la gestión administrativa y la dirección de sus negocios. En otro caso, se atenderá al lugar en que se realice dicha gestión o dirección.
 
 Asimismo, esta Ley será de aplicación a los servicios de la sociedad de la información que los prestadores residentes o domiciliados en otro Estado ofrezcan a través de un establecimiento permanente situado en España.
@@ -931,12 +800,10 @@ A los efectos previstos en este artículo, se presumirá que el prestador de ser
 La utilización de medios tecnológicos situados en España, para la prestación o el acceso al servicio, no servirá como criterio para determinar, por sí solo, el establecimiento en España del prestador.
 
 Los prestadores de servicios de la sociedad de la información establecidos en España estarán sujetos a las demás disposiciones del ordenamiento jurídico español que les sean de aplicación, en función de la actividad que desarrollen, con independencia de la utilización de medios electrónicos para su realización.
-Elegir cuántas
-Hacer test Art. 2
-Art. 3
+### Artículo 3
 Prestadores de servicios establecidos en otro Estado miembro de la Unión Europea o del Espacio Económico Europeo
-Título I. Disposiciones generales · Artículos 1 a 5
-Capítulo II. Ámbito de aplicación · Artículos 2 a 5
+#### Título I. Disposiciones generales · Artículos 1 a 5
+#### Capítulo II. Ámbito de aplicación · Artículos 2 a 5
 Sin perjuicio de lo dispuesto en los artículos 7.1 y 8, esta Ley se aplicará a los prestadores de servicios de la sociedad de la información establecidos en otro Estado miembro de la Unión Europea o del Espacio Económico Europeo cuando el destinatario de los servicios radique en España y los servicios afecten a las materias siguientes:
 a) Derechos de propiedad intelectual o industrial.
 
@@ -956,54 +823,44 @@ Los prestadores de servicios a los que se refiere el apartado 1 quedarán igualm
 
 No será aplicable lo dispuesto en los apartados anteriores a los supuestos en que, de conformidad con las normas reguladoras de las materias enumeradas en el apartado 1, no fuera de aplicación la ley del país en que resida o esté establecido el destinatario del servicio.
 
-Elegir cuántas
-Hacer test Art. 3
-Art. 4
+### Artículo 4
 Prestadores establecidos en un Estado no perteneciente a la Unión Europea o al Espacio Económico Europeo
-Título I. Disposiciones generales · Artículos 1 a 5
-Capítulo II. Ámbito de aplicación · Artículos 2 a 5
+#### Título I. Disposiciones generales · Artículos 1 a 5
+#### Capítulo II. Ámbito de aplicación · Artículos 2 a 5
 A los prestadores establecidos en países que no sean miembros de la Unión Europea o del Espacio Económico Europeo, les será de aplicación lo dispuesto en los artículos 7.2 y 11.2.
 
 Los prestadores que dirijan sus servicios específicamente al territorio español quedarán sujetos, además, a las obligaciones previstas en esta Ley, siempre que ello no contravenga lo establecido en tratados o convenios internacionales que sean aplicables.
 
-Elegir cuántas
-Hacer test Art. 4
-Art. 5
+### Artículo 5
 Servicios excluidos del ámbito de aplicación de la Ley
-Título I. Disposiciones generales · Artículos 1 a 5
-Capítulo II. Ámbito de aplicación · Artículos 2 a 5
+#### Título I. Disposiciones generales · Artículos 1 a 5
+#### Capítulo II. Ámbito de aplicación · Artículos 2 a 5
 Se regirán por su normativa específica las siguientes actividades y servicios de la sociedad de la información:
 a) Los servicios prestados por notarios y registradores de la propiedad y mercantiles en el ejercicio de sus respectivas funciones públicas.
 
 b) Los servicios prestados por abogados y procuradores en el ejercicio de sus funciones de representación y defensa en juicio.
 
 Las disposiciones de la presente Ley, con la excepción de lo establecido en el artículo 7.1, serán aplicables a los servicios de la sociedad de la información relativos a juegos de azar que impliquen apuestas de valor económico, sin perjuicio de lo establecido en su legislación específica estatal o autonómica.
-Elegir cuántas
-Hacer test Art. 5
-Art. 6
+### Artículo 6
 No sujeción a autorización previa
-Título II. Prestación de servicios de la sociedad de la información · Artículos 6 a 18
-Capítulo I. Principio de libre prestación de servicios · Artículos 6 a 8
+#### Título II. Prestación de servicios de la sociedad de la información · Artículos 6 a 18
+#### Capítulo I. Principio de libre prestación de servicios · Artículos 6 a 8
 La prestación de servicios de la sociedad de la información no estará sujeta a autorización previa.
 
 Esta norma no afectará a los regímenes de autorización previstos en el ordenamiento jurídico que no tengan por objeto específico y exclusivo la prestación por vía electrónica de los correspondientes servicios.
 
-Elegir cuántas
-Hacer test Art. 6
-Art. 7
+### Artículo 7
 Principio de libre prestación de servicios
-Título II. Prestación de servicios de la sociedad de la información · Artículos 6 a 18
-Capítulo I. Principio de libre prestación de servicios · Artículos 6 a 8
+#### Título II. Prestación de servicios de la sociedad de la información · Artículos 6 a 18
+#### Capítulo I. Principio de libre prestación de servicios · Artículos 6 a 8
 La prestación de servicios de la sociedad de la información que procedan de un prestador establecido en algún Estado miembro de la Unión Europea o del Espacio Económico Europeo se realizará en régimen de libre prestación de servicios, sin que pueda establecerse ningún tipo de restricciones a los mismos por razones derivadas del ámbito normativo coordinado, excepto en los supuestos previstos en los artículos 3 y 8.
 
 La aplicación del principio de libre prestación de servicios de la sociedad de la información a prestadores establecidos en Estados no miembros del Espacio Económico Europeo se atendrá a los acuerdos internacionales que resulten de aplicación.
 
-Elegir cuántas
-Hacer test Art. 7
-Art. 8
+### Artículo 8
 Restricciones a la prestación de servicios y procedimiento de cooperación intracomunitario
-Título II. Prestación de servicios de la sociedad de la información · Artículos 6 a 18
-Capítulo I. Principio de libre prestación de servicios · Artículos 6 a 8
+#### Título II. Prestación de servicios de la sociedad de la información · Artículos 6 a 18
+#### Capítulo I. Principio de libre prestación de servicios · Artículos 6 a 8
 En caso de que un determinado servicio de la sociedad de la información atente o pueda atentar contra los principios que se expresan a continuación, los órganos competentes para su protección, en ejercicio de las funciones que tengan legalmente atribuidas, podrán adoptar las medidas necesarias para que se interrumpa su prestación o para retirar los datos que los vulneran. Los principios a que alude este apartado son los siguientes:
 a) La salvaguarda del orden público, la investigación penal, la seguridad pública y la defensa nacional.
 
@@ -1035,12 +892,10 @@ Los órganos competentes de otros Estados Miembros de la Unión Europea o del Es
 
 Las medidas de restricción que se adopten al amparo de este artículo deberán, en todo caso, cumplir las garantías y los requisitos previstos en los apartados 3 y 4 del artículo 11 de esta ley.
 
-Elegir cuántas
-Hacer test Art. 8
-Art. 10
+### Artículo 10
 Información general
-Título II. Prestación de servicios de la sociedad de la información · Artículos 6 a 18
-Capítulo II. Obligaciones y régimen de responsabilidad de los prestadores de servicios de la sociedad de la información · Artículos 9 a 17
+#### Título II. Prestación de servicios de la sociedad de la información · Artículos 6 a 18
+#### Capítulo II. Obligaciones y régimen de responsabilidad de los prestadores de servicios de la sociedad de la información · Artículos 9 a 17
 Sin perjuicio de los requisitos que en materia de información se establecen en la normativa vigente, el prestador de servicios de la sociedad de la información estará obligado a disponer de los medios que permitan, tanto a los destinatarios del servicio como a los órganos competentes, acceder por medios electrónicos, de forma permanente, fácil, directa y gratuita, a la siguiente información:
 a) Su nombre o denominación social; su residencia o domicilio o, en su defecto, la dirección de uno de sus establecimientos permanentes en España; su dirección de correo electrónico y cualquier otro dato que permita establecer con él una comunicación directa y efectiva.
 
@@ -1082,12 +937,10 @@ La información anterior deberá estar disponible de manera claramente visible e
 
 Lo dispuesto en este apartado se entiende sin perjuicio de lo establecido en la normativa de telecomunicaciones, en especial, en relación con los requisitos aplicables para el acceso por parte de los usuarios a los rangos de numeración telefónica, en su caso, atribuidos a los servicios de tarificación adicional.
 
-Elegir cuántas
-Hacer test Art. 10
-Art. 11
+### Artículo 11
 Deber de colaboración de los prestadores de servicios de intermediación
-Título II. Prestación de servicios de la sociedad de la información · Artículos 6 a 18
-Capítulo II. Obligaciones y régimen de responsabilidad de los prestadores de servicios de la sociedad de la información · Artículos 9 a 17
+#### Título II. Prestación de servicios de la sociedad de la información · Artículos 6 a 18
+#### Capítulo II. Obligaciones y régimen de responsabilidad de los prestadores de servicios de la sociedad de la información · Artículos 9 a 17
 Cuando un órgano competente hubiera ordenado, en ejercicio de las competencias que legalmente tenga atribuidas, que se interrumpa la prestación de un servicio de la sociedad de la información o la retirada de determinados contenidos provenientes de prestadores establecidos en España, y para ello fuera necesaria la colaboración de los prestadores de servicios de intermediación, dicho órgano podrá ordenar a los citados prestadores que suspendan el correspondiente servicio de intermediación utilizado para la provisión del servicio de la sociedad de la información o de los contenidos cuya interrupción o retirada hayan sido ordenados respectivamente.
 
 Si para garantizar la efectividad de la resolución que acuerde la interrupción de la prestación de un servicio o la retirada de contenidos procedentes de un prestador establecido en un Estado no perteneciente a la Unión Europea o al Espacio Económico Europeo, el órgano competente estimara necesario impedir el acceso desde España a los mismos, y para ello fuera necesaria la colaboración de los prestadores de servicios de intermediación establecidos en España, dicho órgano podrá ordenar a los citados prestadores de servicios de intermediación que suspendan el correspondiente servicio de intermediación utilizado para la provisión del servicio de la sociedad de la información o de los contenidos cuya interrupción o retirada hayan sido ordenados respectivamente.
@@ -1099,12 +952,10 @@ En todos los casos en que la Constitución, las normas reguladoras de los respec
 Las medidas a que hace referencia este artículo serán objetivas, proporcionadas y no discriminatorias, y se adoptarán de forma cautelar o en ejecución de las resoluciones que se dicten, conforme a los procedimientos administrativos legalmente establecidos o a los previstos en la legislación procesal que corresponda.
 En particular, cuando resulte necesario para proteger los derechos de la víctima o grupos o personas discriminadas, los jueces y tribunales podrán acordar, de conformidad con la legislación procesal, motivadamente, y siempre de acuerdo con el principio de proporcionalidad, cualquiera de las medidas de restricción o interrupción de la prestación de servicios o de retirada de datos de páginas de internet que contempla la presente ley.
 
-Elegir cuántas
-Hacer test Art. 11
 Art. 12 bis
 Obligaciones de información sobre seguridad
-Título II. Prestación de servicios de la sociedad de la información · Artículos 6 a 18
-Capítulo II. Obligaciones y régimen de responsabilidad de los prestadores de servicios de la sociedad de la información · Artículos 9 a 17
+#### Título II. Prestación de servicios de la sociedad de la información · Artículos 6 a 18
+#### Capítulo II. Obligaciones y régimen de responsabilidad de los prestadores de servicios de la sociedad de la información · Artículos 9 a 17
 Los proveedores de servicios de intermediación establecidos en España de acuerdo con lo dispuesto en el artículo 2 de esta Ley que realicen actividades consistentes en la prestación de servicios de acceso a Internet, estarán obligados a informar a sus clientes de forma permanente, fácil, directa y gratuita, sobre los diferentes medios de carácter técnico que aumenten los niveles de la seguridad de la información y permitan, entre otros, la protección frente a virus informáticos y programas espía, y la restricción de los correos electrónicos no solicitados.
 
 Los proveedores de servicios de acceso a Internet y los prestadores de servicios de correo electrónico o de servicios similares deberán informar a sus clientes de forma permanente, fácil, directa y gratuita sobre las medidas de seguridad que apliquen en la provisión de los mencionados servicios.
@@ -1115,44 +966,36 @@ Los proveedores de servicios mencionados en el apartado 1 facilitarán informaci
 
 Las obligaciones de información referidas en los apartados anteriores se darán por cumplidas si el correspondiente proveedor incluye la información exigida en su página o sitio principal de Internet en la forma establecida en los mencionados apartados.
 
-Elegir cuántas
-Hacer test Art. 12 bis
 Art. 12 ter
 Obligaciones relativas a la portabilidad de datos no personales
-Título II. Prestación de servicios de la sociedad de la información · Artículos 6 a 18
-Capítulo II. Obligaciones y régimen de responsabilidad de los prestadores de servicios de la sociedad de la información · Artículos 9 a 17
+#### Título II. Prestación de servicios de la sociedad de la información · Artículos 6 a 18
+#### Capítulo II. Obligaciones y régimen de responsabilidad de los prestadores de servicios de la sociedad de la información · Artículos 9 a 17
 Los proveedores de servicios de intermediación que alojen o almacenen datos de usuarios a los que presten servicios de redes sociales o servicios de la sociedad de la información equivalentes deberán remitir a dichos usuarios, a su solicitud, los contenidos que les hubieran facilitado, sin impedir su transmisión posterior a otro proveedor. La remisión deberá efectuarse en un formato estructurado, de uso común y lectura mecánica.
 
 Asimismo, deberán transmitir dichos contenidos directamente a otro proveedor designado por el usuario, siempre que sea técnicamente posible, según prevé el artículo 95 de la Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y Garantía de los Derechos Digitales.
 
 Para el cumplimiento de estas obligaciones será aplicable lo dispuesto en el artículo 12.5 del Reglamento (UE) 2016/679 del Parlamento Europeo y del Consejo, de 27 de abril de 2016, relativo a la protección de las personas físicas en lo que respecta al tratamiento de sus datos personales y a la libre circulación de estos datos y por el que se deroga la Directiva 95/46/CE.
 
-Elegir cuántas
-Hacer test Art. 12 ter
-Art. 13
+### Artículo 13
 Responsabilidad de los prestadores de los servicios de la sociedad de la información
-Título II. Prestación de servicios de la sociedad de la información · Artículos 6 a 18
-Capítulo II. Obligaciones y régimen de responsabilidad de los prestadores de servicios de la sociedad de la información · Artículos 9 a 17
+#### Título II. Prestación de servicios de la sociedad de la información · Artículos 6 a 18
+#### Capítulo II. Obligaciones y régimen de responsabilidad de los prestadores de servicios de la sociedad de la información · Artículos 9 a 17
 Los prestadores de servicios de la sociedad de la información están sujetos a la responsabilidad civil, penal y administrativa establecida con carácter general en el ordenamiento jurídico, sin perjuicio de lo dispuesto en esta Ley.
 
 Para determinar la responsabilidad de los prestadores de servicios por el ejercicio de actividades de intermediación, se estará a lo establecido en los artículos siguientes.
 
-Elegir cuántas
-Hacer test Art. 13
-Art. 14
+### Artículo 14
 Responsabilidad de los operadores de redes y proveedores de acceso
-Título II. Prestación de servicios de la sociedad de la información · Artículos 6 a 18
-Capítulo II. Obligaciones y régimen de responsabilidad de los prestadores de servicios de la sociedad de la información · Artículos 9 a 17
+#### Título II. Prestación de servicios de la sociedad de la información · Artículos 6 a 18
+#### Capítulo II. Obligaciones y régimen de responsabilidad de los prestadores de servicios de la sociedad de la información · Artículos 9 a 17
 Los operadores de redes de telecomunicaciones y proveedores de acceso a una red de telecomunicaciones que presten un servicio de intermediación que consista en transmitir por una red de telecomunicaciones datos facilitados por el destinatario del servicio o en facilitar acceso a ésta no serán responsables por la información transmitida, salvo que ellos mismos hayan originado la transmisión, modificado los datos o seleccionado éstos o a los destinatarios de dichos datos.
 No se entenderá por modificación la manipulación estrictamente técnica de los archivos que alberguen los datos, que tiene lugar durante su transmisión.
 
 Las actividades de transmisión y provisión de acceso a que se refiere el apartado anterior incluyen el almacenamiento automático, provisional y transitorio de los datos, siempre que sirva exclusivamente para permitir su transmisión por la red de telecomunicaciones y su duración no supere el tiempo razonablemente necesario para ello.
-Elegir cuántas
-Hacer test Art. 14
-Art. 15
+### Artículo 15
 Responsabilidad de los prestadores de servicios que realizan copia temporal de los datos solicitados por los usuarios
-Título II. Prestación de servicios de la sociedad de la información · Artículos 6 a 18
-Capítulo II. Obligaciones y régimen de responsabilidad de los prestadores de servicios de la sociedad de la información · Artículos 9 a 17
+#### Título II. Prestación de servicios de la sociedad de la información · Artículos 6 a 18
+#### Capítulo II. Obligaciones y régimen de responsabilidad de los prestadores de servicios de la sociedad de la información · Artículos 9 a 17
 Los prestadores de un servicio de intermediación que transmitan por una red de telecomunicaciones datos facilitados por un destinatario del servicio y, con la única finalidad de hacer más eficaz su transmisión ulterior a otros destinatarios que los soliciten, los almacenen en sus sistemas de forma automática, provisional y temporal, no serán responsables por el contenido de esos datos ni por la reproducción temporal de los mismos, si:
 
 a) No modifican la información.
@@ -1167,12 +1010,10 @@ d) No interfieren en la utilización lícita de tecnología generalmente aceptad
 
 2.º Que se ha imposibilitado el acceso a ella, o 3.º Que un tribunal u órgano administrativo competente ha ordenado retirarla o impedir que se acceda a ella.
 
-Elegir cuántas
-Hacer test Art. 15
-Art. 16
+### Artículo 16
 Responsabilidad de los prestadores de servicios de alojamiento o almacenamiento de datos
-Título II. Prestación de servicios de la sociedad de la información · Artículos 6 a 18
-Capítulo II. Obligaciones y régimen de responsabilidad de los prestadores de servicios de la sociedad de la información · Artículos 9 a 17
+#### Título II. Prestación de servicios de la sociedad de la información · Artículos 6 a 18
+#### Capítulo II. Obligaciones y régimen de responsabilidad de los prestadores de servicios de la sociedad de la información · Artículos 9 a 17
 Los prestadores de un servicio de intermediación consistente en albergar datos proporcionados por el destinatario de este servicio no serán responsables por la información almacenada a petición del destinatario, siempre que:
 a) No tengan conocimiento efectivo de que la actividad o la información almacenada es ilícita o de que lesiona bienes o derechos de un tercero susceptibles de indemnización, o
 
@@ -1181,12 +1022,10 @@ b) Si lo tienen, actúen con diligencia para retirar los datos o hacer imposible
 Se entenderá que el prestador de servicios tiene el conocimiento efectivo a que se refiere el párrafo a) cuando un órgano competente haya declarado la ilicitud de los datos, ordenado su retirada o que se imposibilite el acceso a los mismos, o se hubiera declarado la existencia de la lesión, y el prestador conociera la correspondiente resolución, sin perjuicio de los procedimientos de detección y retirada de contenidos que los prestadores apliquen en virtud de acuerdos voluntarios y de otros medios de conocimiento efectivo que pudieran establecerse.
 
 La exención de responsabilidad establecida en el apartado 1 no operará en el supuesto de que el destinatario del servicio actúe bajo la dirección, autoridad o control de su prestador.
-Elegir cuántas
-Hacer test Art. 16
-Art. 17
+### Artículo 17
 Responsabilidad de los prestadores de servicios que faciliten enlaces a contenidos o instrumentos de búsqueda
-Título II. Prestación de servicios de la sociedad de la información · Artículos 6 a 18
-Capítulo II. Obligaciones y régimen de responsabilidad de los prestadores de servicios de la sociedad de la información · Artículos 9 a 17
+#### Título II. Prestación de servicios de la sociedad de la información · Artículos 6 a 18
+#### Capítulo II. Obligaciones y régimen de responsabilidad de los prestadores de servicios de la sociedad de la información · Artículos 9 a 17
 Los prestadores de servicios de la sociedad de la información que faciliten enlaces a otros contenidos o incluyan en los suyos directorios o instrumentos de búsqueda de contenidos no serán responsables por la información a la que dirijan a los destinatarios de sus servicios, siempre que:
 a) No tengan conocimiento efectivo de que la actividad o la información a la que remiten o recomiendan es ilícita o de que lesiona bienes o derechos de un tercero susceptibles de indemnización, o
 
@@ -1195,12 +1034,10 @@ b) Si lo tienen, actúen con diligencia para suprimir o inutilizar el enlace cor
 Se entenderá que el prestador de servicios tiene el conocimiento efectivo a que se refiere el párrafo a) cuando un órgano competente haya declarado la ilicitud de los datos, ordenado su retirada o que se imposibilite el acceso a los mismos, o se hubiera declarado la existencia de la lesión, y el prestador conociera la correspondiente resolución, sin perjuicio de los procedimientos de detección y retirada de contenidos que los prestadores apliquen en virtud de acuerdos voluntarios y de otros medios de conocimiento efectivo que pudieran establecerse.
 
 La exención de responsabilidad establecida en el apartado 1 no operará en el supuesto de que el proveedor de contenidos al que se enlace o cuya localización se facilite actúe bajo la dirección, autoridad o control del prestador que facilite la localización de esos contenidos.
-Elegir cuántas
-Hacer test Art. 17
-Art. 18
+### Artículo 18
 Códigos de conducta
-Título II. Prestación de servicios de la sociedad de la información · Artículos 6 a 18
-Capítulo III. Códigos de conducta · Artículo 18
+#### Título II. Prestación de servicios de la sociedad de la información · Artículos 6 a 18
+#### Capítulo III. Códigos de conducta · Artículo 18
 Las administraciones públicas impulsarán, a través de la coordinación y el asesoramiento, la elaboración y aplicación de códigos de conducta voluntarios, por parte de las corporaciones, asociaciones u organizaciones comerciales, profesionales y de consumidores, en las materias reguladas en esta Ley. La Administración General del Estado fomentará, en especial, la elaboración de códigos de conducta de ámbito comunitario o internacional.
 Los códigos de conducta que afecten a los consumidores y usuarios estarán sujetos, además, al capítulo V de la Ley 3/1991, de 10 de enero, de competencia desleal.
 
@@ -1212,20 +1049,16 @@ Cuando su contenido pueda afectarles, los códigos de conducta tendrán especial
 Los poderes públicos estimularán, en particular, el establecimiento de criterios comunes acordados por la industria para la clasificación y etiquetado de contenidos y la adhesión de los prestadores a los mismos.
 
 Los códigos de conducta a los que hacen referencia los apartados precedentes deberán ser accesibles por vía electrónica. Se fomentará su traducción a otras lenguas oficiales, en el Estado y de la Unión Europea, con objeto de darles mayor difusión.
-Elegir cuántas
-Hacer test Art. 18
-Art. 19
+### Artículo 19
 Régimen jurídico
-Título III. Comunicaciones comerciales por vía electrónica · Artículos 19 a 22
+#### Título III. Comunicaciones comerciales por vía electrónica · Artículos 19 a 22
 Las comunicaciones comerciales y las ofertas promocionales se regirán, además de por la presente Ley, por su normativa propia y la vigente en materia comercial y de publicidad.
 
 En todo caso, será de aplicación la Ley Orgánica 15/1999, de 13 de diciembre, de Protección de Datos de Carácter Personal, y su normativa de desarrollo, en especial, en lo que se refiere a la obtención de datos personales, la información a los interesados y la creación y mantenimiento de ficheros de datos personales.
 
-Elegir cuántas
-Hacer test Art. 19
-Art. 20
+### Artículo 20
 Información exigida sobre las comunicaciones comerciales, ofertas promocionales y concursos
-Título III. Comunicaciones comerciales por vía electrónica · Artículos 19 a 22
+#### Título III. Comunicaciones comerciales por vía electrónica · Artículos 19 a 22
 Las comunicaciones comerciales realizadas por vía electrónica deberán ser claramente identificables como tales, y la persona física o jurídica en nombre de la cual se realizan también deberá ser claramente identificable.
 
 En los supuestos de ofertas promocionales, como las que incluyan descuentos, premios y regalos, y de concursos o juegos promocionales, previa la correspondiente autorización, se deberá asegurar, además del cumplimiento de los requisitos establecidos en el apartado anterior y en las normas de ordenación del comercio, que queden claramente identificados como tales y que las condiciones de acceso y, en su caso, de participación sean fácilmente accesibles y se expresen de forma clara e inequívoca.
@@ -1234,11 +1067,9 @@ Lo dispuesto en los apartados anteriores se entiende sin perjuicio de lo que dis
 
 En todo caso, queda prohibido el envío de comunicaciones comerciales en las que se disimule o se oculte la identidad del remitente por cuenta de quien se efectúa la comunicación o que contravengan lo dispuesto en este artículo, así como aquéllas en las que se incite a los destinatarios a visitar páginas de Internet que contravengan lo dispuesto en este artículo.
 
-Elegir cuántas
-Hacer test Art. 20
-Art. 21
+### Artículo 21
 Prohibición de comunicaciones comerciales realizadas a través de correo electrónico o medios de comunicación electrónica equivalentes
-Título III. Comunicaciones comerciales por vía electrónica · Artículos 19 a 22
+#### Título III. Comunicaciones comerciales por vía electrónica · Artículos 19 a 22
 Queda prohibido el envío de comunicaciones publicitarias o promocionales por correo electrónico u otro medio de comunicación electrónica equivalente que previamente no hubieran sido solicitadas o expresamente autorizadas por los destinatarios de las mismas.
 
 Lo dispuesto en el apartado anterior no será de aplicación cuando exista una relación contractual previa, siempre que el prestador hubiera obtenido de forma lícita los datos de contacto del destinatario y los empleara para el envío de comunicaciones comerciales referentes a productos o servicios de su propia empresa que sean similares a los que inicialmente fueron objeto de contratación con el cliente.
@@ -1247,11 +1078,9 @@ En todo caso, el prestador deberá ofrecer al destinatario la posibilidad de opo
 
 Cuando las comunicaciones hubieran sido remitidas por correo electrónico, dicho medio deberá consistir necesariamente en la inclusión de una dirección de correo electrónico u otra dirección electrónica válida donde pueda ejercitarse este derecho, quedando prohibido el envío de comunicaciones que no incluyan dicha dirección.
 
-Elegir cuántas
-Hacer test Art. 21
-Art. 22
+### Artículo 22
 Derechos de los destinatarios de servicios
-Título III. Comunicaciones comerciales por vía electrónica · Artículos 19 a 22
+#### Título III. Comunicaciones comerciales por vía electrónica · Artículos 19 a 22
 El destinatario podrá revocar en cualquier momento el consentimiento prestado a la recepción de comunicaciones comerciales con la simple notificación de su voluntad al remitente.
 A tal efecto, los prestadores de servicios deberán habilitar procedimientos sencillos y gratuitos para que los destinatarios de servicios puedan revocar el consentimiento que hubieran prestado. Cuando las comunicaciones hubieran sido remitidas por correo electrónico dicho medio deberá consistir necesariamente en la inclusión de una dirección de correo electrónico u otra dirección electrónica válida donde pueda ejercitarse este derecho quedando prohibido el envío de comunicaciones que no incluyan dicha dirección.
 
@@ -1262,11 +1091,9 @@ Cuando sea técnicamente posible y eficaz, el consentimiento del destinatario pa
 
 Lo anterior no impedirá el posible almacenamiento o acceso de índole técnica al solo fin de efectuar la transmisión de una comunicación por una red de comunicaciones electrónicas o, en la medida que resulte estrictamente necesario, para la prestación de un servicio de la sociedad de la información expresamente solicitado por el destinatario.
 
-Elegir cuántas
-Hacer test Art. 22
-Art. 23
+### Artículo 23
 Validez y eficacia de los contratos celebrados por vía electrónica
-Título IV. Contratación por vía electrónica · Artículos 23 a 29
+#### Título IV. Contratación por vía electrónica · Artículos 23 a 29
 Los contratos celebrados por vía electrónica producirán todos los efectos previstos por el ordenamiento jurídico, cuando concurran el consentimiento y los demás requisitos necesarios para su validez.
 Los contratos electrónicos se regirán por lo dispuesto en este Título, por los Códigos Civil y de Comercio y por las restantes normas civiles o mercantiles sobre contratos, en especial, las normas de protección de los consumidores y usuarios y de ordenación de la actividad comercial.
 
@@ -1278,27 +1105,21 @@ No será de aplicación lo dispuesto en el presente Título a los contratos rela
 
 Los contratos, negocios o actos jurídicos en los que la Ley determine para su validez o para la producción de determinados efectos la forma documental pública, o que requieran por Ley la intervención de órganos jurisdiccionales, notarios, registradores de la propiedad y mercantiles o autoridades públicas, se regirán por su legislación específica.
 
-Elegir cuántas
-Hacer test Art. 23
-Art. 24
+### Artículo 24
 Prueba de los contratos celebrados por vía electrónica
-Título IV. Contratación por vía electrónica · Artículos 23 a 29
+#### Título IV. Contratación por vía electrónica · Artículos 23 a 29
 La prueba de la celebración de un contrato por vía electrónica y la de las obligaciones que tienen su origen en él se sujetará a las reglas generales del ordenamiento jurídico.
 Cuando los contratos celebrados por vía electrónica estén firmados electrónicamente se estará a lo establecido en el artículo 3 de la Ley 59/2003, de 19 de diciembre, de firma electrónica.
 
 En todo caso, el soporte electrónico en que conste un contrato celebrado por vía electrónica será admisible en juicio como prueba documental.
-Elegir cuántas
-Hacer test Art. 24
-Art. 26
-Ley aplicable
-Título IV. Contratación por vía electrónica · Artículos 23 a 29
+### Artículo 26
+## Ley aplicable
+#### Título IV. Contratación por vía electrónica · Artículos 23 a 29
 Para la determinación de la ley aplicable a los contratos electrónicos se estará a lo dispuesto en las normas de Derecho internacional privado del ordenamiento jurídico español, debiendo tomarse en consideración para su aplicación lo establecido en los artículos 2 y 3 de esta Ley.
 
-Elegir cuántas
-Hacer test Art. 26
-Art. 27
+### Artículo 27
 Obligaciones previas a la contratación
-Título IV. Contratación por vía electrónica · Artículos 23 a 29
+#### Título IV. Contratación por vía electrónica · Artículos 23 a 29
 Además del cumplimiento de los requisitos en materia de información que se establecen en la normativa vigente, el prestador de servicios de la sociedad de la información que realice actividades de contratación electrónica tendrá la obligación de poner a disposición del destinatario, antes de iniciar el procedimiento de contratación y mediante técnicas adecuadas al medio de comunicación utilizado, de forma permanente, fácil y gratuita, información clara, comprensible e inequívoca sobre los siguientes extremos:
 a) Los distintos trámites que deben seguirse para celebrar el contrato.
 
@@ -1321,11 +1142,9 @@ Sin perjuicio de lo dispuesto en la legislación específica, las ofertas o prop
 
 Con carácter previo al inicio del procedimiento de contratación, el prestador de servicios deberá poner a disposición del destinatario las condiciones generales a que, en su caso, deba sujetarse el contrato, de manera que éstas puedan ser almacenadas y reproducidas por el destinatario.
 
-Elegir cuántas
-Hacer test Art. 27
-Art. 28
+### Artículo 28
 Información posterior a la celebración del contrato
-Título IV. Contratación por vía electrónica · Artículos 23 a 29
+#### Título IV. Contratación por vía electrónica · Artículos 23 a 29
 El oferente está obligado a confirmar la recepción de la aceptación al que la hizo por alguno de los siguientes medios:
 a) El envío de un acuse de recibo por correo electrónico u otro medio de comunicación electrónica equivalente a la dirección que el aceptante haya señalado, en el plazo de las veinticuatro horas siguientes a la recepción de la aceptación, o
 
@@ -1341,33 +1160,27 @@ a) Ambos contratantes así lo acuerden y ninguno de ellos tenga la consideració
 
 b) El contrato se haya celebrado exclusivamente mediante intercambio de correo electrónico u otro tipo de comunicación electrónica equivalente, cuando estos medios no sean empleados con el exclusivo propósito de eludir el cumplimiento de tal obligación.
 
-Elegir cuántas
-Hacer test Art. 28
-Art. 29
+### Artículo 29
 Lugar de celebración del contrato
-Título IV. Contratación por vía electrónica · Artículos 23 a 29
+#### Título IV. Contratación por vía electrónica · Artículos 23 a 29
 Los contratos celebrados por vía electrónica en los que intervenga como parte un consumidor se presumirán celebrados en el lugar en que éste tenga su residencia habitual.
 
 Los contratos electrónicos entre empresarios o profesionales, en defecto de pacto entre las partes, se presumirán celebrados en el lugar en que esté establecido el prestador de servicios.
 
-Elegir cuántas
-Hacer test Art. 29
-Art. 30
+### Artículo 30
 Acción de cesación
-Título V. Solución judicial y extrajudicial de conflictos · Artículos 30 a 32
-Capítulo I. Acción de cesación · Artículos 30 a 31
+#### Título V. Solución judicial y extrajudicial de conflictos · Artículos 30 a 32
+#### Capítulo I. Acción de cesación · Artículos 30 a 31
 Contra las conductas contrarias a la presente Ley que lesionen intereses colectivos o difusos de los consumidores podrá interponerse acción de cesación.
 
 La acción de cesación se dirige a obtener una sentencia que condene al demandado a cesar en la conducta contraria a la presente Ley y a prohibir su reiteración futura. Asimismo, la acción podrá ejercerse para prohibir la realización de una conducta cuando ésta haya finalizado al tiempo de ejercitar la acción, si existen indicios suficientes que hagan temer su reiteración de modo inminente.
 
 La acción de cesación se ejercerá conforme a las prescripciones de la Ley de Enjuiciamiento Civil para esta clase de acciones.
 
-Elegir cuántas
-Hacer test Art. 30
-Art. 31
+### Artículo 31
 Legitimación activa
-Título V. Solución judicial y extrajudicial de conflictos · Artículos 30 a 32
-Capítulo I. Acción de cesación · Artículos 30 a 31
+#### Título V. Solución judicial y extrajudicial de conflictos · Artículos 30 a 32
+#### Capítulo I. Acción de cesación · Artículos 30 a 31
 Están legitimados para interponer la acción de cesación:
 
 a) Las personas físicas o jurídicas titulares de un derecho o interés legítimo, incluidas aquéllas que pudieran verse perjudicadas por infracciones de las disposiciones contenidas en los artículos 21 y 22, entre ellas, los proveedores de servicios de comunicaciones electrónicas que deseen proteger sus intereses comerciales legítimos o los intereses de sus clientes.
@@ -1384,21 +1197,17 @@ f) Las entidades de otros Estados miembros de la Unión Europea constituidas par
 
 Los Jueces y Tribunales aceptarán dicha lista como prueba de la capacidad de la entidad habilitada para ser parte, sin perjuicio de examinar si la finalidad de la misma y los intereses afectados legitiman el ejercicio de la acción.
 
-Elegir cuántas
-Hacer test Art. 31
-Art. 32
+### Artículo 32
 Solución extrajudicial de conflictos
-Título V. Solución judicial y extrajudicial de conflictos · Artículos 30 a 32
-Capítulo II. Solución extrajudicial de conflictos · Artículo 32
+#### Título V. Solución judicial y extrajudicial de conflictos · Artículos 30 a 32
+#### Capítulo II. Solución extrajudicial de conflictos · Artículo 32
 El prestador y el destinatario de servicios de la sociedad de la información podrán someter sus conflictos a los arbitrajes previstos en la legislación de arbitraje y de defensa de los consumidores y usuarios, y a los procedimientos de resolución extrajudicial de conflictos que se instauren por medio de códigos de conducta u otros instrumentos de autorregulación.
 
 En los procedimientos de resolución extrajudicial de conflictos a que hace referencia el apartado anterior, podrá hacerse uso de medios electrónicos, en los términos que establezca su normativa específica.
 
-Elegir cuántas
-Hacer test Art. 32
-Art. 33
+### Artículo 33
 Información a los destinatarios y prestadores de servicios
-Título VI. Información y control · Artículos 33 a 36
+#### Título VI. Información y control · Artículos 33 a 36
 Los destinatarios y prestadores de servicios de la sociedad de la información podrán dirigirse a cualesquiera órganos competentes en materia de sociedad de la información, sanidad y consumo de las Administraciones Públicas, para:
 
 a) Conseguir información general sobre sus derechos y obligaciones contractuales en el marco de la normativa aplicable a la contratación electrónica,
@@ -1409,11 +1218,9 @@ c) Obtener los datos de las autoridades, asociaciones u organizaciones que pueda
 
 La comunicación con dichos órganos podrá hacerse por medios electrónicos.
 
-Elegir cuántas
-Hacer test Art. 33
-Art. 34
+### Artículo 34
 Comunicación de resoluciones relevantes
-Título VI. Información y control · Artículos 33 a 36
+#### Título VI. Información y control · Artículos 33 a 36
 El Consejo General del Poder Judicial remitirá al Ministerio de Justicia, en la forma y con la periodicidad que se acuerde mediante Convenio entre ambos órganos, todas las resoluciones judiciales que contengan pronunciamientos relevantes sobre la validez y eficacia de los contratos celebrados por vía electrónica, sobre su utilización como prueba en juicio, o sobre los derechos, obligaciones y régimen de responsabilidad de los destinatarios y los prestadores de servicios de la sociedad de la información.
 
 Los órganos arbitrales y los responsables de los demás procedimientos de resolución extrajudicial de conflictos a que se refiere el artículo 32.1 comunicarán al Ministerio de Justicia los laudos o decisiones que revistan importancia para la prestación de servicios de la sociedad de la información y el comercio electrónico de acuerdo con los criterios indicados en el apartado anterior.
@@ -1422,11 +1229,9 @@ En la comunicación de las resoluciones, laudos y decisiones a que se refiere es
 
 El Ministerio de Justicia remitirá a la Comisión Europea y facilitará el acceso de cualquier interesado a la información recibida de conformidad con este artículo.
 
-Elegir cuántas
-Hacer test Art. 34
-Art. 35
+### Artículo 35
 Supervisión y control
-Título VI. Información y control · Artículos 33 a 36
+#### Título VI. Información y control · Artículos 33 a 36
 El Ministerio de Asuntos Económicos y Transformación Digital controlará:
 a) El cumplimiento por los prestadores de servicios de la sociedad de la información de las obligaciones establecidas en esta Ley y en sus disposiciones de desarrollo, en lo que se refiere a los servicios propios de la sociedad de la información.
 
@@ -1440,36 +1245,28 @@ Los órganos citados en el apartado 1 de este artículo podrán realizar las act
 Los funcionarios adscritos a dichos órganos y que ejerzan la inspección a que se refiere el párrafo anterior tendrán la consideración de autoridad pública en el desempeño de sus cometidos.
 
 En todo caso, y no obstante lo dispuesto en el apartado anterior, cuando las conductas realizadas por los prestadores de servicios de la sociedad de la información estuvieran sujetas, por razón de la materia o del tipo de entidad de que se trate, a ámbitos competenciales, de tutela o de supervisión específicos, con independencia de que se lleven a cabo utilizando técnicas y medios telemáticos o electrónicos, los órganos a los que la legislación sectorial atribuya competencias de control, supervisión, inspección o tutela específica ejercerán las funciones que les correspondan.
-Elegir cuántas
-Hacer test Art. 35
 Art. 35 bis
 Registro nacional de organizaciones reconocidas de gestión de datos con fines altruistas
-Título VI. Información y control · Artículos 33 a 36
+#### Título VI. Información y control · Artículos 33 a 36
 El Ministerio de Asuntos Económicos y Transformación Digital establecerá, mantendrá y publicará el registro nacional de organizaciones reconocidas de gestión de datos con fines altruistas, según lo previsto en el artículo 17 del Reglamento (UE) 2022/868 del Parlamento Europeo y del Consejo, de 30 de mayo de 2022, relativo a la gobernanza europea de datos y por el que se modifica el Reglamento (UE) 2018/1724.
 
 El plazo máximo para dictar y notificar resolución en el procedimiento de verificación previa de cumplimiento de los requisitos establecidos en el citado Reglamento (UE) 2022/868 para la inscripción en el registro de las organizaciones de gestión de datos con fines altruistas será de 12 semanas, transcurridas las cuales se podrá entender desestimada la solicitud.
 
-Elegir cuántas
-Hacer test Art. 35 bis
-Art. 36
+### Artículo 36
 Deber de colaboración
-Título VI. Información y control · Artículos 33 a 36
+#### Título VI. Información y control · Artículos 33 a 36
 Los prestadores de servicios de la sociedad de la información tienen la obligación de facilitar al Ministerio de Ciencia y Tecnología y a los demás órganos a que se refiere el artículo anterior toda la información y colaboración precisas para el ejercicio de sus funciones.
 Igualmente, deberán permitir a sus agentes o al personal inspector el acceso a sus instalaciones y la consulta de cualquier documentación relevante para la actividad de control de que se trate, siendo de aplicación, en su caso, lo dispuesto en el artículo 8.5 de la Ley 29/1998, de 13 de julio, reguladora de la Jurisdicción Contencioso-Administrativa.
 
 Cuando, como consecuencia de una actuación inspectora, se tuviera conocimiento de hechos que pudieran ser constitutivos de infracciones tipificadas en otras leyes, estatales o autonómicas, se dará cuenta de los mismos a los órganos u organismos competentes para su supervisión y sanción.
-Elegir cuántas
-Hacer test Art. 36
 Art. 36 bis
 Deber de comunicación de las organizaciones y asociaciones representativas de usuarios profesionales o de los usuarios de sitios web corporativos
-Título VI. Información y control · Artículos 33 a 36
+#### Título VI. Información y control · Artículos 33 a 36
 Las organizaciones y asociaciones que posean un interés legítimo de representación de usuarios profesionales o de los usuarios de sitios web corporativos, y que, cumpliendo con los requisitos del artículo 14.3 del Reglamento (UE) 2019/1150, hubieren solicitado al Ministerio de Asuntos Económicos y Transformación Digital su inclusión en la lista elaborada al efecto por la Comisión Europea, notificarán inmediatamente al citado Ministerio cualquier circunstancia que afecte a su entidad que derive en un incumplimiento sobrevenido de los mencionados requisitos.
 
-Elegir cuántas
-Hacer test Art. 36 bis
-Art. 37
+### Artículo 37
 Responsables
-Título VII. Infracciones y sanciones · Artículos 37 a 45
+#### Título VII. Infracciones y sanciones · Artículos 37 a 45
 Están sujetos al régimen sancionador establecido en este título:
 
 a) Los prestadores de servicios de la sociedad de la información a los que les sea de aplicación la presente Ley.
@@ -1480,11 +1277,9 @@ c) Los proveedores de servicios de intermediación de datos y las organizaciones
 
 Cuando las infracciones previstas en el artículo 38.3 i) y 38.4 g) se deban a la instalación de dispositivos de almacenamiento y recuperación de la información como consecuencia de la cesión por parte del prestador del servicio de la sociedad de la información de espacios propios para mostrar publicidad, será responsable de la infracción, además del prestador del servicio de la sociedad de la información, la red publicitaria o agente que gestione directamente con aquel la colocación de anuncios en dichos espacios en caso de no haber adoptado medidas para exigirle el cumplimiento de los deberes de información y la obtención del consentimiento del usuario.
 
-Elegir cuántas
-Hacer test Art. 37
-Art. 38
+### Artículo 38
 Infracciones
-Título VII. Infracciones y sanciones · Artículos 37 a 45
+#### Título VII. Infracciones y sanciones · Artículos 37 a 45
 Las infracciones de los preceptos de esta Ley se calificarán como muy graves, graves y leves.
 
 Son infracciones muy graves:
@@ -1571,11 +1366,9 @@ o) El incumplimiento por parte de las organizaciones reconocidas de gestión de 
 
 p) El incumplimiento por parte de proveedores de servicios de intermediación de datos y de organizaciones reconocidas de gestión de datos con fines altruistas de las obligaciones establecidas en el artículo 31 del Reglamento (UE) 2022/868 en materia de transferencias de datos no personales a terceros países, cuando no constituya infracción grave.
 
-Elegir cuántas
-Hacer test Art. 38
-Art. 39
+### Artículo 39
 Sanciones
-Título VII. Infracciones y sanciones · Artículos 37 a 45
+#### Título VII. Infracciones y sanciones · Artículos 37 a 45
 Por la comisión de las infracciones recogidas en el artículo anterior, se impondrán las siguientes sanciones:
 a) Por la comisión de infracciones muy graves, multa de 150.001 hasta 600.000 euros. La reiteración en el plazo de tres años de dos o más infracciones muy graves, sancionadas con carácter firme, podrá dar lugar, en función de sus circunstancias, a la sanción de prohibición de actuación en España, durante un plazo máximo de dos años.
 
@@ -1595,11 +1388,9 @@ Para la imposición de esta sanción, se considerará la repercusión social de 
 
 b) Sin perjuicio de las sanciones económicas a las que se refiere el artículo 39.1 b), a los prestadores de servicios de intermediación de datos que hayan cometido alguna de las infracciones graves previstas en las letras n), ñ) y o) del artículo 38.3, se les podrá imponer como sanción accesoria el cese definitivo de la actividad de prestación en los términos establecidos en el artículo 14.4 del Reglamento (UE) 2022/868.
 
-Elegir cuántas
-Hacer test Art. 39
 Art. 39 bis
 Moderación de las sanciones
-Título VII. Infracciones y sanciones · Artículos 37 a 45
+#### Título VII. Infracciones y sanciones · Artículos 37 a 45
 El órgano sancionador establecerá la cuantía de la sanción aplicando la escala relativa a la clase de infracciones que preceda inmediatamente en gravedad a aquella en que se integra la considerada en el caso de que se trate, en los siguientes supuestos:
 
 a) Cuando se aprecie una cualificada disminución de la culpabilidad del imputado o de la antijuridicidad del hecho como consecuencia de la concurrencia significativa de varios de los criterios enunciados en el artículo 40.
@@ -1612,20 +1403,16 @@ d) Cuando el infractor haya reconocido espontáneamente su culpabilidad.
 
 e) Cuando se haya producido un proceso de fusión por absorción y la infracción fuese anterior a dicho proceso, no siendo imputable a la entidad absorbente.
 
-Elegir cuántas
-Hacer test Art. 39 bis
 Art. 39 ter
 Apercibimiento
-Título VII. Infracciones y sanciones · Artículos 37 a 45
+#### Título VII. Infracciones y sanciones · Artículos 37 a 45
 Los órganos con competencia sancionadora, atendida la naturaleza de los hechos y la concurrencia significativa de los criterios establecidos en los artículos 39 bis y 40, podrán acordar no iniciar la apertura del procedimiento sancionador y, en su lugar, apercibir al sujeto responsable, a fin de que en el plazo que el órgano sancionador determine, acredite la adopción de las medidas correctoras que, en cada caso, resulten pertinentes, siempre que los hechos fuesen constitutivos de infracción leve o grave conforme a lo dispuesto en esta Ley.
 
 Si el apercibimiento no fuera atendido en el plazo que el órgano sancionador hubiera determinado, procederá la apertura del correspondiente procedimiento sancionador por dicho incumplimiento.
 
-Elegir cuántas
-Hacer test Art. 39 ter
-Art. 40
+### Artículo 40
 Graduación de la cuantía de las sanciones
-Título VII. Infracciones y sanciones · Artículos 37 a 45
+#### Título VII. Infracciones y sanciones · Artículos 37 a 45
 La cuantía de las multas que se impongan se graduará atendiendo a los siguientes criterios:
 
 a) La existencia de intencionalidad.
@@ -1644,11 +1431,9 @@ g) La adhesión a un código de conducta o a un sistema de autorregulación publ
 
 h) La adopción de medidas para mitigar o reparar el daño causado por la infracción.
 
-Elegir cuántas
-Hacer test Art. 40
-Art. 41
+### Artículo 41
 Medidas de carácter provisional
-Título VII. Infracciones y sanciones · Artículos 37 a 45
+#### Título VII. Infracciones y sanciones · Artículos 37 a 45
 En los procedimientos sancionadores por infracciones graves o muy graves se podrán adoptar, con arreglo a la Ley 30/1992, de 26 de noviembre, de Régimen Jurídico de las Administraciones Públicas y del Procedimiento Administrativo Común, y sus normas de desarrollo, las medidas de carácter provisional previstas en dichas normas que se estimen necesarias para asegurar la eficacia de la resolución que definitivamente se dicte, el buen fin del procedimiento, evitar el mantenimiento de los efectos de la infracción y las exigencias de los intereses generales.
 En particular, podrán acordarse las siguientes:
 
@@ -1667,27 +1452,21 @@ En casos de urgencia y para la inmediata protección de los intereses implicados
 
 En todo caso, dichas medidas quedarán sin efecto si no se inicia el procedimiento sancionador en dicho plazo o cuando el acuerdo de iniciación no contenga un pronunciamiento expreso acerca de las mismas.
 
-Elegir cuántas
-Hacer test Art. 41
-Art. 42
+### Artículo 42
 Multa coercitiva
-Título VII. Infracciones y sanciones · Artículos 37 a 45
+#### Título VII. Infracciones y sanciones · Artículos 37 a 45
 El órgano administrativo competente para resolver el procedimiento sancionador podrá imponer multas coercitivas por importe que no exceda de 6.000 euros por cada día que transcurra sin cumplir las medidas provisionales que hubieran sido acordadas.
 
-Elegir cuántas
-Hacer test Art. 42
-Art. 43
+### Artículo 43
 Competencia sancionadora
-Título VII. Infracciones y sanciones · Artículos 37 a 45
+#### Título VII. Infracciones y sanciones · Artículos 37 a 45
 La imposición de sanciones por el incumplimiento de lo previsto en esta Ley corresponderá, en el caso de infracciones muy graves, a la persona titular del Ministerio de Asuntos Económicos y Transformación Digital, y en el de infracciones graves y leves, a la persona titular de la Secretaria de Estado de Digitalización e Inteligencia Artificial.
 No obstante lo anterior, la imposición de sanciones por incumplimiento de las resoluciones dictadas por los órganos competentes en función de la materia o entidad de que se trate a que se refieren las letras a) y b) del artículo 38.2 de esta Ley corresponderá al órgano que dictó la resolución incumplida. Igualmente, corresponderá a la Agencia de Protección de Datos la imposición de sanciones por la comisión de las infracciones tipificadas en los artículos 38.3 c), d) e i) y 38.4 d), g) y h) de esta Ley.
 
 La potestad sancionadora regulada en esta Ley se ejercerá de conformidad con lo establecido al respecto en la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, y en sus normas de desarrollo. El procedimiento tendrá una duración máxima de nueve meses a contar desde la fecha del acuerdo de iniciación. El plazo máximo de duración del procedimiento simplificado será de tres meses.
-Elegir cuántas
-Hacer test Art. 43
-Art. 44
+### Artículo 44
 Concurrencia de infracciones y sanciones
-Título VII. Infracciones y sanciones · Artículos 37 a 45
+#### Título VII. Infracciones y sanciones · Artículos 37 a 45
 No podrá ejercerse la potestad sancionadora a que se refiere la presente Ley cuando haya recaído sanción penal, en los casos en que se aprecie identidad de sujeto, hecho y fundamento.
 No obstante, cuando se esté tramitando un proceso penal por los mismos hechos o por otros cuya separación de los sancionables con arreglo a esta Ley sea racionalmente imposible, el procedimiento quedará suspendido respecto de los mismos hasta que recaiga pronunciamiento firme de la autoridad judicial.
 
@@ -1699,15 +1478,11 @@ No procederá la imposición de sanciones según lo previsto en esta Ley cuando 
 
 Cuando, como consecuencia de una actuación sancionadora, se tuviera conocimiento de hechos que pudieran ser constitutivos de infracciones tipificadas en otras leyes, se dará cuenta de los mismos a los órganos u organismos competentes para su supervisión y sanción.
 
-Elegir cuántas
-Hacer test Art. 44
-Art. 45
+### Artículo 45
 Prescripción
-Título VII. Infracciones y sanciones · Artículos 37 a 45
+#### Título VII. Infracciones y sanciones · Artículos 37 a 45
 Las infracciones muy graves prescribirán a los tres años, las graves a los dos años y las leves a los seis meses; las sanciones impuestas por faltas muy graves prescribirán a los tres años, las impuestas por faltas graves a los dos años y las impuestas por faltas leves al año.
 
-Elegir cuántas
-Hacer test Art. 45
 Art. ANEXO
 Anexo — Definiciones
 ANEXO
@@ -1776,26 +1551,13 @@ Se deja sin efecto la modificación del apartado b) por Resolución de 22 de ene
 
 Se modifica el apartado b) por la disposición final 2.17 del Real Decreto-ley 9/2024, de 23 de diciembre. Ref. BOE-A-2024-26915#df-2
 
-
 Identidad digital y seguridad práctica
 Identidad digital y seguridad práctica: Sistema Cl@ve, DNI electrónico, contraseñas seguras y uso seguro del correo electrónico
 
-1 de 2 artículos (1 entran en este tema conforme a tu programa · 2 tiene la ley entera)
-1 artículo cayó en examen
-¿Quieres verla completa? Lee la ley entera en Teoría →
-Escuchar
-
-Configurar
-🔊 Aprovecha el transporte, conducción, gimnasio, paseos, deporte y rutinas diarias para escuchar las leyes — todo suma
-
-AA
-Hacer test de Identidad digital y seguridad práctica →
-🔧 Elegir qué artículos entran
-Art. 1
+### Artículo 1
 Identidad digital: el Sistema Cl@ve y el DNI electrónico
 
-Cayó en examen
-· 2
+> **Examen:** relacionado con 2 preguntas oficiales.
 El Sistema Cl@ve
 Según la sede electrónica oficial de Cl@ve (clave.gob.es), Cl@ve es un sistema de Identificación, Autenticación y Firma Electrónica para los ciudadanos común a todo el Sector Público Administrativo Estatal, basado en el uso de claves concertadas. El sistema contempla tres modalidades: Cl@ve PIN, Cl@ve Permanente y Cl@ve Firma.
 
@@ -1840,24 +1602,10 @@ El nodo eIDAS español es el componente de interoperabilidad que permite el reco
 
 El nodo se basa en la implementación de referencia que la Comisión Europea desarrolló a partir de las especificaciones técnicas del reglamento y utiliza un sistema de intercambio de mensajes conforme al estándar SAML 2.0. Para las Administraciones Públicas, la integración con el nodo eIDAS español se realiza a través del sistema Cl@ve.
 
-Elegir cuántas
-Hacer test Art. 1
+## Reglamento eIDAS
+## Reglamento (UE) nº 910/2014 del Parlamento Europeo y del Consejo, de 23 de julio de 2014, relativo a la identificación electrónica y los servicios de confianza para las transacciones electrónicas en el mercado interior (eIDAS) (2014)
 
-Reglamento eIDAS
-Reglamento (UE) nº 910/2014 del Parlamento Europeo y del Consejo, de 23 de julio de 2014, relativo a la identificación electrónica y los servicios de confianza para las transacciones electrónicas en el mercado interior (eIDAS) (2014)
-
-41 de 79 artículos (41 entran en este tema conforme a tu programa · 79 tiene la ley entera)
-1 artículo cayó en examen
-¿Quieres verla completa? Lee la ley entera en Teoría →
-Escuchar
-
-Configurar
-🔊 Aprovecha el transporte, conducción, gimnasio, paseos, deporte y rutinas diarias para escuchar las leyes — todo suma
-
-AA
-Hacer test de Reglamento eIDAS →
-🔧 Elegir qué artículos entran
-Art. 3
+### Artículo 3
 Definiciones
 A efectos del presente Reglamento, se aplicarán las siguientes definiciones:
 
@@ -2009,9 +1757,7 @@ n) la actividad de registro de datos electrónicos en un libro mayor electrónic
 
 «modo fuera de línea», en lo que respecta al uso de las carteras europeas de identidad digital, interacción entre un usuario y un tercero que tiene lugar en una ubicación física utilizando tecnologías de proximidad inmediata, sin necesidad de que la cartera europea de identidad digital acceda a sistemas a distancia a través de redes de comunicaciones electrónicas a efectos de la interacción.
 
-Elegir cuántas
-Hacer test Art. 3
-Art. 5
+### Artículo 5
 Seudónimos en transacciones electrónicas
 Sin perjuicio de las normas específicas del Derecho de la Unión o nacional que exijan a los usuarios identificarse o de los efectos jurídicos que el Derecho nacional contemple para los seudónimos, no se prohibirá la utilización de seudónimos escogidos por los usuarios.
 
@@ -2229,7 +1975,7 @@ En cooperación con los Estados miembros, la Comisión facilitará la elaboraci�
 
 En un plazo de veinticuatro meses a partir de la implantación de las carteras europeas de identidad digital, la Comisión evaluará la demanda, disponibilidad y facilidad de uso de las carteras europeas de identidad digital, teniendo en cuenta criterios como la adopción por los usuarios, la presencia transfronteriza de prestadores de servicios, el desarrollo tecnológico, la evolución de los patrones de uso y la demanda de los usuarios.
 
-Art. 6
+### Artículo 6
 Reconocimiento mutuo
 Cuando sea necesaria una identificación electrónica utilizando un medio de identificación electrónica y una autenticación en virtud de la normativa o la práctica administrativa nacionales para acceder a un servicio prestado en línea por un organismo del sector público en un Estado miembro, se reconocerá en dicho Estado miembro, a efectos de la autenticación transfronteriza en dicho servicio en línea, el medio de identificación electrónica expedido en otro Estado miembro, siempre que:
 a) este medio de identificación electrónica haya sido expedido en virtud de un sistema de identificación electrónica incluido en la lista publicada por la Comisión de conformidad con el artículo 9;
@@ -2239,7 +1985,7 @@ b) el nivel de seguridad de este medio de identificación electrónica correspon
 c) el organismo público en cuestión utilice un nivel de seguridad sustancial o alto en relación con el acceso a ese servicio en línea. Este reconocimiento se producirá a más tardar 12 meses después de que la Comisión publique la lista a que se refiere la letra a) del párrafo primero.
 
 Un medio de identificación electrónica expedido por un sistema de identificación electrónica incluido en la lista publicada por la Comisión de conformidad con el artículo 9 y que corresponda al nivel de seguridad bajo podrá ser reconocido por los órganos del sector público a efectos de la autenticación transfronteriza del servicio prestado en línea por dichos órganos.
-Art. 7
+### Artículo 7
 Condiciones para la notificación de los sistemas de identificación electrónica
 Un sistema de identificación electrónica podrá ser objeto de notificación con arreglo al artículo 9, apartado 1, si se cumplen la totalidad de las condiciones siguientes:
 
@@ -2261,9 +2007,7 @@ g) al menos seis meses antes de la notificación a la que se refiere el artícul
 
 h) el sistema de identificación electrónica cumple los requisitos del acto de ejecución a que se refiere el artículo 12, apartado 8.
 
-Elegir cuántas
-Hacer test Art. 7
-Art. 8
+### Artículo 8
 Niveles de seguridad de los sistemas de identificación electrónica
 Un sistema de identificación electrónica notificado en virtud del artículo 9, apartado 1, deberá especificar los niveles de seguridad bajo, sustancial y alto para los medios de identificación electrónica expedidos en virtud del mismo.
 
@@ -2288,9 +2032,7 @@ e) cualquier otro organismo que intervenga en la solicitud de expedición de los
 
 f) las especificaciones técnicas y de seguridad de los medios de identificación electrónica. Estos actos de ejecución se adoptarán con arreglo al procedimiento de examen contemplado en el artículo 48, apartado 2.
 
-Elegir cuántas
-Hacer test Art. 8
-Art. 9
+### Artículo 9
 Notificación
 El Estado miembro que efectúa la notificación transmitirá a la Comisión la siguiente información y, sin dilaciones indebidas, cualquier modificación posterior de la misma:
 a) una descripción del sistema de identificación electrónica, que incluya sus niveles de seguridad y el emisor o emisores de los medios de identificación electrónica en virtud de este sistema;
@@ -2317,9 +2059,7 @@ Todo Estado miembro podrá presentar a la Comisión la solicitud de suprimir un 
 
 La Comisión podrá, mediante actos de ejecución, definir las circunstancias, formatos y procedimientos relativos a la notificación a que se refiere el apartado 1. Estos actos de ejecución se adoptarán con arreglo al procedimiento de examen contemplado en el artículo 48, apartado 2.
 
-Elegir cuántas
-Hacer test Art. 9
-Art. 10
+### Artículo 10
 Violación de la seguridad de los sistemas de identificación electrónica
 En caso de que el sistema de identificación electrónica notificado con arreglo al artículo 9, apartado 1, o la autenticación a que se refiere el artículo 7, letra f), hayan sido violados o puestos parcialmente en peligro de una forma que afecte a la fiabilidad de la autenticación transfronteriza de dicho sistema, el Estado miembro que efectúa la notificación suspenderá o revocará sin dilaciones indebidas dicha autenticación transfronteriza o las partes afectadas, e informará al respecto a los demás Estados miembros y a la Comisión.
 
@@ -2327,9 +2067,7 @@ Cuando se haya subsanado la violación o la puesta en peligro a que se refiere e
 
 Si la violación o la puesta en peligro a que se refiere el apartado 1 no se corrige en un plazo de tres meses a partir de la suspensión o revocación, el Estado miembro que efectúa la notificación comunicará la retirada del sistema de identificación electrónica a los demás Estados miembros y a la Comisión. La Comisión publicará en el Diario Oficial de la Unión Europea las modificaciones correspondientes de la lista a que se refiere el artículo 9, apartado 2, sin dilaciones indebidas.
 
-Elegir cuántas
-Hacer test Art. 10
-Art. 11
+### Artículo 11
 Responsabilidad
 El Estado miembro que efectúa la notificación será responsable de los perjuicios causados de forma deliberada o por negligencia a cualquier persona física o jurídica en caso de incumplimiento de sus obligaciones en virtud de las letras d) y f) del artículo 7 en una transacción transfronteriza.
 
@@ -2341,8 +2079,6 @@ Los apartados 1, 2 y 3 se aplicarán con arreglo a las normas nacionales sobre r
 
 Los apartados 1, 2 y 3 se entenderán sin perjuicio de la responsabilidad de las partes de acuerdo con la legislación nacional en relación con una transacción en la que se utilicen medios de identificación electrónica incluidos en el sistema de identificación electrónica notificado en virtud del artículo 9, apartado 1.
 
-Elegir cuántas
-Hacer test Art. 11
 Art. 11 bis
 Correspondencia transfronteriza de la identidad
 Cuando actúen como partes usuarias de servicios transfronterizos, los Estados miembros garantizarán una correspondencia inequívoca de la identidad para las personas físicas que utilicen medios de identificación electrónica notificados o carteras europeas de identidad digital.
@@ -2351,9 +2087,7 @@ Los Estados miembros establecerán medidas técnicas y organizativas para garant
 
 A más tardar el 21 de noviembre de 2024, la Comisión establecerá una lista de normas de referencia y, en su caso, establecerá las especificaciones y los procedimientos relativos a los requisitos a que se refiere el apartado 1 del presente artículo por medio de actos de ejecución. Dichos actos de ejecución se adoptarán con arreglo al procedimiento de examen a que se refiere el artículo 48, apartado 2.
 
-Elegir cuántas
-Hacer test Art. 11 bis
-Art. 12
+### Artículo 12
 Interoperabilidad
 Los sistemas nacionales de identificación electrónica notificados de conformidad con el artículo 9, apartado 1, serán interoperables.
 
@@ -2389,8 +2123,6 @@ A más tardar el 18 de marzo de 2025, la Comisión fijará, mediante actos de ej
 8. A más tardar el 18 de septiembre de 2025, a efectos de establecer condiciones uniformes para la ejecución de los requisitos del apartado 1 del presente artículo, la Comisión, sin perjuicio de los criterios establecidos en el apartado 3 del presente artículo y teniendo en cuenta los resultados de la cooperación entre Estados miembros, adoptará actos de ejecución sobre el marco de interoperabilidad tal como se establece en el apartado 4 del presente artículo. Dichos actos de ejecución se adoptarán con arreglo al procedimiento de examen contemplado en el artículo 48, apartado 2.
 
 Los actos de ejecución a que se refieren los apartados 7 y 8 del presente artículo se adoptarán de conformidad con el procedimiento de examen contemplado en el artículo 48, apartado 2.
-Elegir cuántas
-Hacer test Art. 12
 Art. 12 bis
 Certificación de los sistemas de identificación electrónica
 La certificación de la conformidad de los sistemas de identificación electrónica que vayan a notificarse con los requisitos de ciberseguridad establecidos en el presente Reglamento, incluida la conformidad con los requisitos pertinentes en materia de ciberseguridad establecidos en el artículo 8, apartado 2, en relación con los niveles de seguridad de los sistemas de identificación electrónica, correrá a cargo de organismos de evaluación de la conformidad designados por los Estados miembros.
@@ -2405,15 +2137,11 @@ La revisión inter pares de los sistemas de identificación electrónica a que s
 
 Los Estados miembros comunicarán a la Comisión los nombres y direcciones de los organismos de evaluación de la conformidad a que se refiere el apartado 1. La Comisión pondrá dicha información a disposición de todos los Estados miembros.
 
-Elegir cuántas
-Hacer test Art. 12 bis
 Art. 12 ter
 Acceso a características de equipo y programa informático
 Cuando los proveedores de carteras europeas de identidad digital y los emisores de los medios de identificación electrónica notificados que actúen a título comercial o profesional y utilicen servicios básicos de plataforma según se definen en el artículo 2, punto 2, del Reglamento (UE) 2022/1925 del Parlamento Europeo y del Consejo ( 7 ), con el fin de ofrecer servicios de cartera europea de identidad digital y medios de identificación electrónica a usuarios finales, o en el marco de tal prestación, sean usuarios profesionales según se define en el artículo 2, apartado 21, de dicho Reglamento, los guardianes de acceso les permitirán, en particular, la interoperabilidad efectiva con las mismas características de sistema operativo, de equipo y o programa informático, así como el acceso a dichas características a efectos de interoperabilidad. La interoperabilidad efectiva y el acceso se permitirán de forma gratuita y con independencia de que las características de equipo y programa informático formen parte del sistema operativo, a las que puede acceder o que utiliza el guardián de acceso cuando presta tales servicios, en el sentido del artículo 6, apartado 7, del Reglamento (UE) 2022/1925. El presente artículo se entenderá sin perjuicio de lo dispuesto en el artículo 5 bis , apartado 14, del presente Reglamento.
 
-Elegir cuántas
-Hacer test Art. 12 ter
-Art. 24
+### Artículo 24
 Requisitos para los prestadores cualificados de servicios de confianza
 Al expedir un certificado cualificado o una declaración electrónica cualificada de atributos, el prestador cualificado de servicios de confianza verificará la identidad y, si procede, cualquier atributo específico de la persona física o jurídica a la que se expida el certificado cualificado o la declaración electrónica cualificada de atributos.
 1 bis . La verificación de la identidad a que se refiere el apartado 1 se llevará a cabo por los medios adecuados, por el prestador cualificado de servicios de confianza, bien directamente o bien por medio de un tercero, sobre la base de uno de los siguientes métodos o de una combinación de los mismos cuando sea necesario de conformidad con los actos de ejecución a que se refiere el apartado 1 quater :
@@ -2502,17 +2230,13 @@ Un servicio cualificado de archivo electrónico prestado en un Estado miembro se
 
 Un libro mayor electrónico cualificado proporcionado en un Estado miembro será reconocido como libro mayor electrónico cualificado en todos los demás Estados miembros.
 
-Elegir cuántas
-Hacer test Art. 24 bis
-Art. 25
+### Artículo 25
 Efectos jurídicos de las firmas electrónicas
 No se denegarán efectos jurídicos ni admisibilidad como prueba en procedimientos judiciales a una firma electrónica por el mero hecho de ser una firma electrónica o porque no cumpla los requisitos de la firma electrónica cualificada.
 
 Una firma electrónica cualificada tendrá un efecto jurídico equivalente al de una firma manuscrita. —————
 
-Elegir cuántas
-Hacer test Art. 25
-Art. 26
+### Artículo 26
 Requisitos para firmas electrónicas avanzadas
 Una firma electrónica avanzada cumplirá los requisitos siguientes:
 
@@ -2525,9 +2249,7 @@ c) haber sido creada utilizando datos de creación de la firma electrónica que 
 d) estar vinculada con los datos firmados por la misma de modo tal que cualquier modificación ulterior de los mismos sea detectable.
 
 A más tardar el 21 de mayo de 2026, la Comisión evaluará sobre si es necesario adoptar actos de ejecución para establecer una lista de normas de referencia y, en su caso, establecer especificaciones y procedimientos para firmas electrónicas avanzadas. Sobre la base de dicha evaluación, la Comisión puede adoptar tales actos de ejecución. Se presumirá el cumplimiento de los requisitos aplicables a las firmas electrónicas avanzadas cuando la firma electrónica avanzada sea conforme a dichos procedimientos, especificaciones y normas. Los actos de ejecución se adoptarán con arreglo al procedimiento de examen contemplado en el artículo 48, apartado 2.
-Elegir cuántas
-Hacer test Art. 26
-Art. 27
+### Artículo 27
 Firmas electrónicas en servicios públicos
 Si un Estado miembro requiere una firma electrónica avanzada con el fin de utilizar un servicio en línea ofrecido por un organismo del sector público, o en nombre del mismo, dicho Estado miembro reconocerá las firmas electrónicas avanzadas, las firmas electrónicas avanzadas basadas en un certificado cualificado de firma electrónica y las firmas electrónicas cualificadas por lo menos en los formatos o con los métodos definidos en los actos de ejecución contemplados en el apartado 5.
 
@@ -2537,9 +2259,7 @@ Los Estados miembros no exigirán para la utilización transfronteriza de un ser
 
 5. A más tardar el 18 de septiembre de 2015, y teniendo en cuenta las prácticas, normas y actos jurídicos de la Unión existentes, la Comisión, mediante actos de ejecución, definirá los formatos de referencia de las firmas electrónicas avanzadas o métodos de referencia cuando se utilicen formatos alternativos. Estos actos de ejecución se adoptarán con arreglo al procedimiento de examen contemplado en el artículo 48, apartado 2.
 
-Elegir cuántas
-Hacer test Art. 27
-Art. 28
+### Artículo 28
 Certificados cualificados de firma electrónica
 Los certificados cualificados de firma electrónica cumplirán los requisitos establecidos en el anexo I.
 
@@ -2556,9 +2276,7 @@ a) Si un certificado cualificado de firma electrónica ha sido suspendido tempor
 b) El período de suspensión se indicará claramente en la base de datos de certificados y el estado de suspensión será visible, durante el período de suspensión, a partir del servicio que proporcione la información sobre el estado del certificado.
 
 A más tardar el 21 de mayo de 2025, la Comisión establecerá, mediante actos de ejecución, una lista de normas de referencia y, en su caso, establecerá las especificaciones y los procedimientos para los certificados cualificados de firma electrónica. Se presumirá el cumplimiento de los requisitos establecidos en el anexo I cuando el certificado cualificado de firma electrónica sea conforme a dichos procedimientos, especificaciones y normas. Los actos de ejecución se adoptarán con arreglo al procedimiento de examen contemplado en el artículo 48, apartado 2.
-Elegir cuántas
-Hacer test Art. 28
-Art. 29
+### Artículo 29
 Requisitos de los dispositivos cualificados de creación de firmas electrónicas
 Los dispositivos cualificados de creación de firmas electrónicas cumplirán los requisitos establecidos en el anexo II.
 1 bis . La creación o la gestión de datos de creación de firma electrónica o la duplicación de estos datos de creación de firma con fines de copia de seguridad se llevará a cabo únicamente en nombre del firmante, a solicitud de este, y por un prestador cualificado de servicios de confianza que preste un servicio de confianza cualificado para la gestión de un dispositivo cualificado de creación de firma electrónica a distancia.
@@ -2576,9 +2294,7 @@ i) la seguridad de los conjuntos de datos duplicados debe ser del mismo nivel qu
 c) cumpla todos los requisitos definidos en el informe de certificación del dispositivo cualificado específico de creación de firmas electrónicas a distancia expedido en virtud del artículo 30.
 
 A más tardar el 21 de mayo de 2025, la Comisión establecerá, mediante actos de ejecución, una lista de normas de referencia y, en su caso, las especificaciones y los procedimientos a los efectos del apartado 1 del presente artículo. Dichos actos de ejecución se adoptarán con arreglo al procedimiento de examen contemplado en el artículo 48, apartado 2.
-Elegir cuántas
-Hacer test Art. 29 bis
-Art. 30
+### Artículo 30
 Certificación de los dispositivos cualificados de creación de firmas electrónicas
 La conformidad de los dispositivos cualificados de creación de firmas electrónicas con los requisitos que figuran en el anexo II será certificada por los organismos públicos o privados adecuados designados por los Estados miembros.
 
@@ -2593,9 +2309,7 @@ b) un proceso distinto del proceso contemplado en la letra a), con tal de que es
 3 bis . La certificación a que se refiere el apartado 1 tendrá una validez máxima de cinco años, siempre que se lleve a cabo una evaluación de las vulnerabilidades cada dos años. Cuando se detecten vulnerabilidades y no se subsanen, se cancelará la certificación.
 
 La Comisión estará facultada para adoptar actos delegados, de conformidad con el artículo 47, en lo que respecta al establecimiento de criterios específicos que deben satisfacer los organismos designados a que se refiere el apartado 1 del presente artículo.
-Elegir cuántas
-Hacer test Art. 30
-Art. 31
+### Artículo 31
 Publicación de una lista de dispositivos cualificados de creación de firmas electrónicas certificados
 Los Estados miembros comunicarán a la Comisión, sin retrasos indebidos y no más tarde de un mes después de que haya concluido la certificación, información sobre los dispositivos cualificados de creación de firmas electrónicas que hayan sido certificados por los organismos a que se refiere el artículo 30, apartado 1. También notificarán a la Comisión, sin retrasos indebidos y no más tarde de un mes después de que haya expirado la certificación, información sobre los dispositivos de creación de firmas electrónicas que hayan dejado de estar certificados.
 
@@ -2603,7 +2317,7 @@ Sobre la base de la información recibida, la Comisión establecerá, publicará
 
 A más tardar el 21 de mayo de 2025, la Comisión establecerá, por medio de actos de ejecución, los formatos y procedimientos aplicables a efectos de lo dispuesto en el apartado 1 del presente artículo. Los actos de ejecución se adoptarán con arreglo al procedimiento de examen contemplado en el artículo 48, apartado 2.
 
-Art. 32
+### Artículo 32
 Requisitos de la validación de las firmas electrónicas cualificadas
 El proceso de validación de una firma electrónica cualificada confirmará la validez de una firma electrónica cualificada siempre que:
 a) el certificado que respalda la firma fuera, en el momento de la firma, un certificado cualificado de firma electrónica que se ajusta al anexo I;
@@ -2626,8 +2340,6 @@ El sistema utilizado para validar la firma electrónica cualificada ofrecerá a 
 
 A más tardar el 21 de mayo de 2025, la Comisión establecerá, mediante actos de ejecución, una lista de normas de referencia y, en su caso, establecerá las especificaciones y los procedimientos para la validación de firmas electrónicas cualificadas. Los actos de ejecución se adoptarán con arreglo al procedimiento de examen contemplado en el artículo 48, apartado 2.
 
-Elegir cuántas
-Hacer test Art. 32
 Art. 32 bis
 Requisitos aplicables a la validación de las firmas electrónicas avanzadas basadas en certificados cualificados
 El proceso de validación de una firma electrónica avanzada basada en un certificado cualificado confirmará la validez de dicha firma siempre que:
@@ -2649,9 +2361,7 @@ El sistema utilizado para validar la firma electrónica avanzada basada en un ce
 
 A más tardar el 21 de mayo de 2025, la Comisión establecerá, mediante actos de ejecución, una lista de normas de referencia y, en su caso, establecerá las especificaciones y los procedimientos para la validación de firmas electrónicas avanzadas basadas en certificados cualificados. Se presumirá el cumplimiento de los requisitos establecidos en el apartado 1 del presente artículo cuando la validación de firmas electrónicas avanzadas basadas en certificados cualificados sea conforme a dichos procedimientos, especificaciones y normas. Los actos de ejecución se adoptarán con arreglo al procedimiento de examen contemplado en el artículo 48, apartado 2.
 
-Elegir cuántas
-Hacer test Art. 32 bis
-Art. 33
+### Artículo 33
 Servicio de validación cualificado de firmas electrónicas cualificadas
 Solo podrá prestar un servicio de validación cualificado de firmas electrónicas cualificadas el prestador cualificado de servicios de confianza que:
 a) realice la validación de conformidad con el artículo 32, apartado 1, y
@@ -2659,23 +2369,19 @@ a) realice la validación de conformidad con el artículo 32, apartado 1, y
 b) permita que las partes usuarias reciban el resultado del proceso de validación de una manera automatizada que sea fiable, eficiente e incluya la firma electrónica avanzada o el sello electrónico avanzado del prestador cualificado de servicio de validación.
 
 A más tardar el 21 de mayo de 2025, la Comisión establecerá, mediante actos de ejecución, una lista de normas de referencia y, en su caso, establecerá las especificaciones y los procedimientos aplicables al servicio de validación cualificado a que se refiere el apartado 1 del presente artículo. Se presumirá el cumplimiento de los requisitos establecidos en el apartado 1 del presente artículo cuando el servicio de validación cualificado para firmas electrónicas cualificadas sea conforme a dichos procedimientos, especificaciones y normas. Los actos de ejecución se adoptarán con arreglo al procedimiento de examen contemplado en el artículo 48, apartado 2.
-Elegir cuántas
-Hacer test Art. 33
-Art. 34
+### Artículo 34
 Servicio cualificado de conservación de firmas electrónicas cualificadas
 Solo podrá prestar un servicio cualificado de conservación de firmas electrónicas cualificadas el prestador cualificado de servicios de confianza que utilice procedimientos y tecnologías capaces de ampliar la fiabilidad de los datos de la firma electrónica cualificada más allá del período de validez tecnológico.
 1 bis . Se presumirá el cumplimiento de los requisitos establecidos en el apartado 1 cuando los mecanismos del servicio cualificado de conservación de firmas electrónicas cualificadas sean conformes a los procedimientos, las especificaciones y las normas a que se refiere el apartado 2.
 
 A más tardar el 21 de mayo de 2025, la Comisión establecerá, mediante actos de ejecución, una lista de normas de referencia y, en su caso, establecerá las especificaciones y los procedimientos para los mecanismos del servicio cualificado de conservación de firmas electrónicas cualificadas. Dichos actos de ejecución se adoptarán de conformidad con el procedimiento de examen a que se refiere el artículo 48, apartado 2.
-Elegir cuántas
-Hacer test Art. 34
-Art. 35
+### Artículo 35
 Efectos jurídicos del sello electrónico
 No se denegarán efectos jurídicos ni admisibilidad como prueba en procedimientos judiciales a un sello electrónico por el mero hecho de estar en formato electrónico o de no cumplir los requisitos del sello electrónico cualificado.
 
 Un sello electrónico cualificado disfrutará de la presunción de integridad de los datos y de la corrección del origen de los datos a los que el sello electrónico cualificado esté vinculado. —————
 
-Art. 36
+### Artículo 36
 Requisitos para los sellos electrónicos avanzados
 Un sello electrónico avanzado cumplirá los requisitos siguientes:
 
@@ -2688,7 +2394,7 @@ c) haber sido creado utilizando datos de creación del sello electrónico que el
 d) estar vinculado con los datos a que se refiere de modo tal que cualquier modificación ulterior de los mismos sea detectable.
 
 A más tardar el 21 de mayo de 2026, la Comisión realizará una evaluación sobre si es necesario adoptar actos de ejecución para establecer una lista de normas de referencia y, en su caso, establecer especificaciones y procedimientos para sellos electrónicos avanzados. Sobre la base de dicha evaluación, la Comisión puede adoptar dichos actos de ejecución. Se presumirá el cumplimiento de los requisitos aplicables a los sellos electrónicos avanzados cuando el sello electrónico avanzado sea conforme a dichos procedimientos, especificaciones y normas. Dichos actos de ejecución se adoptarán con arreglo al procedimiento de examen contemplado en el artículo 48, apartado 2.
-Art. 37
+### Artículo 37
 Sellos electrónicos en servicios públicos
 Si un Estado miembro requiere un sello electrónico avanzado con el fin de utilizar un servicio en línea ofrecido por un organismo del sector público, o en nombre del mismo, dicho Estado miembro reconocerá los sellos electrónicos avanzados, los sellos electrónicos avanzados basados en un certificado reconocido de sellos electrónicos y los sellos electrónicos cualificados por lo menos en los formatos o con los métodos definidos en los actos de ejecución contemplados en el apartado 5.
 
@@ -2698,7 +2404,7 @@ Los Estados miembros no exigirán, para el uso transfronterizo en un servicio en
 
 5. A más tardar el 18 de septiembre de 2015, y teniendo en cuenta las prácticas existentes, las normas y actos jurídicos de la Unión, la Comisión adoptará actos de ejecución que definan los formatos de referencia de los sellos electrónicos avanzados o métodos de referencia cuando se utilicen formatos alternativos. Estos actos de ejecución se adoptarán con arreglo al procedimiento de examen contemplado en el artículo 48, apartado 2.
 
-Art. 38
+### Artículo 38
 Certificados cualificados de sello electrónico
 Los certificados cualificados de sello electrónico cumplirán los requisitos establecidos en el anexo III.
 
@@ -2715,7 +2421,7 @@ a) Si un certificado cualificado de sello electrónico ha sido suspendido tempor
 b) El período de suspensión se indicará claramente en la base de datos de certificados y el estado de suspensión será visible, durante el período de suspensión, a partir del servicio que proporcione la información sobre el estado del certificado.
 
 A más tardar el 21 de mayo de 2025, la Comisión establecerá, mediante actos de ejecución, una lista de normas de referencia y, en su caso, establecerá las especificaciones y los procedimientos para los certificados cualificados de sello electrónico. Se presumirá el cumplimiento de los requisitos establecidos en el anexo III cuando el certificado cualificado de sello electrónico sea conforme a dichos procedimientos, especificaciones y normas. Los actos de ejecución se adoptarán con arreglo al procedimiento de examen contemplado en el artículo 48, apartado 2.
-Art. 39
+### Artículo 39
 Dispositivos cualificados de creación de sello electrónico
 El artículo 29 se aplicará mutatis mutandis a los requisitos de los dispositivos cualificados de creación de sello electrónico.
 
@@ -2727,7 +2433,7 @@ Art. 39 bis
 Requisitos aplicables a un servicio cualificado para la gestión de dispositivos cualificados de creación de sello electrónico a distancia
 El artículo 29 bis se aplicará mutatis mutandis a los servicios cualificados para la gestión de dispositivos cualificados de creación de sello electrónico a distancia.
 
-Art. 40
+### Artículo 40
 Validación y conservación de sellos electrónicos cualificados
 Los artículos 32, 33 y 34 se aplicarán mutatis mutandis a la validación y conservación de los sellos electrónicos cualificados.
 
@@ -2735,12 +2441,10 @@ Art. 40 bis
 Requisitos aplicables a la validación de los sellos electrónicos avanzados basados en certificados cualificados
 El artículo 32 bis se aplicará mutatis mutandi s a la validación de los sellos electrónicos avanzados basados en certificados cualificados.
 
-Art. 46
+### Artículo 46
 Efectos jurídicos de los documentos electrónicos
 No se denegarán efectos jurídicos ni admisibilidad como prueba en procedimientos judiciales a un documento electrónico por el mero hecho de estar en formato electrónico.
 
-Elegir cuántas
-Hacer test Art. 46
 Art. Anexo_I
 Requisitos de los certificados cualificados de firma electrónica
 ANEXO I
@@ -2773,8 +2477,6 @@ i) la información o la localización de los servicios que pueden utilizarse par
 
 j) cuando los datos de creación de firma electrónica relacionados con los datos de validación de firma electrónica se encuentren en un dispositivo cualificado de creación de firma electrónica, una indicación adecuada de esto, al menos en una forma apta para el procesamiento automático.
 
-Elegir cuántas
-Hacer test Art. Anexo_I
 Art. Anexo_II
 Requisitos de los dispositivos cualificados de creación de firma electrónica
 Los dispositivos cualificados de creación de firma electrónica garantizarán como mínimo, por medios técnicos y de procedimiento adecuados, que:
@@ -2789,13 +2491,10 @@ d) los datos de creación de la firma electrónica utilizados para la creación 
 Los dispositivos cualificados de creación de firmas electrónicas no alterarán los datos que deben firmarse ni impedirán que dichos datos se muestren al firmante antes de firmar.
 —————
 
-Elegir cuántas
-Hacer test Art. Anexo_II
 Art. Anexo_III
 Requisitos de los certificados cualificados de sello electrónico
 
-Cayó en examen
-· 1
+> **Examen:** relacionado con 1 preguntas oficiales.
 ANEXO III
 
 REQUISITOS DE LOS CERTIFICADOS CUALIFICADOS DE SELLO ELECTRÓNICO
@@ -2825,6 +2524,3 @@ h) el lugar en que está disponible gratuitamente el certificado que respalda la
 i) la información o la localización de los servicios que pueden utilizarse para consultar el estado de validez del certificado cualificado;
 
 j) cuando los datos de creación del sello electrónico relacionados con los datos de validación del sello electrónico se encuentren en un dispositivo cualificado de creación de sellos electrónicos, una indicación adecuada de esto, al menos en una forma apta para el procesamiento automático.
-
-Elegir cuántas
-Hacer test Art. Anexo_III

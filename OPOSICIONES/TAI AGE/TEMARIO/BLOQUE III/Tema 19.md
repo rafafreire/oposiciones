@@ -1,28 +1,14 @@
-Tema 4: Programación orientada a objetos. UML
-Diseño y programación orientada a objetos. Elementos y componentes software: objetos, clases, herencia, métodos, sobrecarga. Ventajas e inconvenientes. Patrones de diseño y lenguaje de modelado unificado (UML).
+# Tema 19: Programación orientada a objetos. UML
 
-1 ley
-4 artículos
-3 artículos con preguntas de examen
-Actualizado a 1 de diciembre de 2026. Regístrate para recibir actualizaciones cuando la legislación cambie.
+> **Programa:** Diseño y programación orientada a objetos. Elementos y componentes software: objetos, clases, herencia, métodos, sobrecarga. Ventajas e inconvenientes. Patrones de diseño y lenguaje de modelado unificado (UML).
 
+> **Actualizado:** 1 de diciembre de 2026
 
 Programación Orientada a Objetos y UML
 Programación Orientada a Objetos y UML
 
-4 artículos
-3 artículos cayeron en examen
-Escuchar
-
-Configurar
-🔊 Aprovecha el transporte, conducción, gimnasio, paseos, deporte y rutinas diarias para escuchar las leyes — todo suma
-
-AA
-Hacer test de Programación Orientada a Objetos y UML →
-🔧 Elegir qué artículos entran
-Art. 1
+### Artículo 1
 Conceptos de la POO
-TAI Bloque 3 · Tema 304
 Conceptos de la Programación Orientada a Objetos (POO)
 La Programación Orientada a Objetos (POO) es un paradigma que organiza el software en torno a objetos en lugar de en torno a funciones y datos separados. Frente a la programación estructurada tradicional, que separa los datos de los procedimientos y busca esencialmente el procesamiento de unos datos de entrada para obtener otros de salida, la POO une datos y comportamiento en una misma entidad. Esa es la diferencia esencial entre ambos enfoques: la programación estructurada separa datos y procedimientos, mientras que la POO los agrupa en objetos.
 
@@ -118,14 +104,10 @@ The Go Programming Language — Methods (receivers value/pointer): https://go.de
 
 MDN Web Docs — Inheritance and the prototype chain (JavaScript): https://developer.mozilla.org/en-US/docs/Web/JavaScript/Guide/Inheritance_and_the_prototype_chain
 
-Elegir cuántas
-Hacer test Art. 1
-Art. 2
+### Artículo 2
 Herencia, polimorfismo y sobrecarga
 
-Cayó en examen
-· 2
-TAI Bloque 3 · Tema 304
+> **Examen:** relacionado con 2 preguntas oficiales.
 Herencia, polimorfismo y sobrecarga
 La programación orientada a objetos (POO) modela el software como un conjunto de objetos (instancias de clases) que colaboran mediante el intercambio de mensajes. Sobre este modelo, tres mecanismos vertebran la reutilización y la flexibilidad del código: la herencia, el polimorfismo y la sobrecarga. Este sub-tema los aborda con el rigor exigible en la oposición TAI.
 
@@ -182,14 +164,10 @@ Oracle — The Java Tutorials: Defining Methods (Overloading Methods): https://d
 
 Object Management Group (OMG) — Unified Modeling Language (UML) Specification (Generalization/Specialization): https://www.omg.org/spec/UML/
 
-Elegir cuántas
-Hacer test Art. 2
-Art. 3
+### Artículo 3
 Patrones de diseño
 
-Cayó en examen
-· 2
-TAI Bloque 3 · Tema 304
+> **Examen:** relacionado con 2 preguntas oficiales.
 Patrones de diseño
 Un patrón de diseño es una solución probada y reutilizable a un problema recurrente en el diseño de software orientado a objetos. Los patrones no son código concreto, sino plantillas que describen cómo estructurar clases y objetos para lograr sistemas flexibles, mantenibles y con bajo acoplamiento. La referencia canónica es el libro Design Patterns: Elements of Reusable Object-Oriented Software (1994), escrito por Erich Gamma, Richard Helm, Ralph Johnson y John Vlissides, conocidos como la GoF (Gang of Four). Este catálogo define 23 patrones organizados en tres categorías (y solo tres): de creación, estructurales y de comportamiento. Términos como "de iteracción", "de administración" o "de interacción" no son categorías válidas de la clasificación GoF.
 
@@ -249,14 +227,10 @@ Microsoft Learn — Overview of ASP.NET Core MVC: https://learn.microsoft.com/en
 
 MDN Web Docs — MVC (Glossary): https://developer.mozilla.org/en-US/docs/Glossary/MVC
 
-Elegir cuántas
-Hacer test Art. 3
-Art. 4
+### Artículo 4
 Lenguaje UML
 
-Cayó en examen
-· 1
-TAI Bloque 3 · Tema 304
+> **Examen:** relacionado con 1 preguntas oficiales.
 Lenguaje Unificado de Modelado (UML)
 UML son las siglas de Unified Modeling Language (Lenguaje Unificado de Modelado). Es un lenguaje gráfico estandarizado por el Object Management Group (OMG) —cuya versión actual de referencia es UML 2.5 / 2.5.1— para visualizar, especificar, construir y documentar los artefactos de un sistema software. UML no es un lenguaje de programación orientado a objetos, sino un lenguaje de modelado; sin embargo, existen herramientas CASE que permiten generar código en diversos lenguajes a partir de sus diagramas (ingeniería directa) y también obtener diagramas desde el código (ingeniería inversa). Por ello es incorrecto afirmar que «UML es un lenguaje de programación orientado a objetos que guarda relación directa con el análisis y el diseño orientados a objetos»: guarda relación con el análisis y diseño OO, pero no es un lenguaje de programación.
 
@@ -324,6 +298,3 @@ UML Diagrams — Clasificación de diagramas UML 2.x (estructura/comportamiento/
 Métrica v3 (Ministerio de Hacienda / administracionelectronica.gob.es) — Técnica «Diagrama de Interacción»: https://manuel.cillero.es/doc/metodologia/metrica-3/tecnicas/diagrama-de-interaccion/
 
 Métrica Versión 3 (documento oficial): https://www.preparatic.org/material/20100918/Metrica_v3.pdf
-
-Elegir cuántas
-Hacer test Art. 4

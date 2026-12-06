@@ -1,31 +1,13 @@
-Tema 10: Redes locales: topología y dispositivos
-Redes locales. Tipología. Técnicas de transmisión. Métodos de acceso. Dispositivos de interconexión.
+# Tema 34: Redes locales: topología y dispositivos
 
-1 ley
-4 artículos
-2 artículos con preguntas de examen
-Actualizado a 1 de diciembre de 2026. Regístrate para recibir actualizaciones cuando la legislación cambie.
+> **Programa:** Redes locales. Tipología. Técnicas de transmisión. Métodos de acceso. Dispositivos de interconexión.
 
+> **Actualizado:** 1 de diciembre de 2026
 
-Redes Locales: Topología y Dispositivos
-Redes Locales: Topología y Dispositivos
-
-4 artículos
-2 artículos cayeron en examen
-Escuchar
-
-Configurar
-🔊 Aprovecha el transporte, conducción, gimnasio, paseos, deporte y rutinas diarias para escuchar las leyes — todo suma
-
-AA
-Hacer test de Redes Locales: Topología y Dispositivos →
-🔧 Elegir qué artículos entran
-Art. 1
+### Artículo 1
 Topologías de red local
 
-Cayó en examen
-· 2
-TAI Bloque 4 · Tema 410
+> **Examen:** relacionado con 2 preguntas oficiales.
 Topologías de red local
 La topología de una red de área local (LAN) describe cómo se organizan e interconectan sus nodos (equipos, servidores y dispositivos de interconexión). Es preciso distinguir dos planos:
 
@@ -84,11 +66,8 @@ Topologías de red (estrella, bus, anillo, malla, árbol) — recopilación téc
 
 IEEE 802 LAN/MAN Standards Committee (bases de LAN y métodos de acceso): https://www.ieee802.org/
 
-Elegir cuántas
-Hacer test Art. 1
-Art. 2
+### Artículo 2
 Técnicas de transmisión y Ethernet
-TAI Bloque 4 · Tema 410
 Técnicas de transmisión y Ethernet
 En una red local los datos viajan sobre un medio de transmisión físico (cobre, fibra o aire) empleando distintas técnicas de transmisión. Este apartado cubre los modos de transmisión, los medios guiados (par trenzado, coaxial y fibra óptica), las técnicas de multiplexación y la familia de estándares Ethernet / IEEE 802.3.
 
@@ -147,11 +126,8 @@ ISO/IEC 11801 (categorías/clases de cableado): https://www.iso.org/standard/661
 
 Fast Ethernet (resumen técnico): https://en.wikipedia.org/wiki/Fast_Ethernet
 
-Elegir cuántas
-Hacer test Art. 2
-Art. 3
+### Artículo 3
 Métodos de acceso al medio
-TAI Bloque 4 · Tema 410
 Métodos de acceso al medio
 En una red local (LAN) el medio de transmisión suele ser compartido por varias estaciones. El control de acceso al medio (MAC) es el conjunto de reglas que determina cuándo y cómo cada dispositivo puede transmitir, con el fin de gestionar y regular el acceso de los dispositivos a la red para evitar colisiones y el consiguiente deterioro del rendimiento. Este es precisamente el propósito del control de acceso en topologías compartidas, como las de anillo.
 
@@ -229,14 +205,10 @@ Cisco – 802.11r BSS Fast Transition Deployment Guide: https://www.cisco.com/c/
 
 IETF RFC 9293 – Transmission Control Protocol (TCP): https://www.rfc-editor.org/rfc/rfc9293
 
-Elegir cuántas
-Hacer test Art. 3
-Art. 4
+### Artículo 4
 Dispositivos de interconexión
 
-Cayó en examen
-· 2
-TAI Bloque 4 · Tema 410
+> **Examen:** relacionado con 2 preguntas oficiales.
 Dispositivos de interconexión en redes locales
 Los dispositivos de interconexión permiten conectar estaciones y segmentos de red entre sí. Se clasifican según la capa del modelo OSI en la que operan: cuanto más alta es la capa, más "inteligente" es el dispositivo y mayor es su capacidad para procesar y encaminar el tráfico.
 
@@ -297,6 +269,3 @@ IEEE 802.1Q — Bridges and Bridged Networks (etiquetado de VLAN, campo PCP): ht
 Microsoft Learn — IEEE 802.1p Priority Levels (8 niveles de prioridad / CoS): https://learn.microsoft.com/en-us/windows-hardware/drivers/network/ieee-802-1p-priority-levels
 
 Cisco — Port Security Configuration Guide (direcciones MAC sticky en la running-config): https://www.cisco.com/c/en/us/td/docs/switches/lan/catalyst9400/software/release/16-10/configuration_guide/sec/b_1610_sec_9400_cg/b_1610_sec_9400_cg_chapter_011100.pdf
-
-Elegir cuántas
-Hacer test Art. 4

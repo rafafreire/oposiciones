@@ -1,29 +1,14 @@
-Tema 1: Administración del sistema operativo y software de base
-Administración del Sistema operativo y software de base. Actualización, mantenimiento y reparación del sistema operativo.
+# Tema 25: Administración del sistema operativo y software de base
 
-1 ley
-4 artículos de tu programa
-2 artículos con preguntas de examen
-Actualizado a 1 de diciembre de 2026. Regístrate para recibir actualizaciones cuando la legislación cambie.
+> **Programa:** Administración del Sistema operativo y software de base. Actualización, mantenimiento y reparación del sistema operativo.
 
+> **Actualizado:** 1 de diciembre de 2026
 
 Administración de Sistemas Operativos
 Administración de Sistemas Operativos
 
-4 de 5 artículos (4 entran en este tema conforme a tu programa · 5 tiene la ley entera)
-2 artículos cayeron en examen
-¿Quieres verla completa? Lee la ley entera en Teoría →
-Escuchar
-
-Configurar
-🔊 Aprovecha el transporte, conducción, gimnasio, paseos, deporte y rutinas diarias para escuchar las leyes — todo suma
-
-AA
-Hacer test de Administración de Sistemas Operativos →
-🔧 Elegir qué artículos entran
-Art. 1
+### Artículo 1
 Administración de Windows Server
-TAI Bloque 4 · Tema 401
 Administración de Windows Server
 La administración de sistemas Windows (cliente Windows 10 y familia Windows Server) abarca la instalación, configuración, actualización, mantenimiento y reparación del sistema operativo y del software de base. El administrador de sistemas es responsable de gestionar cuentas y permisos, servicios, directivas de seguridad, el sistema de archivos y las herramientas de automatización. En un entorno multiusuario NO es responsabilidad del administrador de sistemas gestionar las tareas del equipo de desarrollo; su ámbito es la operación y seguridad de la plataforma, no la dirección de proyectos de software.
 
@@ -116,14 +101,10 @@ RFC 4511 — Lightweight Directory Access Protocol (LDAP): https://datatracker.i
 
 Microsoft Learn — Windows 10 editions: https://learn.microsoft.com/en-us/windows/whats-new/windows-10-editions
 
-Elegir cuántas
-Hacer test Art. 1
-Art. 2
+### Artículo 2
 Administración de Linux/Unix
 
-Cayó en examen
-· 3
-TAI Bloque 4 · Tema 401
+> **Examen:** relacionado con 3 preguntas oficiales.
 Administración de Linux/Unix
 La administración de un sistema Unix/Linux se apoya en un conjunto de comandos de línea de órdenes (shell) y en el conocimiento de la estructura del sistema de ficheros y de la gestión de procesos. Este epígrafe cubre las tareas habituales de mantenimiento, actualización y reparación del sistema operativo y del software de base.
 
@@ -257,11 +238,8 @@ crontab(5) — Linux manual page: https://man7.org/linux/man-pages/man5/crontab.
 
 crontab(1p) — POSIX Programmer's Manual: https://man7.org/linux/man-pages/man1/crontab.1p.html
 
-Elegir cuántas
-Hacer test Art. 2
-Art. 3
+### Artículo 3
 Software de base y actualización
-TAI Bloque 4 · Tema 401
 Software de base y software de aplicación
 El software de base es el conjunto de programas imprescindibles para que el ordenador funcione y sirva de plataforma al resto de programas. Su componente central es el sistema operativo (Windows, Linux, macOS), al que se suman controladores de dispositivos, utilidades del sistema y entornos de ejecución. Se distingue del software de aplicación, que es el que utiliza el usuario final para tareas concretas: reproductores multimedia como VLC, suites ofimáticas, navegadores o clientes de correo. En síntesis: el sistema operativo es software de base; VLC, un procesador de textos o un editor de imágenes son software de aplicación.
 
@@ -344,14 +322,10 @@ Filesystem Hierarchy Standard (directorio /boot): https://refspecs.linuxfoundati
 
 Microsoft Learn — Windows Update: https://learn.microsoft.com/windows/deployment/update/
 
-Elegir cuántas
-Hacer test Art. 3
-Art. 4
+### Artículo 4
 Mantenimiento y reparación
 
-Cayó en examen
-· 1
-TAI Bloque 4 · Tema 401
+> **Examen:** relacionado con 1 preguntas oficiales.
 Mantenimiento y reparación del sistema operativo
 La administración del sistema operativo engloba el conjunto de tareas destinadas a mantener el sistema operativo y el software de base actualizados, estables y libres de errores. El administrador de sistemas se encarga de la instalación y actualización del SO, la gestión de usuarios y permisos, la configuración de servicios y redes, la monitorización del rendimiento (CPU, memoria, disco, red), la gestión del almacenamiento, las copias de seguridad y la resolución de incidencias. NO es tarea del administrador de sistemas evaluar el código fuente de las aplicaciones corporativas (eso corresponde a desarrollo/QA); su ámbito es la plataforma, no la lógica de negocio del software.
 
@@ -412,6 +386,3 @@ Linux man-pages — free(1), du(1), netstat(8), iotop(8): https://man7.org/linux
 Microsoft Learn — Prefetch and Superfetch: https://learn.microsoft.com/en-us/windows/win32/api/prefetch/
 
 Microsoft Learn — Thin provisioning (Storage Spaces): https://learn.microsoft.com/en-us/windows-server/storage/storage-spaces/overview
-
-Elegir cuántas
-Hacer test Art. 4

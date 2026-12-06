@@ -1,28 +1,14 @@
-Tema 2: Administración de bases de datos. Backup y virtualización
-Administración de bases de datos. Sistemas de almacenamiento y su virtualización. Políticas, sistemas y procedimientos de backup y su recuperación. Backup de sistemas físicos y virtuales. Virtualización de sistemas y virtualización de puestos de usuario.
+# Tema 26: Administración de bases de datos. Backup y virtualización
 
-1 ley
-4 artículos
-3 artículos con preguntas de examen
-Actualizado a 1 de diciembre de 2026. Regístrate para recibir actualizaciones cuando la legislación cambie.
+> **Programa:** Administración de bases de datos. Sistemas de almacenamiento y su virtualización. Políticas, sistemas y procedimientos de backup y su recuperación. Backup de sistemas físicos y virtuales. Virtualización de sistemas y virtualización de puestos de usuario.
 
+> **Actualizado:** 1 de diciembre de 2026
 
 Administración de Bases de Datos y Backup
 Administración de Bases de Datos y Backup
 
-4 artículos
-3 artículos cayeron en examen
-Escuchar
-
-Configurar
-🔊 Aprovecha el transporte, conducción, gimnasio, paseos, deporte y rutinas diarias para escuchar las leyes — todo suma
-
-AA
-Hacer test de Administración de Bases de Datos y Backup →
-🔧 Elegir qué artículos entran
-Art. 1
+### Artículo 1
 Administración de SGBD
-TAI Bloque 4 · Tema 402
 Administración de SGBD
 La administración de un Sistema Gestor de Bases de Datos (SGBD) es el conjunto de tareas orientadas a garantizar la disponibilidad, integridad, rendimiento y seguridad de los datos corporativos. El responsable de estas tareas es el Administrador de Bases de Datos (DBA).
 
@@ -135,14 +121,10 @@ ISO/IEC 9075 (SQL) — sentencias DML (DELETE) y DDL (DROP, TRUNCATE); modelo tr
 
 Microsoft Learn — SQL Docs: DELETE / DROP TABLE / TRUNCATE TABLE (Transact-SQL). https://learn.microsoft.com/en-us/sql/t-sql/statements/delete-transact-sql
 
-Elegir cuántas
-Hacer test Art. 1
-Art. 2
+### Artículo 2
 Sistemas de almacenamiento y virtualización
 
-Cayó en examen
-· 2
-TAI Bloque 4 · Tema 402
+> **Examen:** relacionado con 2 preguntas oficiales.
 Sistemas de almacenamiento y su virtualización
 La administración del almacenamiento en un CPD combina tres grandes pilares: la agregación de discos mediante RAID, la conexión del almacenamiento a los servidores (DAS, NAS y SAN) y la virtualización del espacio (provisionamiento fino o grueso). Todos ellos persiguen mejorar rendimiento, disponibilidad y aprovechamiento de la capacidad.
 
@@ -212,14 +194,10 @@ SNIA Dictionary (definiciones de almacenamiento, SAN, NAS, thin/thick provisioni
 
 IBM — SAN vs NAS (block-level vs file-level, NFS/CIFS/SMB, Fibre Channel): https://www.ibm.com/think/topics/san-vs-nas
 
-Elegir cuántas
-Hacer test Art. 2
-Art. 3
+### Artículo 3
 Backup y recuperación
 
-Cayó en examen
-· 3
-TAI Bloque 4 · Tema 402
+> **Examen:** relacionado con 3 preguntas oficiales.
 Backup y recuperación
 El backup (copia de seguridad) consiste en crear una réplica de los datos originales con el propósito de restaurarlos en caso de pérdida, daño, borrado accidental o error. La política de respaldo de una organización define qué se copia, con qué frecuencia, dónde se guarda y durante cuánto tiempo se retiene, buscando un equilibrio entre la ventana de copia, el espacio ocupado y el objetivo de recuperación admisible (RPO, Recovery Point Objective).
 
@@ -289,14 +267,10 @@ rsync — sitio y documentación oficial (algoritmo delta-transfer): https://rsy
 
 CISA / US-CERT — Data Backup Options (regla 3-2-1): https://www.cisa.gov/sites/default/files/publications/data_backup_options.pdf
 
-Elegir cuántas
-Hacer test Art. 3
-Art. 4
+### Artículo 4
 Virtualización de sistemas y puestos
 
-Cayó en examen
-· 1
-TAI Bloque 4 · Tema 402
+> **Examen:** relacionado con 1 preguntas oficiales.
 Virtualización de sistemas y puestos de usuario
 La virtualización es la tecnología que permite crear versiones lógicas (software) de recursos físicos —servidores, almacenamiento, redes o escritorios— de modo que un mismo hardware pueda ser compartido y aprovechado por varias cargas de trabajo aisladas entre sí. Su propósito principal es ejecutar múltiples sistemas operativos simultáneamente sobre un único servidor físico para optimizar los recursos (CPU, memoria, disco), aumentar la consolidación, reducir costes y ganar flexibilidad. Es importante destacar que la virtualización NO requiere aumentar la inversión en hardware específico: al contrario, reduce el número de máquinas físicas necesarias y exprime el hardware ya disponible.
 
@@ -366,6 +340,3 @@ Microsoft Learn — Hyper-V on Windows Server (hipervisor de Microsoft): https:/
 Microsoft Learn / Azure — Persistent vs. non-persistent VDI y virtualización de escritorio (Azure Virtual Desktop): https://learn.microsoft.com/en-us/azure/virtual-desktop/environment-setup
 
 Nutanix — Hyperconverged Infrastructure (HCI): https://www.nutanix.com/info/hyperconverged-infrastructure
-
-Elegir cuántas
-Hacer test Art. 4

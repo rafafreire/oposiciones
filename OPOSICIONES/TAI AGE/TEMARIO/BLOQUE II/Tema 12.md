@@ -1,31 +1,16 @@
-Tema 3: Estructuras de datos. Ficheros. Algoritmos
-Tipos abstractos y Estructuras de datos. Organizaciones de ficheros. Algoritmos. Formatos de información y ficheros.
+# Tema 12: Estructuras de datos. Ficheros. Algoritmos
 
-1 ley
-4 artículos
-3 artículos con preguntas de examen
-Actualizado a 1 de diciembre de 2026. Regístrate para recibir actualizaciones cuando la legislación cambie.
+> **Programa:** Tipos abstractos y Estructuras de datos. Organizaciones de ficheros. Algoritmos. Formatos de información y ficheros.
 
+> **Actualizado:** 1 de diciembre de 2026
 
 Estructuras de Datos y Algoritmos
 Tipos abstractos, estructuras de datos, ficheros y algoritmos
 
-4 artículos
-3 artículos cayeron en examen
-Escuchar
-
-Configurar
-🔊 Aprovecha el transporte, conducción, gimnasio, paseos, deporte y rutinas diarias para escuchar las leyes — todo suma
-
-AA
-Hacer test de Estructuras de Datos y Algoritmos →
-🔧 Elegir qué artículos entran
-Art. 1
+### Artículo 1
 Tipos abstractos de datos y estructuras de datos
 
-Cayó en examen
-· 4
-TAI Bloque II · Tema 203
+> **Examen:** relacionado con 4 preguntas oficiales.
 Tipos abstractos de datos (TAD) y estructuras de datos
 Un Tipo Abstracto de Datos (TAD) es un modelo matemático compuesto por una colección de operaciones definidas sobre un conjunto de datos para el modelo. Es decir, un TAD es una definición y representación de un tipo de dato junto con sus propiedades y las operaciones válidas sobre él, descrita sin comprometer ninguna implementación concreta. El objetivo principal de utilizar TAD es conseguir mayor flexibilidad mediante el concepto de abstracción.
 
@@ -107,11 +92,8 @@ NIST — DADS: AVL tree (https://xlinux.nist.gov/dads/HTML/avltree.html)
 
 Oracle — The Java Tutorials, Interfaces (https://docs.oracle.com/javase/tutorial/java/concepts/interface.html)
 
-Elegir cuántas
-Hacer test Art. 1
-Art. 2
+### Artículo 2
 Organización de ficheros
-TAI Bloque II · Tema 203
 Organización de ficheros
 Un fichero (o archivo) es una colección de datos relacionados que se almacena como una unidad y cuyo propósito principal es almacenar información de forma permanente en memoria secundaria, con independencia de los procesos que la crean o consultan. La organización de un fichero es la forma en que se estructuran los datos dentro del fichero y el método por el que se accede a sus registros; determina el rendimiento de las operaciones de lectura, escritura, búsqueda y actualización.
 
@@ -179,14 +161,10 @@ CSC 553 Operating Systems, Lecture 12 «File Management» (Adelphi University): 
 
 «File Organisation and Indexes», University of Cape Town, cap. 11: https://www.cs.uct.ac.za/mit_notes/database/pdfs/chp11.pdf
 
-Elegir cuántas
-Hacer test Art. 2
-Art. 3
+### Artículo 3
 Algoritmos
 
-Cayó en examen
-· 1
-TAI Bloque II · Tema 203
+> **Examen:** relacionado con 1 preguntas oficiales.
 Algoritmos: concepto y complejidad
 Un algoritmo es una secuencia finita, ordenada y no ambigua de pasos que, a partir de unas entradas, produce una salida que resuelve un problema. La complejidad algorítmica representa la cantidad de recursos (tiempo y memoria) que necesita un algoritmo para resolver un problema, y es el criterio fundamental para comparar la eficiencia de distintas soluciones.
 
@@ -276,14 +254,10 @@ NIST, Dictionary of Algorithms and Data Structures — Big-O notation: https://x
 
 NIST, Dictionary of Algorithms and Data Structures — Dijkstra's algorithm / Prim's algorithm / Kruskal's algorithm: https://xlinux.nist.gov/dads/
 
-Elegir cuántas
-Hacer test Art. 3
-Art. 4
+### Artículo 4
 Formatos de información y ficheros
 
-Cayó en examen
-· 2
-TAI Bloque II · Tema 203
+> **Examen:** relacionado con 2 preguntas oficiales.
 Formatos de información y ficheros
 Un formato de fichero es la convención que determina cómo se codifica la información dentro de un archivo. En el ámbito de las estructuras de datos y algoritmos interesa distinguir los formatos según el tipo de información que almacenan (imagen, audio, vídeo, documento, datos estructurados) y según el algoritmo de codificación o compresión que emplean. La compresión puede ser sin pérdida (lossless, se reconstruye el original bit a bit) o con pérdida (lossy, se descarta información considerada redundante o poco perceptible para reducir el tamaño).
 
@@ -364,6 +338,3 @@ W3C, Scalable Vector Graphics (SVG): https://www.w3.org/Graphics/SVG/
 ISO 19005 (PDF/A), ISO 15930 (PDF/X), ISO 14289 (PDF/UA) — familias de estándares PDF: https://www.iso.org/
 
 Xiph.Org Foundation, FLAC — Free Lossless Audio Codec: https://xiph.org/flac/
-
-Elegir cuántas
-Hacer test Art. 4

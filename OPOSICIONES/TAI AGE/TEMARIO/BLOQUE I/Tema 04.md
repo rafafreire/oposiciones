@@ -1,32 +1,17 @@
-Tema 4: El empleado público (TREBEP). Transparencia. Agenda 2030
-El texto refundido del Estatuto Básico del Empleado Público y demás normativa de aplicación: derechos y deberes, formas de provisión de puestos, promoción interna y carrera profesional; situaciones administrativas, incompatibilidades y régimen sancionador. La Ley 19/2013, de 9 de diciembre, de transparencia, acceso a la información pública y buen gobierno. La Agenda 2030 y los Objetivos de Desarrollo Sostenible.
+# Tema 4: El empleado público (TREBEP). Transparencia. Agenda 2030
 
-4 leyes
-241 artículos
-4 artículos con preguntas de examen
-Temario de este tema actualizado el 30 de noviembre de 2026. Regístrate para recibir actualizaciones cuando la legislación cambie.
+> **Programa:** El texto refundido del Estatuto Básico del Empleado Público y demás normativa de aplicación: derechos y deberes, formas de provisión de puestos, promoción interna y carrera profesional; situaciones administrativas, incompatibilidades y régimen sancionador. La Ley 19/2013, de 9 de diciembre, de transparencia, acceso a la información pública y buen gobierno. La Agenda 2030 y los Objetivos de Desarrollo Sostenible.
 
-🆕 Qué ha cambiado en este tema (últimos 30 días)
-📝 1 artículo reformado por el BOE en este tema
+> **Actualizado:** 30 de noviembre de 2026
+
+## Cambios recientes
+- 📝 1 artículo reformado por el BOE en este tema
 Art. 49 · RDL 5/2015
 
 RDL 5/2015
-Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público (2015)
+## Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público (2015)
 
-137 artículos
-1 artículo cayó en examen
-Audio:
-Esta ley
-Todo el tema
-Escuchar
-
-Configurar
-🔊 Aprovecha el transporte, conducción, gimnasio, paseos, deporte y rutinas diarias para escuchar las leyes — todo suma
-
-AA
-Hacer test de RDL 5/2015 →
-🔧 Elegir qué artículos entran
-Art. preámbulo
+### Preámbulo
 Preámbulo
 El artículo uno.g) de la Ley 20/2014, de 29 de octubre, por la que se delega en el Gobierno la potestad de dictar diversos textos refundidos, en virtud de lo establecido en el artículo 82 y siguientes de la Constitución Española, autoriza al Gobierno para aprobar, en el plazo de doce meses a partir de la entrada en vigor de esta ley, un texto refundido en el que se integren, debidamente regularizadas, aclaradas y armonizadas, la Ley 7/2007, de 12 de abril, del Estatuto Básico del Empleado Público, y las disposiciones en materia de régimen jurídico del empleo público contenidas en normas con rango de ley que la hayan modificado, y las que, afectando a su ámbito material, puedan, en su caso, promulgarse antes de la aprobación por Consejo de Ministros de los textos refundidos que procedan y así se haya previsto en las mismas.
 
@@ -52,62 +37,59 @@ DISPONGO:
 
 Redactado conforme a la corrección de errores publicada en BOE núm. 278, de 20 de noviembre de 2015. Ref. BOE-A-2015-12525.
 
-Art. 0
 Estructura del TREBEP
 La RDL 5/2015 se estructura en 8 Títulos:
 
-Título I: Objeto y ámbito de aplicación (arts. 1-7)
+#### Título I: Objeto y ámbito de aplicación (arts. 1-7)
 
-Título II: Personal al servicio de las Administraciones Públicas (arts. 8-13)
+#### Título II: Personal al servicio de las Administraciones Públicas (arts. 8-13)
 
-Capítulo I: Clases de personal (arts. 8-12)
+#### Capítulo I: Clases de personal (arts. 8-12)
 
-Capítulo II: Personal directivo (art. 13)
+#### Capítulo II: Personal directivo (art. 13)
 
-Título III: Derechos y deberes. Código de conducta de los empleados públicos (arts. 14-54)
+#### Título III: Derechos y deberes. Código de conducta de los empleados públicos (arts. 14-54)
 
-Capítulo I: Derechos de los empleados públicos (arts. 14-15)
+#### Capítulo I: Derechos de los empleados públicos (arts. 14-15)
 
-Capítulo II: Derecho a la carrera profesional y a la promoción interna. La evaluación del desempeño (arts. 16-20)
+#### Capítulo II: Derecho a la carrera profesional y a la promoción interna. La evaluación del desempeño (arts. 16-20)
 
-Capítulo III: Derechos retributivos (arts. 21-30)
+#### Capítulo III: Derechos retributivos (arts. 21-30)
 
-Capítulo IV: Derecho a la negociación colectiva, representación y participación institucional. Derecho de reunión (arts. 31-46)
+#### Capítulo IV: Derecho a la negociación colectiva, representación y participación institucional. Derecho de reunión (arts. 31-46)
 
-Capítulo V: Derecho a la jornada de trabajo, permisos y vacaciones (arts. 47-51)
+#### Capítulo V: Derecho a la jornada de trabajo, permisos y vacaciones (arts. 47-51)
 
-Capítulo VI: Deberes de los empleados públicos. Código de Conducta (arts. 52-54)
+#### Capítulo VI: Deberes de los empleados públicos. Código de Conducta (arts. 52-54)
 
-Título IV: Adquisición y pérdida de la relación de servicio (arts. 55-68)
+#### Título IV: Adquisición y pérdida de la relación de servicio (arts. 55-68)
 
-Capítulo I: Acceso al empleo público y adquisición de la relación de servicio (arts. 55-62)
+#### Capítulo I: Acceso al empleo público y adquisición de la relación de servicio (arts. 55-62)
 
-Capítulo II: Pérdida de la relación de servicio (arts. 63-68)
+#### Capítulo II: Pérdida de la relación de servicio (arts. 63-68)
 
-Título V: Ordenación de la actividad profesional (arts. 69-84)
+#### Título V: Ordenación de la actividad profesional (arts. 69-84)
 
-Capítulo I: Planificación de recursos humanos (arts. 69-71)
+#### Capítulo I: Planificación de recursos humanos (arts. 69-71)
 
-Capítulo II: Estructuración del empleo público (arts. 72-77)
+#### Capítulo II: Estructuración del empleo público (arts. 72-77)
 
-Capítulo III: Provisión de puestos de trabajo y movilidad (arts. 78-84)
+#### Capítulo III: Provisión de puestos de trabajo y movilidad (arts. 78-84)
 
-Título VI: Situaciones administrativas (arts. 85-92)
+#### Título VI: Situaciones administrativas (arts. 85-92)
 
-Título VII: Régimen disciplinario (arts. 93-98)
+#### Título VII: Régimen disciplinario (arts. 93-98)
 
-Título VIII: Cooperación entre las Administraciones Públicas (arts. 99-100)
+#### Título VIII: Cooperación entre las Administraciones Públicas (arts. 99-100)
 
 El Estatuto contiene además 17 disposiciones adicionales, 9 disposiciones transitorias, 1 disposición derogatoria y 4 disposiciones finales. El Real Decreto Legislativo 5/2015 que lo aprueba tiene, aparte, su propia disposición adicional única, derogatoria única y final única.
 
 Aprobación
 El texto refundido se aprobó por el Real Decreto Legislativo 5/2015, de 30 de octubre, por el que se aprueba el texto refundido de la Ley del Estatuto Básico del Empleado Público (BOE núm. 261, de 31 de octubre de 2015). Refunde la Ley 7/2007, de 12 de abril, del Estatuto Básico del Empleado Público, que quedó derogada.
 
-Elegir cuántas
-Hacer test Art. 0
-Art. 1
+### Artículo 1
 Objeto
-Título I. Objeto y ámbito de aplicación · Artículos 1 a 7
+#### Título I. Objeto y ámbito de aplicación · Artículos 1 a 7
 El presente Estatuto tiene por objeto establecer las bases del régimen estatutario de los funcionarios públicos incluidos en su ámbito de aplicación.
 
 Asimismo tiene por objeto determinar las normas aplicables al personal laboral al servicio de las Administraciones Públicas.
@@ -138,11 +120,9 @@ k) Negociación colectiva y participación, a través de los representantes, en 
 
 l) Cooperación entre las Administraciones Públicas en la regulación y gestión del empleo público.
 
-Elegir cuántas
-Hacer test Art. 1
-Art. 2
+### Artículo 2
 Ámbito de aplicación
-Título I. Objeto y ámbito de aplicación · Artículos 1 a 7
+#### Título I. Objeto y ámbito de aplicación · Artículos 1 a 7
 Este Estatuto se aplica al personal funcionario y en lo que proceda al personal laboral al servicio de las siguientes Administraciones Públicas:
 a) La Administración General del Estado.
 
@@ -162,20 +142,16 @@ Cada vez que este Estatuto haga mención al personal funcionario de carrera se e
 
 El presente Estatuto tiene carácter supletorio para todo el personal de las Administraciones Públicas no incluido en su ámbito de aplicación.
 
-Elegir cuántas
-Hacer test Art. 2
-Art. 3
+### Artículo 3
 Personal funcionario de las Entidades Locales
-Título I. Objeto y ámbito de aplicación · Artículos 1 a 7
+#### Título I. Objeto y ámbito de aplicación · Artículos 1 a 7
 El personal funcionario de las entidades locales se rige por la legislación estatal que resulte de aplicación, de la que forma parte este Estatuto y por la legislación de las comunidades autónomas, con respeto a la autonomía local.
 
 Los Cuerpos de Policía Local se rigen también por este Estatuto y por la legislación de las comunidades autónomas, excepto en lo establecido para ellos en la Ley Orgánica 2/1986, de 13 de marzo, de Fuerzas y Cuerpos de Seguridad.
 
-Elegir cuántas
-Hacer test Art. 3
-Art. 4
+### Artículo 4
 Personal con legislación específica propia
-Título I. Objeto y ámbito de aplicación · Artículos 1 a 7
+#### Título I. Objeto y ámbito de aplicación · Artículos 1 a 7
 Las disposiciones de este Estatuto sólo se aplicarán directamente cuando así lo disponga su legislación específica al siguiente personal:
 
 a) Personal funcionario de las Cortes Generales y de las asambleas legislativas de las comunidades autónomas.
@@ -194,37 +170,29 @@ g) Personal del Centro Nacional de Inteligencia.
 
 h) Personal del Banco de España y del Fondo de Garantía de Depósitos de Entidades de Crédito.
 
-Elegir cuántas
-Hacer test Art. 4
-Art. 5
+### Artículo 5
 Personal de la Sociedad Estatal Correos y Telégrafos
-Título I. Objeto y ámbito de aplicación · Artículos 1 a 7
+#### Título I. Objeto y ámbito de aplicación · Artículos 1 a 7
 El personal funcionario de la Sociedad Estatal Correos y Telégrafos se regirá por sus normas específicas y supletoriamente por lo dispuesto en este Estatuto.
 
 Su personal laboral se regirá por la legislación laboral y demás normas convencionalmente aplicables.
 
-Elegir cuántas
-Hacer test Art. 5
-Art. 6
+### Artículo 6
 Leyes de Función Pública
-Título I. Objeto y ámbito de aplicación · Artículos 1 a 7
+#### Título I. Objeto y ámbito de aplicación · Artículos 1 a 7
 En desarrollo de este Estatuto, las Cortes Generales y las asambleas legislativas de las comunidades autónomas aprobarán, en el ámbito de sus competencias, las leyes reguladoras de la Función Pública de la Administración General del Estado y de las comunidades autónomas.
 
-Elegir cuántas
-Hacer test Art. 6
-Art. 7
+### Artículo 7
 Normativa aplicable al personal laboral
-Título I. Objeto y ámbito de aplicación · Artículos 1 a 7
+#### Título I. Objeto y ámbito de aplicación · Artículos 1 a 7
 El personal laboral al servicio de las Administraciones públicas se rige, además de por la legislación laboral y por las demás normas convencionalmente aplicables, por los preceptos de este Estatuto que así lo dispongan.
 
 No obstante, en materia de permisos de nacimiento, adopción, del progenitor diferente de la madre biológica, de lactancia y parental, el personal laboral al servicio de las Administraciones públicas se regirá por lo previsto en el presente Estatuto, no siendo de aplicación a este personal, por tanto, las previsiones del texto refundido de la Ley del Estatuto de los Trabajadores sobre las suspensiones de los contratos de trabajo que, en su caso, corresponderían por los mismos supuestos de hecho.
 
-Elegir cuántas
-Hacer test Art. 7
-Art. 8
+### Artículo 8
 Concepto y clases de empleados públicos
-Título II. Personal al servicio de las Administraciones Públicas · Artículos 8 a 13
-Capítulo I. Clases de personal · Artículos 8 a 12
+#### Título II. Personal al servicio de las Administraciones Públicas · Artículos 8 a 13
+#### Capítulo I. Clases de personal · Artículos 8 a 12
 Son empleados públicos quienes desempeñan funciones retribuidas en las Administraciones Públicas al servicio de los intereses generales.
 
 Los empleados públicos se clasifican en:
@@ -237,22 +205,18 @@ c) Personal laboral, ya sea fijo, por tiempo indefinido o temporal.
 
 d) Personal eventual.
 
-Elegir cuántas
-Hacer test Art. 8
-Art. 9
+### Artículo 9
 Funcionarios de carrera
-Título II. Personal al servicio de las Administraciones Públicas · Artículos 8 a 13
-Capítulo I. Clases de personal · Artículos 8 a 12
+#### Título II. Personal al servicio de las Administraciones Públicas · Artículos 8 a 13
+#### Capítulo I. Clases de personal · Artículos 8 a 12
 Son funcionarios de carrera quienes, en virtud de nombramiento legal, están vinculados a una Administración Pública por una relación estatutaria regulada por el Derecho Administrativo para el desempeño de servicios profesionales retribuidos de carácter permanente.
 
 En todo caso, el ejercicio de las funciones que impliquen la participación directa o indirecta en el ejercicio de las potestades públicas o en la salvaguardia de los intereses generales del Estado y de las Administraciones Públicas corresponden exclusivamente a los funcionarios públicos, en los términos que en la ley de desarrollo de cada Administración Pública se establezca.
 
-Elegir cuántas
-Hacer test Art. 9
-Art. 10
+### Artículo 10
 Funcionarios interinos
-Título II. Personal al servicio de las Administraciones Públicas · Artículos 8 a 13
-Capítulo I. Clases de personal · Artículos 8 a 12
+#### Título II. Personal al servicio de las Administraciones Públicas · Artículos 8 a 13
+#### Capítulo I. Clases de personal · Artículos 8 a 12
 Son funcionarios interinos los que, por razones expresamente justificadas de necesidad y urgencia, son nombrados como tales con carácter temporal para el desempeño de funciones propias de funcionarios de carrera, cuando se dé alguna de las siguientes circunstancias:
 a) La existencia de plazas vacantes, cuando no sea posible su cobertura por funcionarios de carrera, por un máximo de tres años, en los términos previstos en el apartado 4.
 
@@ -280,24 +244,20 @@ No obstante, transcurridos tres años desde el nombramiento del personal funcion
 Excepcionalmente, el personal funcionario interino podrá permanecer en la plaza que ocupe temporalmente, siempre que se haya publicado la correspondiente convocatoria dentro del plazo de los tres años, a contar desde la fecha del nombramiento del funcionario interino y sea resuelta conforme a los plazos establecidos en el artículo 70 del TREBEP. En este supuesto podrá permanecer hasta la resolución de la convocatoria, sin que su cese dé lugar a compensación económica.
 
 Al personal funcionario interino le será aplicable el régimen general del personal funcionario de carrera en cuanto sea adecuado a la naturaleza de su condición temporal y al carácter extraordinario y urgente de su nombramiento, salvo aquellos derechos inherentes a la condición de funcionario de carrera.
-Elegir cuántas
-Hacer test Art. 10
-Art. 11
+### Artículo 11
 Personal laboral
-Título II. Personal al servicio de las Administraciones Públicas · Artículos 8 a 13
-Capítulo I. Clases de personal · Artículos 8 a 12
+#### Título II. Personal al servicio de las Administraciones Públicas · Artículos 8 a 13
+#### Capítulo I. Clases de personal · Artículos 8 a 12
 Es personal laboral el que en virtud de contrato de trabajo formalizado por escrito, en cualquiera de las modalidades de contratación de personal previstas en la legislación laboral, presta servicios retribuidos por las Administraciones Públicas. En función de la duración del contrato éste podrá ser fijo, por tiempo indefinido o temporal.
 
 Las leyes de Función Pública que se dicten en desarrollo de este Estatuto establecerán los criterios para la determinación de los puestos de trabajo que pueden ser desempeñados por personal laboral, respetando en todo caso lo establecido en el artículo 9.2.
 
 Los procedimientos de selección del personal laboral serán públicos, rigiéndose en todo caso por los principios de igualdad, mérito y capacidad. En el caso del personal laboral temporal se regirá igualmente por el principio de celeridad, teniendo por finalidad atender razones expresamente justificadas de necesidad y urgencia.
 
-Elegir cuántas
-Hacer test Art. 11
-Art. 12
+### Artículo 12
 Personal eventual
-Título II. Personal al servicio de las Administraciones Públicas · Artículos 8 a 13
-Capítulo I. Clases de personal · Artículos 8 a 12
+#### Título II. Personal al servicio de las Administraciones Públicas · Artículos 8 a 13
+#### Capítulo I. Clases de personal · Artículos 8 a 12
 Es personal eventual el que, en virtud de nombramiento y con carácter no permanente, sólo realiza funciones expresamente calificadas como de confianza o asesoramiento especial, siendo retribuido con cargo a los créditos presupuestarios consignados para este fin.
 
 Las leyes de Función Pública que se dicten en desarrollo de este Estatuto determinarán los órganos de gobierno de las Administraciones Públicas que podrán disponer de este tipo de personal. El número máximo se establecerá por los respectivos órganos de gobierno. Este número y las condiciones retributivas serán públicas.
@@ -308,12 +268,10 @@ La condición de personal eventual no podrá constituir mérito para el acceso a
 
 Al personal eventual le será aplicable, en lo que sea adecuado a la naturaleza de su condición, el régimen general de los funcionarios de carrera.
 
-Elegir cuántas
-Hacer test Art. 12
-Art. 13
+### Artículo 13
 Personal directivo profesional
-Título II. Personal al servicio de las Administraciones Públicas · Artículos 8 a 13
-Capítulo II. Personal directivo · Artículo 13
+#### Título II. Personal al servicio de las Administraciones Públicas · Artículos 8 a 13
+#### Capítulo II. Personal directivo · Artículo 13
 El Gobierno y los órganos de gobierno de las comunidades autónomas podrán establecer, en desarrollo de este Estatuto, el régimen jurídico específico del personal directivo así como los criterios para determinar su condición, de acuerdo, entre otros, con los siguientes principios:
 
 Es personal directivo el que desarrolla funciones directivas profesionales en las Administraciones Públicas, definidas como tales en las normas específicas de cada Administración.
@@ -324,12 +282,10 @@ El personal directivo estará sujeto a evaluación con arreglo a los criterios d
 
 La determinación de las condiciones de empleo del personal directivo no tendrá la consideración de materia objeto de negociación colectiva a los efectos de esta ley. Cuando el personal directivo reúna la condición de personal laboral estará sometido a la relación laboral de carácter especial de alta dirección.
 
-Elegir cuántas
-Hacer test Art. 13
-Art. 14
+### Artículo 14
 Derechos individuales
-Título III. Derechos y deberes. Código de conducta de los empleados públicos · Artículos 14 a 54
-Capítulo I. Derechos de los empleados públicos · Artículos 14 a 15
+#### Título III. Derechos y deberes. Código de conducta de los empleados públicos · Artículos 14 a 54
+#### Capítulo I. Derechos de los empleados públicos · Artículos 14 a 15
 Los empleados públicos tienen los siguientes derechos de carácter individual en correspondencia con la naturaleza jurídica de su relación de servicio:
 
 a) A la inamovilidad en la condición de funcionario de carrera.
@@ -368,12 +324,10 @@ p) A la libre asociación profesional.
 
 q) A los demás derechos reconocidos por el ordenamiento jurídico.
 
-Elegir cuántas
-Hacer test Art. 14
-Art. 15
+### Artículo 15
 Derechos individuales ejercidos colectivamente
-Título III. Derechos y deberes. Código de conducta de los empleados públicos · Artículos 14 a 54
-Capítulo I. Derechos de los empleados públicos · Artículos 14 a 15
+#### Título III. Derechos y deberes. Código de conducta de los empleados públicos · Artículos 14 a 54
+#### Capítulo I. Derechos de los empleados públicos · Artículos 14 a 15
 Los empleados públicos tienen los siguientes derechos individuales que se ejercen de forma colectiva:
 
 a) A la libertad sindical.
@@ -386,12 +340,10 @@ d) Al planteamiento de conflictos colectivos de trabajo, de acuerdo con la legis
 
 e) Al de reunión, en los términos establecidos en el artículo 46 de este Estatuto.
 
-Elegir cuántas
-Hacer test Art. 15
-Art. 16
+### Artículo 16
 Concepto, principios y modalidades de la carrera profesional de los funcionarios de carrera
-Título III. Derechos y deberes. Código de conducta de los empleados públicos · Artículos 14 a 54
-Capítulo II. Derecho a la carrera profesional y a la promoción interna. La evaluación del desempeño · Artículos 16 a 20
+#### Título III. Derechos y deberes. Código de conducta de los empleados públicos · Artículos 14 a 54
+#### Capítulo II. Derecho a la carrera profesional y a la promoción interna. La evaluación del desempeño · Artículos 16 a 20
 Los funcionarios de carrera tendrán derecho a la promoción profesional.
 
 La carrera profesional es el conjunto ordenado de oportunidades de ascenso y expectativas de progreso profesional conforme a los principios de igualdad, mérito y capacidad.
@@ -408,24 +360,20 @@ c) Promoción interna vertical, que consiste en el ascenso desde un cuerpo o esc
 d) Promoción interna horizontal, que consiste en el acceso a cuerpos o escalas del mismo Subgrupo profesional, de acuerdo con lo dispuesto en el artículo 18.
 
 Los funcionarios de carrera podrán progresar simultáneamente en las modalidades de carrera horizontal y vertical cuando la Administración correspondiente las haya implantado en un mismo ámbito.
-Elegir cuántas
-Hacer test Art. 16
-Art. 17
+### Artículo 17
 Carrera horizontal de los funcionarios de carrera
-Título III. Derechos y deberes. Código de conducta de los empleados públicos · Artículos 14 a 54
-Capítulo II. Derecho a la carrera profesional y a la promoción interna. La evaluación del desempeño · Artículos 16 a 20
+#### Título III. Derechos y deberes. Código de conducta de los empleados públicos · Artículos 14 a 54
+#### Capítulo II. Derecho a la carrera profesional y a la promoción interna. La evaluación del desempeño · Artículos 16 a 20
 Las leyes de Función Pública que se dicten en desarrollo del presente Estatuto podrán regular la carrera horizontal de los funcionarios de carrera, pudiendo aplicar, entre otras, las siguientes reglas:
 
 a) Se articulará un sistema de grados, categorías o escalones de ascenso fijándose la remuneración a cada uno de ellos. Los ascensos serán consecutivos con carácter general, salvo en aquellos supuestos excepcionales en los que se prevea otra posibilidad.
 
 b) Se deberá valorar la trayectoria y actuación profesional, la calidad de los trabajos realizados, los conocimientos adquiridos y el resultado de la evaluación del desempeño. Podrán incluirse asimismo otros méritos y aptitudes por razón de la especificidad de la función desarrollada y la experiencia adquirida.
 
-Elegir cuántas
-Hacer test Art. 17
-Art. 18
+### Artículo 18
 Promoción interna de los funcionarios de carrera
-Título III. Derechos y deberes. Código de conducta de los empleados públicos · Artículos 14 a 54
-Capítulo II. Derecho a la carrera profesional y a la promoción interna. La evaluación del desempeño · Artículos 16 a 20
+#### Título III. Derechos y deberes. Código de conducta de los empleados públicos · Artículos 14 a 54
+#### Capítulo II. Derecho a la carrera profesional y a la promoción interna. La evaluación del desempeño · Artículos 16 a 20
 La promoción interna se realizará mediante procesos selectivos que garanticen el cumplimiento de los principios constitucionales de igualdad, mérito y capacidad así como los contemplados en el artículo 55.2 de este Estatuto.
 
 Los funcionarios deberán poseer los requisitos exigidos para el ingreso, tener una antigüedad de, al menos, dos años de servicio activo en el inferior Subgrupo, o Grupo de clasificación profesional, en el supuesto de que éste no tenga Subgrupo y superar las correspondientes pruebas selectivas.
@@ -435,22 +383,18 @@ Las leyes de Función Pública que se dicten en desarrollo de este Estatuto arti
 Asimismo las leyes de Función Pública que se dicten en desarrollo del presente Estatuto podrán determinar los cuerpos y escalas a los que podrán acceder los funcionarios de carrera pertenecientes a otros de su mismo Subgrupo.
 
 Las Administraciones Públicas adoptarán medidas que incentiven la participación de su personal en los procesos selectivos de promoción interna y para la progresión en la carrera profesional.
-Elegir cuántas
-Hacer test Art. 18
-Art. 19
+### Artículo 19
 Carrera profesional y promoción del personal laboral
-Título III. Derechos y deberes. Código de conducta de los empleados públicos · Artículos 14 a 54
-Capítulo II. Derecho a la carrera profesional y a la promoción interna. La evaluación del desempeño · Artículos 16 a 20
+#### Título III. Derechos y deberes. Código de conducta de los empleados públicos · Artículos 14 a 54
+#### Capítulo II. Derecho a la carrera profesional y a la promoción interna. La evaluación del desempeño · Artículos 16 a 20
 El personal laboral tendrá derecho a la promoción profesional.
 
 La carrera profesional y la promoción del personal laboral se hará efectiva a través de los procedimientos previstos en el Estatuto de los Trabajadores o en los convenios colectivos.
 
-Elegir cuántas
-Hacer test Art. 19
-Art. 20
+### Artículo 20
 La evaluación del desempeño
-Título III. Derechos y deberes. Código de conducta de los empleados públicos · Artículos 14 a 54
-Capítulo II. Derecho a la carrera profesional y a la promoción interna. La evaluación del desempeño · Artículos 16 a 20
+#### Título III. Derechos y deberes. Código de conducta de los empleados públicos · Artículos 14 a 54
+#### Capítulo II. Derecho a la carrera profesional y a la promoción interna. La evaluación del desempeño · Artículos 16 a 20
 Las Administraciones Públicas establecerán sistemas que permitan la evaluación del desempeño de sus empleados.
 La evaluación del desempeño es el procedimiento mediante el cual se mide y valora la conducta profesional y el rendimiento o el logro de resultados.
 
@@ -462,22 +406,18 @@ La continuidad en un puesto de trabajo obtenido por concurso quedará vinculada 
 
 La aplicación de la carrera profesional horizontal, de las retribuciones complementarias derivadas del apartado c) del artículo 24 del presente Estatuto y el cese del puesto de trabajo obtenido por el procedimiento de concurso requerirán la aprobación previa, en cada caso, de sistemas objetivos que permitan evaluar el desempeño de acuerdo con lo establecido en los apartados 1 y 2 de este artículo.
 
-Elegir cuántas
-Hacer test Art. 20
-Art. 21
+### Artículo 21
 Determinación de las cuantías y de los incrementos retributivos
-Título III. Derechos y deberes. Código de conducta de los empleados públicos · Artículos 14 a 54
-Capítulo III. Derechos retributivos · Artículos 21 a 30
+#### Título III. Derechos y deberes. Código de conducta de los empleados públicos · Artículos 14 a 54
+#### Capítulo III. Derechos retributivos · Artículos 21 a 30
 Las cuantías de las retribuciones básicas y el incremento de las cuantías globales de las retribuciones complementarias de los funcionarios, así como el incremento de la masa salarial del personal laboral, deberán reflejarse para cada ejercicio presupuestario en la correspondiente ley de presupuestos.
 
 No podrán acordarse incrementos retributivos que globalmente supongan un incremento de la masa salarial superior a los límites fijados anualmente en la Ley de Presupuestos Generales del Estado para el personal.
 
-Elegir cuántas
-Hacer test Art. 21
-Art. 22
+### Artículo 22
 Retribuciones de los funcionarios
-Título III. Derechos y deberes. Código de conducta de los empleados públicos · Artículos 14 a 54
-Capítulo III. Derechos retributivos · Artículos 21 a 30
+#### Título III. Derechos y deberes. Código de conducta de los empleados públicos · Artículos 14 a 54
+#### Capítulo III. Derechos retributivos · Artículos 21 a 30
 Las retribuciones de los funcionarios de carrera se clasifican en básicas y complementarias.
 
 Las retribuciones básicas son las que retribuyen al funcionario según la adscripción de su cuerpo o escala a un determinado Subgrupo o Grupo de clasificación profesional, en el supuesto de que éste no tenga Subgrupo, y por su antigüedad en el mismo. Dentro de ellas están comprendidas los componentes de sueldo y trienios de las pagas extraordinarias.
@@ -488,24 +428,20 @@ Las pagas extraordinarias serán dos al año, cada una por el importe de una men
 
 No podrá percibirse participación en tributos o en cualquier otro ingreso de las Administraciones Públicas como contraprestación de cualquier servicio, participación o premio en multas impuestas, aun cuando estuviesen normativamente atribuidas a los servicios.
 
-Elegir cuántas
-Hacer test Art. 22
-Art. 23
+### Artículo 23
 Retribuciones básicas
-Título III. Derechos y deberes. Código de conducta de los empleados públicos · Artículos 14 a 54
-Capítulo III. Derechos retributivos · Artículos 21 a 30
+#### Título III. Derechos y deberes. Código de conducta de los empleados públicos · Artículos 14 a 54
+#### Capítulo III. Derechos retributivos · Artículos 21 a 30
 Las retribuciones básicas, que se fijan en la Ley de Presupuestos Generales del Estado, estarán integradas única y exclusivamente por:
 
 a) El sueldo asignado a cada Subgrupo o Grupo de clasificación profesional, en el supuesto de que éste no tenga Subgrupo.
 
 b) Los trienios, que consisten en una cantidad, que será igual para cada Subgrupo o Grupo de clasificación profesional, en el supuesto de que éste no tenga Subgrupo, por cada tres años de servicio.
 
-Elegir cuántas
-Hacer test Art. 23
-Art. 24
+### Artículo 24
 Retribuciones complementarias
-Título III. Derechos y deberes. Código de conducta de los empleados públicos · Artículos 14 a 54
-Capítulo III. Derechos retributivos · Artículos 21 a 30
+#### Título III. Derechos y deberes. Código de conducta de los empleados públicos · Artículos 14 a 54
+#### Capítulo III. Derechos retributivos · Artículos 21 a 30
 La cuantía y estructura de las retribuciones complementarias de los funcionarios se establecerán por las correspondientes leyes de cada Administración Pública atendiendo, entre otros, a los siguientes factores:
 
 a) La progresión alcanzada por el funcionario dentro del sistema de carrera administrativa.
@@ -516,66 +452,52 @@ c) El grado de interés, iniciativa o esfuerzo con que el funcionario desempeña
 
 d) Los servicios extraordinarios prestados fuera de la jornada normal de trabajo.
 
-Elegir cuántas
-Hacer test Art. 24
-Art. 25
+### Artículo 25
 Retribuciones de los funcionarios interinos
-Título III. Derechos y deberes. Código de conducta de los empleados públicos · Artículos 14 a 54
-Capítulo III. Derechos retributivos · Artículos 21 a 30
+#### Título III. Derechos y deberes. Código de conducta de los empleados públicos · Artículos 14 a 54
+#### Capítulo III. Derechos retributivos · Artículos 21 a 30
 Los funcionarios interinos percibirán las retribuciones básicas y las pagas extraordinarias correspondientes al Subgrupo o Grupo de adscripción, en el supuesto de que éste no tenga Subgrupo. Percibirán asimismo las retribuciones complementarias a que se refieren los apartados b), c) y d) del artículo 24 y las correspondientes a la categoría de entrada en el cuerpo o escala en el que se le nombre.
 
 Se reconocerán los trienios correspondientes a los servicios prestados antes de la entrada en vigor del presente Estatuto que tendrán efectos retributivos únicamente a partir de la entrada en vigor del mismo.
 
-Elegir cuántas
-Hacer test Art. 25
-Art. 26
+### Artículo 26
 Retribuciones de los funcionarios en prácticas
-Título III. Derechos y deberes. Código de conducta de los empleados públicos · Artículos 14 a 54
-Capítulo III. Derechos retributivos · Artículos 21 a 30
+#### Título III. Derechos y deberes. Código de conducta de los empleados públicos · Artículos 14 a 54
+#### Capítulo III. Derechos retributivos · Artículos 21 a 30
 Las Administraciones Públicas determinarán las retribuciones de los funcionarios en prácticas que, como mínimo, se corresponderán a las del sueldo del Subgrupo o Grupo, en el supuesto de que éste no tenga Subgrupo, en que aspiren a ingresar.
 
-Elegir cuántas
-Hacer test Art. 26
-Art. 27
+### Artículo 27
 Retribuciones del personal laboral
-Título III. Derechos y deberes. Código de conducta de los empleados públicos · Artículos 14 a 54
-Capítulo III. Derechos retributivos · Artículos 21 a 30
+#### Título III. Derechos y deberes. Código de conducta de los empleados públicos · Artículos 14 a 54
+#### Capítulo III. Derechos retributivos · Artículos 21 a 30
 Las retribuciones del personal laboral se determinarán de acuerdo con la legislación laboral, el convenio colectivo que sea aplicable y el contrato de trabajo, respetando en todo caso lo establecido en el artículo 21 del presente Estatuto.
 
-Elegir cuántas
-Hacer test Art. 27
-Art. 28
+### Artículo 28
 Indemnizaciones
-Título III. Derechos y deberes. Código de conducta de los empleados públicos · Artículos 14 a 54
-Capítulo III. Derechos retributivos · Artículos 21 a 30
+#### Título III. Derechos y deberes. Código de conducta de los empleados públicos · Artículos 14 a 54
+#### Capítulo III. Derechos retributivos · Artículos 21 a 30
 Los funcionarios percibirán las indemnizaciones correspondientes por razón del servicio.
 
-Elegir cuántas
-Hacer test Art. 28
-Art. 29
+### Artículo 29
 Retribuciones diferidas
-Título III. Derechos y deberes. Código de conducta de los empleados públicos · Artículos 14 a 54
-Capítulo III. Derechos retributivos · Artículos 21 a 30
+#### Título III. Derechos y deberes. Código de conducta de los empleados públicos · Artículos 14 a 54
+#### Capítulo III. Derechos retributivos · Artículos 21 a 30
 Las Administraciones Públicas podrán destinar cantidades hasta el porcentaje de la masa salarial que se fije en las correspondientes Leyes de Presupuestos Generales del Estado a financiar aportaciones a planes de pensiones de empleo o contratos de seguro colectivos que incluyan la cobertura de la contingencia de jubilación, para el personal incluido en sus ámbitos, de acuerdo con lo establecido en la normativa reguladora de los Planes de Pensiones.
 
 Las cantidades destinadas a financiar aportaciones a planes de pensiones o contratos de seguros tendrán a todos los efectos la consideración de retribución diferida.
 
-Elegir cuántas
-Hacer test Art. 29
-Art. 30
+### Artículo 30
 Deducción de retribuciones
-Título III. Derechos y deberes. Código de conducta de los empleados públicos · Artículos 14 a 54
-Capítulo III. Derechos retributivos · Artículos 21 a 30
+#### Título III. Derechos y deberes. Código de conducta de los empleados públicos · Artículos 14 a 54
+#### Capítulo III. Derechos retributivos · Artículos 21 a 30
 Sin perjuicio de la sanción disciplinaria que pueda corresponder, la parte de jornada no realizada dará lugar a la deducción proporcional de haberes, que no tendrá carácter sancionador.
 
 Quienes ejerciten el derecho de huelga no devengarán ni percibirán las retribuciones correspondientes al tiempo en que hayan permanecido en esa situación sin que la deducción de haberes que se efectúe tenga carácter de sanción, ni afecte al régimen respectivo de sus prestaciones sociales.
 
-Elegir cuántas
-Hacer test Art. 30
-Art. 31
+### Artículo 31
 Principios generales
-Título III. Derechos y deberes. Código de conducta de los empleados públicos · Artículos 14 a 54
-Capítulo IV. Derecho a la negociación colectiva, representación y participación institucional. Derecho de reunión · Artículos 31 a 46
+#### Título III. Derechos y deberes. Código de conducta de los empleados públicos · Artículos 14 a 54
+#### Capítulo IV. Derecho a la negociación colectiva, representación y participación institucional. Derecho de reunión · Artículos 31 a 46
 Los empleados públicos tienen derecho a la negociación colectiva, representación y participación institucional para la determinación de sus condiciones de trabajo.
 
 Por negociación colectiva, a los efectos de esta ley, se entiende el derecho a negociar la determinación de condiciones de trabajo de los empleados de la Administración Pública.
@@ -592,34 +514,28 @@ El ejercicio de los derechos establecidos en este capítulo deberá respetar en 
 
 Los procedimientos para determinar condiciones de trabajo en las Administraciones Públicas tendrán en cuenta las previsiones establecidas en los convenios y acuerdos de carácter internacional ratificados por España.
 
-Elegir cuántas
-Hacer test Art. 31
-Art. 32
+### Artículo 32
 Negociación colectiva, representación y participación del personal laboral
-Título III. Derechos y deberes. Código de conducta de los empleados públicos · Artículos 14 a 54
-Capítulo IV. Derecho a la negociación colectiva, representación y participación institucional. Derecho de reunión · Artículos 31 a 46
+#### Título III. Derechos y deberes. Código de conducta de los empleados públicos · Artículos 14 a 54
+#### Capítulo IV. Derecho a la negociación colectiva, representación y participación institucional. Derecho de reunión · Artículos 31 a 46
 La negociación colectiva, representación y participación de los empleados públicos con contrato laboral se regirá por la legislación laboral, sin perjuicio de los preceptos de este capítulo que expresamente les son de aplicación.
 
 Se garantiza el cumplimiento de los convenios colectivos y acuerdos que afecten al personal laboral, salvo cuando excepcionalmente y por causa grave de interés público derivada de una alteración sustancial de las circunstancias económicas, los órganos de gobierno de las Administraciones Públicas suspendan o modifiquen el cumplimiento de convenios colectivos o acuerdos ya firmados en la medida estrictamente necesaria para salvaguardar el interés público.
 
 En este supuesto, las Administraciones Públicas deberán informar a las organizaciones sindicales de las causas de la suspensión o modificación.
 
-Elegir cuántas
-Hacer test Art. 32
-Art. 33
+### Artículo 33
 Negociación colectiva
-Título III. Derechos y deberes. Código de conducta de los empleados públicos · Artículos 14 a 54
-Capítulo IV. Derecho a la negociación colectiva, representación y participación institucional. Derecho de reunión · Artículos 31 a 46
+#### Título III. Derechos y deberes. Código de conducta de los empleados públicos · Artículos 14 a 54
+#### Capítulo IV. Derecho a la negociación colectiva, representación y participación institucional. Derecho de reunión · Artículos 31 a 46
 La negociación colectiva de condiciones de trabajo de los funcionarios públicos que estará sujeta a los principios de legalidad, cobertura presupuestaria, obligatoriedad, buena fe negocial, publicidad y transparencia, se efectuará mediante el ejercicio de la capacidad representativa reconocida a las organizaciones sindicales en los artículos 6.3.c); 7.1 y 7.2 de la Ley Orgánica 11/1985, de 2 de agosto, de Libertad Sindical, y lo previsto en este capítulo.
 A este efecto, se constituirán Mesas de Negociación en las que estarán legitimados para estar presentes, por una parte, los representantes de la Administración Pública correspondiente, y por otra, las organizaciones sindicales más representativas a nivel estatal, las organizaciones sindicales más representativas de comunidad autónoma, así como los sindicatos que hayan obtenido el 10 por 100 o más de los representantes en las elecciones para Delegados y Juntas de Personal, en las unidades electorales comprendidas en el ámbito específico de su constitución.
 
 Las Administraciones Públicas podrán encargar el desarrollo de las actividades de negociación colectiva a órganos creados por ellas, de naturaleza estrictamente técnica, que ostentarán su representación en la negociación colectiva previas las instrucciones políticas correspondientes y sin perjuicio de la ratificación de los acuerdos alcanzados por los órganos de gobierno o administrativos con competencia para ello.
-Elegir cuántas
-Hacer test Art. 33
-Art. 34
+### Artículo 34
 Mesas de Negociación
-Título III. Derechos y deberes. Código de conducta de los empleados públicos · Artículos 14 a 54
-Capítulo IV. Derecho a la negociación colectiva, representación y participación institucional. Derecho de reunión · Artículos 31 a 46
+#### Título III. Derechos y deberes. Código de conducta de los empleados públicos · Artículos 14 a 54
+#### Capítulo IV. Derecho a la negociación colectiva, representación y participación institucional. Derecho de reunión · Artículos 31 a 46
 A los efectos de la negociación colectiva de los funcionarios públicos, se constituirá una Mesa General de Negociación en el ámbito de la Administración General del Estado, así como en cada una de las Comunidades Autónomas, ciudades de Ceuta y Melilla y Entidades Locales.
 
 Se reconoce la legitimación negocial de las asociaciones de municipios, así como la de las Entidades Locales de ámbito supramunicipal. A tales efectos, los municipios podrán adherirse con carácter previo o de manera sucesiva a la negociación colectiva que se lleve a cabo en el ámbito correspondiente.
@@ -636,12 +552,10 @@ El proceso de negociación se abrirá, en cada Mesa, en la fecha que, de común 
 
 Ambas partes estarán obligadas a negociar bajo el principio de la buena fe y proporcionarse mutuamente la información que precisen relativa a la negociación.
 
-Elegir cuántas
-Hacer test Art. 34
-Art. 35
-Constitución y composición de las Mesas de Negociación
-Título III. Derechos y deberes. Código de conducta de los empleados públicos · Artículos 14 a 54
-Capítulo IV. Derecho a la negociación colectiva, representación y participación institucional. Derecho de reunión · Artículos 31 a 46
+### Artículo 35
+## Constitución y composición de las Mesas de Negociación
+#### Título III. Derechos y deberes. Código de conducta de los empleados públicos · Artículos 14 a 54
+#### Capítulo IV. Derecho a la negociación colectiva, representación y participación institucional. Derecho de reunión · Artículos 31 a 46
 Las Mesas a que se refieren los artículos 34, 36.3 y disposición adicional duodécima de este Estatuto quedarán válidamente constituidas cuando, además de la representación de la Administración correspondiente, y sin perjuicio del derecho de todas las organizaciones sindicales legitimadas a participar en ellas en proporción a su representatividad, tales organizaciones sindicales representen, como mínimo, la mayoría absoluta de los miembros de los órganos unitarios de representación en el ámbito de que se trate.
 
 Las variaciones en la representatividad sindical, a efectos de modificación en la composición de las Mesas de Negociación, serán acreditadas por las organizaciones sindicales interesadas, mediante el correspondiente certificado de la Oficina Pública de Registro competente, cada dos años a partir de la fecha inicial de constitución de las citadas Mesas.
@@ -650,12 +564,10 @@ La designación de los componentes de las Mesas corresponderá a las partes nego
 
 En las normas de desarrollo del presente Estatuto se establecerá la composición numérica de las Mesas correspondientes a sus ámbitos, sin que ninguna de las partes pueda superar el número de quince miembros.
 
-Elegir cuántas
-Hacer test Art. 35
-Art. 36
+### Artículo 36
 Mesas Generales de Negociación
-Título III. Derechos y deberes. Código de conducta de los empleados públicos · Artículos 14 a 54
-Capítulo IV. Derecho a la negociación colectiva, representación y participación institucional. Derecho de reunión · Artículos 31 a 46
+#### Título III. Derechos y deberes. Código de conducta de los empleados públicos · Artículos 14 a 54
+#### Capítulo IV. Derecho a la negociación colectiva, representación y participación institucional. Derecho de reunión · Artículos 31 a 46
 Se constituye una Mesa General de Negociación de las Administraciones Públicas. La representación de éstas será unitaria, estará presidida por la Administración General del Estado y contará con representantes de las Comunidades Autónomas, de las ciudades de Ceuta y Melilla y de la Federación Española de Municipios y Provincias, en función de las materias a negociar.
 La representación de las organizaciones sindicales legitimadas para estar presentes de acuerdo con lo dispuesto en los artículos 6 y 7 de la Ley Orgánica 11/1985, de 2 de agosto, de Libertad Sindical, se distribuirá en función de los resultados obtenidos en las elecciones a los órganos de representación del personal, Delegados de Personal, Juntas de Personal y Comités de Empresa, en el conjunto de las Administraciones Públicas.
 
@@ -667,12 +579,10 @@ Son de aplicación a estas Mesas Generales los criterios establecidos en el apar
 
 Además, también estarán presentes en estas Mesas Generales, las organizaciones sindicales que formen parte de la Mesa General de Negociación de las Administraciones Públicas siempre que hubieran obtenido el 10 por 100 de los representantes a personal funcionario o personal laboral en el ámbito correspondiente a la Mesa de que se trate.
 
-Elegir cuántas
-Hacer test Art. 36
-Art. 37
+### Artículo 37
 Materias objeto de negociación
-Título III. Derechos y deberes. Código de conducta de los empleados públicos · Artículos 14 a 54
-Capítulo IV. Derecho a la negociación colectiva, representación y participación institucional. Derecho de reunión · Artículos 31 a 46
+#### Título III. Derechos y deberes. Código de conducta de los empleados públicos · Artículos 14 a 54
+#### Capítulo IV. Derecho a la negociación colectiva, representación y participación institucional. Derecho de reunión · Artículos 31 a 46
 Serán objeto de negociación, en su ámbito respectivo y en relación con las competencias de cada Administración Pública y con el alcance que legalmente proceda en cada caso, las materias siguientes:
 a) La aplicación del incremento de las retribuciones del personal al servicio de las Administraciones Públicas que se establezca en la Ley de Presupuestos Generales del Estado y de las comunidades autónomas.
 
@@ -713,12 +623,10 @@ d) Los poderes de dirección y control propios de la relación jerárquica.
 
 e) La regulación y determinación concreta, en cada caso, de los sistemas, criterios, órganos y procedimientos de acceso al empleo público y la promoción profesional.
 
-Elegir cuántas
-Hacer test Art. 37
-Art. 38
+### Artículo 38
 Pactos y Acuerdos
-Título III. Derechos y deberes. Código de conducta de los empleados públicos · Artículos 14 a 54
-Capítulo IV. Derecho a la negociación colectiva, representación y participación institucional. Derecho de reunión · Artículos 31 a 46
+#### Título III. Derechos y deberes. Código de conducta de los empleados públicos · Artículos 14 a 54
+#### Capítulo IV. Derecho a la negociación colectiva, representación y participación institucional. Derecho de reunión · Artículos 31 a 46
 En el seno de las Mesas de Negociación correspondientes, los representantes de las Administraciones Públicas podrán concertar Pactos y Acuerdos con la representación de las organizaciones sindicales legitimadas a tales efectos, para la determinación de condiciones de trabajo de los funcionarios de dichas Administraciones.
 
 Los Pactos se celebrarán sobre materias que se correspondan estrictamente con el ámbito competencial del órgano administrativo que lo suscriba y se aplicarán directamente al personal del ámbito correspondiente.
@@ -751,12 +659,10 @@ La vigencia del contenido de los Pactos y Acuerdos una vez concluida su duració
 
 Los Pactos y Acuerdos que sucedan a otros anteriores los derogan en su integridad, salvo los aspectos que expresamente se acuerde mantener.
 
-Elegir cuántas
-Hacer test Art. 38
-Art. 39
+### Artículo 39
 Órganos de representación
-Título III. Derechos y deberes. Código de conducta de los empleados públicos · Artículos 14 a 54
-Capítulo IV. Derecho a la negociación colectiva, representación y participación institucional. Derecho de reunión · Artículos 31 a 46
+#### Título III. Derechos y deberes. Código de conducta de los empleados públicos · Artículos 14 a 54
+#### Capítulo IV. Derecho a la negociación colectiva, representación y participación institucional. Derecho de reunión · Artículos 31 a 46
 Los órganos específicos de representación de los funcionarios son los Delegados de Personal y las Juntas de Personal.
 
 En las unidades electorales donde el número de funcionarios sea igual o superior a 6 e inferior a 50, su representación corresponderá a los Delegados de Personal. Hasta 30 funcionarios se elegirá un Delegado, y de 31 a 49 se elegirán tres, que ejercerán su representación conjunta y mancomunadamente.
@@ -780,12 +686,10 @@ De 751 a 1.000 funcionarios: 21.
 De 1.001 en adelante, dos por cada 1.000 o fracción, con el máximo de 75.
 
 Las Juntas de Personal elegirán de entre sus miembros un Presidente y un Secretario y elaborarán su propio reglamento de procedimiento, que no podrá contravenir lo dispuesto en el presente Estatuto y legislación de desarrollo, remitiendo copia del mismo y de sus modificaciones al órgano u órganos competentes en materia de personal que cada Administración determine. El reglamento y sus modificaciones deberán ser aprobados por los votos favorables de, al menos, dos tercios de sus miembros.
-Elegir cuántas
-Hacer test Art. 39
-Art. 40
+### Artículo 40
 Funciones y legitimación de los órganos de representación
-Título III. Derechos y deberes. Código de conducta de los empleados públicos · Artículos 14 a 54
-Capítulo IV. Derecho a la negociación colectiva, representación y participación institucional. Derecho de reunión · Artículos 31 a 46
+#### Título III. Derechos y deberes. Código de conducta de los empleados públicos · Artículos 14 a 54
+#### Capítulo IV. Derecho a la negociación colectiva, representación y participación institucional. Derecho de reunión · Artículos 31 a 46
 Las Juntas de Personal y los Delegados de Personal, en su caso, tendrán las siguientes funciones, en sus respectivos ámbitos:
 a) Recibir información, sobre la política de personal, así como sobre los datos referentes a la evolución de las retribuciones, evolución probable del empleo en el ámbito correspondiente y programas de mejora del rendimiento.
 
@@ -800,12 +704,10 @@ e) Vigilar el cumplimiento de las normas vigentes en materia de condiciones de t
 f) Colaborar con la Administración correspondiente para conseguir el establecimiento de cuantas medidas procuren el mantenimiento e incremento de la productividad.
 
 Las Juntas de Personal, colegiadamente, por decisión mayoritaria de sus miembros y, en su caso, los Delegados de Personal, mancomunadamente, estarán legitimados para iniciar, como interesados, los correspondientes procedimientos administrativos y ejercitar las acciones en vía administrativa o judicial en todo lo relativo al ámbito de sus funciones.
-Elegir cuántas
-Hacer test Art. 40
-Art. 41
+### Artículo 41
 Garantías de la función representativa del personal
-Título III. Derechos y deberes. Código de conducta de los empleados públicos · Artículos 14 a 54
-Capítulo IV. Derecho a la negociación colectiva, representación y participación institucional. Derecho de reunión · Artículos 31 a 46
+#### Título III. Derechos y deberes. Código de conducta de los empleados públicos · Artículos 14 a 54
+#### Capítulo IV. Derecho a la negociación colectiva, representación y participación institucional. Derecho de reunión · Artículos 31 a 46
 Los miembros de las Juntas de Personal y los Delegados de Personal, en su caso, como representantes legales de los funcionarios, dispondrán en el ejercicio de su función representativa de las siguientes garantías y derechos:
 a) El acceso y libre circulación por las dependencias de su unidad electoral, sin que se entorpezca el normal funcionamiento de las correspondientes unidades administrativas, dentro de los horarios habituales de trabajo y con excepción de las zonas que se reserven de conformidad con lo dispuesto en la legislación vigente.
 
@@ -833,20 +735,16 @@ Los miembros de las Juntas de Personal y los Delegados de Personal no podrán se
 
 Cada uno de los miembros de la Junta de Personal y ésta como órgano colegiado, así como los Delegados de Personal, en su caso, observarán sigilo profesional en todo lo referente a los asuntos en que la Administración señale expresamente el carácter reservado, aún después de expirar su mandato. En todo caso, ningún documento reservado entregado por la Administración podrá ser utilizado fuera del estricto ámbito de la Administración para fines distintos de los que motivaron su entrega.
 
-Elegir cuántas
-Hacer test Art. 41
-Art. 42
+### Artículo 42
 Duración de la representación
-Título III. Derechos y deberes. Código de conducta de los empleados públicos · Artículos 14 a 54
-Capítulo IV. Derecho a la negociación colectiva, representación y participación institucional. Derecho de reunión · Artículos 31 a 46
+#### Título III. Derechos y deberes. Código de conducta de los empleados públicos · Artículos 14 a 54
+#### Capítulo IV. Derecho a la negociación colectiva, representación y participación institucional. Derecho de reunión · Artículos 31 a 46
 El mandato de los miembros de las Juntas de Personal y de los Delegados de Personal, en su caso, será de cuatro años, pudiendo ser reelegidos. El mandato se entenderá prorrogado si, a su término, no se hubiesen promovido nuevas elecciones, sin que los representantes con mandato prorrogado se contabilicen a efectos de determinar la capacidad representativa de los Sindicatos.
 
-Elegir cuántas
-Hacer test Art. 42
-Art. 43
+### Artículo 43
 Promoción de elecciones a Delegados y Juntas de Personal
-Título III. Derechos y deberes. Código de conducta de los empleados públicos · Artículos 14 a 54
-Capítulo IV. Derecho a la negociación colectiva, representación y participación institucional. Derecho de reunión · Artículos 31 a 46
+#### Título III. Derechos y deberes. Código de conducta de los empleados públicos · Artículos 14 a 54
+#### Capítulo IV. Derecho a la negociación colectiva, representación y participación institucional. Derecho de reunión · Artículos 31 a 46
 Podrán promover la celebración de elecciones a Delegados y Juntas de Personal, conforme a lo previsto en el presente Estatuto y en los artículos 6 y 7 de la Ley Orgánica 11/1985, de 2 de agosto, de Libertad Sindical:
 a) Los Sindicatos más representativos a nivel estatal.
 
@@ -859,12 +757,10 @@ d) Los sindicatos que hayan obtenido al menos un porcentaje del 10 por 100 en la
 e) Los funcionarios de la unidad electoral, por acuerdo mayoritario.
 
 Los legitimados para promover elecciones tendrán, a este efecto, derecho a que la Administración Pública correspondiente les suministre el censo de personal de las unidades electorales afectadas, distribuido por organismos o centros de trabajo.
-Elegir cuántas
-Hacer test Art. 43
-Art. 44
+### Artículo 44
 Procedimiento electoral
-Título III. Derechos y deberes. Código de conducta de los empleados públicos · Artículos 14 a 54
-Capítulo IV. Derecho a la negociación colectiva, representación y participación institucional. Derecho de reunión · Artículos 31 a 46
+#### Título III. Derechos y deberes. Código de conducta de los empleados públicos · Artículos 14 a 54
+#### Capítulo IV. Derecho a la negociación colectiva, representación y participación institucional. Derecho de reunión · Artículos 31 a 46
 El procedimiento para la elección de las Juntas de Personal y para la elección de Delegados de Personal se determinará reglamentariamente teniendo en cuenta los siguientes criterios generales:
 
 a) La elección se realizará mediante sufragio personal, directo, libre y secreto que podrá emitirse por correo o por otros medios telemáticos.
@@ -879,12 +775,10 @@ e) Los órganos electorales serán las Mesas Electorales que se constituyan para
 
 f) Las impugnaciones se tramitarán conforme a un procedimiento arbitral, excepto las reclamaciones contra las denegaciones de inscripción de actas electorales que podrán plantearse directamente ante la jurisdicción social.
 
-Elegir cuántas
-Hacer test Art. 44
-Art. 45
+### Artículo 45
 Solución extrajudicial de conflictos colectivos
-Título III. Derechos y deberes. Código de conducta de los empleados públicos · Artículos 14 a 54
-Capítulo IV. Derecho a la negociación colectiva, representación y participación institucional. Derecho de reunión · Artículos 31 a 46
+#### Título III. Derechos y deberes. Código de conducta de los empleados públicos · Artículos 14 a 54
+#### Capítulo IV. Derecho a la negociación colectiva, representación y participación institucional. Derecho de reunión · Artículos 31 a 46
 Con independencia de las atribuciones fijadas por las partes a las comisiones paritarias previstas en el artículo 38.5 para el conocimiento y resolución de los conflictos derivados de la aplicación e interpretación de los Pactos y Acuerdos, las Administraciones Públicas y las organizaciones sindicales a que se refiere el presente capítulo podrán acordar la creación, configuración y desarrollo de sistemas de solución extrajudicial de conflictos colectivos.
 
 Los conflictos a que se refiere el apartado anterior podrán ser los derivados de la negociación, aplicación e interpretación de los Pactos y Acuerdos sobre las materias señaladas en el artículo 37, excepto para aquellas en que exista reserva de ley.
@@ -897,12 +791,10 @@ El acuerdo logrado a través de la mediación o de la resolución de arbitraje t
 Estos acuerdos serán susceptibles de impugnación. Específicamente cabrá recurso contra la resolución arbitral en el caso de que no se hubiesen observado en el desarrollo de la actuación arbitral los requisitos y formalidades establecidos al efecto o cuando la resolución hubiese versado sobre puntos no sometidos a su decisión, o que ésta contradiga la legalidad vigente.
 
 La utilización de estos sistemas se efectuará conforme a los procedimientos que reglamentariamente se determinen previo acuerdo con las organizaciones sindicales representativas.
-Elegir cuántas
-Hacer test Art. 45
-Art. 46
+### Artículo 46
 Derecho de reunión
-Título III. Derechos y deberes. Código de conducta de los empleados públicos · Artículos 14 a 54
-Capítulo IV. Derecho a la negociación colectiva, representación y participación institucional. Derecho de reunión · Artículos 31 a 46
+#### Título III. Derechos y deberes. Código de conducta de los empleados públicos · Artículos 14 a 54
+#### Capítulo IV. Derecho a la negociación colectiva, representación y participación institucional. Derecho de reunión · Artículos 31 a 46
 Están legitimados para convocar una reunión, además de las organizaciones sindicales, directamente o a través de los Delegados Sindicales:
 a) Los Delegados de Personal.
 
@@ -915,22 +807,18 @@ d) Los empleados públicos de las Administraciones respectivas en número no inf
 Las reuniones en el centro de trabajo se autorizarán fuera de las horas de trabajo, salvo acuerdo entre el órgano competente en materia de personal y quienes estén legitimados para convocarlas.
 La celebración de la reunión no perjudicará la prestación de los servicios y los convocantes de la misma serán responsables de su normal desarrollo.
 
-Elegir cuántas
-Hacer test Art. 46
-Art. 47
+### Artículo 47
 Jornada de trabajo de los funcionarios públicos
-Título III. Derechos y deberes. Código de conducta de los empleados públicos · Artículos 14 a 54
-Capítulo V. Derecho a la jornada de trabajo, permisos y vacaciones · Artículos 47 a 51
+#### Título III. Derechos y deberes. Código de conducta de los empleados públicos · Artículos 14 a 54
+#### Capítulo V. Derecho a la jornada de trabajo, permisos y vacaciones · Artículos 47 a 51
 Las Administraciones Públicas establecerán la jornada general y las especiales de trabajo de sus funcionarios públicos. La jornada de trabajo podrá ser a tiempo completo o a tiempo parcial.
 
 Las Administraciones Públicas adoptarán medidas de flexibilización horaria para garantizar la conciliación de la vida familiar y laboral de los empleados públicos que tengan a su cargo a hijos e hijas menores de doce años, así como de los empleados públicos que tengan necesidades de cuidado respecto de los hijos e hijas mayores de doce años, el cónyuge o pareja de hecho, familiares por consanguinidad hasta el segundo grado, así como de otras personas que convivan en el mismo domicilio, y que por razones de edad, accidente o enfermedad no puedan valerse por sí mismos.
 
-Elegir cuántas
-Hacer test Art. 47
 Art. 47 bis
 Teletrabajo
-Título III. Derechos y deberes. Código de conducta de los empleados públicos · Artículos 14 a 54
-Capítulo V. Derecho a la jornada de trabajo, permisos y vacaciones · Artículos 47 a 51
+#### Título III. Derechos y deberes. Código de conducta de los empleados públicos · Artículos 14 a 54
+#### Capítulo V. Derecho a la jornada de trabajo, permisos y vacaciones · Artículos 47 a 51
 Se considera teletrabajo aquella modalidad de prestación de servicios a distancia en la que el contenido competencial del puesto de trabajo puede desarrollarse, siempre que las necesidades del servicio lo permitan, fuera de las dependencias de la Administración, mediante el uso de tecnologías de la información y comunicación.
 
 La prestación del servicio mediante teletrabajo habrá de ser expresamente autorizada y será compatible con la modalidad presencial. En todo caso, tendrá carácter voluntario y reversible salvo en supuestos excepcionales debidamente justificados. Se realizará en los términos de las normas que se dicten en desarrollo de este Estatuto, que serán objeto de negociación colectiva en el ámbito correspondiente y contemplarán criterios objetivos en el acceso a esta modalidad de prestación de servicio.
@@ -943,12 +831,10 @@ La Administración proporcionará y mantendrá a las personas que trabajen en es
 
 El personal laboral al servicio de las Administraciones Públicas se regirá, en materia de teletrabajo, por lo previsto en el presente Estatuto y por sus normas de desarrollo.
 
-Elegir cuántas
-Hacer test Art. 47 bis
-Art. 48
+### Artículo 48
 Permisos de los funcionarios públicos
-Título III. Derechos y deberes. Código de conducta de los empleados públicos · Artículos 14 a 54
-Capítulo V. Derecho a la jornada de trabajo, permisos y vacaciones · Artículos 47 a 51
+#### Título III. Derechos y deberes. Código de conducta de los empleados públicos · Artículos 14 a 54
+#### Capítulo V. Derecho a la jornada de trabajo, permisos y vacaciones · Artículos 47 a 51
 Los funcionarios públicos tendrán los siguientes permisos:
 
 a) Por accidente o enfermedad graves, hospitalización o intervención quirúrgica sin hospitalización que precise de reposo domiciliario del cónyuge, pareja de hecho o parientes hasta el primer grado por consanguinidad o afinidad, así como de cualquier otra persona distinta de las anteriores que conviva con el funcionario o funcionaria en el mismo domicilio y que requiera el cuidado efectivo de aquella, cinco días hábiles.
@@ -1019,12 +905,10 @@ Se modifican las letras a) y f) por la disposición final 37.1 de la Ley 11/2020
 
 Se modifica la letra f) por el art. 3.2 del Real Decreto-ley 6/2019, de 1 de marzo. Ref. BOE-A-2019-3244 (BOE-A-2019-3244)
 
-Elegir cuántas
-Hacer test Art. 48
-Art. 49
+### Artículo 49
 Permisos por motivos de conciliación de la vida personal, familiar y laboral, por razón de violencia de género o de violencia sexual y para las víctimas del terrorismo y sus familiares directos
-Título III. Derechos y deberes. Código de conducta de los empleados públicos · Artículos 14 a 54
-Capítulo V. Derecho a la jornada de trabajo, permisos y vacaciones · Artículos 47 a 51
+#### Título III. Derechos y deberes. Código de conducta de los empleados públicos · Artículos 14 a 54
+#### Capítulo V. Derecho a la jornada de trabajo, permisos y vacaciones · Artículos 47 a 51
 En todo caso se concederán los siguientes permisos con las correspondientes condiciones mínimas:
 a) Permiso por nacimiento, que comprende el parto y el cuidado de menor: la madre biológica y el progenitor diferente de la madre biológica tendrán derecho cada uno a un permiso de una duración de veinte semanas, que se disfrutarán de acuerdo con lo establecido en el presente artículo.
 
@@ -1131,7 +1015,7 @@ Las semanas de descanso acumulado o interrumpido, así como las semanas de cuida
 
 Notas de vigencia:
 
-📝 Modificado por la Ley 4/2026, de 1 de octubre, con efectos desde el 23/10/2026. (BOE-A-2026-20528)
+- 📝 Modificado por la Ley 4/2026, de 1 de octubre, con efectos desde el 23/10/2026. (BOE-A-2026-20528)
 
 Se modifica por el art. 2.2 del Real Decreto-ley 42/2026, de 24 de noviembre. Ref. BOE-A-2026-24700 (BOE-A-2026-24700)
 
@@ -1167,12 +1051,10 @@ Se modifica el primer párrafo de la letra c) por la disposición final 38.3 de 
 
 Redactada la letra e) conforme a la corrección de errores publicada en BOE núm. 278, de 20 de noviembre de 2015. Ref. BOE-A-2015-12525 . (BOE-A-2015-12525)
 
-Elegir cuántas
-Hacer test Art. 49
-Art. 50
+### Artículo 50
 Vacaciones de los funcionarios públicos
-Título III. Derechos y deberes. Código de conducta de los empleados públicos · Artículos 14 a 54
-Capítulo V. Derecho a la jornada de trabajo, permisos y vacaciones · Artículos 47 a 51
+#### Título III. Derechos y deberes. Código de conducta de los empleados públicos · Artículos 14 a 54
+#### Capítulo V. Derecho a la jornada de trabajo, permisos y vacaciones · Artículos 47 a 51
 Los funcionarios públicos tendrán derecho a disfrutar, durante cada año natural, de unas vacaciones retribuidas de veintidós días hábiles, o de los días que correspondan proporcionalmente si el tiempo de servicio durante el año fue menor.
 A los efectos de lo previsto en el presente artículo, no se considerarán como días hábiles los sábados, sin perjuicio de las adaptaciones que se establezcan para los horarios especiales.
 
@@ -1182,30 +1064,24 @@ El período de vacaciones anuales retribuidas de los funcionarios públicos no p
 
 No obstante lo anterior, en los casos de conclusión de la relación de servicios de los funcionarios públicos por causas ajenas a la voluntad de estos, tendrán derecho a solicitar el abono de una compensación económica por las vacaciones devengadas y no disfrutadas; y en particular, en los casos de jubilación por incapacidad permanente o por fallecimiento, hasta un máximo de dieciocho meses.
 
-Elegir cuántas
-Hacer test Art. 50
-Art. 51
+### Artículo 51
 Jornada de trabajo, permisos y vacaciones del personal laboral
-Título III. Derechos y deberes. Código de conducta de los empleados públicos · Artículos 14 a 54
-Capítulo V. Derecho a la jornada de trabajo, permisos y vacaciones · Artículos 47 a 51
+#### Título III. Derechos y deberes. Código de conducta de los empleados públicos · Artículos 14 a 54
+#### Capítulo V. Derecho a la jornada de trabajo, permisos y vacaciones · Artículos 47 a 51
 Para el régimen de jornada de trabajo, permisos y vacaciones del personal laboral se estará a lo establecido en este capítulo y en la legislación laboral correspondiente.
 
-Elegir cuántas
-Hacer test Art. 51
-Art. 52
+### Artículo 52
 Deberes de los empleados públicos. Código de Conducta
-Título III. Derechos y deberes. Código de conducta de los empleados públicos · Artículos 14 a 54
-Capítulo VI. Deberes de los empleados públicos. Código de Conducta · Artículos 52 a 54
+#### Título III. Derechos y deberes. Código de conducta de los empleados públicos · Artículos 14 a 54
+#### Capítulo VI. Deberes de los empleados públicos. Código de Conducta · Artículos 52 a 54
 Los empleados públicos deberán desempeñar con diligencia las tareas que tengan asignadas y velar por los intereses generales con sujeción y observancia de la Constitución y del resto del ordenamiento jurídico, y deberán actuar con arreglo a los siguientes principios: objetividad, integridad, neutralidad, responsabilidad, imparcialidad, confidencialidad, dedicación al servicio público, transparencia, ejemplaridad, austeridad, accesibilidad, eficacia, honradez, promoción del entorno cultural y medioambiental, y respeto a la igualdad entre mujeres y hombres, que inspiran el Código de Conducta de los empleados públicos configurado por los principios éticos y de conducta regulados en los artículos siguientes.
 
 Los principios y reglas establecidos en este capítulo informarán la interpretación y aplicación del régimen disciplinario de los empleados públicos.
 
-Elegir cuántas
-Hacer test Art. 52
-Art. 53
+### Artículo 53
 Principios éticos
-Título III. Derechos y deberes. Código de conducta de los empleados públicos · Artículos 14 a 54
-Capítulo VI. Deberes de los empleados públicos. Código de Conducta · Artículos 52 a 54
+#### Título III. Derechos y deberes. Código de conducta de los empleados públicos · Artículos 14 a 54
+#### Capítulo VI. Deberes de los empleados públicos. Código de Conducta · Artículos 52 a 54
 Los empleados públicos respetarán la Constitución y el resto de normas que integran el ordenamiento jurídico.
 
 Su actuación perseguirá la satisfacción de los intereses generales de los ciudadanos y se fundamentará en consideraciones objetivas orientadas hacia la imparcialidad y el interés común, al margen de cualquier otro factor que exprese posiciones personales, familiares, corporativas, clientelares o cualesquiera otras que puedan colisionar con este principio.
@@ -1230,12 +1106,10 @@ Ejercerán sus atribuciones según el principio de dedicación al servicio públ
 
 Guardarán secreto de las materias clasificadas u otras cuya difusión esté prohibida legalmente, y mantendrán la debida discreción sobre aquellos asuntos que conozcan por razón de su cargo, sin que puedan hacer uso de la información obtenida para beneficio propio o de terceros, o en perjuicio del interés público.
 
-Elegir cuántas
-Hacer test Art. 53
-Art. 54
+### Artículo 54
 Principios de conducta
-Título III. Derechos y deberes. Código de conducta de los empleados públicos · Artículos 14 a 54
-Capítulo VI. Deberes de los empleados públicos. Código de Conducta · Artículos 52 a 54
+#### Título III. Derechos y deberes. Código de conducta de los empleados públicos · Artículos 14 a 54
+#### Capítulo VI. Deberes de los empleados públicos. Código de Conducta · Artículos 52 a 54
 Tratarán con atención y respeto a los ciudadanos, a sus superiores y a los restantes empleados públicos.
 
 El desempeño de las tareas correspondientes a su puesto de trabajo se realizará de forma diligente y cumpliendo la jornada y el horario establecidos.
@@ -1258,12 +1132,10 @@ Pondrán en conocimiento de sus superiores o de los órganos competentes las pro
 
 Garantizarán la atención al ciudadano en la lengua que lo solicite siempre que sea oficial en el territorio.
 
-Elegir cuántas
-Hacer test Art. 54
-Art. 55
+### Artículo 55
 Principios rectores
-Título IV. Adquisición y pérdida de la relación de servicio · Artículos 55 a 68
-Capítulo I. Acceso al empleo público y adquisición de la relación de servicio · Artículos 55 a 62
+#### Título IV. Adquisición y pérdida de la relación de servicio · Artículos 55 a 68
+#### Capítulo I. Acceso al empleo público y adquisición de la relación de servicio · Artículos 55 a 62
 Todos los ciudadanos tienen derecho al acceso al empleo público de acuerdo con los principios constitucionales de igualdad, mérito y capacidad, y de acuerdo con lo previsto en el presente Estatuto y en el resto del ordenamiento jurídico.
 
 Las Administraciones Públicas, entidades y organismos a que se refiere el artículo 2 del presente Estatuto seleccionarán a su personal funcionario y laboral mediante procedimientos en los que se garanticen los principios constitucionales antes expresados, así como los establecidos a continuación:
@@ -1280,12 +1152,10 @@ e) Adecuación entre el contenido de los procesos selectivos y las funciones o t
 
 f) Agilidad, sin perjuicio de la objetividad, en los procesos de selección.
 
-Elegir cuántas
-Hacer test Art. 55
-Art. 56
+### Artículo 56
 Requisitos generales
-Título IV. Adquisición y pérdida de la relación de servicio · Artículos 55 a 68
-Capítulo I. Acceso al empleo público y adquisición de la relación de servicio · Artículos 55 a 62
+#### Título IV. Adquisición y pérdida de la relación de servicio · Artículos 55 a 68
+#### Capítulo I. Acceso al empleo público y adquisición de la relación de servicio · Artículos 55 a 62
 Para poder participar en los procesos selectivos será necesario reunir los siguientes requisitos:
 a) Tener la nacionalidad española, sin perjuicio de lo dispuesto en el artículo siguiente.
 
@@ -1301,12 +1171,10 @@ Las Administraciones Públicas, en el ámbito de sus competencias, deberán prev
 
 Podrá exigirse el cumplimiento de otros requisitos específicos que guarden relación objetiva y proporcionada con las funciones asumidas y las tareas a desempeñar. En todo caso, habrán de establecerse de manera abstracta y general.
 
-Elegir cuántas
-Hacer test Art. 56
-Art. 57
+### Artículo 57
 Acceso al empleo público de nacionales de otros Estados
-Título IV. Adquisición y pérdida de la relación de servicio · Artículos 55 a 68
-Capítulo I. Acceso al empleo público y adquisición de la relación de servicio · Artículos 55 a 62
+#### Título IV. Adquisición y pérdida de la relación de servicio · Artículos 55 a 68
+#### Capítulo I. Acceso al empleo público y adquisición de la relación de servicio · Artículos 55 a 62
 Los nacionales de los Estados miembros de la Unión Europea podrán acceder, como personal funcionario, en igualdad de condiciones que los españoles a los empleos públicos, con excepción de aquellos que directa o indirectamente impliquen una participación en el ejercicio del poder público o en las funciones que tienen por objeto la salvaguardia de los intereses del Estado o de las Administraciones Públicas.
 A tal efecto, los órganos de gobierno de las Administraciones Públicas determinarán las agrupaciones de funcionarios contempladas en el artículo 76 a las que no puedan acceder los nacionales de otros Estados.
 
@@ -1318,42 +1186,34 @@ Los extranjeros a los que se refieren los apartados anteriores, así como los ex
 
 Sólo por ley de las Cortes Generales o de las asambleas legislativas de las comunidades autónomas podrá eximirse del requisito de la nacionalidad por razones de interés general para el acceso a la condición de personal funcionario.
 
-Elegir cuántas
-Hacer test Art. 57
-Art. 58
+### Artículo 58
 Acceso al empleo público de funcionarios españoles de Organismos Internacionales
-Título IV. Adquisición y pérdida de la relación de servicio · Artículos 55 a 68
-Capítulo I. Acceso al empleo público y adquisición de la relación de servicio · Artículos 55 a 62
+#### Título IV. Adquisición y pérdida de la relación de servicio · Artículos 55 a 68
+#### Capítulo I. Acceso al empleo público y adquisición de la relación de servicio · Artículos 55 a 62
 Las Administraciones Públicas establecerán los requisitos y condiciones para el acceso a las mismas de funcionarios de nacionalidad española de Organismos Internacionales, siempre que posean la titulación requerida y superen los correspondientes procesos selectivos. Podrán quedar exentos de la realización de aquellas pruebas que tengan por objeto acreditar conocimientos ya exigidos para el desempeño de su puesto en el organismo internacional correspondiente.
 
-Elegir cuántas
-Hacer test Art. 58
-Art. 59
+### Artículo 59
 Personas con discapacidad
-Título IV. Adquisición y pérdida de la relación de servicio · Artículos 55 a 68
-Capítulo I. Acceso al empleo público y adquisición de la relación de servicio · Artículos 55 a 62
+#### Título IV. Adquisición y pérdida de la relación de servicio · Artículos 55 a 68
+#### Capítulo I. Acceso al empleo público y adquisición de la relación de servicio · Artículos 55 a 62
 En las ofertas de empleo público se reservará un cupo no inferior al siete por ciento de las vacantes para ser cubiertas entre personas con discapacidad, considerando como tales las definidas en el apartado 2 del artículo 4 del texto refundido de la Ley General de derechos de las personas con discapacidad y de su inclusión social, aprobado por el Real Decreto Legislativo 1/2013, de 29 de noviembre, siempre que superen los procesos selectivos y acrediten su discapacidad y la compatibilidad con el desempeño de las tareas, de modo que progresivamente se alcance el dos por ciento de los efectivos totales en cada Administración Pública.
 La reserva del mínimo del siete por ciento se realizará de manera que, al menos, el dos por ciento de las plazas ofertadas lo sea para ser cubiertas por personas que acrediten discapacidad intelectual y el resto de las plazas ofertadas lo sea para personas que acrediten cualquier otro tipo de discapacidad.
 
 Cada Administración Pública adoptará las medidas precisas para establecer las adaptaciones y ajustes razonables de tiempos y medios en el proceso selectivo y, una vez superado dicho proceso, las adaptaciones en el puesto de trabajo a las necesidades de las personas con discapacidad.
-Elegir cuántas
-Hacer test Art. 59
-Art. 60
+### Artículo 60
 Órganos de selección
-Título IV. Adquisición y pérdida de la relación de servicio · Artículos 55 a 68
-Capítulo I. Acceso al empleo público y adquisición de la relación de servicio · Artículos 55 a 62
+#### Título IV. Adquisición y pérdida de la relación de servicio · Artículos 55 a 68
+#### Capítulo I. Acceso al empleo público y adquisición de la relación de servicio · Artículos 55 a 62
 Los órganos de selección serán colegiados y su composición deberá ajustarse a los principios de imparcialidad y profesionalidad de sus miembros, y se tenderá, asimismo, a la paridad entre mujer y hombre.
 
 El personal de elección o de designación política, los funcionarios interinos y el personal eventual no podrán formar parte de los órganos de selección.
 
 La pertenencia a los órganos de selección será siempre a título individual, no pudiendo ostentarse ésta en representación o por cuenta de nadie.
 
-Elegir cuántas
-Hacer test Art. 60
-Art. 61
+### Artículo 61
 Sistemas selectivos
-Título IV. Adquisición y pérdida de la relación de servicio · Artículos 55 a 68
-Capítulo I. Acceso al empleo público y adquisición de la relación de servicio · Artículos 55 a 62
+#### Título IV. Adquisición y pérdida de la relación de servicio · Artículos 55 a 68
+#### Capítulo I. Acceso al empleo público y adquisición de la relación de servicio · Artículos 55 a 62
 Los procesos selectivos tendrán carácter abierto y garantizarán la libre concurrencia, sin perjuicio de lo establecido para la promoción interna y de las medidas de discriminación positiva previstas en este Estatuto.
 Los órganos de selección velarán por el cumplimiento del principio de igualdad de oportunidades entre sexos.
 
@@ -1376,12 +1236,10 @@ Las Administraciones Públicas podrán negociar las formas de colaboración que 
 Los órganos de selección no podrán proponer el acceso a la condición de funcionario de un número superior de aprobados al de plazas convocadas, excepto cuando así lo prevea la propia convocatoria.
 No obstante lo anterior, siempre que los órganos de selección hayan propuesto el nombramiento de igual número de aspirantes que el de plazas convocadas, y con el fin de asegurar la cobertura de las mismas, cuando se produzcan renuncias de los aspirantes seleccionados, antes de su nombramiento o toma de posesión, el órgano convocante podrá requerir del órgano de selección relación complementaria de los aspirantes que sigan a los propuestos, para su posible nombramiento como funcionarios de carrera.
 
-Elegir cuántas
-Hacer test Art. 61
-Art. 62
+### Artículo 62
 Adquisición de la condición de funcionario de carrera
-Título IV. Adquisición y pérdida de la relación de servicio · Artículos 55 a 68
-Capítulo I. Acceso al empleo público y adquisición de la relación de servicio · Artículos 55 a 62
+#### Título IV. Adquisición y pérdida de la relación de servicio · Artículos 55 a 68
+#### Capítulo I. Acceso al empleo público y adquisición de la relación de servicio · Artículos 55 a 62
 La condición de funcionario de carrera se adquiere por el cumplimiento sucesivo de los siguientes requisitos:
 a) Superación del proceso selectivo.
 
@@ -1392,12 +1250,10 @@ c) Acto de acatamiento de la Constitución y, en su caso, del Estatuto de Autono
 d) Toma de posesión dentro del plazo que se establezca.
 
 A efectos de lo dispuesto en el apartado 1.b) anterior, no podrán ser funcionarios y quedarán sin efecto las actuaciones relativas a quienes no acrediten, una vez superado el proceso selectivo, que reúnen los requisitos y condiciones exigidos en la convocatoria.
-Elegir cuántas
-Hacer test Art. 62
-Art. 63
+### Artículo 63
 Causas de pérdida de la condición de funcionario de carrera
-Título IV. Adquisición y pérdida de la relación de servicio · Artículos 55 a 68
-Capítulo II. Pérdida de la relación de servicio · Artículos 63 a 68
+#### Título IV. Adquisición y pérdida de la relación de servicio · Artículos 55 a 68
+#### Capítulo II. Pérdida de la relación de servicio · Artículos 63 a 68
 Son causas de pérdida de la condición de funcionario de carrera:
 
 a) La renuncia a la condición de funcionario.
@@ -1410,42 +1266,34 @@ d) La sanción disciplinaria de separación del servicio que tuviere carácter f
 
 e) La pena principal o accesoria de inhabilitación absoluta o especial para cargo público que tuviere carácter firme.
 
-Elegir cuántas
-Hacer test Art. 63
-Art. 64
+### Artículo 64
 Renuncia
-Título IV. Adquisición y pérdida de la relación de servicio · Artículos 55 a 68
-Capítulo II. Pérdida de la relación de servicio · Artículos 63 a 68
+#### Título IV. Adquisición y pérdida de la relación de servicio · Artículos 55 a 68
+#### Capítulo II. Pérdida de la relación de servicio · Artículos 63 a 68
 La renuncia voluntaria a la condición de funcionario habrá de ser manifestada por escrito y será aceptada expresamente por la Administración, salvo lo dispuesto en el apartado siguiente.
 
 No podrá ser aceptada la renuncia cuando el funcionario esté sujeto a expediente disciplinario o haya sido dictado en su contra auto de procesamiento o de apertura de juicio oral por la comisión de algún delito.
 
 La renuncia a la condición de funcionario no inhabilita para ingresar de nuevo en la Administración Pública a través del procedimiento de selección establecido.
 
-Elegir cuántas
-Hacer test Art. 64
-Art. 65
+### Artículo 65
 Pérdida de la nacionalidad
-Título IV. Adquisición y pérdida de la relación de servicio · Artículos 55 a 68
-Capítulo II. Pérdida de la relación de servicio · Artículos 63 a 68
+#### Título IV. Adquisición y pérdida de la relación de servicio · Artículos 55 a 68
+#### Capítulo II. Pérdida de la relación de servicio · Artículos 63 a 68
 La pérdida de la nacionalidad española o la de cualquier otro Estado miembro de la Unión Europea o la de aquellos Estados a los que, en virtud de tratados internacionales celebrados por la Unión Europea y ratificados por España, les sea de aplicación la libre circulación de trabajadores, que haya sido tenida en cuenta para el nombramiento, determinará la pérdida de la condición de funcionario salvo que simultáneamente se adquiera la nacionalidad de alguno de dichos Estados.
 
-Elegir cuántas
-Hacer test Art. 65
-Art. 66
+### Artículo 66
 Pena principal o accesoria de inhabilitación absoluta o especial para cargo público
-Título IV. Adquisición y pérdida de la relación de servicio · Artículos 55 a 68
-Capítulo II. Pérdida de la relación de servicio · Artículos 63 a 68
+#### Título IV. Adquisición y pérdida de la relación de servicio · Artículos 55 a 68
+#### Capítulo II. Pérdida de la relación de servicio · Artículos 63 a 68
 La pena principal o accesoria de inhabilitación absoluta cuando hubiere adquirido firmeza la sentencia que la imponga produce la pérdida de la condición de funcionario respecto a todos los empleos o cargos que tuviere.
 
 La pena principal o accesoria de inhabilitación especial cuando hubiere adquirido firmeza la sentencia que la imponga produce la pérdida de la condición de funcionario respecto de aquellos empleos o cargos especificados en la sentencia.
 
-Elegir cuántas
-Hacer test Art. 66
-Art. 67
+### Artículo 67
 Jubilación
-Título IV. Adquisición y pérdida de la relación de servicio · Artículos 55 a 68
-Capítulo II. Pérdida de la relación de servicio · Artículos 63 a 68
+#### Título IV. Adquisición y pérdida de la relación de servicio · Artículos 55 a 68
+#### Capítulo II. Pérdida de la relación de servicio · Artículos 63 a 68
 La jubilación de los funcionarios podrá ser:
 a) Voluntaria, a solicitud del funcionario.
 
@@ -1462,22 +1310,18 @@ No obstante, en los términos de las leyes de Función Pública que se dicten en
 De lo dispuesto en los dos párrafos anteriores quedarán excluidos los funcionarios que tengan normas estatales específicas de jubilación.
 
 Con independencia de la edad legal de jubilación forzosa establecida en el apartado 3, la edad de la jubilación forzosa del personal funcionario incluido en el Régimen General de la Seguridad Social será, en todo caso, la que prevean las normas reguladoras de dicho régimen para el acceso a la pensión de jubilación en su modalidad contributiva sin coeficiente reductor por razón de la edad.
-Elegir cuántas
-Hacer test Art. 67
-Art. 68
+### Artículo 68
 Rehabilitación de la condición de funcionario
-Título IV. Adquisición y pérdida de la relación de servicio · Artículos 55 a 68
-Capítulo II. Pérdida de la relación de servicio · Artículos 63 a 68
+#### Título IV. Adquisición y pérdida de la relación de servicio · Artículos 55 a 68
+#### Capítulo II. Pérdida de la relación de servicio · Artículos 63 a 68
 En caso de extinción de la relación de servicios como consecuencia de pérdida de la nacionalidad o jubilación por incapacidad permanente para el servicio, el interesado, una vez desaparecida la causa objetiva que la motivó, podrá solicitar la rehabilitación de su condición de funcionario, que le será concedida.
 
 Los órganos de gobierno de las Administraciones Públicas podrán conceder, con carácter excepcional, la rehabilitación, a petición del interesado, de quien hubiera perdido la condición de funcionario por haber sido condenado a la pena principal o accesoria de inhabilitación, atendiendo a las circunstancias y entidad del delito cometido. Si transcurrido el plazo para dictar la resolución, no se hubiera producido de forma expresa, se entenderá desestimada la solicitud.
 
-Elegir cuántas
-Hacer test Art. 68
-Art. 69
+### Artículo 69
 Objetivos e instrumentos de la planificación
-Título V. Ordenación de la actividad profesional · Artículos 69 a 84
-Capítulo I. Planificación de recursos humanos · Artículos 69 a 71
+#### Título V. Ordenación de la actividad profesional · Artículos 69 a 84
+#### Capítulo I. Planificación de recursos humanos · Artículos 69 a 71
 La planificación de los recursos humanos en las Administraciones Públicas tendrá como objetivo contribuir a la consecución de la eficacia en la prestación de los servicios y de la eficiencia en la utilización de los recursos económicos disponibles mediante la dimensión adecuada de sus efectivos, su mejor distribución, formación, promoción profesional y movilidad.
 
 Las Administraciones Públicas podrán aprobar Planes para la ordenación de sus recursos humanos, que incluyan, entre otras, algunas de las siguientes medidas:
@@ -1493,24 +1337,20 @@ d) Medidas de promoción interna y de formación del personal y de movilidad for
 e) La previsión de la incorporación de recursos humanos a través de la Oferta de empleo público, de acuerdo con lo establecido en el artículo siguiente.
 
 Cada Administración Pública planificará sus recursos humanos de acuerdo con los sistemas que establezcan las normas que les sean de aplicación.
-Elegir cuántas
-Hacer test Art. 69
-Art. 70
+### Artículo 70
 Oferta de empleo público
-Título V. Ordenación de la actividad profesional · Artículos 69 a 84
-Capítulo I. Planificación de recursos humanos · Artículos 69 a 71
+#### Título V. Ordenación de la actividad profesional · Artículos 69 a 84
+#### Capítulo I. Planificación de recursos humanos · Artículos 69 a 71
 Las necesidades de recursos humanos, con asignación presupuestaria, que deban proveerse mediante la incorporación de personal de nuevo ingreso serán objeto de la Oferta de empleo público, o a través de otro instrumento similar de gestión de la provisión de las necesidades de personal, lo que comportará la obligación de convocar los correspondientes procesos selectivos para las plazas comprometidas y hasta un diez por cien adicional, fijando el plazo máximo para la convocatoria de los mismos. En todo caso, la ejecución de la oferta de empleo público o instrumento similar deberá desarrollarse dentro del plazo improrrogable de tres años.
 
 La Oferta de empleo público o instrumento similar, que se aprobará anualmente por los órganos de Gobierno de las Administraciones Públicas, deberá ser publicada en el Diario oficial correspondiente.
 
 La Oferta de empleo público o instrumento similar podrá contener medidas derivadas de la planificación de recursos humanos.
 
-Elegir cuántas
-Hacer test Art. 70
-Art. 71
+### Artículo 71
 Registros de personal y Gestión integrada de recursos humanos
-Título V. Ordenación de la actividad profesional · Artículos 69 a 84
-Capítulo I. Planificación de recursos humanos · Artículos 69 a 71
+#### Título V. Ordenación de la actividad profesional · Artículos 69 a 84
+#### Capítulo I. Planificación de recursos humanos · Artículos 69 a 71
 Cada Administración Pública constituirá un Registro en el que se inscribirán los datos relativos al personal contemplado en los artículos 2 y 5 del presente Estatuto y que tendrá en cuenta las peculiaridades de determinados colectivos.
 
 Los Registros podrán disponer también de la información agregada sobre los restantes recursos humanos de su respectivo sector público.
@@ -1521,52 +1361,42 @@ Las Administraciones Públicas impulsarán la gestión integrada de recursos hum
 
 Cuando las Entidades Locales no cuenten con la suficiente capacidad financiera o técnica, la Administración General del Estado y las Comunidades Autónomas cooperarán con aquéllas a los efectos contemplados en este artículo.
 
-Elegir cuántas
-Hacer test Art. 71
-Art. 72
+### Artículo 72
 Estructuración de los recursos humanos
-Título V. Ordenación de la actividad profesional · Artículos 69 a 84
-Capítulo II. Estructuración del empleo público · Artículos 72 a 77
+#### Título V. Ordenación de la actividad profesional · Artículos 69 a 84
+#### Capítulo II. Estructuración del empleo público · Artículos 72 a 77
 En el marco de sus competencias de autoorganización, las Administraciones Públicas estructuran sus recursos humanos de acuerdo con las normas que regulan la selección, la promoción profesional, la movilidad y la distribución de funciones y conforme a lo previsto en este capítulo.
 
-Elegir cuántas
-Hacer test Art. 72
-Art. 73
+### Artículo 73
 Desempeño y agrupación de puestos de trabajo
-Título V. Ordenación de la actividad profesional · Artículos 69 a 84
-Capítulo II. Estructuración del empleo público · Artículos 72 a 77
+#### Título V. Ordenación de la actividad profesional · Artículos 69 a 84
+#### Capítulo II. Estructuración del empleo público · Artículos 72 a 77
 Los empleados públicos tienen derecho al desempeño de un puesto de trabajo de acuerdo con el sistema de estructuración del empleo público que establezcan las leyes de desarrollo del presente Estatuto.
 
 Las Administraciones Públicas podrán asignar a su personal funciones, tareas o responsabilidades distintas a las correspondientes al puesto de trabajo que desempeñen siempre que resulten adecuadas a su clasificación, grado o categoría, cuando las necesidades del servicio lo justifiquen sin merma en las retribuciones.
 
 Los puestos de trabajo podrán agruparse en función de sus características para ordenar la selección, la formación y la movilidad.
 
-Elegir cuántas
-Hacer test Art. 73
-Art. 74
+### Artículo 74
 Ordenación de los puestos de trabajo
-Título V. Ordenación de la actividad profesional · Artículos 69 a 84
-Capítulo II. Estructuración del empleo público · Artículos 72 a 77
+#### Título V. Ordenación de la actividad profesional · Artículos 69 a 84
+#### Capítulo II. Estructuración del empleo público · Artículos 72 a 77
 Las Administraciones Públicas estructurarán su organización a través de relaciones de puestos de trabajo u otros instrumentos organizativos similares que comprenderán, al menos, la denominación de los puestos, los grupos de clasificación profesional, los cuerpos o escalas, en su caso, a que estén adscritos, los sistemas de provisión y las retribuciones complementarias. Dichos instrumentos serán públicos.
 
-Elegir cuántas
-Hacer test Art. 74
-Art. 75
+### Artículo 75
 Cuerpos y escalas
-Título V. Ordenación de la actividad profesional · Artículos 69 a 84
-Capítulo II. Estructuración del empleo público · Artículos 72 a 77
+#### Título V. Ordenación de la actividad profesional · Artículos 69 a 84
+#### Capítulo II. Estructuración del empleo público · Artículos 72 a 77
 Los funcionarios se agrupan en cuerpos, escalas, especialidades u otros sistemas que incorporen competencias, capacidades y conocimientos comunes acreditados a través de un proceso selectivo.
 
 Los cuerpos y escalas de funcionarios se crean, modifican y suprimen por ley de las Cortes Generales o de las asambleas legislativas de las comunidades autónomas.
 
 Cuando en esta ley se hace referencia a cuerpos y escalas se entenderá comprendida igualmente cualquier otra agrupación de funcionarios.
 
-Elegir cuántas
-Hacer test Art. 75
-Art. 76
+### Artículo 76
 Grupos de clasificación profesional del personal funcionario de carrera
-Título V. Ordenación de la actividad profesional · Artículos 69 a 84
-Capítulo II. Estructuración del empleo público · Artículos 72 a 77
+#### Título V. Ordenación de la actividad profesional · Artículos 69 a 84
+#### Capítulo II. Estructuración del empleo público · Artículos 72 a 77
 Los cuerpos y escalas se clasifican, de acuerdo con la titulación exigida para el acceso a los mismos, en los siguientes grupos:
 
 Grupo A: Dividido en dos Subgrupos, A1 y A2.
@@ -1583,33 +1413,28 @@ C1: Título de Bachiller o Técnico.
 
 C2: Título de Graduado en Educación Secundaria Obligatoria.
 
-Elegir cuántas
-Hacer test Art. 76
-Art. 77
+### Artículo 77
 Clasificación del personal laboral
-Título V. Ordenación de la actividad profesional · Artículos 69 a 84
-Capítulo II. Estructuración del empleo público · Artículos 72 a 77
+#### Título V. Ordenación de la actividad profesional · Artículos 69 a 84
+#### Capítulo II. Estructuración del empleo público · Artículos 72 a 77
 El personal laboral se clasificará de conformidad con la legislación laboral.
 
-Art. 78
+### Artículo 78
 Principios y procedimientos de provisión de puestos de trabajo del personal funcionario de carrera
 
-Cayó en examen
-· 1
-Título V. Ordenación de la actividad profesional · Artículos 69 a 84
-Capítulo III. Provisión de puestos de trabajo y movilidad · Artículos 78 a 84
+> **Examen:** relacionado con 1 preguntas oficiales.
+#### Título V. Ordenación de la actividad profesional · Artículos 69 a 84
+#### Capítulo III. Provisión de puestos de trabajo y movilidad · Artículos 78 a 84
 Las Administraciones Públicas proveerán los puestos de trabajo mediante procedimientos basados en los principios de igualdad, mérito, capacidad y publicidad.
 
 La provisión de puestos de trabajo en cada Administración Pública se llevará a cabo por los procedimientos de concurso y de libre designación con convocatoria pública.
 
 Las leyes de Función Pública que se dicten en desarrollo del presente Estatuto podrán establecer otros procedimientos de provisión en los supuestos de movilidad a que se refiere el artículo 81.2, permutas entre puestos de trabajo, movilidad por motivos de salud o rehabilitación del funcionario, reingreso al servicio activo, cese o remoción en los puestos de trabajo y supresión de los mismos.
 
-Elegir cuántas
-Hacer test Art. 78
-Art. 79
+### Artículo 79
 Concurso de provisión de los puestos de trabajo del personal funcionario de carrera
-Título V. Ordenación de la actividad profesional · Artículos 69 a 84
-Capítulo III. Provisión de puestos de trabajo y movilidad · Artículos 78 a 84
+#### Título V. Ordenación de la actividad profesional · Artículos 69 a 84
+#### Capítulo III. Provisión de puestos de trabajo y movilidad · Artículos 78 a 84
 El concurso, como procedimiento normal de provisión de puestos de trabajo, consistirá en la valoración de los méritos y capacidades y, en su caso, aptitudes de los candidatos por órganos colegiados de carácter técnico. La composición de estos órganos responderá al principio de profesionalidad y especialización de sus miembros y se adecuará al criterio de paridad entre mujer y hombre. Su funcionamiento se ajustará a las reglas de imparcialidad y objetividad.
 
 Las leyes de Función Pública que se dicten en desarrollo del presente Estatuto establecerán el plazo mínimo de ocupación de los puestos obtenidos por concurso para poder participar en otros concursos de provisión de puestos de trabajo.
@@ -1619,12 +1444,10 @@ En las convocatorias de concursos podrá establecerse una puntuación que, como 
 Para la acreditación de estos extremos, reglamentariamente se determinarán los órganos competentes para la emisión de los correspondientes informes. En todo caso, cuando se trate de garantizar la protección de las víctimas será preciso el informe del Ministerio del Interior.
 
 En el caso de supresión o remoción de los puestos obtenidos por concurso se deberá asignar un puesto de trabajo conforme al sistema de carrera profesional propio de cada Administración Pública y con las garantías inherentes de dicho sistema.
-Elegir cuántas
-Hacer test Art. 79
-Art. 80
+### Artículo 80
 Libre designación con convocatoria pública del personal funcionario de carrera
-Título V. Ordenación de la actividad profesional · Artículos 69 a 84
-Capítulo III. Provisión de puestos de trabajo y movilidad · Artículos 78 a 84
+#### Título V. Ordenación de la actividad profesional · Artículos 69 a 84
+#### Capítulo III. Provisión de puestos de trabajo y movilidad · Artículos 78 a 84
 La libre designación con convocatoria pública consiste en la apreciación discrecional por el órgano competente de la idoneidad de los candidatos en relación con los requisitos exigidos para el desempeño del puesto.
 
 Las leyes de Función Pública que se dicten en desarrollo del presente Estatuto establecerán los criterios para determinar los puestos que por su especial responsabilidad y confianza puedan cubrirse por el procedimiento de libre designación con convocatoria pública.
@@ -1633,24 +1456,20 @@ El órgano competente para el nombramiento podrá recabar la intervención de es
 
 Los titulares de los puestos de trabajo provistos por el procedimiento de libre designación con convocatoria pública podrán ser cesados discrecionalmente. En caso de cese, se les deberá asignar un puesto de trabajo conforme al sistema de carrera profesional propio de cada Administración Pública y con las garantías inherentes de dicho sistema.
 
-Elegir cuántas
-Hacer test Art. 80
-Art. 81
+### Artículo 81
 Movilidad del personal funcionario de carrera
-Título V. Ordenación de la actividad profesional · Artículos 69 a 84
-Capítulo III. Provisión de puestos de trabajo y movilidad · Artículos 78 a 84
+#### Título V. Ordenación de la actividad profesional · Artículos 69 a 84
+#### Capítulo III. Provisión de puestos de trabajo y movilidad · Artículos 78 a 84
 Cada Administración Pública, en el marco de la planificación general de sus recursos humanos, y sin perjuicio del derecho de los funcionarios a la movilidad podrá establecer reglas para la ordenación de la movilidad voluntaria de los funcionarios públicos cuando considere que existen sectores prioritarios de la actividad pública con necesidades específicas de efectivos.
 
 Las Administraciones Públicas, de manera motivada, podrán trasladar a sus funcionarios, por necesidades de servicio o funcionales, a unidades, departamentos u organismos públicos o entidades distintos a los de su destino, respetando sus retribuciones, condiciones esenciales de trabajo, modificando, en su caso, la adscripción de los puestos de trabajo de los que sean titulares. Cuando por motivos excepcionales los planes de ordenación de recursos impliquen cambio de lugar de residencia se dará prioridad a la voluntariedad de los traslados. Los funcionarios tendrán derecho a las indemnizaciones establecidas reglamentariamente para los traslados forzosos.
 
 En caso de urgente e inaplazable necesidad, los puestos de trabajo podrán proveerse con carácter provisional debiendo procederse a su convocatoria pública dentro del plazo que señalen las normas que sean de aplicación.
 
-Elegir cuántas
-Hacer test Art. 81
-Art. 82
+### Artículo 82
 Movilidad por razón de violencia de género, violencia sexual y violencia terrorista
-Título V. Ordenación de la actividad profesional · Artículos 69 a 84
-Capítulo III. Provisión de puestos de trabajo y movilidad · Artículos 78 a 84
+#### Título V. Ordenación de la actividad profesional · Artículos 69 a 84
+#### Capítulo III. Provisión de puestos de trabajo y movilidad · Artículos 78 a 84
 Las mujeres víctimas de violencia de género o de violencia sexual que se vean obligadas a abandonar el puesto de trabajo en la localidad donde venían prestando sus servicios, para hacer efectiva su protección o el derecho a la asistencia social integral, tendrán derecho al traslado a otro puesto de trabajo propio de su cuerpo, escala o categoría profesional, de análogas características, sin necesidad de que sea vacante de necesaria cobertura. Aun así, en tales supuestos la Administración pública competente, estará obligada a comunicarle las vacantes ubicadas en la misma localidad o en las localidades que la interesada expresamente solicite.
 Este traslado tendrá la consideración de traslado forzoso.
 
@@ -1663,20 +1482,16 @@ En todo caso este derecho podrá ser ejercitado en tanto resulte necesario para 
 
 En las actuaciones y procedimientos relacionados con la violencia terrorista se protegerá la intimidad de las víctimas, en especial, sus datos personales, los de sus descendientes y los de cualquier persona que esté bajo su guarda o custodia.
 
-Elegir cuántas
-Hacer test Art. 82
-Art. 83
+### Artículo 83
 Provisión de puestos y movilidad del personal laboral
-Título V. Ordenación de la actividad profesional · Artículos 69 a 84
-Capítulo III. Provisión de puestos de trabajo y movilidad · Artículos 78 a 84
+#### Título V. Ordenación de la actividad profesional · Artículos 69 a 84
+#### Capítulo III. Provisión de puestos de trabajo y movilidad · Artículos 78 a 84
 La provisión de puestos y movilidad del personal laboral se realizará de conformidad con lo que establezcan los convenios colectivos que sean de aplicación y, en su defecto por el sistema de provisión de puestos y movilidad del personal funcionario de carrera.
 
-Elegir cuántas
-Hacer test Art. 83
-Art. 84
+### Artículo 84
 La movilidad voluntaria entre Administraciones Públicas
-Título V. Ordenación de la actividad profesional · Artículos 69 a 84
-Capítulo III. Provisión de puestos de trabajo y movilidad · Artículos 78 a 84
+#### Título V. Ordenación de la actividad profesional · Artículos 69 a 84
+#### Capítulo III. Provisión de puestos de trabajo y movilidad · Artículos 78 a 84
 Con el fin de lograr un mejor aprovechamiento de los recursos humanos, que garantice la eficacia del servicio que se preste a los ciudadanos, la Administración General del Estado y las comunidades autónomas y las entidades locales establecerán medidas de movilidad interadministrativa, preferentemente mediante convenio de Conferencia Sectorial u otros instrumentos de colaboración.
 
 La Conferencia Sectorial de Administración Pública podrá aprobar los criterios generales a tener en cuenta para llevar a cabo las homologaciones necesarias para hacer posible la movilidad
@@ -1689,11 +1504,9 @@ Transcurrido el plazo citado sin que se hubiera acordado su adscripción a otro 
 
 De no solicitarse el reingreso al servicio activo en el plazo indicado será declarado de oficio en situación de excedencia voluntaria por interés particular, con efectos desde el día siguiente a que hubiesen cesado en el servicio activo en la Administración de destino.
 
-Elegir cuántas
-Hacer test Art. 84
-Art. 85
+### Artículo 85
 Situaciones administrativas de los funcionarios de carrera
-Título VI. Situaciones administrativas · Artículos 85 a 92
+#### Título VI. Situaciones administrativas · Artículos 85 a 92
 Los funcionarios de carrera se hallarán en alguna de las siguientes situaciones:
 a) Servicio activo.
 
@@ -1712,20 +1525,16 @@ b) Cuando los funcionarios accedan, bien por promoción interna o por otros sist
 
 Dicha regulación, según la situación administrativa de que se trate, podrá conllevar garantías de índole retributiva o imponer derechos u obligaciones en relación con el reingreso al servicio activo.
 
-Elegir cuántas
-Hacer test Art. 85
-Art. 86
+### Artículo 86
 Servicio activo
-Título VI. Situaciones administrativas · Artículos 85 a 92
+#### Título VI. Situaciones administrativas · Artículos 85 a 92
 Se hallarán en situación de servicio activo quienes, conforme a la normativa de función pública dictada en desarrollo del presente Estatuto, presten servicios en su condición de funcionarios públicos cualquiera que sea la Administración u organismo público o entidad en el que se encuentren destinados y no les corresponda quedar en otra situación.
 
 Los funcionarios de carrera en situación de servicio activo gozan de todos los derechos inherentes a su condición de funcionarios y quedan sujetos a los deberes y responsabilidades derivados de la misma. Se regirán por las normas de este Estatuto y por la normativa de función pública de la Administración Pública en que presten servicios.
 
-Elegir cuántas
-Hacer test Art. 86
-Art. 87
+### Artículo 87
 Servicios especiales
-Título VI. Situaciones administrativas · Artículos 85 a 92
+#### Título VI. Situaciones administrativas · Artículos 85 a 92
 Los funcionarios de carrera serán declarados en situación de servicios especiales:
 a) Cuando sean designados miembros del Gobierno o de los órganos de gobierno de las comunidades autónomas y ciudades de Ceuta y Melilla, miembros de las Instituciones de la Unión Europea o de las organizaciones internacionales, o sean nombrados altos cargos de las citadas Administraciones Públicas o Instituciones.
 
@@ -1757,11 +1566,9 @@ Quienes se encuentren en situación de servicios especiales tendrán derecho, al
 
 La declaración de esta situación procederá en todo caso, en los supuestos que se determinen en el presente Estatuto y en las leyes de Función Pública que se dicten en desarrollo del mismo.
 
-Elegir cuántas
-Hacer test Art. 87
-Art. 88
+### Artículo 88
 Servicio en otras Administraciones Públicas
-Título VI. Situaciones administrativas · Artículos 85 a 92
+#### Título VI. Situaciones administrativas · Artículos 85 a 92
 Los funcionarios de carrera que, en virtud de los procesos de transferencias o por los procedimientos de provisión de puestos de trabajo, obtengan destino en una Administración Pública distinta, serán declarados en la situación de servicio en otras Administraciones Públicas. Se mantendrán en esa situación en el caso de que por disposición legal de la Administración a la que acceden se integren como personal propio de ésta.
 
 Los funcionarios transferidos a las comunidades autónomas se integran plenamente en la organización de la Función Pública de las mismas, hallándose en la situación de servicio activo en la Función Pública de la comunidad autónoma en la que se integran.
@@ -1776,11 +1583,9 @@ Los funcionarios de carrera en la situación de servicio en otras Administracion
 
 Los funcionarios que reingresen al servicio activo en la Administración de origen, procedentes de la situación de servicio en otras Administraciones Públicas, obtendrán el reconocimiento profesional de los progresos alcanzados en el sistema de carrera profesional y sus efectos sobre la posición retributiva conforme al procedimiento previsto en los convenios de Conferencia Sectorial y demás instrumentos de colaboración que establecen medidas de movilidad interadministrativa, previstos en el artículo 84 del presente Estatuto. En defecto de tales convenios o instrumentos de colaboración, el reconocimiento se realizará por la Administración Pública en la que se produzca el reingreso.
 
-Elegir cuántas
-Hacer test Art. 88
-Art. 89
+### Artículo 89
 Excedencia
-Título VI. Situaciones administrativas · Artículos 85 a 92
+#### Título VI. Situaciones administrativas · Artículos 85 a 92
 La excedencia de los funcionarios de carrera podrá adoptar las siguientes modalidades:
 a) Excedencia voluntaria por interés particular.
 
@@ -1825,11 +1630,9 @@ Durante los dos primeros meses de esta excedencia la funcionaria tendrá derecho
 Los funcionarios que hayan sufrido daños físicos o psíquicos como consecuencia de la actividad terrorista, así como los amenazados en los términos del artículo 5 de la Ley 29/2011, de 22 de septiembre, de Reconocimiento y Protección Integral a las Víctimas del Terrorismo, previo reconocimiento del Ministerio del Interior o de sentencia judicial firme, tendrán derecho a disfrutar de un periodo de excedencia en las mismas condiciones que las víctimas de violencia de género o de violencia sexual.
 Dicha excedencia será autorizada y mantenida en el tiempo en tanto que resulte necesaria para la protección y asistencia social integral de la persona a la que se concede, ya sea por razón de las secuelas provocadas por la acción terrorista, ya sea por la amenaza a la que se encuentra sometida, en los términos previstos reglamentariamente.
 
-Elegir cuántas
-Hacer test Art. 89
-Art. 90
+### Artículo 90
 Suspensión de funciones
-Título VI. Situaciones administrativas · Artículos 85 a 92
+#### Título VI. Situaciones administrativas · Artículos 85 a 92
 El funcionario declarado en la situación de suspensión quedará privado durante el tiempo de permanencia en la misma del ejercicio de sus funciones y de todos los derechos inherentes a la condición. La suspensión determinará la pérdida del puesto de trabajo cuando exceda de seis meses.
 
 La suspensión firme se impondrá en virtud de sentencia dictada en causa criminal o en virtud de sanción disciplinaria. La suspensión firme por sanción disciplinaria no podrá exceder de seis años.
@@ -1838,27 +1641,21 @@ El funcionario declarado en la situación de suspensión de funciones no podrá 
 
 Podrá acordarse la suspensión de funciones con carácter provisional con ocasión de la tramitación de un procedimiento judicial o expediente disciplinario, en los términos establecidos en este Estatuto.
 
-Elegir cuántas
-Hacer test Art. 90
-Art. 91
+### Artículo 91
 Reingreso al servicio activo
-Título VI. Situaciones administrativas · Artículos 85 a 92
+#### Título VI. Situaciones administrativas · Artículos 85 a 92
 Reglamentariamente se regularán los plazos, procedimientos y condiciones, según las situaciones administrativas de procedencia, para solicitar el reingreso al servicio activo de los funcionarios de carrera, con respeto al derecho a la reserva del puesto de trabajo en los casos en que proceda conforme al presente Estatuto.
 
-Elegir cuántas
-Hacer test Art. 91
-Art. 92
+### Artículo 92
 Situaciones del personal laboral
-Título VI. Situaciones administrativas · Artículos 85 a 92
+#### Título VI. Situaciones administrativas · Artículos 85 a 92
 El personal laboral se regirá por el Estatuto de los Trabajadores y por los Convenios Colectivos que les sean de aplicación.
 
 Los convenios colectivos podrán determinar la aplicación de este capítulo al personal incluido en su ámbito de aplicación en lo que resulte compatible con el Estatuto de los Trabajadores.
 
-Elegir cuántas
-Hacer test Art. 92
-Art. 93
+### Artículo 93
 Responsabilidad disciplinaria
-Título VII. Régimen disciplinario · Artículos 93 a 98
+#### Título VII. Régimen disciplinario · Artículos 93 a 98
 Los funcionarios públicos y el personal laboral quedan sujetos al régimen disciplinario establecido en el presente título y en las normas que las leyes de Función Pública dicten en desarrollo de este Estatuto.
 
 Los funcionarios públicos o el personal laboral que indujeren a otros a la realización de actos o conductas constitutivos de falta disciplinaria incurrirán en la misma responsabilidad que éstos.
@@ -1867,11 +1664,9 @@ Igualmente, incurrirán en responsabilidad los funcionarios públicos o personal
 
 El régimen disciplinario del personal laboral se regirá, en lo no previsto en el presente título, por la legislación laboral.
 
-Elegir cuántas
-Hacer test Art. 93
-Art. 94
+### Artículo 94
 Ejercicio de la potestad disciplinaria
-Título VII. Régimen disciplinario · Artículos 93 a 98
+#### Título VII. Régimen disciplinario · Artículos 93 a 98
 Las Administraciones Públicas corregirán disciplinariamente las infracciones del personal a su servicio señalado en el artículo anterior cometidas en el ejercicio de sus funciones y cargos, sin perjuicio de la responsabilidad patrimonial o penal que pudiera derivarse de tales infracciones.
 
 La potestad disciplinaria se ejercerá de acuerdo con los siguientes principios:
@@ -1889,11 +1684,9 @@ e) Principio de presunción de inocencia.
 Cuando de la instrucción de un procedimiento disciplinario resulte la existencia de indicios fundados de criminalidad, se suspenderá su tramitación poniéndolo en conocimiento del Ministerio Fiscal.
 Los hechos declarados probados por resoluciones judiciales firmes vinculan a la Administración.
 
-Elegir cuántas
-Hacer test Art. 94
-Art. 95
+### Artículo 95
 Faltas disciplinarias
-Título VII. Régimen disciplinario · Artículos 93 a 98
+#### Título VII. Régimen disciplinario · Artículos 93 a 98
 Las faltas disciplinarias pueden ser muy graves, graves y leves.
 
 Son faltas muy graves:
@@ -1940,11 +1733,9 @@ b) La gravedad de los daños causados al interés público, patrimonio o bienes 
 c) El descrédito para la imagen pública de la Administración.
 
 Las leyes de Función Pública que se dicten en desarrollo del presente Estatuto determinarán el régimen aplicable a las faltas leves, atendiendo a las anteriores circunstancias.
-Elegir cuántas
-Hacer test Art. 95
-Art. 96
+### Artículo 96
 Sanciones
-Título VII. Régimen disciplinario · Artículos 93 a 98
+#### Título VII. Régimen disciplinario · Artículos 93 a 98
 Por razón de las faltas cometidas podrán imponerse las siguientes sanciones:
 a) Separación del servicio de los funcionarios, que en el caso de los funcionarios interinos comportará la revocación de su nombramiento, y que sólo podrá sancionar la comisión de faltas muy graves.
 
@@ -1964,22 +1755,18 @@ Procederá la readmisión del personal laboral fijo cuando sea declarado improce
 
 El alcance de cada sanción se establecerá teniendo en cuenta el grado de intencionalidad, descuido o negligencia que se revele en la conducta, el daño al interés público, la reiteración o reincidencia, así como el grado de participación.
 
-Elegir cuántas
-Hacer test Art. 96
-Art. 97
+### Artículo 97
 Prescripción de las faltas y sanciones
-Título VII. Régimen disciplinario · Artículos 93 a 98
+#### Título VII. Régimen disciplinario · Artículos 93 a 98
 Las infracciones muy graves prescribirán a los tres años, las graves a los dos años y las leves a los seis meses; las sanciones impuestas por faltas muy graves prescribirán a los tres años, las impuestas por faltas graves a los dos años y las impuestas por faltas leves al año.
 
 El plazo de prescripción de las faltas comenzará a contarse desde que se hubieran cometido, y desde el cese de su comisión cuando se trate de faltas continuadas.
 
 El de las sanciones, desde la firmeza de la resolución sancionadora.
 
-Elegir cuántas
-Hacer test Art. 97
-Art. 98
+### Artículo 98
 Procedimiento disciplinario y medidas provisionales
-Título VII. Régimen disciplinario · Artículos 93 a 98
+#### Título VII. Régimen disciplinario · Artículos 93 a 98
 No podrá imponerse sanción por la comisión de faltas muy graves o graves sino mediante el procedimiento previamente establecido.
 La imposición de sanciones por faltas leves se llevará a cabo por procedimiento sumario con audiencia al interesado.
 
@@ -1996,18 +1783,14 @@ El tiempo de permanencia en suspensión provisional será de abono para el cumpl
 
 Cuando la suspensión no sea declarada firme, el tiempo de duración de la misma se computará como de servicio activo, debiendo acordarse la inmediata reincorporación del funcionario a su puesto de trabajo, con reconocimiento de todos los derechos económicos y demás que procedan desde la fecha de suspensión.
 
-Elegir cuántas
-Hacer test Art. 98
-Art. 99
+### Artículo 99
 Relaciones de cooperación entre las Administraciones Públicas
-Título VIII. Cooperación entre las Administraciones Públicas · Artículos 99 a 100
+#### Título VIII. Cooperación entre las Administraciones Públicas · Artículos 99 a 100
 Las Administraciones Públicas actuarán y se relacionarán entre sí en las materias objeto de este Estatuto de acuerdo con los principios de cooperación y colaboración, respetando, en todo caso, el ejercicio legítimo por las otras Administraciones de sus competencias.
 
-Elegir cuántas
-Hacer test Art. 99
-Art. 100
+### Artículo 100
 Órganos de cooperación
-Título VIII. Cooperación entre las Administraciones Públicas · Artículos 99 a 100
+#### Título VIII. Cooperación entre las Administraciones Públicas · Artículos 99 a 100
 La Conferencia Sectorial de Administración Pública, como órgano de cooperación en materia de administración pública de la Administración General del Estado, de las Administraciones de las comunidades autónomas, de las ciudades de Ceuta y Melilla, y de la Administración Local, cuyos representantes serán designados por la Federación Española de Municipios y Provincias, como asociación de entidades locales de ámbito estatal con mayor implantación, sin perjuicio de la competencia de otras Conferencias Sectoriales u órganos equivalentes, atenderá en su funcionamiento y organización a lo establecido en la vigente legislación sobre régimen jurídico de las Administraciones Públicas.
 
 Se crea la Comisión de Coordinación del Empleo Público como órgano técnico y de trabajo dependiente de la Conferencia Sectorial de Administración Pública. En esta Comisión se hará efectiva la coordinación de la política de personal entre la Administración General del Estado, las Administraciones de las comunidades autónomas y de las ciudades de Ceuta y Melilla, y las entidades locales y en concreto le corresponde:
@@ -2022,8 +1805,6 @@ Componen la Comisión de Coordinación del Empleo Público los titulares de aque
 
 La Comisión de Coordinación del Empleo Público elaborará sus propias normas de organización y funcionamiento.
 
-Elegir cuántas
-Hacer test Art. 100
 Art. DAunica
 Remisiones normativas
 Las referencias efectuadas en otras disposiciones a las normas que se integran en el texto refundido que se aprueba, se entenderán efectuadas a los preceptos correspondientes de este último.
@@ -2032,8 +1813,6 @@ Art. DA1
 Ámbito específico de aplicación
 Los principios contenidos en los artículos 52, 53, 54, 55 y 59 serán de aplicación en las entidades del sector público estatal, autonómico y local, que no estén incluidas en el artículo 2 del presente Estatuto y que estén definidas así en su normativa específica.
 
-Elegir cuántas
-Hacer test Art. DA1
 Art. DA2
 Aplicación de las disposiciones de este Estatuto a las Instituciones Forales
 El presente Estatuto se aplicará a la Comunidad Foral de Navarra en los términos establecidos en el artículo 149.1.18.ª y disposición adicional primera de la Constitución, y en la Ley Orgánica 13/1982, de 10 de agosto, de Reintegración y Amejoramiento del Régimen Foral de Navarra.
@@ -2042,8 +1821,6 @@ En el ámbito de la Comunidad Autónoma del País Vasco el presente Estatuto se 
 
 Redactado el apartado 2 conforme a la corrección de errores publicada en BOE núm. 278, de 20 de noviembre de 2015. Ref. BOE-A-2015-12525.
 
-Elegir cuántas
-Hacer test Art. DA2
 Art. DA3
 Funcionarios públicos propios de las ciudades de Ceuta y Melilla
 Los funcionarios públicos propios de las administraciones de las ciudades de Ceuta y Melilla se rigen por lo dispuesto en este Estatuto, por las normas de carácter reglamentario que en su desarrollo puedan aprobar sus Asambleas en el marco de sus estatutos respectivos, por las normas que en su desarrollo pueda dictar el Estado y por la Ley de Función Pública de la Administración General del Estado.
@@ -2059,14 +1836,10 @@ c) La regulación del procedimiento de provisión de puestos directivos así com
 d) La determinación de las faltas y sanciones disciplinarias leves.
 
 Los funcionarios transferidos se regirán por la Ley de Función Pública de la Administración General del Estado y sus normas de desarrollo. No obstante, podrán integrarse como funcionarios propios de la ciudad a la que hayan sido transferidos quedando en la situación administrativa de servicio en otras administraciones públicas.
-Elegir cuántas
-Hacer test Art. DA3
 Art. DA4
 Aplicación de este Estatuto a las autoridades administrativas independientes de ámbito estatal
 Lo establecido en el presente Estatuto se aplicará a las autoridades administrativas independientes del ámbito estatal, Entidades de Derecho Público reguladas en los artículos 109 y 110 de la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público, en la forma prevista en sus leyes de creación.
 
-Elegir cuántas
-Hacer test Art. DA4
 Art. DA5
 Jubilación de los funcionarios
 El Gobierno presentará en el Congreso de los Diputados un estudio sobre los distintos regímenes de acceso a la jubilación de los funcionarios que contenga, entre otros aspectos, recomendaciones para asegurar la no discriminación entre colectivos con características similares y la conveniencia de ampliar la posibilidad de acceder a la jubilación anticipada de determinados colectivos.
@@ -2077,8 +1850,6 @@ Además de los Grupos clasificatorios establecidos en el artículo 76 del presen
 
 Los funcionarios que pertenezcan a estas agrupaciones cuando reúnan la titulación exigida podrán promocionar de acuerdo con lo establecido en el artículo 18 de este Estatuto.
 
-Elegir cuántas
-Hacer test Art. DA6
 Art. DA7
 Planes de igualdad
 Las Administraciones Públicas están obligadas a respetar la igualdad de trato y de oportunidades en el ámbito laboral y, con esta finalidad, deberán adoptar medidas dirigidas a evitar cualquier tipo de discriminación laboral entre mujeres y hombres.
@@ -2090,20 +1861,14 @@ El Plan establecerá los objetivos a alcanzar en materia de promoción de la igu
 En el plazo de 3 meses se creará un Registro de Planes de Igualdad, adscrito al departamento con competencias en materia de función pública, al que deberán remitir las distintas Administraciones públicas sus planes de igualdad, así como sus protocolos que permitan proteger a las víctimas de acoso sexual y por razón de sexo, para un mejor conocimiento, seguimiento y trasparencia de las medidas a adoptar por todas las Administraciones Públicas en esta materia.
 Se modifica por la disposición final 24.3 de la Ley 31/2022, de 23 de diciembre. Ref. BOE-A-2022-22128#df-24
 
-Elegir cuántas
-Hacer test Art. DA7
 Art. DA8
 Disposición adicional octava.
 Los funcionarios de carrera tendrán garantizados los derechos económicos alcanzados o reconocidos en el marco de los sistemas de carrera profesional establecidos por las leyes de cada Administración Pública.
 
-Elegir cuántas
-Hacer test Art. DA8
 Art. DA9
 Disposición adicional novena.
 La carrera profesional de los funcionarios de carrera se iniciará en el grado, nivel, categoría, escalón y otros conceptos análogos correspondientes a la plaza inicialmente asignada al funcionario tras la superación del correspondiente proceso selectivo, que tendrán la consideración de mínimos. A partir de aquellos, se producirán los ascensos que procedan según la modalidad de carrera aplicable en cada ámbito.
 
-Elegir cuántas
-Hacer test Art. DA9
 Art. DA10
 Ámbito de aplicación del artículo 87.3
 Al personal contemplado en el artículo 4 de este Estatuto que sea declarado en servicios especiales o en situación administrativa análoga, se le aplicarán los derechos establecidos en el artículo 87.3 del presente Estatuto en la medida en que dicha aplicación resulte compatible con lo establecido en su legislación específica.
@@ -2122,8 +1887,6 @@ Su régimen de Seguridad Social será el que les corresponda como militares de c
 
 Cuando se produzca el cese, remoción o supresión del puesto de trabajo de la Administración civil que vinieran desempeñando, deberán reincorporarse a la Administración militar en la situación que les corresponda, sin que les sean de aplicación los criterios existentes en estos supuestos para el personal funcionario civil.
 
-Elegir cuántas
-Hacer test Art. DA11
 Art. DA12
 Mesas de negociación en ámbitos específicos
 Para la negociación de las condiciones de trabajo del personal funcionario o estatutario de sus respectivos ámbitos, se constituirán las siguientes Mesas de Negociación:
@@ -2134,34 +1897,24 @@ b) Del personal de la Administración de Justicia, para las cuestiones que deban
 c) Del personal estatutario de los servicios de Salud, para las cuestiones que deban ser objeto de negociación comprendidas en el ámbito competencial del Ministerio de Sanidad, Servicios Sociales e Igualdad y que asumirá las competencias y funciones previstas en el artículo 11.4 del Estatuto Marco del personal estatutario de los servicios de salud. Mesa que se denominará «Ámbito de Negociación».
 
 Además de la representación de la Administración General del Estado, constituirán estas Mesas de Negociación, las organizaciones sindicales a las que se refiere el párrafo segundo del artículo 33.1 de este Estatuto, cuya representación se distribuirá en función de los resultados obtenidos en las elecciones a los órganos de representación propios del personal en el ámbito específico de la negociación que en cada caso corresponda, considerados a nivel estatal.
-Elegir cuántas
-Hacer test Art. DA12
 Art. DA13
 Permiso por asuntos particulares por antigüedad
 Las Administraciones Públicas podrán establecer hasta dos días adicionales de permiso por asuntos particulares al cumplir el sexto trienio, incrementándose, como máximo, en un día adicional por cada trienio cumplido a partir del octavo.
 
-Elegir cuántas
-Hacer test Art. DA13
 Art. DA14
 Días adicionales de vacaciones por antigüedad
 Cada Administración Pública podrá establecer hasta un máximo de cuatro días adicionales de vacaciones en función del tiempo de servicios prestados por los funcionarios públicos.
 
-Elegir cuántas
-Hacer test Art. DA14
 Art. DA15
 Registro de Órganos de Representación del Personal
 Las Administraciones Públicas dispondrán de un Registro de Órganos de Representación del Personal al servicio de las mismas y de sus organismos, agencias, universidades y entidades dependientes en el que serán objeto de inscripción o anotación, al menos, los actos adoptados en su ámbito que afecten a la creación, modificación o supresión de órganos de representación del personal funcionario, estatutario o laboral, la creación modificación o supresión de secciones sindicales, los miembros de dichos órganos y delegados sindicales. Así mismo, serán objeto de anotación los créditos horarios, sus cesiones y liberaciones sindicales que deriven de la aplicación de normas o pactos que afecten a la obligación o al régimen de asistencia al trabajo. La creación de dichos registros se ajustará la normativa vigente en materia de protección de datos de carácter personal.
 
-Elegir cuántas
-Hacer test Art. DA15
 Art. DA16
 Permiso retribuido para las funcionarias en estado de gestación
 Cada Administración Pública, en su ámbito, podrá establecer a las funcionarias en estado de gestación, un permiso retribuido, a partir del día primero de la semana 37 de embarazo, hasta la fecha del parto.
 
 En el supuesto de gestación múltiple, este permiso podrá iniciarse el primer día de la semana 35 de embarazo, hasta la fecha de parto.
 
-Elegir cuántas
-Hacer test Art. DA16
 Art. DA17
 Medidas dirigidas al control de la temporalidad en el empleo público
 Las Administraciones Públicas serán responsables del cumplimiento de las previsiones contenidas en la presente norma y, en especial, velarán por evitar cualquier tipo de irregularidad en la contratación laboral temporal y los nombramientos de personal funcionario interino.
@@ -2189,16 +1942,12 @@ Se añade por el art. 1.3 del Real Decreto-ley 14/2021, de 6 de julio. Ref. BOE-
 
 Téngase en cuenta, en cuanto a los efectos, lo establecido en la disposición transitoria segunda del citado Real Decreto-ley.
 
-Elegir cuántas
-Hacer test Art. DA17
 Art. DT1
 Garantía de derechos retributivos
 El desarrollo del presente Estatuto no podrá comportar para el personal incluido en su ámbito de aplicación, la disminución de la cuantía de los derechos económicos y otros complementos retributivos inherentes al sistema de carrera vigente para los mismos en el momento de su entrada en vigor, cualquiera que sea la situación administrativa en que se encuentren.
 
 Si el personal incluido en el ámbito de aplicación del presente Estatuto no se encontrase en la situación de servicio activo, se le reconocerán los derechos económicos y complementos retributivos a los que se refiere el apartado anterior a partir del momento en el que se produzca su reingreso al servicio activo.
 
-Elegir cuántas
-Hacer test Art. DT1
 Art. DT2
 Personal laboral fijo que desempeña funciones o puestos clasificados como propios de personal funcionario
 El personal laboral fijo que a la entrada en vigor de la Ley 7/2007, de 12 de abril, estuviere desempeñando funciones de personal funcionario, o pasare a desempeñarlos en virtud de pruebas de selección o promoción convocadas antes de dicha fecha, podrá seguir desempeñándolos.
@@ -2207,8 +1956,6 @@ Asimismo, podrá participar en los procesos selectivos de promoción interna con
 
 Redactada conforme a la corrección de errores publicada en BOE núm. 278, de 20 de noviembre de 2015. Ref. BOE-A-2015-12525.
 
-Elegir cuántas
-Hacer test Art. DT2
 Art. DT3
 Entrada en vigor de la nueva clasificación profesional
 Hasta tanto no se generalice la implantación de los nuevos títulos universitarios a que se refiere el artículo 76, para el acceso a la función pública seguirán siendo válidos los títulos universitarios oficiales vigentes a la entrada en vigor de este Estatuto.
@@ -2228,8 +1975,6 @@ Grupo E: Agrupaciones Profesionales a que hace referencia la disposición adicio
 Los funcionarios del Subgrupo C1 que reúnan la titulación exigida podrán promocionar al Grupo A sin necesidad de pasar por el nuevo Grupo B, de acuerdo con lo establecido en el artículo 18 de este Estatuto.
 Redactado el apartado 2 conforme a la corrección de errores publicada en BOE núm. 278, de 20 de noviembre de 2015. Ref. BOE-A-2015-12525.
 
-Elegir cuántas
-Hacer test Art. DT3
 Art. DT4
 Consolidación de empleo temporal
 Las Administraciones Públicas podrán efectuar convocatorias de consolidación de empleo a puestos o plazas de carácter estructural correspondientes a sus distintos cuerpos, escalas o categorías, que estén dotados presupuestariamente y se encuentren desempeñados interina o temporalmente con anterioridad a 1 de enero de 2005.
@@ -2240,14 +1985,10 @@ El contenido de las pruebas guardará relación con los procedimientos, tareas y
 
 Los procesos selectivos se desarrollarán conforme a lo dispuesto en los apartados 1 y 3 del artículo 61 del presente Estatuto.
 
-Elegir cuántas
-Hacer test Art. DT4
 Art. DT5
 Procedimiento Electoral General
 En tanto se determine el procedimiento electoral general previsto en el artículo 39 del presente Estatuto, se mantendrán con carácter de normativa básica los siguientes artículos de la Ley 9/1987, de 12 de junio, de órganos de representación, determinación de las condiciones de trabajo y participación del personal al servicio de las Administraciones Públicas: 13.2, 13.3, 13.4, 13.5, 13.6, 15, 16, 17, 18, 19, 20, 21, 25, 26, 27, 28 y 29.
 
-Elegir cuántas
-Hacer test Art. DT5
 Art. DT6
 Duración del permiso de paternidad por el nacimiento, acogimiento o adopción de un hijo para el personal funcionario hasta la entrada en vigor de la Ley 9/2009, de 6 de octubre
 Sin perjuicio de lo indicado en el artículo 49, letra c), la duración del permiso de paternidad para el personal funcionario seguirá siendo de quince días hasta que no se produzca la entrada en vigor del artículo 2 de la Ley 9/2009, de 6 de octubre.
@@ -2260,8 +2001,6 @@ Art. DT8
 Aplicación del artículo 84.3
 De acuerdo con lo previsto en la disposición final cuarta, las previsiones contenidas en el artículo 84.3 en relación con la forma de proceder en los supuestos de cese en puesto de libre designación, resultarán de aplicación en las Administraciones Públicas en las que se hayan aprobado la correspondiente ley de desarrollo.
 
-Elegir cuántas
-Hacer test Art. DT8
 Art. DT9
 Aplicación progresiva del permiso del progenitor diferente de la madre biológica para empleados públicos según lo previsto en el Real Decreto-ley 6/2019, de 1 de marzo, de medidas urgentes para garantía de la igualdad de trato y de oportunidades entre mujeres y hombres en el empleo y la ocupación
 La duración del permiso del progenitor diferente de la madre biológica por nacimiento, guarda con fines de adopción, acogimiento, o adopción al que se refiere el apartado c) del artículo 49 de la presente norma, en la redacción dada por el Real Decreto-ley 6/2019, de 1 de marzo, de medidas urgentes para garantía de la igualdad de trato y de oportunidades entre mujeres y hombres en el empleo y la ocupación, se incrementará de forma progresiva, de tal forma que:
@@ -2274,8 +2013,6 @@ c) Finalmente en 2021, la duración del permiso será de dieciséis semanas; las
 
 Se añade por el art. 3.4 del Real Decreto-ley 6/2019, de 1 de marzo. Ref. BOE-A-2019-3244#a3
 
-Elegir cuántas
-Hacer test Art. DT9
 Art. DDunica
 Disposición derogatoria única.
 Quedan derogadas con el alcance establecido en el apartado 2 de la disposición final cuarta, las siguientes disposiciones:
@@ -2332,20 +2069,14 @@ No obstante, la entrada en vigor de la duración prevista para el permiso de pat
 
 Por último, la entrada en vigor, tanto del apartado 2 del artículo 50 como de la disposición adicional decimosexta del texto refundido, se producirá el 1 de enero de 2016.
 
-Elegir cuántas
-Hacer test Art. DFunica
 Art. DF1
 Habilitación competencial
 Las disposiciones de este Estatuto se dictan al amparo del artículo 149.1.18.ª de la Constitución, constituyendo aquellas bases del régimen estatutario de los funcionarios; al amparo del artículo 149.1.7.ª de la Constitución, por lo que se refiere a la legislación laboral, y al amparo del artículo 149.1.13.ª de la Constitución, bases y coordinación de la planificación general de la actividad económica.
 
-Elegir cuántas
-Hacer test Art. DF1
 Art. DF2
 Disposición final segunda.
 Las previsiones de esta ley son de aplicación a todas las comunidades autónomas respetando en todo caso las posiciones singulares en materia de sistema institucional y las competencias exclusivas y compartidas en materia de función pública y de autoorganización que les atribuyen los respectivos Estatutos de Autonomía, en el marco de la Constitución.
 
-Elegir cuántas
-Hacer test Art. DF2
 Art. DF3
 Modificación de la Ley 53/1984, de 26 de diciembre, de incompatibilidades del personal al servicio de las Administraciones Públicas
 Se modifica el apartado 1 del artículo 16, que queda redactado de la siguiente forma:
@@ -2358,23 +2089,10 @@ Lo establecido en los capítulos II y III del título III, excepto el artículo 
 La disposición final tercera del presente Estatuto producirá efectos en cada Administración Pública a partir de la entrada en vigor del capítulo III del título III con la aprobación de las leyes de Función Pública de las Administraciones Públicas que se dicten en desarrollo de este Estatuto. Hasta que se hagan efectivos esos supuestos la autorización o denegación de compatibilidades continuará rigiéndose por la actual normativa.
 
 Hasta que se dicten las leyes de Función Pública y las normas reglamentarias de desarrollo se mantendrán en vigor en cada Administración Pública las normas vigentes sobre ordenación, planificación y gestión de recursos humanos en tanto no se opongan a lo establecido en este Estatuto.
-Elegir cuántas
-Hacer test Art. DF4
 
 Agenda 2030
 Agenda 2030 para el Desarrollo Sostenible (2015)
 
-19 artículos
-1 artículo cayó en examen
-Escuchar
-
-Configurar
-🔊 Aprovecha el transporte, conducción, gimnasio, paseos, deporte y rutinas diarias para escuchar las leyes — todo suma
-
-AA
-Hacer test de Agenda 2030 →
-🔧 Elegir qué artículos entran
-Art. 0
 Estructura de la Agenda 2030
 ESTRUCTURA DE LA AGENDA 2030:
 
@@ -2500,9 +2218,7 @@ ANTECEDENTES DE LA AGENDA 2030:
 
 Los Objetivos de Desarrollo Sostenible (ODS) son herederos de los Objetivos de Desarrollo del Milenio (ODM), que estuvieron vigentes entre 2000 y 2015. Los ODM fueron aprobados en la Cumbre del Milenio de la ONU en septiembre de 2000 y establecian 8 objetivos a alcanzar antes de 2015. La Agenda 2030 amplio este marco con 17 ODS y 169 metas, con enfoque universal (no solo para paises en desarrollo).
 
-Elegir cuántas
-Hacer test Art. 0
-Art. 00
+### Artículo 00
 Información general de la Agenda 2030
 La Agenda 2030 para el Desarrollo Sostenible está integrada por 17 objetivos de desarrollo sostenible y 169 metas.
 
@@ -2544,13 +2260,10 @@ Alianzas para lograr los objetivos
 
 IMPORTANTE: NO existe ningún Objetivo de Desarrollo Sostenible denominado "Transparencia y Accesibilidad".
 
-Elegir cuántas
-Hacer test Art. 00
-Art. 1
+### Artículo 1
 ODS 1: Fin de la pobreza
 
-Cayó en examen
-· 1
+> **Examen:** relacionado con 1 preguntas oficiales.
 Objetivo 1. Poner fin a la pobreza en todas sus formas y en todo el mundo
 
 1.1 De aquí a 2030, erradicar para todas las personas y en todo el mundo la pobreza extrema (actualmente se considera que sufren pobreza extrema las personas que viven con menos de 1,25 dólares de los Estados Unidos al día)
@@ -2567,9 +2280,7 @@ Objetivo 1. Poner fin a la pobreza en todas sus formas y en todo el mundo
 
 1.b Crear marcos normativos sólidos en los planos nacional, regional e internacional, sobre la base de estrategias de desarrollo en favor de los pobres que tengan en cuenta las cuestiones de género, a fin de apoyar la inversión acelerada en medidas para erradicar la pobreza
 
-Elegir cuántas
-Hacer test Art. 1
-Art. 2
+### Artículo 2
 ODS 2: Hambre cero
 Objetivo 2. Poner fin al hambre, lograr la seguridad alimentaria y la mejora de la nutrición y promover la agricultura sostenible
 
@@ -2589,9 +2300,7 @@ Objetivo 2. Poner fin al hambre, lograr la seguridad alimentaria y la mejora de 
 
 2.c Adoptar medidas para asegurar el buen funcionamiento de los mercados de productos básicos alimentarios y sus derivados y facilitar el acceso oportuno a la información sobre los mercados, incluso sobre las reservas de alimentos, a fin de ayudar a limitar la extrema volatilidad de los precios de los alimentos
 
-Elegir cuántas
-Hacer test Art. 2
-Art. 3
+### Artículo 3
 ODS 3: Salud y bienestar
 Objetivo 3. Garantizar una vida sana y promover el bienestar de todos a todas las edades
 
@@ -2619,9 +2328,7 @@ Objetivo 3. Garantizar una vida sana y promover el bienestar de todos a todas la
 
 3.c Aumentar considerablemente la financiación de la salud y la contratación, el perfeccionamiento, la capacitación y la retención del personal sanitario en los países en desarrollo, especialmente en los países menos adelantados y los pequeños Estados insulares en desarrollo 3.d Reforzar la capacidad de todos los países, en particular los países en desarrollo, en materia de alerta temprana, reducción de riesgos y gestión de los riesgos para la salud nacional y mundial
 
-Elegir cuántas
-Hacer test Art. 3
-Art. 4
+### Artículo 4
 ODS 4: Educación de calidad
 Objetivo 4. Garantizar una educación inclusiva y equitativa de calidad y promover oportunidades de aprendizaje permanente para todos
 
@@ -2645,9 +2352,7 @@ Objetivo 4. Garantizar una educación inclusiva y equitativa de calidad y promov
 
 4.c De aquí a 2030, aumentar considerablemente la oferta de docentes calificados, incluso mediante la cooperación internacional para la formación de docentes en los países en desarrollo, especialmente los países menos adelantados y los pequeños Estados insulares en desarrollo
 
-Elegir cuántas
-Hacer test Art. 4
-Art. 5
+### Artículo 5
 ODS 5: Igualdad de género
 Objetivo 5. Lograr la igualdad de género y empoderar a todas las mujeres y las niñas
 
@@ -2669,9 +2374,7 @@ Objetivo 5. Lograr la igualdad de género y empoderar a todas las mujeres y las 
 
 5.c Aprobar y fortalecer políticas acertadas y leyes aplicables para promover la igualdad de género y el empoderamiento de todas las mujeres y las niñas a todos los niveles
 
-Elegir cuántas
-Hacer test Art. 5
-Art. 6
+### Artículo 6
 ODS 6: Agua limpia y saneamiento
 Objetivo 6. Garantizar la disponibilidad y la gestión sostenible del agua y el saneamiento para todos
 
@@ -2691,9 +2394,7 @@ Objetivo 6. Garantizar la disponibilidad y la gestión sostenible del agua y el 
 
 6.b Apoyar y fortalecer la participación de las comunidades locales en la mejora de la gestión del agua y el saneamiento
 
-Elegir cuántas
-Hacer test Art. 6
-Art. 7
+### Artículo 7
 ODS 7: Energía asequible y no contaminante
 Objetivo 7. Garantizar el acceso a una energía asequible, fiable, sostenible y moderna para todos
 
@@ -2707,9 +2408,7 @@ Objetivo 7. Garantizar el acceso a una energía asequible, fiable, sostenible y 
 
 7.b De aquí a 2030, ampliar la infraestructura y mejorar la tecnología para prestar servicios energéticos modernos y sostenibles para todos en los países en desarrollo, en particular los países menos adelantados, los pequeños Estados insulares en desarrollo y los países en desarrollo sin litoral, en consonancia con sus respectivos programas de apoyo
 
-Elegir cuántas
-Hacer test Art. 7
-Art. 8
+### Artículo 8
 ODS 8: Trabajo decente y crecimiento económico
 Objetivo 8. Promover el crecimiento económico sostenido, inclusivo y sostenible, el empleo pleno y productivo y el trabajo decente para todos
 
@@ -2737,9 +2436,7 @@ Objetivo 8. Promover el crecimiento económico sostenido, inclusivo y sostenible
 
 8.b De aquí a 2020, desarrollar y poner en marcha una estrategia mundial para el empleo de los jóvenes y aplicar el Pacto Mundial para el Empleo de la Organización Internacional del Trabajo
 
-Elegir cuántas
-Hacer test Art. 8
-Art. 9
+### Artículo 9
 ODS 9: Industria, innovación e infraestructura
 Objetivo 9. Construir infraestructuras resilientes, promover la industrialización inclusiva y sostenible y fomentar la innovación
 
@@ -2759,9 +2456,7 @@ Objetivo 9. Construir infraestructuras resilientes, promover la industrializaci�
 
 9.c Aumentar significativamente el acceso a la tecnología de la información y las comunicaciones y esforzarse por proporcionar acceso universal y asequible a Internet en los países menos adelantados de aquí a 2020
 
-Elegir cuántas
-Hacer test Art. 9
-Art. 10
+### Artículo 10
 ODS 10: Reducción de las desigualdades
 Objetivo 10. Reducir la desigualdad en los países y entre ellos
 
@@ -2785,9 +2480,7 @@ Objetivo 10. Reducir la desigualdad en los países y entre ellos
 
 10.c De aquí a 2030, reducir a menos del 3% los costos de transacción de las remesas de los migrantes y eliminar los corredores de remesas con un costo superior al 5%
 
-Elegir cuántas
-Hacer test Art. 10
-Art. 11
+### Artículo 11
 ODS 11: Ciudades y comunidades sostenibles
 Objetivo 11. Lograr que las ciudades y los asentamientos humanos sean inclusivos, seguros, resilientes y sostenibles
 
@@ -2811,9 +2504,7 @@ Objetivo 11. Lograr que las ciudades y los asentamientos humanos sean inclusivos
 
 11.c Proporcionar apoyo a los países menos adelantados, incluso mediante asistencia financiera y técnica, para que puedan construir edificios sostenibles y resilientes utilizando materiales locales
 
-Elegir cuántas
-Hacer test Art. 11
-Art. 12
+### Artículo 12
 ODS 12: Producción y consumo responsables
 Objetivo 12. Garantizar modalidades de consumo y producción sostenibles
 
@@ -2839,9 +2530,7 @@ Objetivo 12. Garantizar modalidades de consumo y producción sostenibles
 
 12.c Racionalizar los subsidios ineficientes a los combustibles fósiles que fomentan el consumo antieconómico eliminando las distorsiones del mercado, de acuerdo con las circunstancias nacionales, incluso mediante la reestructuración de los sistemas tributarios y la eliminación gradual de los subsidios perjudiciales, cuando existan, para reflejar su impacto ambiental, teniendo plenamente en cuenta las necesidades y condiciones específicas de los países en desarrollo y minimizando los posibles efectos adversos en su desarrollo, de manera que se proteja a los pobres y a las comunidades afectadas
 
-Elegir cuántas
-Hacer test Art. 12
-Art. 13
+### Artículo 13
 ODS 13: Acción por el clima
 Objetivo 13. Adoptar medidas urgentes para combatir el cambio climático y sus efectos*
 
@@ -2856,9 +2545,7 @@ Objetivo 13. Adoptar medidas urgentes para combatir el cambio climático y sus e
 13.b Promover mecanismos para aumentar la capacidad para la planificación y gestión eficaces en relación con el cambio climático en los países menos adelantados y los pequeños Estados insulares en desarrollo, haciendo particular hincapié en las mujeres, los jóvenes y las comunidades locales y marginadas
 
 Reconociendo que la Convención Marco de las Naciones Unidas sobre el Cambio Climático es el principal foro intergubernamental internacional para negociar la respuesta mundial al cambio climático.
-Elegir cuántas
-Hacer test Art. 13
-Art. 14
+### Artículo 14
 ODS 14: Vida submarina
 Objetivo 14. Conservar y utilizar sosteniblemente los océanos, los mares y los recursos marinos para el desarrollo sostenible
 
@@ -2883,9 +2570,7 @@ Objetivo 14. Conservar y utilizar sosteniblemente los océanos, los mares y los 
 14.c Mejorar la conservación y el uso sostenible de los océanos y sus recursos aplicando el derecho internacional reflejado en la Convención de las Naciones Unidas sobre el Derecho del Mar, que constituye el marco jurídico para la conservación y la utilización sostenible de los océanos y sus recursos, como se recuerda en el párrafo 158 del documento “El futuro que queremos”
 
 Teniendo en cuenta las negociaciones en curso de la Organización Mundial del Comercio, el Programa de Doha para el Desarrollo y el mandato de la Declaración Ministerial de Hong Kong.
-Elegir cuántas
-Hacer test Art. 14
-Art. 15
+### Artículo 15
 ODS 15: Vida de ecosistemas terrestres
 Objetivo 15. Proteger, restablecer y promover el uso sostenible de los ecosistemas terrestres, gestionar sosteniblemente los bosques, luchar contra la desertificación, detener e invertir la degradación de las tierras y detener la pérdida de biodiversidad
 
@@ -2913,9 +2598,7 @@ Objetivo 15. Proteger, restablecer y promover el uso sostenible de los ecosistem
 
 15.c Aumentar el apoyo mundial a la lucha contra la caza furtiva y el tráfico de especies protegidas, incluso aumentando la capacidad de las comunidades locales para perseguir oportunidades de subsistencia sostenibles
 
-Elegir cuántas
-Hacer test Art. 15
-Art. 16
+### Artículo 16
 ODS 16: Paz, justicia e instituciones sólidas
 Objetivo 16. Promover sociedades pacíficas e inclusivas para el desarrollo sostenible, facilitar el acceso a la justicia para todos y construir a todos los niveles instituciones eficaces e inclusivas que rindan cuentas
 
@@ -2943,9 +2626,7 @@ Objetivo 16. Promover sociedades pacíficas e inclusivas para el desarrollo sost
 
 16.b Promover y aplicar leyes y políticas no discriminatorias en favor del desarrollo sostenible
 
-Elegir cuántas
-Hacer test Art. 16
-Art. 17
+### Artículo 17
 ODS 17: Alianzas para lograr los objetivos
 Objetivo 17. Fortalecer los medios de implementación y revitalizar la Alianza Mundial para el Desarrollo Sostenible
 
@@ -3003,35 +2684,19 @@ Datos, vigilancia y rendición de cuentas
 
 17.19 De aquí a 2030, aprovechar las iniciativas existentes para elaborar indicadores que permitan medir los progresos en materia de desarrollo sostenible y complementen el producto interno bruto, y apoyar la creación de capacidad estadística en los países en desarrollo
 
-Elegir cuántas
-Hacer test Art. 17
+## Ley 19/2013
+## Ley 19/2013 de Transparencia, Acceso a la Información Pública y Buen Gobierno (2013)
 
-Ley 19/2013
-Ley 19/2013 de Transparencia, Acceso a la Información Pública y Buen Gobierno (2013)
-
-41 artículos
-2 artículos cayeron en examen
-Escuchar
-
-Configurar
-🔊 Aprovecha el transporte, conducción, gimnasio, paseos, deporte y rutinas diarias para escuchar las leyes — todo suma
-
-AA
-Hacer test de Ley 19/2013 →
-🔧 Elegir qué artículos entran
-Art. 1
+### Artículo 1
 Objeto
-Título Preliminar. Disposiciones generales · Artículo 1
-Título Preliminar
-Esta Ley tiene por objeto ampliar y reforzar la transparencia de la actividad pública, regular y garantizar el derecho de acceso a la información relativa a aquella actividad y establecer las obligaciones de buen gobierno que deben cumplir los responsables públicos así como las consecuencias derivadas de su incumplimiento.
+#### Título Preliminar. Disposiciones generales · Artículo 1
+#### Título Preliminar
 
-Elegir cuántas
-Hacer test Art. 1
-Art. 2
+### Artículo 2
 Ámbito subjetivo de aplicación
-Título I. Transparencia de la actividad pública · Artículos 2 a 24
-Capítulo I. Ámbito subjetivo de aplicación · Artículos 2 a 4
-Título I, Capítulo I
+#### Título I. Transparencia de la actividad pública · Artículos 2 a 24
+#### Capítulo I. Ámbito subjetivo de aplicación · Artículos 2 a 4
+#### Título I, Capítulo I
 Las disposiciones de este título se aplicarán a:
 a) La Administración General del Estado, las Administraciones de las Comunidades Autónomas y de las Ciudades de Ceuta y Melilla y las entidades que integran la Administración Local.
 
@@ -3052,34 +2717,28 @@ h) Las fundaciones del sector público previstas en la legislación en materia d
 i) Las asociaciones constituidas por las Administraciones, organismos y entidades previstos en este artículo. Se incluyen los órganos de cooperación previstos en el artículo 5 de la Ley 30/1992, de 26 de noviembre, de Régimen Jurídico de las Administraciones Públicas y del Procedimiento Administrativo Común, en la medida en que, por su peculiar naturaleza y por carecer de una estructura administrativa propia, le resulten aplicables las disposiciones de este título. En estos casos, el cumplimiento de las obligaciones derivadas de la presente Ley serán llevadas a cabo por la Administración que ostente la Secretaría del órgano de cooperación.
 
 A los efectos de lo previsto en este título, se entiende por Administraciones Públicas los organismos y entidades incluidos en las letras a) a d) del apartado anterior.
-Elegir cuántas
-Hacer test Art. 2
-Art. 3
+### Artículo 3
 Otros sujetos obligados
-Título I. Transparencia de la actividad pública · Artículos 2 a 24
-Capítulo I. Ámbito subjetivo de aplicación · Artículos 2 a 4
-Título I, Capítulo I
+#### Título I. Transparencia de la actividad pública · Artículos 2 a 24
+#### Capítulo I. Ámbito subjetivo de aplicación · Artículos 2 a 4
+#### Título I, Capítulo I
 Las disposiciones del capítulo II de este título serán también aplicables a:
 
 a) Los partidos políticos, organizaciones sindicales y organizaciones empresariales.
 
 b) Las entidades privadas que perciban durante el período de un año ayudas o subvenciones públicas en una cuantía superior a 100.000 euros o cuando al menos el 40 % del total de sus ingresos anuales tengan carácter de ayuda o subvención pública, siempre que alcancen como mínimo la cantidad de 5.000 euros.
 
-Elegir cuántas
-Hacer test Art. 3
-Art. 4
+### Artículo 4
 Obligación de suministrar información
-Título I. Transparencia de la actividad pública · Artículos 2 a 24
-Capítulo I. Ámbito subjetivo de aplicación · Artículos 2 a 4
+#### Título I. Transparencia de la actividad pública · Artículos 2 a 24
+#### Capítulo I. Ámbito subjetivo de aplicación · Artículos 2 a 4
 Las personas físicas y jurídicas distintas de las referidas en los artículos anteriores que presten servicios públicos o ejerzan potestades administrativas estarán obligadas a suministrar a la Administración, organismo o entidad de las previstas en el artículo 2.1 a la que se encuentren vinculadas, previo requerimiento, toda la información necesaria para el cumplimiento por aquéllos de las obligaciones previstas en este título. Esta obligación se extenderá a los adjudicatarios de contratos del sector público en los términos previstos en el respectivo contrato.
 
-Elegir cuántas
-Hacer test Art. 4
-Art. 5
+### Artículo 5
 Principios generales
-Título I. Transparencia de la actividad pública · Artículos 2 a 24
-Capítulo II. Publicidad activa · Artículos 5 a 11
-Título I, Capítulo II
+#### Título I. Transparencia de la actividad pública · Artículos 2 a 24
+#### Capítulo II. Publicidad activa · Artículos 5 a 11
+#### Título I, Capítulo II
 Los sujetos enumerados en el artículo 2.1 publicarán de forma periódica y actualizada la información cuyo conocimiento sea relevante para garantizar la transparencia de su actividad relacionada con el funcionamiento y control de la actuación pública.
 
 Las obligaciones de transparencia contenidas en este capítulo se entienden sin perjuicio de la aplicación de la normativa autonómica correspondiente o de otras disposiciones específicas que prevean un régimen más amplio en materia de publicidad.
@@ -3091,32 +2750,26 @@ La información sujeta a las obligaciones de transparencia será publicada en la
 Cuando se trate de entidades sin ánimo de lucro que persigan exclusivamente fines de interés social o cultural y cuyo presupuesto sea inferior a 50.000 euros, el cumplimiento de las obligaciones derivadas de esta Ley podrá realizarse utilizando los medios electrónicos puestos a su disposición por la Administración Pública de la que provenga la mayor parte de las ayudas o subvenciones públicas percibidas.
 
 Toda la información será comprensible, de acceso fácil y gratuito y estará a disposición de las personas con discapacidad en una modalidad suministrada por medios o en formatos adecuados de manera que resulten accesibles y comprensibles, conforme al principio de accesibilidad universal y diseño para todos.
-Elegir cuántas
-Hacer test Art. 5
-Art. 6
+### Artículo 6
 Información institucional, organizativa y de planificación
-Título I. Transparencia de la actividad pública · Artículos 2 a 24
-Capítulo II. Publicidad activa · Artículos 5 a 11
+#### Título I. Transparencia de la actividad pública · Artículos 2 a 24
+#### Capítulo II. Publicidad activa · Artículos 5 a 11
 Los sujetos comprendidos en el ámbito de aplicación de este título publicarán información relativa a las funciones que desarrollan, la normativa que les sea de aplicación así como a su estructura organizativa. A estos efectos, incluirán un organigrama actualizado que identifique a los responsables de los diferentes órganos y su perfil y trayectoria profesional.
 
 Las Administraciones Públicas publicarán los planes y programas anuales y plurianuales en los que se fijen objetivos concretos, así como las actividades, medios y tiempo previsto para su consecución. Su grado de cumplimiento y resultados deberán ser objeto de evaluación y publicación periódica junto con los indicadores de medida y valoración, en la forma en que se determine por cada Administración competente.
 
 En el ámbito de la Administración General del Estado corresponde a las inspecciones generales de servicios la evaluación del cumplimiento de estos planes y programas.
 
-Elegir cuántas
-Hacer test Art. 6
 Art. 6bis
 Registro de actividades de tratamiento
-Título I. Transparencia de la actividad pública · Artículos 2 a 24
-Capítulo II. Publicidad activa · Artículos 5 a 11
+#### Título I. Transparencia de la actividad pública · Artículos 2 a 24
+#### Capítulo II. Publicidad activa · Artículos 5 a 11
 Los sujetos enumerados en el artículo 77.1 de la Ley Orgánica de Protección de Datos Personales y Garantía de los Derechos Digitales, publicarán su inventario de actividades de tratamiento en aplicación del artículo 31 de la citada Ley Orgánica.
 
-Elegir cuántas
-Hacer test Art. 6bis
-Art. 7
+### Artículo 7
 Información de relevancia jurídica
-Título I. Transparencia de la actividad pública · Artículos 2 a 24
-Capítulo II. Publicidad activa · Artículos 5 a 11
+#### Título I. Transparencia de la actividad pública · Artículos 2 a 24
+#### Capítulo II. Publicidad activa · Artículos 5 a 11
 Las Administraciones Públicas, en el ámbito de sus competencias, publicarán:
 
 a) Las directrices, instrucciones, acuerdos, circulares o respuestas a consultas planteadas por los particulares u otros órganos en la medida en que supongan una interpretación del Derecho o tengan efectos jurídicos.
@@ -3129,12 +2782,10 @@ d) Las memorias e informes que conformen los expedientes de elaboración de los 
 
 e) Los documentos que, conforme a la legislación sectorial vigente, deban ser sometidos a un período de información pública durante su tramitación.
 
-Elegir cuántas
-Hacer test Art. 7
-Art. 8
+### Artículo 8
 Información económica, presupuestaria y estadística
-Título I. Transparencia de la actividad pública · Artículos 2 a 24
-Capítulo II. Publicidad activa · Artículos 5 a 11
+#### Título I. Transparencia de la actividad pública · Artículos 2 a 24
+#### Capítulo II. Publicidad activa · Artículos 5 a 11
 Teniendo en cuenta las competencias legislativas de las Comunidades Autónomas, los sujetos incluidos en el ámbito de aplicación de este título deberán hacer pública, como mínimo, la información relativa a los actos de gestión administrativa con repercusión económica o presupuestaria que se indican a continuación:
 a) Todos los contratos, con indicación del objeto, duración, el importe de la licitación y de adjudicación, el procedimiento utilizado para su celebración, los instrumentos a través de los que, en su caso, se ha publicitado, el número de licitadores participantes en el procedimiento y la identidad del adjudicatario, así como las modificaciones del contrato. Igualmente serán objeto de publicación las decisiones de desistimiento y renuncia de los contratos. La publicación de la información relativa a los contratos menores podrá realizarse trimestralmente.
 
@@ -3162,36 +2813,30 @@ Los sujetos mencionados en el artículo 3 deberán publicar la información a la
 
 Las Administraciones Públicas publicarán la relación de los bienes inmuebles que sean de su propiedad o sobre los que ostenten algún derecho real.
 
-Elegir cuántas
-Hacer test Art. 8
-Art. 9
+### Artículo 9
 Control
-Título I. Transparencia de la actividad pública · Artículos 2 a 24
-Capítulo II. Publicidad activa · Artículos 5 a 11
+#### Título I. Transparencia de la actividad pública · Artículos 2 a 24
+#### Capítulo II. Publicidad activa · Artículos 5 a 11
 El cumplimiento por la Administración General del Estado de las obligaciones contenidas en este capítulo será objeto de control por parte del Consejo de Transparencia y Buen Gobierno.
 
 En ejercicio de la competencia prevista en el apartado anterior, el Consejo de Transparencia y Buen Gobierno, de acuerdo con el procedimiento que se prevea reglamentariamente, podrá dictar resoluciones en las que se establezcan las medidas que sea necesario adoptar para el cese del incumplimiento y el inicio de las actuaciones disciplinarias que procedan.
 
 El incumplimiento reiterado de las obligaciones de publicidad activa reguladas en este capítulo tendrá la consideración de infracción grave a los efectos de aplicación a sus responsables del régimen disciplinario previsto en la correspondiente normativa reguladora.
 
-Elegir cuántas
-Hacer test Art. 9
-Art. 10
+### Artículo 10
 Portal de la Transparencia
-Título I. Transparencia de la actividad pública · Artículos 2 a 24
-Capítulo II. Publicidad activa · Artículos 5 a 11
+#### Título I. Transparencia de la actividad pública · Artículos 2 a 24
+#### Capítulo II. Publicidad activa · Artículos 5 a 11
 La Administración General del Estado desarrollará un Portal de la Transparencia, dependiente del Ministerio de la Presidencia, que facilitará el acceso de los ciudadanos a toda la información a la que se refieren los artículos anteriores relativa a su ámbito de actuación.
 
 El Portal de la Transparencia incluirá, en los términos que se establezcan reglamentariamente, la información de la Administración General del Estado, cuyo acceso se solicite con mayor frecuencia.
 
 La Administración General del Estado, las Administraciones de las Comunidades Autónomas y de las Ciudades de Ceuta y Melilla y las entidades que integran la Administración Local podrán adoptar otras medidas complementarias y de colaboración para el cumplimiento de las obligaciones de transparencia recogidas en este capítulo.
 
-Elegir cuántas
-Hacer test Art. 10
-Art. 11
+### Artículo 11
 Principios técnicos
-Título I. Transparencia de la actividad pública · Artículos 2 a 24
-Capítulo II. Publicidad activa · Artículos 5 a 11
+#### Título I. Transparencia de la actividad pública · Artículos 2 a 24
+#### Capítulo II. Publicidad activa · Artículos 5 a 11
 El Portal de la Transparencia contendrá información publicada de acuerdo con las prescripciones técnicas que se establezcan reglamentariamente que deberán adecuarse a los siguientes principios:
 
 a) Accesibilidad: se proporcionará información estructurada sobre los documentos y recursos de información con vistas a facilitar la identificación y búsqueda de la información.
@@ -3200,35 +2845,29 @@ b) Interoperabilidad: la información publicada será conforme al Esquema Nacion
 
 c) Reutilización: se fomentará que la información sea publicada en formatos que permita su reutilización, de acuerdo con lo previsto en la Ley 37/2007, de 16 de noviembre, sobre reutilización de la información del sector público y en su normativa de desarrollo.
 
-Elegir cuántas
-Hacer test Art. 11
-Art. 12
+### Artículo 12
 Derecho de acceso a la información pública
-Título I. Transparencia de la actividad pública · Artículos 2 a 24
-Capítulo III. Derecho de acceso a la información pública · Artículos 12 a 24
-Título I, Capítulo III
+#### Título I. Transparencia de la actividad pública · Artículos 2 a 24
+#### Capítulo III. Derecho de acceso a la información pública · Artículos 12 a 24
+#### Título I, Capítulo III
 Todas las personas tienen derecho a acceder a la información pública, en los términos previstos en el artículo 105.b) de la Constitución Española, desarrollados por esta Ley.
 
 Asimismo, y en el ámbito de sus respectivas competencias, será de aplicación la correspondiente normativa autonómica.
 
-Elegir cuántas
-Hacer test Art. 12
-Art. 13
+### Artículo 13
 Información pública
-Título I. Transparencia de la actividad pública · Artículos 2 a 24
-Capítulo III. Derecho de acceso a la información pública · Artículos 12 a 24
-Título I, Capítulo III
+#### Título I. Transparencia de la actividad pública · Artículos 2 a 24
+#### Capítulo III. Derecho de acceso a la información pública · Artículos 12 a 24
+#### Título I, Capítulo III
 Artículo 13. Información pública
 
 Se entiende por información pública los contenidos o documentos, cualquiera que sea su formato o soporte, que obren en poder de alguno de los sujetos incluidos en el ámbito de aplicación de este título y que hayan sido elaborados o adquiridos en el ejercicio de sus funciones.
 
-Elegir cuántas
-Hacer test Art. 13
-Art. 14
+### Artículo 14
 Límites al derecho de acceso
-Título I. Transparencia de la actividad pública · Artículos 2 a 24
-Capítulo III. Derecho de acceso a la información pública · Artículos 12 a 24
-Título I, Capítulo III
+#### Título I. Transparencia de la actividad pública · Artículos 2 a 24
+#### Capítulo III. Derecho de acceso a la información pública · Artículos 12 a 24
+#### Título I, Capítulo III
 El derecho de acceso podrá ser limitado cuando acceder a la información suponga un perjuicio para:
 a) La seguridad nacional.
 
@@ -3258,12 +2897,10 @@ La aplicación de los límites será justificada y proporcionada a su objeto y f
 
 Las resoluciones que de conformidad con lo previsto en la sección 2.ª se dicten en aplicación de este artículo serán objeto de publicidad previa disociación de los datos de carácter personal que contuvieran y sin perjuicio de lo dispuesto en el apartado 3 del artículo 20, una vez hayan sido notificadas a los interesados.
 
-Elegir cuántas
-Hacer test Art. 14
-Art. 15
+### Artículo 15
 Protección de datos personales
-Título I. Transparencia de la actividad pública · Artículos 2 a 24
-Capítulo III. Derecho de acceso a la información pública · Artículos 12 a 24
+#### Título I. Transparencia de la actividad pública · Artículos 2 a 24
+#### Capítulo III. Derecho de acceso a la información pública · Artículos 12 a 24
 Si la información solicitada contuviera datos personales que revelen la ideología, afiliación sindical, religión o creencias, el acceso únicamente se podrá autorizar en caso de que se contase con el consentimiento expreso y por escrito del afectado, a menos que dicho afectado hubiese hecho manifiestamente públicos los datos con anterioridad a que se solicitase el acceso.
 Si la información incluyese datos personales que hagan referencia al origen racial, a la salud o a la vida sexual, incluyese datos genéticos o biométricos o contuviera datos relativos a la comisión de infracciones penales o administrativas que no conllevasen la amonestación pública al infractor, el acceso solo se podrá autorizar en caso de que se cuente con el consentimiento expreso del afectado o si aquel estuviera amparado por una norma con rango de ley.
 
@@ -3285,23 +2922,18 @@ No será aplicable lo establecido en los apartados anteriores si el acceso se ef
 
 La normativa de protección de datos personales será de aplicación al tratamiento posterior de los obtenidos a través del ejercicio del derecho de acceso.
 
-Elegir cuántas
-Hacer test Art. 15
-Art. 16
+### Artículo 16
 Acceso parcial
-Título I. Transparencia de la actividad pública · Artículos 2 a 24
-Capítulo III. Derecho de acceso a la información pública · Artículos 12 a 24
+#### Título I. Transparencia de la actividad pública · Artículos 2 a 24
+#### Capítulo III. Derecho de acceso a la información pública · Artículos 12 a 24
 En los casos en que la aplicación de alguno de los límites previstos en el artículo 14 no afecte a la totalidad de la información, se concederá el acceso parcial previa omisión de la información afectada por el límite salvo que de ello resulte una información distorsionada o que carezca de sentido. En este caso, deberá indicarse al solicitante que parte de la información ha sido omitida.
 
-Elegir cuántas
-Hacer test Art. 16
-Art. 17
+### Artículo 17
 Solicitud de acceso a la información
 
-Cayó en examen
-· 1
-Título I. Transparencia de la actividad pública · Artículos 2 a 24
-Capítulo III. Derecho de acceso a la información pública · Artículos 12 a 24
+> **Examen:** relacionado con 1 preguntas oficiales.
+#### Título I. Transparencia de la actividad pública · Artículos 2 a 24
+#### Capítulo III. Derecho de acceso a la información pública · Artículos 12 a 24
 El procedimiento para el ejercicio del derecho de acceso se iniciará con la presentación de la correspondiente solicitud, que deberá dirigirse al titular del órgano administrativo o entidad que posea la información. Cuando se trate de información en posesión de personas físicas o jurídicas que presten servicios públicos o ejerzan potestades administrativas, la solicitud se dirigirá a la Administración, organismo o entidad de las previstas en el artículo 2.1 a las que se encuentren vinculadas.
 
 La solicitud podrá presentarse por cualquier medio que permita tener constancia de:
@@ -3318,12 +2950,10 @@ El solicitante no está obligado a motivar su solicitud de acceso a la informaci
 
 Los solicitantes de información podrán dirigirse a las Administraciones Públicas en cualquiera de las lenguas cooficiales del Estado en el territorio en el que radique la Administración en cuestión.
 
-Elegir cuántas
-Hacer test Art. 17
-Art. 18
+### Artículo 18
 Causas de inadmisión
-Título I. Transparencia de la actividad pública · Artículos 2 a 24
-Capítulo III. Derecho de acceso a la información pública · Artículos 12 a 24
+#### Título I. Transparencia de la actividad pública · Artículos 2 a 24
+#### Capítulo III. Derecho de acceso a la información pública · Artículos 12 a 24
 Se inadmitirán a trámite, mediante resolución motivada, las solicitudes:
 a) Que se refieran a información que esté en curso de elaboración o de publicación general.
 
@@ -3336,12 +2966,10 @@ d) Dirigidas a un órgano en cuyo poder no obre la información cuando se descon
 e) Que sean manifiestamente repetitivas o tengan un carácter abusivo no justificado con la finalidad de transparencia de esta Ley.
 
 En el caso en que se inadmita la solicitud por concurrir la causa prevista en la letra d) del apartado anterior, el órgano que acuerde la inadmisión deberá indicar en la resolución el órgano que, a su juicio, es competente para conocer de la solicitud.
-Elegir cuántas
-Hacer test Art. 18
-Art. 19
+### Artículo 19
 Tramitación
-Título I. Transparencia de la actividad pública · Artículos 2 a 24
-Capítulo III. Derecho de acceso a la información pública · Artículos 12 a 24
+#### Título I. Transparencia de la actividad pública · Artículos 2 a 24
+#### Capítulo III. Derecho de acceso a la información pública · Artículos 12 a 24
 Si la solicitud se refiere a información que no obre en poder del sujeto al que se dirige, éste la remitirá al competente, si lo conociera, e informará de esta circunstancia al solicitante.
 
 Cuando la solicitud no identifique de forma suficiente la información, se pedirá al solicitante que la concrete en un plazo de diez días, con indicación de que, en caso de no hacerlo, se le tendrá por desistido, así como de la suspensión del plazo para dictar resolución.
@@ -3350,12 +2978,10 @@ Si la información solicitada pudiera afectar a derechos o intereses de terceros
 
 Cuando la información objeto de la solicitud, aun obrando en poder del sujeto al que se dirige, haya sido elaborada o generada en su integridad o parte principal por otro, se le remitirá la solicitud a éste para que decida sobre el acceso.
 
-Elegir cuántas
-Hacer test Art. 19
-Art. 20
+### Artículo 20
 Resolución
-Título I. Transparencia de la actividad pública · Artículos 2 a 24
-Capítulo III. Derecho de acceso a la información pública · Artículos 12 a 24
+#### Título I. Transparencia de la actividad pública · Artículos 2 a 24
+#### Capítulo III. Derecho de acceso a la información pública · Artículos 12 a 24
 La resolución en la que se conceda o deniegue el acceso deberá notificarse al solicitante y a los terceros afectados que así lo hayan solicitado en el plazo máximo de un mes desde la recepción de la solicitud por el órgano competente para resolver.
 Este plazo podrá ampliarse por otro mes en el caso de que el volumen o la complejidad de la información que se solicita así lo hagan necesario y previa notificación al solicitante.
 
@@ -3369,12 +2995,10 @@ Las resoluciones dictadas en materia de acceso a la información pública son re
 
 El incumplimiento reiterado de la obligación de resolver en plazo tendrá la consideración de infracción grave a los efectos de la aplicación a sus responsables del régimen disciplinario previsto en la correspondiente normativa reguladora.
 
-Elegir cuántas
-Hacer test Art. 20
-Art. 21
+### Artículo 21
 Unidades de información
-Título I. Transparencia de la actividad pública · Artículos 2 a 24
-Capítulo III. Derecho de acceso a la información pública · Artículos 12 a 24
+#### Título I. Transparencia de la actividad pública · Artículos 2 a 24
+#### Capítulo III. Derecho de acceso a la información pública · Artículos 12 a 24
 Las Administraciones Públicas incluidas en el ámbito de aplicación de este título establecerán sistemas para integrar la gestión de solicitudes de información de los ciudadanos en el funcionamiento de su organización interna.
 
 En el ámbito de la Administración General del Estado, existirán unidades especializadas que tendrán las siguientes funciones:
@@ -3396,12 +3020,10 @@ g) Mantener actualizado un mapa de contenidos en el que queden identificados los
 h) Todas aquellas que sean necesarias para asegurar una correcta aplicación de las disposiciones de esta Ley.
 
 El resto de las entidades incluidas en el ámbito de aplicación de este título identificarán claramente el órgano competente para conocer de las solicitudes de acceso.
-Elegir cuántas
-Hacer test Art. 21
-Art. 22
+### Artículo 22
 Formalización del acceso
-Título I. Transparencia de la actividad pública · Artículos 2 a 24
-Capítulo III. Derecho de acceso a la información pública · Artículos 12 a 24
+#### Título I. Transparencia de la actividad pública · Artículos 2 a 24
+#### Capítulo III. Derecho de acceso a la información pública · Artículos 12 a 24
 El acceso a la información se realizará preferentemente por vía electrónica, salvo cuando no sea posible o el solicitante haya señalado expresamente otro medio. Cuando no pueda darse el acceso en el momento de la notificación de la resolución deberá otorgarse, en cualquier caso, en un plazo no superior a diez días.
 
 Si ha existido oposición de tercero, el acceso sólo tendrá lugar cuando, habiéndose concedido dicho acceso, haya transcurrido el plazo para interponer recurso contencioso administrativo sin que se haya formalizado o haya sido resuelto confirmando el derecho a recibir la información.
@@ -3410,23 +3032,19 @@ Si la información ya ha sido publicada, la resolución podrá limitarse a indic
 
 El acceso a la información será gratuito. No obstante, la expedición de copias o la trasposición de la información a un formato diferente al original podrá dar lugar a la exigencia de exacciones en los términos previstos en la Ley 8/1989, de 13 de abril, de Tasas y Precios Públicos, o, en su caso, conforme a la normativa autonómica o local que resulte aplicable.
 
-Elegir cuántas
-Hacer test Art. 22
-Art. 23
+### Artículo 23
 Recursos
-Título I. Transparencia de la actividad pública · Artículos 2 a 24
-Capítulo III. Derecho de acceso a la información pública · Artículos 12 a 24
+#### Título I. Transparencia de la actividad pública · Artículos 2 a 24
+#### Capítulo III. Derecho de acceso a la información pública · Artículos 12 a 24
 La reclamación prevista en el artículo siguiente tendrá la consideración de sustitutiva de los recursos administrativos de conformidad con lo dispuesto en el artículo 107.2 de la Ley 30/1992, de 26 de noviembre, de Régimen Jurídico de las Administraciones Públicas y del Procedimiento Administrativo Común.
 
 No obstante lo dispuesto en el apartado anterior, contra las resoluciones dictadas por los órganos previstos en el artículo 2.1.f) sólo cabrá la interposición de recurso contencioso-administrativo.
 
-Elegir cuántas
-Hacer test Art. 23
-Art. 24
+### Artículo 24
 Reclamación ante el Consejo de Transparencia y Buen Gobierno
-Título I. Transparencia de la actividad pública · Artículos 2 a 24
-Capítulo III. Derecho de acceso a la información pública · Artículos 12 a 24
-Título I, Capítulo III
+#### Título I. Transparencia de la actividad pública · Artículos 2 a 24
+#### Capítulo III. Derecho de acceso a la información pública · Artículos 12 a 24
+#### Título I, Capítulo III
 Frente a toda resolución expresa o presunta en materia de acceso podrá interponerse una reclamación ante el Consejo de Transparencia y Buen Gobierno, con carácter potestativo y previo a su impugnación en vía contencioso-administrativa.
 
 La reclamación se interpondrá en el plazo de un mes a contar desde el día siguiente al de la notificación del acto impugnado o desde el día siguiente a aquel en que se produzcan los efectos del silencio administrativo.
@@ -3442,12 +3060,10 @@ Las resoluciones del Consejo de Transparencia y Buen Gobierno se publicarán, pr
 El Presidente del Consejo de Transparencia y Buen Gobierno comunicará al Defensor del Pueblo las resoluciones que dicte en aplicación de este artículo.
 
 La competencia para conocer de dichas reclamaciones corresponderá al Consejo de Transparencia y Buen Gobierno, salvo en aquellos supuestos en que las Comunidades Autónomas atribuyan dicha competencia a un órgano específico, de acuerdo con lo establecido en la disposición adicional cuarta de esta Ley.
-Elegir cuántas
-Hacer test Art. 24
-Art. 25
+### Artículo 25
 Ámbito de aplicación
-Título II. Buen gobierno · Artículos 25 a 32
-Título II, Capítulo I
+#### Título II. Buen gobierno · Artículos 25 a 32
+#### Título II, Capítulo I
 En el ámbito de la Administración General del Estado las disposiciones de este título se aplicarán a los miembros del Gobierno, a los Secretarios de Estado y al resto de los altos cargos de la Administración General del Estado y de las entidades del sector público estatal, de Derecho público o privado, vinculadas o dependientes de aquella.
 A estos efectos, se considerarán altos cargos los que tengan tal consideración en aplicación de la normativa en materia de conflictos de intereses.
 
@@ -3455,12 +3071,10 @@ Este título será de aplicación a los altos cargos o asimilados que, de acuerd
 
 La aplicación a los sujetos mencionados en los apartados anteriores de las disposiciones contenidas en este título no afectará, en ningún caso, a la condición de cargo electo que pudieran ostentar.
 
-Elegir cuántas
-Hacer test Art. 25
-Art. 26
+### Artículo 26
 Principios de buen gobierno
-Título II. Buen gobierno · Artículos 25 a 32
-Título II, Capítulo I
+#### Título II. Buen gobierno · Artículos 25 a 32
+#### Título II, Capítulo I
 Las personas comprendidas en el ámbito de aplicación de este título observarán en el ejercicio de sus funciones lo dispuesto en la Constitución Española y en el resto del ordenamiento jurídico y promoverán el respeto a los derechos fundamentales y a las libertades públicas.
 
 Asimismo, adecuarán su actividad a los siguientes:
@@ -3502,18 +3116,14 @@ b) Principios de actuación:
 9.º No se valdrán de su posición en la Administración para obtener ventajas personales o materiales.
 
 Los principios establecidos en este artículo informarán la interpretación y aplicación del régimen sancionador regulado en este título.
-Elegir cuántas
-Hacer test Art. 26
-Art. 27
+### Artículo 27
 Infracciones y sanciones en materia de conflicto de intereses
-Título II. Buen gobierno · Artículos 25 a 32
+#### Título II. Buen gobierno · Artículos 25 a 32
 El incumplimiento de las normas de incompatibilidades o de las que regulan las declaraciones que han de realizar las personas comprendidas en el ámbito de este título será sancionado de conformidad con lo dispuesto en la normativa en materia de conflictos de intereses de la Administración General del Estado y para el resto de Administraciones de acuerdo con su propia normativa que resulte de aplicación.
 
-Elegir cuántas
-Hacer test Art. 27
-Art. 28
+### Artículo 28
 Infracciones en materia de gestión económico-presupuestaria
-Título II. Buen gobierno · Artículos 25 a 32
+#### Título II. Buen gobierno · Artículos 25 a 32
 Constituyen infracciones muy graves las siguientes conductas cuando sean culpables:
 
 a) La incursión en alcance en la administración de los fondos públicos cuando la conducta no sea subsumible en ninguno de los tipos que se contemplan en las letras siguientes.
@@ -3550,11 +3160,9 @@ o) El incumplimiento de las instrucciones dadas por el Gobierno para ejecutar la
 
 p) El incumplimiento de la obligación de rendir cuentas regulada en el artículo 137 de la Ley 47/2003, de 26 de noviembre, General Presupuestaria u otra normativa presupuestaria que sea aplicable.
 
-Elegir cuántas
-Hacer test Art. 28
-Art. 29
+### Artículo 29
 Infracciones disciplinarias
-Título II. Buen gobierno · Artículos 25 a 32
+#### Título II. Buen gobierno · Artículos 25 a 32
 Son infracciones muy graves:
 a) El incumplimiento del deber de respeto a la Constitución y a los respectivos Estatutos de Autonomía de las Comunidades Autónomas y Ciudades de Ceuta y Melilla, en el ejercicio de sus funciones.
 
@@ -3598,11 +3206,9 @@ a) La incorrección con los superiores, compañeros o subordinados.
 
 b) El descuido o negligencia en el ejercicio de sus funciones y el incumplimiento de los principios de actuación del artículo 26.2.b) cuando ello no constituya infracción grave o muy grave o la conducta no se encuentre tipificada en otra norma.
 
-Elegir cuántas
-Hacer test Art. 29
-Art. 30
+### Artículo 30
 Sanciones
-Título II. Buen gobierno · Artículos 25 a 32
+#### Título II. Buen gobierno · Artículos 25 a 32
 Las infracciones leves serán sancionadas con una amonestación.
 
 Por la comisión de una infracción grave se impondrán al infractor algunas de las siguientes sanciones:
@@ -3641,11 +3247,9 @@ a) La obligación de restituir, en su caso, las cantidades percibidas o satisfec
 
 b) La obligación de indemnizar a la Hacienda Pública en los términos del artículo 176 de la Ley 47/2003, de 26 de noviembre, General Presupuestaria.
 
-Elegir cuántas
-Hacer test Art. 30
-Art. 31
+### Artículo 31
 Órgano competente y procedimiento
-Título II. Buen gobierno · Artículos 25 a 32
+#### Título II. Buen gobierno · Artículos 25 a 32
 El procedimiento sancionador se iniciará de oficio, por acuerdo del órgano competente, bien por propia iniciativa o como consecuencia de orden superior, petición razonada de otros órganos o denuncia de los ciudadanos.
 La responsabilidad será exigida en procedimiento administrativo instruido al efecto, sin perjuicio de dar conocimiento de los hechos al Tribunal de Cuentas por si procediese, en su caso, la incoación del oportuno procedimiento de responsabilidad contable.
 
@@ -3667,53 +3271,42 @@ b) Al Ministro de Hacienda y Administraciones Públicas cuando el responsable se
 c) Cuando el procedimiento se dirija contra altos cargos de las Comunidades Autónomas o Entidades Locales, los órganos que tengan atribuidas estas funciones en aplicación del régimen disciplinario propio de Administraciones en las que presten servicios los cargos contra los que se dirige el procedimiento o, en su caso, el Consejo de Gobierno de la Comunidad Autónoma o el Pleno de la Junta de Gobierno de la Entidad Local de que se trate.
 
 Las resoluciones que se dicten en aplicación del procedimiento sancionador regulado en este título serán recurribles ante el orden jurisdiccional contencioso-administrativo.
-Elegir cuántas
-Hacer test Art. 31
-Art. 32
+### Artículo 32
 Prescripción
-Título II. Buen gobierno · Artículos 25 a 32
+#### Título II. Buen gobierno · Artículos 25 a 32
 El plazo de prescripción de las infracciones previstas en este título será de cinco años para las infracciones muy graves, tres años para las graves y un año para las leves.
 
 Las sanciones impuestas por la comisión de infracciones muy graves prescribirán a los cinco años, las impuestas por infracciones graves a los tres años y las que sean consecuencia de la comisión de infracciones leves prescribirán en el plazo de un año.
 
 Para el cómputo de los plazos de prescripción regulados en los dos apartados anteriores, así como para las causas de su interrupción, se estará a lo dispuesto en el artículo 132 de la Ley 30/1992, de 30 de noviembre, de Régimen Jurídico de las Administraciones Públicas y del Procedimiento Administrativo Común.
 
-Elegir cuántas
-Hacer test Art. 32
-Art. 33
+### Artículo 33
 Consejo de Transparencia y Buen Gobierno
-Título III. Consejo de Transparencia y Buen Gobierno · Artículos 33 a 40
-Título III
+#### Título III. Consejo de Transparencia y Buen Gobierno · Artículos 33 a 40
+#### Título III
 Se crea el Consejo de Transparencia y Buen Gobierno como organismo público de los previstos en la disposición adicional décima de la Ley 6/1997, de 14 de abril, de Organización y Funcionamiento de la Administración General del Estado. Estará adscrito al Ministerio de Hacienda y Administraciones Públicas.
 
 El Consejo de Transparencia y Buen Gobierno tiene personalidad jurídica propia y plena capacidad de obrar. Actúa con autonomía y plena independencia en el cumplimiento de sus fines.
 
-Elegir cuántas
-Hacer test Art. 33
-Art. 34
+### Artículo 34
 Fines
-Título III. Consejo de Transparencia y Buen Gobierno · Artículos 33 a 40
+#### Título III. Consejo de Transparencia y Buen Gobierno · Artículos 33 a 40
 El Consejo de Transparencia y Buen Gobierno tiene por finalidad promover la transparencia de la actividad pública, velar por el cumplimiento de las obligaciones de publicidad, salvaguardar el ejercicio de derecho de acceso a la información pública y garantizar la observancia de las disposiciones de buen gobierno.
 
-Elegir cuántas
-Hacer test Art. 34
-Art. 35
+### Artículo 35
 Composición
-Título III. Consejo de Transparencia y Buen Gobierno · Artículos 33 a 40
+#### Título III. Consejo de Transparencia y Buen Gobierno · Artículos 33 a 40
 El Consejo de Transparencia y Buen Gobierno estará compuesto por los siguientes órganos:
 
 a) La Comisión de Transparencia y Buen Gobierno.
 
 b) El Presidente del Consejo de Transparencia y Buen Gobierno que lo será también de su Comisión.
 
-Elegir cuántas
-Hacer test Art. 35
-Art. 36
+### Artículo 36
 Comisión de Transparencia y Buen Gobierno
 
-Cayó en examen
-· 1
-Título III. Consejo de Transparencia y Buen Gobierno · Artículos 33 a 40
+> **Examen:** relacionado con 1 preguntas oficiales.
+#### Título III. Consejo de Transparencia y Buen Gobierno · Artículos 33 a 40
 La Comisión de Transparencia y Buen Gobierno ejercerá todas las competencias que le asigna esta Ley, así como aquellas que les sean atribuidas en su normativa de desarrollo.
 
 Dicha Comisión estará compuesta por:
@@ -3738,23 +3331,19 @@ La condición de miembro de la Comisión del Consejo de Transparencia y Buen Gob
 
 Al menos una vez al año, la Comisión de Transparencia y Buen Gobierno convocará a los representantes de los organismos que, con funciones similares a las desarrolladas por ella, hayan sido creados por las Comunidades Autónomas en ejercicio de sus competencias. A esta reunión podrá ser convocado un representante de la Administración Local propuesto por la Federación Española de Municipios y Provincias.
 
-Elegir cuántas
-Hacer test Art. 36
-Art. 37
+### Artículo 37
 Presidente del Consejo de Transparencia y Buen Gobierno
-Título III. Consejo de Transparencia y Buen Gobierno · Artículos 33 a 40
-Título III
+#### Título III. Consejo de Transparencia y Buen Gobierno · Artículos 33 a 40
+#### Título III
 El Presidente del Consejo de Transparencia y Buen Gobierno será nombrado por un período no renovable de cinco años mediante Real Decreto, a propuesta del titular del Ministerio de Hacienda y Administraciones Públicas, entre personas de reconocido prestigio y competencia profesional previa comparecencia de la persona propuesta para el cargo ante la Comisión correspondiente del Congreso de los Diputados. El Congreso, a través de la Comisión competente y por acuerdo adoptado por mayoría absoluta, deberá refrendar el nombramiento del candidato propuesto en el plazo de un mes natural desde la recepción de la correspondiente comunicación.
 
 El Presidente del Consejo de Transparencia y Buen Gobierno cesará en su cargo por la expiración de su mandato, a petición propia o por separación acordada por el Gobierno, previa instrucción del correspondiente procedimiento por el titular del Ministerio de Hacienda y Administraciones Públicas, por incumplimiento grave de sus obligaciones, incapacidad permanente para el ejercicio de su función, incompatibilidad sobrevenida o condena por delito doloso.
 
 El Presidente del Consejo de Transparencia y Buen Gobierno percibirá las retribuciones fijadas de acuerdo con el Real Decreto 451/2012, de 5 de marzo, por el que se regula el régimen retributivo de los máximos responsables y directivos en el sector público empresarial y otras entidades.
 
-Elegir cuántas
-Hacer test Art. 37
-Art. 38
+### Artículo 38
 Funciones
-Título III. Consejo de Transparencia y Buen Gobierno · Artículos 33 a 40
+#### Título III. Consejo de Transparencia y Buen Gobierno · Artículos 33 a 40
 Para la consecución de sus objetivos, el Consejo de Transparencia y Buen Gobierno tiene encomendadas las siguientes funciones:
 a) Adoptar recomendaciones para el mejor cumplimiento de las obligaciones contenidas en esta Ley.
 
@@ -3787,11 +3376,9 @@ f) Aprobar el anteproyecto de presupuesto.
 
 g) Aquellas otras que le sean atribuidas por norma de rango legal o reglamentario.
 
-Elegir cuántas
-Hacer test Art. 38
-Art. 39
+### Artículo 39
 Régimen jurídico
-Título III. Consejo de Transparencia y Buen Gobierno · Artículos 33 a 40
+#### Título III. Consejo de Transparencia y Buen Gobierno · Artículos 33 a 40
 El Consejo de Transparencia y Buen Gobierno se regirá, además de por lo dispuesto en esta Ley, por:
 a) Las disposiciones de la Ley 47/2003, de 26 de noviembre, General Presupuestaria, que le sean de aplicación. Anualmente elaborará un anteproyecto de presupuesto con la estructura que establezca el Ministerio de Hacienda y Administraciones Públicas para su elevación al Gobierno y su posterior integración en los Presupuestos Generales del Estado.
 
@@ -3815,29 +3402,15 @@ b) Los bienes y valores que constituyan su patrimonio, así como los productos y
 
 c) Cualesquiera otros que legalmente puedan serle atribuidos.
 
-Elegir cuántas
-Hacer test Art. 39
-Art. 40
+### Artículo 40
 Relaciones con las Cortes Generales
-Título III. Consejo de Transparencia y Buen Gobierno · Artículos 33 a 40
+#### Título III. Consejo de Transparencia y Buen Gobierno · Artículos 33 a 40
 El Consejo de Transparencia y Buen Gobierno elevará anualmente a las Cortes Generales una memoria sobre el desarrollo de sus actividades y sobre el grado de cumplimiento de las disposiciones establecidas en esta Ley. El Presidente del Consejo de Transparencia y Buen Gobierno comparecerá ante la Comisión correspondiente para dar cuenta de tal memoria, así como cuantas veces sea requerido para ello.
 
-Elegir cuántas
-Hacer test Art. 40
+## Ley 53/1984
+## Ley 53/1984, de 26 de diciembre, de Incompatibilidades del personal al servicio de las Administraciones Públicas (1984)
 
-Ley 53/1984
-Ley 53/1984, de 26 de diciembre, de Incompatibilidades del personal al servicio de las Administraciones Públicas (1984)
-
-44 artículos
-Escuchar
-
-Configurar
-🔊 Aprovecha el transporte, conducción, gimnasio, paseos, deporte y rutinas diarias para escuchar las leyes — todo suma
-
-AA
-Hacer test de Ley 53/1984 →
-🔧 Elegir qué artículos entran
-Art. preámbulo
+### Preámbulo
 Preámbulo
 JUAN CARLOS I,
 
@@ -3855,9 +3428,8 @@ La Ley viene a cumplimentar, en esta materia, el mandato de los artículos 103.3
 
 Por otra parte, la regulación de esta Ley exige de los servidores públicos un esfuerzo testimonial de ejemplaridad ante los ciudadanos, constituyendo en este sentido un importante avance hacia la solidaridad, la moralización de la vida pública y la eficacia de la Administración.
 
-Art. 1
-1. El personal comprendido en el ámbito de aplicación de esta Ley no podrá compatibilizar sus actividades con el…
-Capítulo I. Principios generales · Artículo 1
+### Artículo 1
+#### Capítulo I. Principios generales · Artículo 1
 El personal comprendido en el ámbito de aplicación de esta Ley no podrá compatibilizar sus actividades con el desempeño, por sí o mediante sustitución, de un segundo puesto de trabajo, cargo o actividad en el sector público, salvo en los supuestos previstos en la misma.
 A los solos efectos de esta Ley se considerará actividad en el sector público la desarrollada por los miembros electivos de las Asambleas Legislativas de las Comunidades Autónomas y de las Corporaciones Locales, por los altos cargos y restante personal de los órganos constitucionales y de todas las Administraciones Públicas, incluida la Administración de Justicia, y de los Entes, Organismo y Empresas de ellas dependientes, entendiéndose comprendidas las Entidades colaboradoras y las concertadas de la Seguridad Social en la prestación sanitaria.
 
@@ -3865,11 +3437,8 @@ Además, no se podrá percibir, salvo en los supuestos previstos en esta Ley, m�
 A los efectos del párrafo anterior, se entenderá por remuneración cualquier derecho de contenido económico derivado, directa o indirectamente, de una prestación o servicio personal, sea su cuantía fija o variable y su devengo periódico u ocasional.
 
 En cualquier caso, el desempeño de un puesto de trabajo por el personal incluido en el ámbito de aplicación de esta Ley será incompatible con el ejercicio de cualquier cargo, profesión o actividad, público o privado, que pueda impedir o menoscabar el estricto cumplimiento de sus deberes o comprometer su imparcialidad o independencia.
-Elegir cuántas
-Hacer test Art. 1
-Art. 2
-1. La presente Ley será de aplicación a: a) El personal civil y militar al servicio de la Administración del Estado y…
-Capítulo II. Ámbito de aplicación · Artículo 2
+### Artículo 2
+#### Capítulo II. Ámbito de aplicación · Artículo 2
 La presente Ley será de aplicación a:
 a) El personal civil y militar al servicio de la Administración del Estado y de sus Organismos Públicos.
 
@@ -3892,11 +3461,8 @@ i) El personal al servicio del Banco de España y de las instituciones financier
 j) El restante personal al que resulte de aplicación el régimen estatutario de los funcionarios públicos.
 
 En el ámbito delimitado en el apartado anterior se entenderá incluido todo el personal, cualquiera que sea la naturaleza jurídica de la relación de empleo.
-Elegir cuántas
-Hacer test Art. 2
-Art. 3
-1. El personal comprendido en el ámbito de aplicación de esta Ley sólo podrá desempeñar un segundo puesto de trabajo o…
-Capítulo III. Actividades públicas · Artículos 3 a 10
+### Artículo 3
+#### Capítulo III. Actividades públicas · Artículos 3 a 10
 El personal comprendido en el ámbito de aplicación de esta Ley sólo podrá desempeñar un segundo puesto de trabajo o actividad en el sector público en los supuestos previstos en la misma para las funciones docente y sanitaria, en los casos a que se refieren los artículo 5.º y 6.º y en los que, por razón de interés público, se determine por el Consejo de Ministros, mediante Real decreto, u órgano de gobierno de la Comunidad Autónoma, en el ámbito de sus respectivas competencias; en este último supuesto la actividad sólo podrá prestarse en régimen laboral, a tiempo parcial y con duración determinada, en las condiciones establecidas por la legislación laboral.
 Para el ejercicio de la segunda actividad será indispensable la previa y expresa autorización de compatibilidad, que no supondrá modificación de la jornada de trabajo y horario de los dos puestos y que se condiciona a su estricto cumplimiento en ambos.
 
@@ -3907,11 +3473,8 @@ La percepción de las pensiones indicadas quedará en suspenso por el tiempo que
 
 Por excepción, en el ámbito laboral, será compatible la pensión de jubilación parcial con un puesto de trabajo a tiempo parcial.
 
-Elegir cuántas
-Hacer test Art. 3
-Art. 4
-1. Podrá autorizarse la compatibilidad, cumplidas las restantes exigencias de esta ley, para el desempeño de un puesto…
-Capítulo III. Actividades públicas · Artículos 3 a 10
+### Artículo 4
+#### Capítulo III. Actividades públicas · Artículos 3 a 10
 Podrá autorizarse la compatibilidad, cumplidas las restantes exigencias de esta ley, para el desempeño de un puesto de trabajo en la esfera docente como Profesor universitario asociado o profesor universitario sustituto en régimen de dedicación no superior a la de tiempo parcial.
 
 Al personal docente e investigador de la Universidad podrá autorizarse, cumplidas las restantes exigencias de esta ley, la compatibilidad para el desempeño de un segundo puesto de trabajo en el sector público sanitario o de carácter exclusivamente investigador en centros de investigación del sector público, incluyendo el ejercicio de funciones de dirección científica dentro de un centro o estructura de investigación, dentro del área de especialidad de su departamento universitario, y siempre que los dos puestos vengan reglamentariamente autorizados como de prestación a tiempo parcial.
@@ -3940,31 +3503,22 @@ Se modifica el párrafo primero del apartado 2 por la disposición final 1.1 de 
 
 Se añade el párrafo 4 al apartado 2 por la disposición adicional 12 de la Ley 13/1996, de 30 de diciembre. Ref. BOE-A-1996-29117 (BOE-A-1996-29117)
 
-Elegir cuántas
-Hacer test Art. 4
-Art. 5
-1. Por excepción, el personal incluido en el ámbito de aplicación de esta Ley podrá compatibilizar sus actividades con…
-Capítulo III. Actividades públicas · Artículos 3 a 10
+### Artículo 5
+#### Capítulo III. Actividades públicas · Artículos 3 a 10
 Por excepción, el personal incluido en el ámbito de aplicación de esta Ley podrá compatibilizar sus actividades con el desempeño de los cargos electivos siguientes:
 a) Miembros de las Asambleas Legislativas de las Comunidades Autónomas, salvo que perciban retribuciones periódicas por el desempeño de la función o que por las mismas se establezca la incompatibilidad.
 
 b) Miembros de las Corporaciones locales, salvo que desempeñen en las mismas cargos retribuidos en régimen de dedicación exclusiva.
 
 En los supuestos comprendidos en este artículo sólo podrá percibirse la retribución correspondiente a una de las dos actividades, sin perjuicio de las dietas, indemnizaciones o asistencias que correspondan por la otra. No obstante, en los supuestos de miembros de las Corporaciones locales en la situación de dedicación parcial a que hace referencia el artículo 75.2 de la Ley 7/1985, de 2 de abril, Reguladora de las Bases del Régimen Local, se podrán percibir retribuciones por tal dedicación, siempre que la desempeñen fuera de su jornada de trabajo en la Administración, y sin superar en ningún caso los límites que con carácter general se establezcan, en su caso. La Administración en la que preste sus servicios un miembro de una Corporación local en régimen de dedicación parcial y esta última deberán comunicarse recíprocamente su jornada en cada una de ellas y las retribuciones que perciban, así como cualquier modificación que se produzca en ellas.
-Elegir cuántas
-Hacer test Art. 5
-Art. 6
-1. Sin perjuicio de lo previsto en el artículo 4. 3, excepcionalmente podrá autorizarse al personal incluido en el…
-Capítulo III. Actividades públicas · Artículos 3 a 10
+### Artículo 6
+#### Capítulo III. Actividades públicas · Artículos 3 a 10
 Sin perjuicio de lo previsto en el artículo 4. 3, excepcionalmente podrá autorizarse al personal incluido en el ámbito de esta ley la compatibilidad para el ejercicio de actividades de investigación de carácter no permanente, o de asesoramiento científico o técnico en supuestos concretos, que no correspondan a las funciones del personal adscrito a las respectivas Administraciones Públicas.
 Dicha excepción se acreditará por la asignación del encargo en concurso público, o por requerir especiales calificaciones que sólo ostenten personas afectadas por el ámbito de aplicación de esta ley.
 
 El personal investigador al servicio de los Organismos Públicos de Investigación, de las Universidades públicas y de otras entidades de investigación dependientes de las Administraciones Públicas, podrá ser autorizado a prestar servicios en sociedades creadas o participadas por los mismos en los términos establecidos en esta ley y en la Ley 14/2011, de 1 de junio, de la Ciencia, la Tecnología y la Innovación, por el Ministerio de la Presidencia o por los órganos competentes de las Universidades públicas o de las Administraciones Públicas.»
-Elegir cuántas
-Hacer test Art. 6
-Art. 7
-1. Será requisito necesario para autorizar la compatibilidad de actividades públicas el que la cantidad total percibida…
-Capítulo III. Actividades públicas · Artículos 3 a 10
+### Artículo 7
+#### Capítulo III. Actividades públicas · Artículos 3 a 10
 Será requisito necesario para autorizar la compatibilidad de actividades públicas el que la cantidad total percibida por ambos puestos o actividades no supere la remuneración prevista en los Presupuestos Generales del Estado para el cargo de Director General, ni supere la correspondiente al principal, estimada en régimen de dedicación ordinaria, incrementada en:
 – Un 30 por 100, para los funcionarios del grupo A o personal de nivel equivalente.
 
@@ -3979,48 +3533,33 @@ Será requisito necesario para autorizar la compatibilidad de actividades públi
 La superación de estos límites, en cómputo anual, requiere en cada caso acuerdo expreso del Gobierno, órgano competente de las Comunidades Autónomas o Pleno de las Corporaciones Locales en base a razones de especial interés para el servicio.
 
 Los servicio prestados en el segundo puesto o actividad no se computarán a efectos de trienios ni de derechos pasivos, pudiendo suspenderse la cotización a este último efecto. Las pagas extraordinarias, así como las prestaciones de carácter familiar, sólo podrán percibirse por uno de los puestos, cualquiera que sea su naturaleza.
-Elegir cuántas
-Hacer test Art. 7
-Art. 8
-1. El personal incluido en el ámbito de aplicación de esta Ley que en representación del sector público pertenezca a…
-Capítulo III. Actividades públicas · Artículos 3 a 10
+### Artículo 8
+#### Capítulo III. Actividades públicas · Artículos 3 a 10
 El personal incluido en el ámbito de aplicación de esta Ley que en representación del sector público pertenezca a Consejos de Administración u órganos de gobierno de Entidades o Empresas públicas o privadas, sólo podrá percibir las dietas o indemnizaciones que correspondan por su asistencia a los mismos, ajustándose en su cuantía al régimen general previsto para las Administraciones Públicas. Las cantidades devengadas por cualquier otro concepto serán ingresadas directamente por la Entidad o Empresa en la Tesorería pública que corresponda.
 No se podrá pertenecer a más de dos Consejos de Administración u órganos de gobierno a que se refiere el apartado anterior, salvo que excepcionalmente se autorice para supuestos concretos mediante acuerdo del Gobierno, órgano competente de la Comunidad Autónoma o Pleno de la Corporación Local correspondiente.
 
-Elegir cuántas
-Hacer test Art. 8
-Art. 9
-La autorización o denegación de compatibilidad para un segundo puesto o actividad del sector público corresponde al…
-Capítulo III. Actividades públicas · Artículos 3 a 10
+### Artículo 9
+#### Capítulo III. Actividades públicas · Artículos 3 a 10
 La autorización o denegación de compatibilidad para un segundo puesto o actividad del sector público corresponde al Ministerio de la Presidencia, a propuesta de la Subsecretaría del Departamento correspondiente, al órgano competente de la Comunidad Autónoma o al Pleno de la Corporación Local a que figure adscrito el puesto principal, previo informe, en su caso, de los Directores de los Organismos, Entes y Empresas públicas.
 
 Dicha autorización requiere además el previo informe favorable del órgano competente de la Comunidad Autónoma o Pleno de la Corporación Local, conforme a la adscripción del segundo puesto. Si los dos puestos correspondieran a la Administración del Estado, emitirá este informe la Subsecretaría del Departamento al que corresponda el segundo puesto.
 
-Elegir cuántas
-Hacer test Art. 9
-Art. 10
-Quienes accedan por cualquier título a un nuevo puesto del sector público que con arreglo a esta Ley resulte…
-Capítulo III. Actividades públicas · Artículos 3 a 10
+### Artículo 10
+#### Capítulo III. Actividades públicas · Artículos 3 a 10
 Quienes accedan por cualquier título a un nuevo puesto del sector público que con arreglo a esta Ley resulte incompatible con el que vinieran desempeñando habrán de optar por uno de ellos dentro del plazo de toma de posesión.
 
 A falta de opción en el plazo señalado se entenderá que optan por el nuevo puesto, pasando a la situación de excedencia voluntaria en los que vinieran desempeñando.
 
 Si se tratara de puestos susceptibles de compatibilidad, previa autorización, deberán instarla en los diez primeros días del aludido plazo de toma de posesión, entendiéndose éste prorrogado en tanto recae resolución.
 
-Elegir cuántas
-Hacer test Art. 10
-Art. 11
-1. De acuerdo con lo dispuesto en el artículo 1º,3, de la presente Ley, el personal comprendido en su ámbito de…
-Capítulo IV. Actividades privadas · Artículos 11 a 15
+### Artículo 11
+#### Capítulo IV. Actividades privadas · Artículos 11 a 15
 De acuerdo con lo dispuesto en el artículo 1º,3, de la presente Ley, el personal comprendido en su ámbito de aplicación no podrá ejercer, por sí o mediante sustitución, actividades privadas, incluidas las de carácter profesional, sean por cuenta propia o bajo la dependencia o al servicio de Entidades o particulares que se relacionen directamente con las que desarrolle el Departamento, Organismo o Entidad donde estuviera destinado.
 Se exceptúan de dicha prohibición las actividades particulares que, en ejercicio de un derecho legalmente reconocido, realicen para sí los directamente interesados.
 
 El Gobierno, por Real Decreto, podrá determinar, con carácter general, las funciones, puestos o colectivos del sector público, incompatibles con determinadas profesiones o actividades privadas, que puedan comprometer la imparcialidad independencia del personal de que se trate, impedir o menoscabar el estricto cumplimiento de sus deberes o perjudicar los intereses generales.
-Elegir cuántas
-Hacer test Art. 11
-Art. 12
-1. En todo caso, el personal comprendido en el ámbito de aplicación de esta Ley no podrá ejercer las actividades…
-Capítulo IV. Actividades privadas · Artículos 11 a 15
+### Artículo 12
+#### Capítulo IV. Actividades privadas · Artículos 11 a 15
 En todo caso, el personal comprendido en el ámbito de aplicación de esta Ley no podrá ejercer las actividades siguientes:
 a) El desempeño de actividades privadas, incluidas las de carácter profesional, sea por cuenta propia o bajo la dependencia o al servicio de Entidades o particulares, en los asuntos en que esté interviniendo, haya intervenido en los dos últimos años o tenga que intervenir por razón del puesto público.
 
@@ -4033,18 +3572,12 @@ c) El desempeño, por sí o por persona interpuesta, de cargos de todo orden en 
 d) La participación superior al 10 por 100 en el capital de las Empresas o Sociedades a que se refiere el párrafo anterior.
 
 Las actividades privadas que correspondan a puestos de trabajo que requieran la presencia efectiva del interesado durante un horario igual o superior a la mitad de la jornada semanal ordinaria de trabajo en las Administraciones Públicas sólo podrán autorizarse cuando la actividad pública sea una de las enunciadas en esta Ley como de prestación a tiempo parcial.
-Elegir cuántas
-Hacer test Art. 12
-Art. 13
-No podrá reconocerse compatibilidad alguna para actividades privadas a quienes se les hubiere autorizado la…
-Capítulo IV. Actividades privadas · Artículos 11 a 15
+### Artículo 13
+#### Capítulo IV. Actividades privadas · Artículos 11 a 15
 No podrá reconocerse compatibilidad alguna para actividades privadas a quienes se les hubiere autorizado la compatibilidad para un segundo puesto o actividad públicos, siempre que la suma de jornadas de ambos sea igual o superior a la máxima en las Administraciones Públicas.
 
-Elegir cuántas
-Hacer test Art. 13
-Art. 14
-El ejercicio de actividades profesionales, laborales, mercantiles o industriales fuera de las Administraciones Públicas…
-Capítulo IV. Actividades privadas · Artículos 11 a 15
+### Artículo 14
+#### Capítulo IV. Actividades privadas · Artículos 11 a 15
 El ejercicio de actividades profesionales, laborales, mercantiles o industriales fuera de las Administraciones Públicas requerirá el previo reconocimiento de compatibilidad.
 
 La resolución motivada reconociendo la compatibilidad o declarando la incompatibilidad, que se dictará en el plazo de dos meses, corresponde al Ministerio de la Presidencia, a propuesta del Subsecretario del Departamento correspondiente; al órgano competente de la Comunidad Autónoma o al Pleno de la Corporación Local, previo informe, en su caso, de los Directores de los Organismos, Entes y Empresas públicas.
@@ -4053,18 +3586,12 @@ Los reconocimientos de compatibilidad no podrán modificar la jornada de trabajo
 
 Quienes se hallen autorizados para el desempeño de un segundo puesto o actividad públicos deberán instar el reconocimiento de compatibilidad con ambos.
 
-Elegir cuántas
-Hacer test Art. 14
-Art. 15
-El personal a que se refiere esta Ley no podrá invocar o hacer uso de su condición pública para el ejercicio de…
-Capítulo IV. Actividades privadas · Artículos 11 a 15
+### Artículo 15
+#### Capítulo IV. Actividades privadas · Artículos 11 a 15
 El personal a que se refiere esta Ley no podrá invocar o hacer uso de su condición pública para el ejercicio de actividad mercantil, industrial o profesional.
 
-Elegir cuántas
-Hacer test Art. 15
-Art. 16
-1. No podrá autorizarse o reconocerse compatibilidad al personal funcionario, al personal eventual y al personal…
-Capítulo V. Disposiciones comunes · Artículos 16 a 20
+### Artículo 16
+#### Capítulo V. Disposiciones comunes · Artículos 16 a 20
 No podrá autorizarse o reconocerse compatibilidad al personal funcionario, al personal eventual y al personal laboral cuando las retribuciones complementarias que tengan derecho a percibir del apartado b) del artículo 24 del presente Estatuto incluyan el factor de incompatibilidad al retribuido por arancel y al personal directivo, incluido el sujeto a la relación laboral de carácter especial de alta dirección.
 
 A efectos de lo dispuesto en el presente artículo, la dedicación del profesorado universitario a tiempo completo tiene la consideración de especial dedicación.
@@ -4087,27 +3614,18 @@ Téngase en cuenta la disposición final 4.2 para su aplicación.
 
 Se añade el apartado 4 por el art. 34 de la Ley 31/1991, de 30 de diciembre. Ref. BOE-A-1991-30903 (BOE-A-1991-30903)
 
-Elegir cuántas
-Hacer test Art. 16
-Art. 17
-1. Los Delegados del Gobierno en las Comunidades Autónomas, en relación al personal de los servicios periféricos de…
-Capítulo V. Disposiciones comunes · Artículos 16 a 20
+### Artículo 17
+#### Capítulo V. Disposiciones comunes · Artículos 16 a 20
 Los Delegados del Gobierno en las Comunidades Autónomas, en relación al personal de los servicios periféricos de ámbito regional, y los Gobernadores civiles respecto al de los servicios periféricos provinciales, ejercerán las facultades que esta Ley atribuye a los Subsecretarios de los Departamentos respecto del personal de la Administración Civil del Estado y de sus Organismos autónomos y de la Seguridad Social.
 
 Las referencias a las facultades que esta Ley atribuye a las Subsecretarías y órganos competentes de las Comunidades Autónomas se entenderán referidas al Rector de cada Universidad, en relación al personal al servicio de la misma, en el marco del respectivo Estatuto.
 
-Elegir cuántas
-Hacer test Art. 17
-Art. 18
-Todas las resoluciones de compatibilidad para desempeñar un segundo puesto o actividad en el sector público o el…
-Capítulo V. Disposiciones comunes · Artículos 16 a 20
+### Artículo 18
+#### Capítulo V. Disposiciones comunes · Artículos 16 a 20
 Todas las resoluciones de compatibilidad para desempeñar un segundo puesto o actividad en el sector público o el ejercicio de actividades privadas se inscribirán en los Registros de Personal correspondientes. Este requisito será indispensable, en el primer caso, para que puedan acreditarse haberes a los afectados por dicho puesto o actividad.
 
-Elegir cuántas
-Hacer test Art. 18
-Art. 19
-Quedan exceptuadas del régimen de incompatibilidades de la presente Ley las actividades siguientes: a) Las derivadas de…
-Capítulo V. Disposiciones comunes · Artículos 16 a 20
+### Artículo 19
+#### Capítulo V. Disposiciones comunes · Artículos 16 a 20
 Quedan exceptuadas del régimen de incompatibilidades de la presente Ley las actividades siguientes:
 
 a) Las derivadas de la Administración del patrimonio personal o familiar, sin perjuicio de lo dispuesto en el artículo 12 de la presente Ley.
@@ -4130,19 +3648,14 @@ Notas de vigencia (BOE):
 
 Se modifica la letra b) por el art. 26.3 del Real Decreto-ley 40/2026, de 20 de noviembre. Ref. BOE-A-2026-24437 (BOE-A-2026-24437)
 
-Elegir cuántas
-Hacer test Art. 19
-Art. 20
-1. El incumplimiento de lo dispuesto en los artículos anteriores será sancionado conforme al régimen disciplinario de…
-Capítulo V. Disposiciones comunes · Artículos 16 a 20
+### Artículo 20
+#### Capítulo V. Disposiciones comunes · Artículos 16 a 20
 El incumplimiento de lo dispuesto en los artículos anteriores será sancionado conforme al régimen disciplinario de aplicación, sin perjuicio de la ejecutividad de la incompatibilidad en que se haya incurrido.
 
 El ejercicio de cualquier actividad compatible no servirá de excusa al deber de residencia, a la asistencia al lugar de trabajo que requiera su puesto o cargo, ni al atraso, negligencia o descuido en el desempeño de los mismos. Las correspondientes faltas serán calificadas y sancionadas conforme a las normas que se contengan en el régimen disciplinario aplicable, quedando automáticamente revocada la autorización o reconocimiento de compatibilidad si en la resolución correspondiente se califica de falta grave o muy grave.
 
 Los órganos a los que competa la dirección, inspección o jefatura de los diversos servicios cuidarán bajo su responsabilidad de prevenir o corregir, en su caso, las incompatibilidades en que pueda incurrir el personal. Corresponde a la Inspección General de Servicios de la Administración Pública, además de su posible intervención directa, la coordinación e impulso de la actuación de los órganos de inspección mencionados en materia de incompatibilidades, dentro del ámbito de la Administración del Estado, sin perjuicio de una recíproca y adecuada colaboración con las inspecciones o unidades de personal correspondiente de las Comunidades Autónomas y de las Corporaciones locales.
 
-Elegir cuántas
-Hacer test Art. 20
 Art. DA1
 Disposición adicional primera.
 Con la salvedad del artículo 3.º, 2, las situaciones de incompatibilidad que se produzcan por aplicación de esta Ley se entienden con respeto de los derechos consolidados o en trámite de consolidación en materia de Derechos Pasivos o de pensiones de cualquier régimen de Seguridad Social, quedando condicionados, en su caso, a los niveles máximos de percepción o de actualización que puedan establecerse.

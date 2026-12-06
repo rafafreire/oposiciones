@@ -1,28 +1,14 @@
-Tema 4: Administración de redes de área local
-Administración de redes de área local. Gestión de usuarios. Gestión de dispositivos. Monitorización y control de tráfico.
+# Tema 28: Administración de redes de área local
 
-1 ley
-4 artículos
-2 artículos con preguntas de examen
-Actualizado a 1 de diciembre de 2026. Regístrate para recibir actualizaciones cuando la legislación cambie.
+> **Programa:** Administración de redes de área local. Gestión de usuarios. Gestión de dispositivos. Monitorización y control de tráfico.
 
+> **Actualizado:** 1 de diciembre de 2026
 
 Administración de Redes LAN
 Administración de Redes LAN
 
-4 artículos
-2 artículos cayeron en examen
-Escuchar
-
-Configurar
-🔊 Aprovecha el transporte, conducción, gimnasio, paseos, deporte y rutinas diarias para escuchar las leyes — todo suma
-
-AA
-Hacer test de Administración de Redes LAN →
-🔧 Elegir qué artículos entran
-Art. 1
+### Artículo 1
 Administración de redes LAN
-TAI Bloque 4 · Tema 404
 Administración de redes de área local (LAN)
 Una red de área local (LAN) interconecta equipos dentro de un ámbito geográfico reducido (edificio, planta, oficina). La tecnología LAN cableada dominante es Ethernet (familia de estándares IEEE 802.3), cuyo propósito principal es permitir la transmisión de datos en una red local por medio de cables, definiendo el nivel físico y el control de acceso al medio (MAC). Cuando la red crece a escala metropolitana (MAN) se recurría a estándares como el IEEE 802.6, que especifica el bus doble de colas distribuidas (DQDB, Distributed Queue Dual Bus): dos buses unidireccionales contrapuestos con encolado distribuido, típico de las MAN (hoy retirado).
 
@@ -117,14 +103,10 @@ Microsoft Learn — ipconfig: https://learn.microsoft.com/windows-server/adminis
 
 Microsoft Learn — nslookup: https://learn.microsoft.com/windows-server/administration/windows-commands/nslookup
 
-Elegir cuántas
-Hacer test Art. 1
-Art. 2
+### Artículo 2
 Gestión de usuarios y directorio
 
-Cayó en examen
-· 1
-TAI Bloque 4 · Tema 404
+> **Examen:** relacionado con 1 preguntas oficiales.
 Gestión de usuarios y directorio en redes LAN
 La administración de una red de área local exige gestionar de forma centralizada y segura las identidades (usuarios y grupos), su autenticación (contraseñas) y su autorización (privilegios y acceso a la red). Los principales entornos son los sistemas tipo UNIX/Linux, los servicios de directorio de Microsoft (Directorio Activo) y, en instalaciones heredadas, Novell NetWare.
 
@@ -188,14 +170,10 @@ Cisco — What is Network Access Control (NAC): https://www.cisco.com/site/us/en
 
 Wikipedia (referencia técnica) — Network access control: https://en.wikipedia.org/wiki/Network_access_control
 
-Elegir cuántas
-Hacer test Art. 2
-Art. 3
+### Artículo 3
 Gestión de dispositivos de red
 
-Cayó en examen
-· 2
-TAI Bloque 4 · Tema 404
+> **Examen:** relacionado con 2 preguntas oficiales.
 Gestión de dispositivos de red
 La administración de una red de área local (LAN) engloba la configuración, supervisión y aseguramiento de todos los equipos que la componen (conmutadores, routers, puntos de acceso, servidores, estaciones e impresoras). El administrador de red es el responsable de llevar a cabo las tareas de administración, gestión y seguridad de los equipos conectados a una red: altas y bajas de usuarios y dispositivos, direccionamiento IP, aplicación de políticas, copias de seguridad, monitorización del tráfico y resolución de incidencias.
 
@@ -262,11 +240,8 @@ Microsoft Learn — comando arp (Windows): https://learn.microsoft.com/en-us/win
 
 IETF — RFC 2453, «RIP Version 2» (Split Horizon, count-to-infinity): https://www.rfc-editor.org/rfc/rfc2453.html
 
-Elegir cuántas
-Hacer test Art. 3
-Art. 4
+### Artículo 4
 Monitorización y control de tráfico
-TAI Bloque 4 · Tema 404
 Monitorización y control de tráfico en redes LAN
 La monitorización de red consiste en observar de forma continua el estado, el rendimiento y la disponibilidad de los dispositivos y del tráfico que circula por una LAN, con el fin de detectar fallos, cuellos de botella y anomalías de seguridad. La ISO (International Organization for Standardization) definió, dentro del modelo de gestión OSI, cinco áreas funcionales de gestión de red, conocidas por el acrónimo FCAPS: gestión de Fallos (Fault), de Configuración (Configuration), de Contabilidad (Accounting), de Prestaciones/rendimiento (Performance) y de Seguridad (Security).
 
@@ -346,6 +321,3 @@ ITU-T/ISO — Modelo de gestión OSI, áreas funcionales FCAPS (Recomendación X
 Wireshark User's Guide (wireshark.org): https://www.wireshark.org/docs/wsug_html_chunked/
 
 Nagios — documentación oficial (nagios.org): https://www.nagios.org/documentation/
-
-Elegir cuántas
-Hacer test Art. 4

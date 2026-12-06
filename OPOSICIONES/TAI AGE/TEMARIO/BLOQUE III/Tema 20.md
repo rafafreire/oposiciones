@@ -1,32 +1,16 @@
-Tema 5: Java EE/Jakarta EE y plataforma .NET
-Arquitectura Java EE/Jakarta EE y plataforma.NET: componentes, persistencia y seguridad. Características, elementos, lenguajes y funciones en ambos entornos. Desarrollo de interfaces.
+# Tema 20: Java EE/Jakarta EE y plataforma .NET
 
-1 ley
-4 artículos de tu programa
-4 artículos con preguntas de examen
-Actualizado a 1 de diciembre de 2026. Regístrate para recibir actualizaciones cuando la legislación cambie.
+> **Programa:** Arquitectura Java EE/Jakarta EE y plataforma.NET: componentes, persistencia y seguridad. Características, elementos, lenguajes y funciones en ambos entornos. Desarrollo de interfaces.
 
+> **Actualizado:** 1 de diciembre de 2026
 
 Plataformas Java EE y .NET
 Plataformas Java EE y .NET
 
-4 de 6 artículos (4 entran en este tema conforme a tu programa · 6 tiene la ley entera)
-4 artículos cayeron en examen
-¿Quieres verla completa? Lee la ley entera en Teoría →
-Escuchar
-
-Configurar
-🔊 Aprovecha el transporte, conducción, gimnasio, paseos, deporte y rutinas diarias para escuchar las leyes — todo suma
-
-AA
-Hacer test de Plataformas Java EE y .NET →
-🔧 Elegir qué artículos entran
-Art. 1
+### Artículo 1
 Plataforma Java EE / Jakarta EE
 
-Cayó en examen
-· 1
-TAI Bloque 3 · Tema 305
+> **Examen:** relacionado con 1 preguntas oficiales.
 Plataforma Java EE / Jakarta EE
 Java EE (Java Platform, Enterprise Edition) es la extensión de la plataforma Java orientada al desarrollo de aplicaciones empresariales: aplicaciones web grandes, escalables, confiables y seguras. Se diferencia de J2SE/Java SE (Standard Edition), que es la plataforma para aplicaciones de escritorio: J2EE es una plataforma para aplicaciones empresariales, mientras que J2SE es una plataforma para aplicaciones de escritorio. La sigla "EE" significa Enterprise Edition.
 
@@ -127,14 +111,10 @@ Wikipedia — Apache ActiveMQ (JMS 1.1, Artemis): https://en.wikipedia.org/wiki/
 
 Oracle — Java Platform, Enterprise Edition overview: https://www.oracle.com/java/technologies/java-ee-glance.html
 
-Elegir cuántas
-Hacer test Art. 1
-Art. 2
+### Artículo 2
 Plataforma .NET
 
-Cayó en examen
-· 3
-TAI Bloque 3 · Tema 305
+> **Examen:** relacionado con 3 preguntas oficiales.
 La plataforma .NET
 .NET es la plataforma de desarrollo de Microsoft para construir aplicaciones de escritorio, web, móviles, servicios y nube. Desde la aparición de .NET Core (unificado a partir de .NET 5 en un único producto), .NET es un proyecto de código abierto (open source), multiplataforma (Windows, Linux, macOS) y gobernado por la .NET Foundation, en contraste con el histórico .NET Framework, ligado a Windows. Toda la infraestructura de ejecución está definida por un estándar público, la Common Language Infrastructure (CLI), especificación ECMA-335.
 
@@ -242,14 +222,10 @@ Microsoft Learn — NuGet package manager: https://learn.microsoft.com/en-us/nug
 
 Microsoft Learn — IIS Application Pools: https://learn.microsoft.com/en-us/iis/configuration/system.applicationhost/applicationpools/
 
-Elegir cuántas
-Hacer test Art. 2
-Art. 3
+### Artículo 3
 Persistencia de datos
 
-Cayó en examen
-· 1
-TAI Bloque 3 · Tema 305
+> **Examen:** relacionado con 1 preguntas oficiales.
 Persistencia de datos en Java EE / Jakarta EE y .NET
 La persistencia es la capacidad de una aplicación para almacenar y recuperar el estado de sus objetos en un almacén duradero (habitualmente una base de datos relacional). Tanto la plataforma Java EE / Jakarta EE como .NET ofrecen capas de acceso a datos que van desde el acceso directo mediante SQL hasta el mapeo objeto-relacional (ORM), que evita al programador escribir SQL manualmente traduciendo automáticamente entre tablas/filas y objetos/instancias.
 
@@ -324,14 +300,10 @@ Microsoft Learn — LINQ (System.Linq.Enumerable: Where, GroupBy, First, Single)
 
 Hibernate ORM — Documentación oficial: https://hibernate.org/orm/documentation/
 
-Elegir cuántas
-Hacer test Art. 3
-Art. 4
+### Artículo 4
 Seguridad y desarrollo de interfaces
 
-Cayó en examen
-· 1
-TAI Bloque 3 · Tema 305
+> **Examen:** relacionado con 1 preguntas oficiales.
 Seguridad y desarrollo de interfaces en Java EE/Jakarta EE y .NET
 El desarrollo de aplicaciones empresariales exige, por un lado, mecanismos de seguridad (autenticación y autorización) y, por otro, tecnologías para construir la interfaz de usuario. Ambas plataformas de referencia del temario TAI —Java EE/Jakarta EE y .NET— ofrecen APIs y frameworks específicos para estas tareas.
 
@@ -413,6 +385,3 @@ Microsoft Learn — What is .NET MAUI?: https://learn.microsoft.com/en-us/dotnet
 Apache POI (documentación oficial): https://poi.apache.org/
 
 Oracle — JDBC Overview: https://docs.oracle.com/javase/8/docs/technotes/guides/jdbc/
-
-Elegir cuántas
-Hacer test Art. 4

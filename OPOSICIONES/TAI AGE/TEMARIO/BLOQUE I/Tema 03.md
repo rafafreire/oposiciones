@@ -1,39 +1,18 @@
-Tema 3: El Gobierno. Relaciones con las Cortes Generales
-El Gobierno: composición, nombramiento y cese. Las funciones del Gobierno. Relaciones entre el Gobierno y las Cortes Generales.
+# Tema 3: El Gobierno. Relaciones con las Cortes Generales
 
-2 leyes
-43 artículos de tu programa
-3 artículos con preguntas de examen
-Actualizado a 1 de diciembre de 2026. Regístrate para recibir actualizaciones cuando la legislación cambie.
+> **Programa:** El Gobierno: composición, nombramiento y cese. Las funciones del Gobierno. Relaciones entre el Gobierno y las Cortes Generales.
 
+> **Actualizado:** 1 de diciembre de 2026
 
-CE
-Constitución Española (1978)
+## Constitución Española (1978)
 
-20 de 169 artículos (20 entran en este tema conforme a tu programa · 169 tiene la ley entera)
-2 artículos cayeron en examen
-¿Quieres verla completa? Lee la ley entera en Teoría →
-Audio:
-Esta ley
-Todo el tema
-Escuchar
-
-Configurar
-🔊 Aprovecha el transporte, conducción, gimnasio, paseos, deporte y rutinas diarias para escuchar las leyes — todo suma
-
-AA
-Hacer test de CE →
-🔧 Elegir qué artículos entran
-Art. 97
+### Artículo 97
 El Gobierno dirige la política interior y exterior, la Administración civil y militar y la defensa del Estado
-Título IV. Del Gobierno y de la Administración · Artículos 97 a 107
+#### Título IV. Del Gobierno y de la Administración · Artículos 97 a 107
 El Gobierno dirige la política interior y exterior, la Administración civil y militar y la defensa del Estado. Ejerce la función ejecutiva y la potestad reglamentaria de acuerdo con la Constitución y las leyes.
 
-Elegir cuántas
-Hacer test Art. 97
-Art. 98
-1. El Gobierno se compone del Presidente, de los Vicepresidentes, en su caso, de los Ministros y de los demás miembros…
-Título IV. Del Gobierno y de la Administración · Artículos 97 a 107
+### Artículo 98
+#### Título IV. Del Gobierno y de la Administración · Artículos 97 a 107
 El Gobierno se compone del Presidente, de los Vicepresidentes, en su caso, de los Ministros y de los demás miembros que establezca la ley.
 
 El Presidente dirige la acción del Gobierno y coordina las funciones de los demás miembros del mismo, sin perjuicio de la competencia y responsabilidad directa de éstos en su gestión.
@@ -42,14 +21,10 @@ Los miembros del Gobierno no podrán ejercer otras funciones representativas que
 
 La ley regulará el estatuto e incompatibilidades de los miembros del Gobierno.
 
-Elegir cuántas
-Hacer test Art. 98
-Art. 99
-1. Después de cada renovación del Congreso de los Diputados, y en los demás supuestos constitucionales en que así…
+### Artículo 99
 
-Cayó en examen
-· 1
-Título IV. Del Gobierno y de la Administración · Artículos 97 a 107
+> **Examen:** relacionado con 1 preguntas oficiales.
+#### Título IV. Del Gobierno y de la Administración · Artículos 97 a 107
 Después de cada renovación del Congreso de los Diputados, y en los demás supuestos constitucionales en que así proceda, el Rey, previa consulta con los representantes designados por los Grupos políticos con representación parlamentaria, y a través del Presidente del Congreso, propondrá un candidato a la Presidencia del Gobierno.
 
 El candidato propuesto conforme a lo previsto en el apartado anterior expondrá ante el Congreso de los Diputados el programa político del Gobierno que pretenda formar y solicitará la confianza de la Cámara.
@@ -60,61 +35,44 @@ Si efectuadas las citadas votaciones no se otorgase la confianza para la investi
 
 Si transcurrido el plazo de dos meses, a partir de la primera votación de investidura, ningún candidato hubiere obtenido la confianza del Congreso, el Rey disolverá ambas Cámaras y convocará nuevas elecciones con el refrendo del Presidente del Congreso.
 
-Elegir cuántas
-Hacer test Art. 99
-Art. 100
+### Artículo 100
 Los demás miembros del Gobierno serán nombrados y separados por el Rey
-Título IV. Del Gobierno y de la Administración · Artículos 97 a 107
+#### Título IV. Del Gobierno y de la Administración · Artículos 97 a 107
 Los demás miembros del Gobierno serán nombrados y separados por el Rey, a propuesta de su Presidente.
 
-Elegir cuántas
-Hacer test Art. 100
-Art. 101
-1. El Gobierno cesa tras la celebración de elecciones generales, en los casos de pérdida de la confianza parlamentaria…
-Título IV. Del Gobierno y de la Administración · Artículos 97 a 107
+### Artículo 101
+#### Título IV. Del Gobierno y de la Administración · Artículos 97 a 107
 El Gobierno cesa tras la celebración de elecciones generales, en los casos de pérdida de la confianza parlamentaria previstos en la Constitución, o por dimisión o fallecimiento de su Presidente.
 
 El Gobierno cesante continuará en funciones hasta la toma de posesión del nuevo Gobierno.
 
-Elegir cuántas
-Hacer test Art. 101
-Art. 102
-1. La responsabilidad criminal del Presidente y los demás miembros del Gobierno será exigible, en su caso, ante la Sala…
-Título IV. Del Gobierno y de la Administración · Artículos 97 a 107
+### Artículo 102
+#### Título IV. Del Gobierno y de la Administración · Artículos 97 a 107
 La responsabilidad criminal del Presidente y los demás miembros del Gobierno será exigible, en su caso, ante la Sala de lo Penal del Tribunal Supremo.
 
 Si la acusación fuere por traición o por cualquier delito contra la seguridad del Estado en el ejercicio de sus funciones, sólo podrá ser planteada por iniciativa de la cuarta parte de los miembros del Congreso, y con la aprobación de la mayoría absoluta del mismo.
 
 La prerrogativa real de gracia no será aplicable a ninguno de los supuestos del presente artículo.
 
-Elegir cuántas
-Hacer test Art. 102
-Art. 103
-1. La Administración Pública sirve con objetividad los intereses generales y actúa de acuerdo con los principios de…
-Título IV. Del Gobierno y de la Administración · Artículos 97 a 107
-Título IV
+### Artículo 103
+#### Título IV. Del Gobierno y de la Administración · Artículos 97 a 107
+#### Título IV
 La Administración Pública sirve con objetividad los intereses generales y actúa de acuerdo con los principios de eficacia, jerarquía, descentralización, desconcentración y coordinación, con sometimiento pleno a la ley y al Derecho.
 
 Los órganos de la Administración del Estado son creados, regidos y coordinados de acuerdo con la ley.
 
 La ley regulará el estatuto de los funcionarios públicos, el acceso a la función pública de acuerdo con los principios de mérito y capacidad, las peculiaridades del ejercicio de su derecho a sindicación, el sistema de incompatibilidades y las garantías para la imparcialidad en el ejercicio de sus funciones.
 
-Elegir cuántas
-Hacer test Art. 103
-Art. 104
-1. Las Fuerzas y Cuerpos de seguridad, bajo la dependencia del Gobierno, tendrán como misión proteger el libre…
-Título IV. Del Gobierno y de la Administración · Artículos 97 a 107
-Título IV
+### Artículo 104
+#### Título IV. Del Gobierno y de la Administración · Artículos 97 a 107
+#### Título IV
 Las Fuerzas y Cuerpos de seguridad, bajo la dependencia del Gobierno, tendrán como misión proteger el libre ejercicio de los derechos y libertades y garantizar la seguridad ciudadana.
 
 Una ley orgánica determinará las funciones, principios básicos de actuación y estatutos de las Fuerzas y Cuerpos de seguridad.
 
-Elegir cuántas
-Hacer test Art. 104
-Art. 105
-La ley regulará: a) La audiencia de los ciudadanos, directamente o a través de las organizaciones y asociaciones…
-Título IV. Del Gobierno y de la Administración · Artículos 97 a 107
-Título IV
+### Artículo 105
+#### Título IV. Del Gobierno y de la Administración · Artículos 97 a 107
+#### Título IV
 La ley regulará:
 
 a) La audiencia de los ciudadanos, directamente o a través de las organizaciones y asociaciones reconocidas por la ley, en el procedimiento de elaboración de las disposiciones administrativas que les afecten.
@@ -123,69 +81,46 @@ b) El acceso de los ciudadanos a los archivos y registros administrativos, salvo
 
 c) El procedimiento a través del cual deben producirse los actos administrativos, garantizando, cuando proceda, la audiencia del interesado.
 
-Elegir cuántas
-Hacer test Art. 105
-Art. 106
-1. Los Tribunales controlan la potestad reglamentaria y la legalidad de la actuación administrativa, así como el…
-Título IV. Del Gobierno y de la Administración · Artículos 97 a 107
+### Artículo 106
+#### Título IV. Del Gobierno y de la Administración · Artículos 97 a 107
 Los Tribunales controlan la potestad reglamentaria y la legalidad de la actuación administrativa, así como el sometimiento de ésta a los fines que la justifican.
 
 Los particulares, en los términos establecidos por la ley, tendrán derecho a ser indemnizados por toda lesión que sufran en cualquiera de sus bienes y derechos, salvo en los casos de fuerza mayor, siempre que la lesión sea consecuencia del funcionamiento de los servicios públicos.
 
-Elegir cuántas
-Hacer test Art. 106
-Art. 107
+### Artículo 107
 El Consejo de Estado es el supremo órgano consultivo del Gobierno
-Título IV. Del Gobierno y de la Administración · Artículos 97 a 107
+#### Título IV. Del Gobierno y de la Administración · Artículos 97 a 107
 El Consejo de Estado es el supremo órgano consultivo del Gobierno. Una ley orgánica regulará su composición y competencia.
 
-Elegir cuántas
-Hacer test Art. 107
-Art. 108
+### Artículo 108
 El Gobierno responde solidariamente en su gestión política ante el Congreso de los Diputados
-Título V. De las relaciones entre el Gobierno y las Cortes Generales · Artículos 108 a 116
+#### Título V. De las relaciones entre el Gobierno y las Cortes Generales · Artículos 108 a 116
 El Gobierno responde solidariamente en su gestión política ante el Congreso de los Diputados.
 
-Elegir cuántas
-Hacer test Art. 108
-Art. 109
-Las Cámaras y sus Comisiones podrán recabar, a través de los Presidentes de aquéllas, la información y ayuda que…
-Título V. De las relaciones entre el Gobierno y las Cortes Generales · Artículos 108 a 116
+### Artículo 109
+#### Título V. De las relaciones entre el Gobierno y las Cortes Generales · Artículos 108 a 116
 Las Cámaras y sus Comisiones podrán recabar, a través de los Presidentes de aquéllas, la información y ayuda que precisen del Gobierno y de sus Departamentos y de cualesquiera autoridades del Estado y de las Comunidades Autónomas.
 
-Elegir cuántas
-Hacer test Art. 109
-Art. 110
-1. Las Cámaras y sus Comisiones pueden reclamar la presencia de los miembros del Gobierno. 2. Los miembros del Gobierno…
-Título V. De las relaciones entre el Gobierno y las Cortes Generales · Artículos 108 a 116
+### Artículo 110
+#### Título V. De las relaciones entre el Gobierno y las Cortes Generales · Artículos 108 a 116
 Las Cámaras y sus Comisiones pueden reclamar la presencia de los miembros del Gobierno.
 
 Los miembros del Gobierno tienen acceso a las sesiones de las Cámaras y a sus Comisiones y la facultad de hacerse oír en ellas, y podrán solicitar que informen ante las mismas funcionarios de sus Departamentos.
 
-Elegir cuántas
-Hacer test Art. 110
-Art. 111
-1. El Gobierno y cada uno de sus miembros están sometidos a las interpelaciones y preguntas que se le formulen en las…
-Título V. De las relaciones entre el Gobierno y las Cortes Generales · Artículos 108 a 116
+### Artículo 111
+#### Título V. De las relaciones entre el Gobierno y las Cortes Generales · Artículos 108 a 116
 El Gobierno y cada uno de sus miembros están sometidos a las interpelaciones y preguntas que se le formulen en las Cámaras. Para esta clase de debate los Reglamentos establecerán un tiempo mínimo semanal.
 
 Toda interpelación podrá dar lugar a una moción en la que la Cámara manifieste su posición.
 
-Elegir cuántas
-Hacer test Art. 111
-Art. 112
-El Presidente del Gobierno, previa deliberación del Consejo de Ministros, puede plantear ante el Congreso de los…
-Título V. De las relaciones entre el Gobierno y las Cortes Generales · Artículos 108 a 116
+### Artículo 112
+#### Título V. De las relaciones entre el Gobierno y las Cortes Generales · Artículos 108 a 116
 El Presidente del Gobierno, previa deliberación del Consejo de Ministros, puede plantear ante el Congreso de los Diputados la cuestión de confianza sobre su programa o sobre una declaración de política general. La confianza se entenderá otorgada cuando vote a favor de la misma la mayoría simple de los Diputados.
 
-Elegir cuántas
-Hacer test Art. 112
-Art. 113
-1. El Congreso de los Diputados puede exigir la responsabilidad política del Gobierno mediante la adopción por mayoría…
+### Artículo 113
 
-Cayó en examen
-· 1
-Título V. De las relaciones entre el Gobierno y las Cortes Generales · Artículos 108 a 116
+> **Examen:** relacionado con 1 preguntas oficiales.
+#### Título V. De las relaciones entre el Gobierno y las Cortes Generales · Artículos 108 a 116
 El Congreso de los Diputados puede exigir la responsabilidad política del Gobierno mediante la adopción por mayoría absoluta de la moción de censura.
 
 La moción de censura deberá ser propuesta al menos por la décima parte de los Diputados, y habrá de incluir un candidato a la Presidencia del Gobierno.
@@ -194,31 +129,22 @@ La moción de censura no podrá ser votada hasta que transcurran cinco días des
 
 Si la moción de censura no fuere aprobada por el Congreso, sus signatarios no podrán presentar otra durante el mismo período de sesiones.
 
-Elegir cuántas
-Hacer test Art. 113
-Art. 114
-1. Si el Congreso niega su confianza al Gobierno, éste presentará su dimisión al Rey, procediéndose a continuación a la…
-Título V. De las relaciones entre el Gobierno y las Cortes Generales · Artículos 108 a 116
+### Artículo 114
+#### Título V. De las relaciones entre el Gobierno y las Cortes Generales · Artículos 108 a 116
 Si el Congreso niega su confianza al Gobierno, éste presentará su dimisión al Rey, procediéndose a continuación a la designación de Presidente del Gobierno, según lo dispuesto en el artículo 99.
 
 Si el Congreso adopta una moción de censura, el Gobierno presentará su dimisión al Rey y el candidato incluido en aquélla se entenderá investido de la confianza de la Cámara a los efectos previstos en el artículo 99. El Rey le nombrará Presidente del Gobierno.
 
-Elegir cuántas
-Hacer test Art. 114
-Art. 115
-1. El Presidente del Gobierno, previa deliberación del Consejo de Ministros, y bajo su exclusiva responsabilidad, podrá…
-Título V. De las relaciones entre el Gobierno y las Cortes Generales · Artículos 108 a 116
+### Artículo 115
+#### Título V. De las relaciones entre el Gobierno y las Cortes Generales · Artículos 108 a 116
 El Presidente del Gobierno, previa deliberación del Consejo de Ministros, y bajo su exclusiva responsabilidad, podrá proponer la disolución del Congreso, del Senado o de las Cortes Generales, que será decretada por el Rey. El decreto de disolución fijará la fecha de las elecciones.
 
 La propuesta de disolución no podrá presentarse cuando esté en trámite una moción de censura.
 
 No procederá nueva disolución antes de que transcurra un año desde la anterior, salvo lo dispuesto en el artículo 99, apartado 5.
 
-Elegir cuántas
-Hacer test Art. 115
-Art. 116
-1. Una ley orgánica regulará los estados de alarma, de excepción y de sitio, y las competencias y limitaciones…
-Título V. De las relaciones entre el Gobierno y las Cortes Generales · Artículos 108 a 116
+### Artículo 116
+#### Título V. De las relaciones entre el Gobierno y las Cortes Generales · Artículos 108 a 116
 Una ley orgánica regulará los estados de alarma, de excepción y de sitio, y las competencias y limitaciones correspondientes.
 
 El estado de alarma será declarado por el Gobierno mediante decreto acordado en Consejo de Ministros por un plazo máximo de quince días, dando cuenta al Congreso de los Diputados, reunido inmediatamente al efecto y sin cuya autorización no podrá ser prorrogado dicho plazo. El decreto determinará el ámbito territorial a que se extienden los efectos de la declaración.
@@ -232,39 +158,24 @@ No podrá procederse a la disolución del Congreso mientras estén declarados al
 Disuelto el Congreso o expirado su mandato, si se produjere alguna de las situaciones que dan lugar a cualquiera de dichos estados, las competencias del Congreso serán asumidas por su Diputación Permanente.
 
 La declaración de los estados de alarma, de excepción y de sitio no modificarán el principio de responsabilidad del Gobierno y de sus agentes reconocidos en la Constitución y en las leyes.
-Elegir cuántas
-Hacer test Art. 116
 
-Ley 50/1997
-Ley 50/1997, de 27 de noviembre, del Gobierno (1997)
+## Ley 50/1997
+## Ley 50/1997, de 27 de noviembre, del Gobierno (1997)
 
-23 de 29 artículos (23 entran en este tema conforme a tu programa · 29 tiene la ley entera)
-1 artículo cayó en examen
-¿Quieres verla completa? Lee la ley entera en Teoría →
-Escuchar
-
-Configurar
-🔊 Aprovecha el transporte, conducción, gimnasio, paseos, deporte y rutinas diarias para escuchar las leyes — todo suma
-
-AA
-Hacer test de Ley 50/1997 →
-🔧 Elegir qué artículos entran
-Art. 1
+### Artículo 1
 Del Gobierno
-Título I. Del Gobierno: composición, organización y órganos de colaboración y apoyo · Artículos 1 a 10
-Capítulo I. Del Gobierno, su composición, organización y funciones · Artículos 1 a 6
+#### Título I. Del Gobierno: composición, organización y órganos de colaboración y apoyo · Artículos 1 a 10
+#### Capítulo I. Del Gobierno, su composición, organización y funciones · Artículos 1 a 6
 El Gobierno dirige la política interior y exterior, la Administración civil y militar y la defensa del Estado. Ejerce la función ejecutiva y la potestad reglamentaria de acuerdo con la Constitución y las leyes.
 
 El Gobierno se compone del Presidente, del Vicepresidente o Vicepresidentes, en su caso, y de los Ministros.
 
 Los miembros del Gobierno se reúnen en Consejo de Ministros y en Comisiones Delegadas del Gobierno.
 
-Elegir cuántas
-Hacer test Art. 1
-Art. 2
+### Artículo 2
 Del Presidente del Gobierno
-Título I. Del Gobierno: composición, organización y órganos de colaboración y apoyo · Artículos 1 a 10
-Capítulo I. Del Gobierno, su composición, organización y funciones · Artículos 1 a 6
+#### Título I. Del Gobierno: composición, organización y órganos de colaboración y apoyo · Artículos 1 a 10
+#### Capítulo I. Del Gobierno, su composición, organización y funciones · Artículos 1 a 6
 El Presidente dirige la acción del Gobierno y coordina las funciones de los demás miembros del mismo, sin perjuicio de la competencia y responsabilidad directa de los Ministros en su gestión.
 
 En todo caso, corresponde al Presidente del Gobierno:
@@ -297,22 +208,18 @@ m) Impartir instrucciones a los demás miembros del Gobierno.
 
 n) Ejercer cuantas otras atribuciones le confieran la Constitución y las leyes.
 
-Elegir cuántas
-Hacer test Art. 2
-Art. 3
+### Artículo 3
 Del Vicepresidente o Vicepresidentes del Gobierno
-Título I. Del Gobierno: composición, organización y órganos de colaboración y apoyo · Artículos 1 a 10
-Capítulo I. Del Gobierno, su composición, organización y funciones · Artículos 1 a 6
+#### Título I. Del Gobierno: composición, organización y órganos de colaboración y apoyo · Artículos 1 a 10
+#### Capítulo I. Del Gobierno, su composición, organización y funciones · Artículos 1 a 6
 Al Vicepresidente o Vicepresidentes, cuando existan, les corresponderá el ejercicio de las funciones que les encomiende el Presidente.
 
 El Vicepresidente que asuma la titularidad de un Departamento Ministerial, ostentará, además, la condición de Ministro.
 
-Elegir cuántas
-Hacer test Art. 3
-Art. 4
+### Artículo 4
 De los Ministros
-Título I. Del Gobierno: composición, organización y órganos de colaboración y apoyo · Artículos 1 a 10
-Capítulo I. Del Gobierno, su composición, organización y funciones · Artículos 1 a 6
+#### Título I. Del Gobierno: composición, organización y órganos de colaboración y apoyo · Artículos 1 a 10
+#### Capítulo I. Del Gobierno, su composición, organización y funciones · Artículos 1 a 6
 Los Ministros, como titulares de sus Departamentos, tienen competencia y responsabilidad en la esfera específica de su actuación, y les corresponde el ejercicio de las siguientes funciones:
 a) Desarrollar la acción del Gobierno en el ámbito de su Departamento, de conformidad con los acuerdos adoptados en Consejo de Ministros o con las directrices del Presidente del Gobierno.
 
@@ -323,12 +230,10 @@ c) Ejercer cuantas otras competencias les atribuyan las leyes, las normas de org
 d) Refrendar, en su caso, los actos del Rey en materia de su competencia.
 
 Además de los Ministros titulares de un Departamento, podrán existir Ministros sin cartera, a los que se les atribuirá la responsabilidad de determinadas funciones gubernamentales. En caso de que existan Ministros sin cartera, por Real Decreto se determinará el ámbito de sus competencias, la estructura administrativa, así como los medios materiales y personales que queden adscritos al mismo.
-Elegir cuántas
-Hacer test Art. 4
-Art. 5
+### Artículo 5
 Del Consejo de Ministros
-Título I. Del Gobierno: composición, organización y órganos de colaboración y apoyo · Artículos 1 a 10
-Capítulo I. Del Gobierno, su composición, organización y funciones · Artículos 1 a 6
+#### Título I. Del Gobierno: composición, organización y órganos de colaboración y apoyo · Artículos 1 a 10
+#### Capítulo I. Del Gobierno, su composición, organización y funciones · Artículos 1 a 6
 Al Consejo de Ministros, como órgano colegiado del Gobierno, le corresponde el ejercicio de las siguientes funciones:
 a) Aprobar los proyectos de ley y su remisión al Congreso de los Diputados o, en su caso, al Senado.
 
@@ -356,12 +261,10 @@ A las reuniones del Consejo de Ministros podrán asistir los Secretarios de Esta
 
 Las deliberaciones del Consejo de Ministros serán secretas.
 
-Elegir cuántas
-Hacer test Art. 5
-Art. 6
+### Artículo 6
 De las Comisiones Delegadas del Gobierno
-Título I. Del Gobierno: composición, organización y órganos de colaboración y apoyo · Artículos 1 a 10
-Capítulo I. Del Gobierno, su composición, organización y funciones · Artículos 1 a 6
+#### Título I. Del Gobierno: composición, organización y órganos de colaboración y apoyo · Artículos 1 a 10
+#### Capítulo I. Del Gobierno, su composición, organización y funciones · Artículos 1 a 6
 La creación, modificación y supresión de las Comisiones Delegadas del Gobierno será acordada por el Consejo de Ministros mediante Real Decreto, a propuesta del Presidente del Gobierno.
 
 El Real Decreto de creación de una Comisión Delegada deberá especificar, en todo caso:
@@ -389,24 +292,20 @@ c) Resolver los asuntos que, afectando a más de un Ministerio, no requieran ser
 d) Ejercer cualquier otra atribución que les confiera el ordenamiento jurídico o que les delegue el Consejo de Ministros.
 
 Las deliberaciones de las Comisiones Delegadas del Gobierno serán secretas.
-Elegir cuántas
-Hacer test Art. 6
-Art. 7
+### Artículo 7
 De los Secretarios de Estado
-Título I. Del Gobierno: composición, organización y órganos de colaboración y apoyo · Artículos 1 a 10
-Capítulo II. De los órganos de colaboración y apoyo del Gobierno · Artículos 7 a 10
+#### Título I. Del Gobierno: composición, organización y órganos de colaboración y apoyo · Artículos 1 a 10
+#### Capítulo II. De los órganos de colaboración y apoyo del Gobierno · Artículos 7 a 10
 Los Secretarios de Estado son órganos superiores de la Administración General del Estado, directamente responsables de la ejecución de la acción del Gobierno en un sector de actividad específica de un Departamento o de la Presidencia del Gobierno.
 
 Actúan bajo la dirección del titular del Departamento al que pertenezcan. Cuando estén adscritos a la Presidencia del Gobierno, actúan bajo la dirección del Presidente.
 
 Las competencias de los Secretarios de Estado son las que se determinan en la Ley de Organización y Funcionamiento de la Administración General del Estado.
 
-Elegir cuántas
-Hacer test Art. 7
-Art. 8
+### Artículo 8
 De la Comisión General de Secretarios de Estado y Subsecretarios
-Título I. Del Gobierno: composición, organización y órganos de colaboración y apoyo · Artículos 1 a 10
-Capítulo II. De los órganos de colaboración y apoyo del Gobierno · Artículos 7 a 10
+#### Título I. Del Gobierno: composición, organización y órganos de colaboración y apoyo · Artículos 1 a 10
+#### Capítulo II. De los órganos de colaboración y apoyo del Gobierno · Artículos 7 a 10
 La Comisión General de Secretarios de Estado y Subsecretarios estará integrada por los titulares de las Secretarías de Estado y por los Subsecretarios de los distintos Departamentos Ministeriales.
 Asistirá igualmente el Abogado General del Estado y aquellos altos cargos con rango de Secretario de Estado o Subsecretario que sean convocados por el Presidente por razón de la materia de que se trate.
 
@@ -423,12 +322,10 @@ a) El examen de todos los asuntos que vayan a someterse a aprobación del Consej
 b) El análisis o discusión de aquellos asuntos que, sin ser competencia del Consejo de Ministros o sus Comisiones Delegadas, afecten a varios Ministerios y sean sometidos a la Comisión por su presidente.
 
 La Comisión General de Secretarios de Estado y Subsecretarios podrá celebrar sesiones, deliberar y aprobar actas a distancia por medios electrónicos, siempre que los miembros participantes se encuentren en territorio español y quede acreditada su identidad. Asimismo, se deberá asegurar la comunicación entre ellos en tiempo real durante la sesión, disponiéndose los medios necesarios para garantizar el carácter secreto o reservado de sus deliberaciones.
-Elegir cuántas
-Hacer test Art. 8
-Art. 9
+### Artículo 9
 Del Secretariado del Gobierno
-Título I. Del Gobierno: composición, organización y órganos de colaboración y apoyo · Artículos 1 a 10
-Capítulo II. De los órganos de colaboración y apoyo del Gobierno · Artículos 7 a 10
+#### Título I. Del Gobierno: composición, organización y órganos de colaboración y apoyo · Artículos 1 a 10
+#### Capítulo II. De los órganos de colaboración y apoyo del Gobierno · Artículos 7 a 10
 El Secretariado del Gobierno, como órgano de apoyo del Consejo de Ministros, de las Comisiones Delegadas del Gobierno y de la Comisión General de Secretarios de Estado y Subsecretarios, ejercerá las siguientes funciones:
 a) La asistencia al Ministro-Secretario del Consejo de Ministros.
 
@@ -453,12 +350,10 @@ El Secretariado del Gobierno se integra en la estructura orgánica del Ministeri
 
 De conformidad con las funciones que tiene atribuidas y de acuerdo con las normas que rigen la elaboración de las disposiciones de carácter general, el Secretariado del Gobierno propondrá al Ministro de la Presidencia la aprobación de las instrucciones que han de seguirse para la tramitación de asuntos ante los órganos colegiados del Gobierno y los demás previstos en el apartado segundo de este artículo. Las instrucciones preverán expresamente la forma de documentar las propuestas y acuerdos adoptados por medios electrónicos, que deberán asegurar la identidad de los órganos intervinientes y la fehaciencia del contenido.
 
-Elegir cuántas
-Hacer test Art. 9
-Art. 10
+### Artículo 10
 De los Gabinetes
-Título I. Del Gobierno: composición, organización y órganos de colaboración y apoyo · Artículos 1 a 10
-Capítulo II. De los órganos de colaboración y apoyo del Gobierno · Artículos 7 a 10
+#### Título I. Del Gobierno: composición, organización y órganos de colaboración y apoyo · Artículos 1 a 10
+#### Capítulo II. De los órganos de colaboración y apoyo del Gobierno · Artículos 7 a 10
 Los Gabinetes son órganos de apoyo político y técnico del Presidente del Gobierno, de los Vicepresidentes, de los Ministros y de los Secretarios de Estado. Los miembros de los Gabinetes realizan tareas de confianza y asesoramiento especial sin que en ningún caso puedan adoptar actos o resoluciones que correspondan legalmente a los órganos de la Administración General del Estado o de las organizaciones adscritas a ella, sin perjuicio de su asistencia o pertenencia a órganos colegiados que adopten decisiones administrativas. Asimismo, los directores de los gabinetes podrán dictar los actos administrativos propios de la jefatura de la unidad que dirigen.
 Particularmente, los Gabinetes prestan su apoyo a los miembros del Gobierno y Secretarios de Estado en el desarrollo de su labor política, en el cumplimiento de las tareas de carácter parlamentario y en sus relaciones con las instituciones y la organización administrativa.
 
@@ -468,20 +363,16 @@ Los Directores de Gabinete tendrán el nivel orgánico que se determine reglamen
 
 Las retribuciones de los miembros de los Gabinetes se determinan por el Consejo de Ministros dentro de las consignaciones presupuestarias establecidas al efecto adecuándose, en todo caso, a las retribuciones de la Administración General del Estado.
 
-Elegir cuántas
-Hacer test Art. 10
-Art. 11
+### Artículo 11
 De los requisitos de acceso al cargo
-Título II. Del estatuto de los miembros del Gobierno, de los Secretarios de Estado y de los Directores de los Gabinetes · Artículos 11 a 16
-Capítulo I. De los miembros del Gobierno · Artículos 11 a 14
+#### Título II. Del estatuto de los miembros del Gobierno, de los Secretarios de Estado y de los Directores de los Gabinetes · Artículos 11 a 16
+#### Capítulo I. De los miembros del Gobierno · Artículos 11 a 14
 Para ser miembro del Gobierno se requiere ser español, mayor de edad, disfrutar de los derechos de sufragio activo y pasivo, así como no estar inhabilitado para ejercer empleo o cargo público por sentencia judicial firme y reunir el resto de requisitos de idoneidad previstos en la Ley 3/2015, de 30 de marzo, reguladora del ejercicio del alto cargo de la Administración General del Estado.
 
-Elegir cuántas
-Hacer test Art. 11
-Art. 12
+### Artículo 12
 Del nombramiento y cese
-Título II. Del estatuto de los miembros del Gobierno, de los Secretarios de Estado y de los Directores de los Gabinetes · Artículos 11 a 16
-Capítulo I. De los miembros del Gobierno · Artículos 11 a 14
+#### Título II. Del estatuto de los miembros del Gobierno, de los Secretarios de Estado y de los Directores de los Gabinetes · Artículos 11 a 16
+#### Capítulo I. De los miembros del Gobierno · Artículos 11 a 14
 El nombramiento y cese del Presidente del Gobierno se producirá en los términos previstos en la Constitución.
 
 Los Vicepresidentes y Ministros serán nombrados y separados por el Rey, a propuesta del Presidente del Gobierno. El nombramiento conllevará el cese en el puesto que, en su caso, se estuviera desempeñando, salvo cuando en el caso de los Vicepresidentes, se designe como tal a un Ministro que conserve la titularidad del Departamento. Cuando el cese en el anterior cargo correspondiera al Consejo de Ministros, se dejará constancia de esta circunstancia en el nombramiento del nuevo titular. La separación de los Ministros sin cartera llevará aparejada la extinción de dichos órganos.
@@ -492,34 +383,28 @@ La separación de los Vicepresidentes del Gobierno llevará aparejada la extinci
 
 Por Real Decreto se regulará el estatuto que fuera aplicable a los Presidentes del Gobierno tras su cese.
 
-Elegir cuántas
-Hacer test Art. 12
-Art. 13
+### Artículo 13
 De la suplencia
-Título II. Del estatuto de los miembros del Gobierno, de los Secretarios de Estado y de los Directores de los Gabinetes · Artículos 11 a 16
-Capítulo I. De los miembros del Gobierno · Artículos 11 a 14
+#### Título II. Del estatuto de los miembros del Gobierno, de los Secretarios de Estado y de los Directores de los Gabinetes · Artículos 11 a 16
+#### Capítulo I. De los miembros del Gobierno · Artículos 11 a 14
 En los casos de vacante, ausencia o enfermedad, las funciones del Presidente del Gobierno serán asumidas por los Vicepresidentes, de acuerdo con el correspondiente orden de prelación, y, en defecto de ellos, por los Ministros, según el orden de precedencia de los Departamentos.
 
 La suplencia de los Ministros, para el despacho ordinario de los asuntos de su competencia, será determinada por Real Decreto del Presidente del Gobierno, debiendo recaer, en todo caso, en otro miembro del Gobierno. El Real Decreto expresará entre otras cuestiones la causa y el carácter de la suplencia.
 
 No se entenderá por ausencia la interrupción transitoria de la asistencia a la reunión de un órgano colegiado. En tales casos, las funciones que pudieran corresponder al miembro del gobierno durante esa situación serán ejercidas por la siguiente autoridad en rango presente.
 
-Elegir cuántas
-Hacer test Art. 13
-Art. 14
+### Artículo 14
 Del régimen de incompatibilidades de los miembros del Gobierno
-Título II. Del estatuto de los miembros del Gobierno, de los Secretarios de Estado y de los Directores de los Gabinetes · Artículos 11 a 16
-Capítulo I. De los miembros del Gobierno · Artículos 11 a 14
+#### Título II. Del estatuto de los miembros del Gobierno, de los Secretarios de Estado y de los Directores de los Gabinetes · Artículos 11 a 16
+#### Capítulo I. De los miembros del Gobierno · Artículos 11 a 14
 Los miembros del Gobierno no podrán ejercer otras funciones representativas que las propias del mandato parlamentario, ni cualquier otra función pública que no derive de su cargo, ni actividad profesional o mercantil alguna.
 
 Será de aplicación, asimismo, a los miembros del Gobierno el régimen de incompatibilidades de los altos cargos de la Administración General del Estado.
 
-Elegir cuántas
-Hacer test Art. 14
-Art. 15
+### Artículo 15
 Del nombramiento, cese, suplencia e incompatibilidades de los Secretarios de Estado
-Título II. Del estatuto de los miembros del Gobierno, de los Secretarios de Estado y de los Directores de los Gabinetes · Artículos 11 a 16
-Capítulo II. De los Secretarios de Estado · Artículo 15
+#### Título II. Del estatuto de los miembros del Gobierno, de los Secretarios de Estado y de los Directores de los Gabinetes · Artículos 11 a 16
+#### Capítulo II. De los Secretarios de Estado · Artículo 15
 Los Secretarios de Estado son nombrados y separados por Real Decreto del Consejo de Ministros, aprobado a propuesta del Presidente del Gobierno o del miembro del Gobierno a cuyo Departamento pertenezcan.
 
 La suplencia de los Secretarios de Estado del mismo Departamento se determinará según el orden de precedencia que se derive del Real Decreto de estructura orgánica del Ministerio.
@@ -528,12 +413,10 @@ Los Secretarios de Estado dependientes directamente de la Presidencia del Gobier
 
 Es de aplicación a los Secretarios de Estado el régimen de incompatibilidades previsto para los altos cargos de la Administración General del Estado.
 
-Elegir cuántas
-Hacer test Art. 15
-Art. 16
+### Artículo 16
 Del nombramiento y cese de los Directores de los Gabinetes
-Título II. Del estatuto de los miembros del Gobierno, de los Secretarios de Estado y de los Directores de los Gabinetes · Artículos 11 a 16
-Capítulo III. De los Directores de los Gabinetes de Presidente, Vicepresidentes, Ministros y Secretarios de Estado · Artículo 16
+#### Título II. Del estatuto de los miembros del Gobierno, de los Secretarios de Estado y de los Directores de los Gabinetes · Artículos 11 a 16
+#### Capítulo III. De los Directores de los Gabinetes de Presidente, Vicepresidentes, Ministros y Secretarios de Estado · Artículo 16
 Los Directores de los Gabinetes del Presidente, de los Vicepresidentes y de los Ministros serán nombrados y separados por Real Decreto aprobado en Consejo de Ministros.
 
 Los Directores de Gabinete de los Secretarios de Estado serán nombrados por Orden Ministerial, previo conocimiento del Consejo de Ministros.
@@ -544,11 +427,9 @@ Los funcionarios que se incorporen a los Gabinetes a que se refiere este artícu
 
 Del mismo modo, el personal no funcionario que se incorpore a estos Gabinetes tendrá derecho a la reserva del puesto y antigüedad, conforme a lo dispuesto en su legislación específica.
 
-Elegir cuántas
-Hacer test Art. 16
-Art. 18
+### Artículo 18
 Del funcionamiento del Consejo de Ministros
-Título III. De las normas de funcionamiento del Gobierno y de la delegación de competencias · Artículos 17 a 20
+#### Título III. De las normas de funcionamiento del Gobierno y de la delegación de competencias · Artículos 17 a 20
 El Presidente del Gobierno convoca y preside las reuniones del Consejo de Ministros, actuando como Secretario el Ministro de la Presidencia.
 
 Las reuniones del Consejo de Ministros podrán tener carácter decisorio o deliberante.
@@ -557,11 +438,9 @@ El orden del día de las reuniones del Consejo de Ministros se fijará por el Pr
 
 De las sesiones del Consejo de Ministros se levantará acta en la que figurarán, exclusivamente, las circunstancias relativas al tiempo y lugar de su celebración, la relación de asistentes, los acuerdos adoptados y los informes presentados.
 
-Elegir cuántas
-Hacer test Art. 18
-Art. 20
+### Artículo 20
 Delegación y avocación de competencias
-Título III. De las normas de funcionamiento del Gobierno y de la delegación de competencias · Artículos 17 a 20
+#### Título III. De las normas de funcionamiento del Gobierno y de la delegación de competencias · Artículos 17 a 20
 Pueden delegar el ejercicio de competencias propias:
 a) El Presidente del Gobierno en favor del Vicepresidente o Vicepresidentes y de los Ministros.
 
@@ -582,14 +461,11 @@ d) Las atribuidas por una ley que prohíba expresamente la delegación.
 El Consejo de Ministros podrá avocar para sí, a propuesta del Presidente del Gobierno, el conocimiento de un asunto cuya decisión corresponda a las Comisiones Delegadas del Gobierno.
 La avocación se realizará mediante acuerdo motivado al efecto, del que se hará mención expresa en la decisión que se adopte en el ejercicio de la avocación. Contra el acuerdo de avocación no cabrá recurso, aunque podrá impugnarse en el que, en su caso, se interponga contra la decisión adoptada.
 
-Elegir cuántas
-Hacer test Art. 20
-Art. 21
+### Artículo 21
 Del Gobierno en funciones
 
-Cayó en examen
-· 1
-Título IV. Del Gobierno en funciones · Artículo 21
+> **Examen:** relacionado con 1 preguntas oficiales.
+#### Título IV. Del Gobierno en funciones · Artículo 21
 El Gobierno cesa tras la celebración de elecciones generales, en los casos de pérdida de confianza parlamentaria previstos en la Constitución, o por dimisión o fallecimiento de su Presidente.
 
 El Gobierno cesante continúa en funciones hasta la toma de posesión del nuevo Gobierno, con las limitaciones establecidas en esta Ley.
@@ -610,11 +486,9 @@ a) Aprobar el Proyecto de Ley de Presupuestos Generales del Estado.
 b) Presentar proyectos de ley al Congreso de los Diputados o, en su caso, al Senado.
 
 Las delegaciones legislativas otorgadas por las Cortes Generales quedarán en suspenso durante todo el tiempo que el Gobierno esté en funciones como consecuencia de la celebración de elecciones generales.
-Elegir cuántas
-Hacer test Art. 21
-Art. 24
+### Artículo 24
 De la forma y jerarquía de las disposiciones y resoluciones del Gobierno de la Nación y de sus miembros
-Título V. De la iniciativa legislativa y la potestad reglamentaria del Gobierno · Artículos 22 a 28
+#### Título V. De la iniciativa legislativa y la potestad reglamentaria del Gobierno · Artículos 22 a 28
 Las decisiones del Gobierno de la Nación y de sus miembros revisten las formas siguientes:
 a) Reales Decretos Legislativos y Reales Decretos-leyes, las decisiones que aprueban, respectivamente, las normas previstas en los artículos 82 y 86 de la Constitución.
 
@@ -633,11 +507,9 @@ Los reglamentos se ordenarán según la siguiente jerarquía:
 
 2.º Disposiciones aprobadas por Orden Ministerial.
 
-Elegir cuántas
-Hacer test Art. 24
-Art. 25
+### Artículo 25
 Plan Anual Normativo
-Título V. De la iniciativa legislativa y la potestad reglamentaria del Gobierno · Artículos 22 a 28
+#### Título V. De la iniciativa legislativa y la potestad reglamentaria del Gobierno · Artículos 22 a 28
 El Gobierno aprobará anualmente un Plan Normativo que contendrá las iniciativas legislativas o reglamentarias que vayan a ser elevadas para su aprobación en el año siguiente.
 
 El Plan Anual Normativo identificará, con arreglo a los criterios que se establezcan reglamentariamente, las normas que habrán de someterse a un análisis sobre los resultados de su aplicación, atendiendo fundamentalmente al coste que suponen para la Administración o los destinatarios y las cargas administrativas impuestas a estos últimos.
@@ -648,11 +520,9 @@ El Plan Anual Normativo estará coordinado por el Ministerio de la Presidencia, 
 
 Por orden del Ministerio de la Presidencia se aprobarán los modelos que contengan la información a remitir sobre cada iniciativa normativa para su inclusión en el Plan.
 
-Elegir cuántas
-Hacer test Art. 25
-Art. 26
+### Artículo 26
 Procedimiento de elaboración de normas con rango de Ley y reglamentos
-Título V. De la iniciativa legislativa y la potestad reglamentaria del Gobierno · Artículos 22 a 28
+#### Título V. De la iniciativa legislativa y la potestad reglamentaria del Gobierno · Artículos 22 a 28
 La elaboración de los anteproyectos de ley, de los proyectos de real decreto legislativo y de normas reglamentarias se ajustará al siguiente procedimiento:
 
 Su redacción estará precedida de cuantos estudios y consultas se estimen convenientes para garantizar el acierto y la legalidad de la norma.
@@ -749,11 +619,9 @@ Se conservarán en el correspondiente expediente administrativo, en formato elec
 
 Lo dispuesto en este artículo y en el siguiente no será de aplicación para la tramitación y aprobación de decretos-leyes, a excepción de la elaboración de la memoria prevista en el apartado 3, con carácter abreviado, y lo establecido en los números 1, 8, 9 y 10.
 
-Elegir cuántas
-Hacer test Art. 26
-Art. 27
+### Artículo 27
 Tramitación urgente de iniciativas normativas en el ámbito de la Administración General del Estado
-Título V. De la iniciativa legislativa y la potestad reglamentaria del Gobierno · Artículos 22 a 28
+#### Título V. De la iniciativa legislativa y la potestad reglamentaria del Gobierno · Artículos 22 a 28
 El Consejo de Ministros, a propuesta del titular del departamento al que corresponda la iniciativa normativa, podrá acordar la tramitación urgente del procedimiento de elaboración y aprobación de anteproyectos de ley, reales decretos legislativos y de reales decretos, en alguno de los siguientes casos:
 a) Cuando fuere necesario para que la norma entre en vigor en el plazo exigido para la transposición de directivas comunitarias o el establecido en otras leyes o normas de Derecho de la Unión Europea.
 
@@ -767,6 +635,3 @@ a) Los plazos previstos para la realización de los trámites del procedimiento 
 b) No será preciso el trámite de consulta pública previsto en el artículo 26.2, sin perjuicio de la realización de los trámites de audiencia pública o de información pública sobre el texto a los que se refiere el artículo 26.6, cuyo plazo de realización será de siete días.
 
 c) La falta de emisión de un dictamen o informe preceptivo en plazo no impedirá la continuación del procedimiento, sin perjuicio de su eventual incorporación y consideración cuando se reciba.
-
-Elegir cuántas
-Hacer test Art. 27

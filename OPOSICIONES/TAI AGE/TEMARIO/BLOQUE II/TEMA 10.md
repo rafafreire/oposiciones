@@ -1,28 +1,14 @@
-Tema 1: Informática básica. Arquitectura de ordenadores
-Informática básica. Representación y comunicación de la información: elementos constitutivos de un sistema de información. Características y funciones. Arquitectura de ordenadores. Componentes internos de los equipos microinformáticos.
+# Tema 10: Informática básica. Arquitectura de ordenadores
 
-1 ley
-4 artículos
-1 artículo con preguntas de examen
-Actualizado a 1 de diciembre de 2026. Regístrate para recibir actualizaciones cuando la legislación cambie.
+> **Programa:** Informática básica. Representación y comunicación de la información: elementos constitutivos de un sistema de información. Características y funciones. Arquitectura de ordenadores. Componentes internos de los equipos microinformáticos.
 
+> **Actualizado:** 1 de diciembre de 2026
 
 Arquitectura de Ordenadores
 Arquitectura de Ordenadores y fundamentos (nivel técnico)
 
-4 artículos
-1 artículo cayó en examen
-Escuchar
-
-Configurar
-🔊 Aprovecha el transporte, conducción, gimnasio, paseos, deporte y rutinas diarias para escuchar las leyes — todo suma
-
-AA
-Hacer test de Arquitectura de Ordenadores →
-🔧 Elegir qué artículos entran
-Art. 1
+### Artículo 1
 Representación y comunicación de la información
-TAI Bloque II · Tema 201
 Representación y comunicación de la información
 El ordenador es una máquina digital que solo distingue dos estados físicos (presencia/ausencia de tensión), por lo que toda la información —números, texto, imagen, sonido— se codifica internamente en sistema binario. La unidad mínima de información es el bit (BInary digiT), que toma valor 0 o 1. El estudio de esta materia abarca los sistemas de numeración, las unidades de medida de la información y la lógica (álgebra de Boole y puertas lógicas) que gobierna los circuitos.
 
@@ -122,11 +108,8 @@ BIPM — The International System of Units (SI), prefijos SI: https://www.bipm.o
 
 IEEE/IEC 60027-2 — Letter symbols to be used in electrical technology (prefijos binarios, antecedente): https://www.iec.ch
 
-Elegir cuántas
-Hacer test Art. 1
-Art. 2
+### Artículo 2
 Sistemas de información: elementos, características y funciones
-TAI Bloque II · Tema 201
 Sistemas de información: elementos, características y funciones
 Un sistema de información (SI) es un conjunto organizado de elementos que interactúan entre sí para recoger, almacenar, procesar y distribuir información con el fin de apoyar la toma de decisiones, la coordinación, el control y las operaciones de una organización. Un SI transforma datos (hechos en bruto) en información (datos procesados con significado y contexto) que resulta útil para sus usuarios.
 
@@ -199,14 +182,10 @@ OpenAFS — Wikipedia: https://en.wikipedia.org/wiki/OpenAFS
 
 Sistemas de soporte a decisiones — Wikipedia (ES): https://es.wikipedia.org/wiki/Sistemas_de_soporte_a_decisiones
 
-Elegir cuántas
-Hacer test Art. 2
-Art. 3
+### Artículo 3
 Arquitectura de ordenadores
 
-Cayó en examen
-· 3
-TAI Bloque II · Tema 201
+> **Examen:** relacionado con 3 preguntas oficiales.
 Arquitectura de ordenadores
 La arquitectura de ordenadores describe la organización lógica y física de los componentes que permiten almacenar y procesar información. El modelo de referencia es la arquitectura de Von Neumann, propuesta por John von Neumann (físico y matemático húngaro-estadounidense). Define un ordenador digital de programa almacenado: una máquina que mantiene tanto sus instrucciones de programa como sus datos en una misma memoria de acceso aleatorio (RAM) de lectura-escritura.
 
@@ -283,11 +262,8 @@ La UC no realiza ella misma los cálculos ni guarda los datos: la operación ari
 
 Según cómo se implemente la decodificación, la UC puede ser de lógica cableada (circuitos combinacionales y secuenciales fijos) o microprogramada (cada instrucción se traduce en una secuencia de microinstrucciones).
 
-Elegir cuántas
-Hacer test Art. 3
-Art. 4
+### Artículo 4
 Componentes internos del equipo microinformático
-TAI Bloque II · Tema 201
 Componentes internos del equipo microinformático
 Un equipo microinformático integra un conjunto de componentes internos coordinados alrededor de la placa base. Conocer su función, sus unidades de medida y las tecnologías de memoria es esencial para el nivel C1.
 
@@ -374,6 +350,3 @@ Especificación DDR5 y dual sub-channel (JEDEC, HEXUS): https://hexus.net/tech/n
 SRAM vs DRAM y jerarquía de caché L1/L2/L3: https://www.diffen.com/difference/Dynamic_random-access_memory_vs_Static_random-access_memory
 
 Intel, HyperThreading Technology: https://www.intel.com/content/www/us/en/architecture-and-technology/hyper-threading/hyper-threading-technology.html
-
-Elegir cuántas
-Hacer test Art. 4

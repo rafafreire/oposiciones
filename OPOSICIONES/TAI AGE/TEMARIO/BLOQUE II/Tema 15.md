@@ -1,28 +1,16 @@
-Tema 6: Fundamentos de inteligencia artificial. Inteligencia de negocio
-Fundamentos de inteligencia artificial, tecnologías asociadas y áreas de aplicación. Uso responsable y riesgos. Inteligencia de negocio y cuadros de mando. OLTP y OLAP.
+# Tema 15: Fundamentos de inteligencia artificial. Inteligencia de negocio
 
-1 ley
-3 artículos
-Temario de este tema actualizado el 30 de noviembre de 2026. Regístrate para recibir actualizaciones cuando la legislación cambie.
+> **Programa:** Fundamentos de inteligencia artificial, tecnologías asociadas y áreas de aplicación. Uso responsable y riesgos. Inteligencia de negocio y cuadros de mando. OLTP y OLAP.
 
-🆕 Qué ha cambiado en este tema (últimos 30 días)
-30 de noviembre de 2026 · Se publicó este tema con su temario
-Son cambios en qué artículos forman parte de este tema. Si una reforma cambia el texto de un artículo, se avisa aparte, en el propio artículo.
+> **Actualizado:** 30 de noviembre de 2026
 
+## Cambios recientes
+- 30 de noviembre de 2026 · Se publicó este tema con su temario
 
 IA e inteligencia de negocio (teoría propia)
 Inteligencia artificial e inteligencia de negocio (teoría propia)
 
-3 artículos
-Escuchar
-
-Configurar
-🔊 Aprovecha el transporte, conducción, gimnasio, paseos, deporte y rutinas diarias para escuchar las leyes — todo suma
-
-AA
-Hacer test de IA e inteligencia de negocio (teoría propia) →
-🔧 Elegir qué artículos entran
-Art. 1
+### Artículo 1
 Fundamentos de inteligencia artificial, tecnologías asociadas y áreas de aplicación
 Concepto de inteligencia artificial y de sistema de IA
 La inteligencia artificial (IA) es, según la RAE, la disciplina científica que se ocupa de crear programas informáticos que ejecutan operaciones comparables a las que realiza la mente humana, como el aprendizaje o el razonamiento lógico.
@@ -135,9 +123,7 @@ En la AGE: laboratorio de innovación de pilotos a través de la SGAD y servicio
 
 AESIA (Agencia Española de Supervisión de Inteligencia Artificial): Estatuto en el Real Decreto 729/2023, de 22 de agosto; sede en A Coruña. Supervisa, asesora, conciencia y forma para aplicar la normativa de IA, y ejerce la inspección, comprobación y sanción que le atribuya la normativa europea.
 
-Elegir cuántas
-Hacer test Art. 1
-Art. 2
+### Artículo 2
 Uso responsable y riesgos de la inteligencia artificial
 IA fiable: las Directrices éticas de la Comisión Europea (2019)
 El Grupo independiente de expertos de alto nivel sobre IA, creado por la Comisión Europea en junio de 2018, presentó el 8 de abril de 2019 las Directrices éticas para una IA fiable. Son no vinculantes. Según ellas, la IA fiable tiene tres componentes, que deben cumplirse durante todo el ciclo de vida del sistema:
@@ -235,9 +221,7 @@ AEPD: publicó el 27 de noviembre de 2025 su Política general interna para el u
 
 La Estrategia de IA 2024 dedica su eje 3 a una IA transparente, responsable y humanística.
 
-Elegir cuántas
-Hacer test Art. 2
-Art. 3
+### Artículo 3
 Inteligencia de negocio y cuadros de mando. OLTP y OLAP
 Concepto de inteligencia de negocio (BI)
 Las tecnologías de inteligencia de negocio (Business Intelligence, BI) son las que ofrecen soporte para la mejora de las decisiones de negocio mediante la aportación de vistas históricas, actuales y predictivas de las operaciones de la organización. Analizan datos estructurados y procesos de negocio, habitualmente a partir de los datos recopilados en un almacén de datos (data warehouse).
@@ -405,6 +389,3 @@ Táctico	Procesos y proyectos departamentales	Analizar
 Estratégico	Los objetivos estratégicos en cada nivel de la organización; propio de la alta dirección	Gestionar
 BI de autoservicio
 En el BI de autoservicio las responsabilidades analíticas se reparten por muchas áreas de la organización: los usuarios de negocio crean sus propios informes y cuadros de mando. En el modelo gestionado, los datos siguen centralizados y los usuarios reutilizan modelos semánticos compartidos.
-
-Elegir cuántas
-Hacer test Art. 3

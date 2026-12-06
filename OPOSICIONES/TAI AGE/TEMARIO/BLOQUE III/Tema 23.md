@@ -1,31 +1,16 @@
-Tema 8: Accesibilidad, usabilidad y seguridad en el desarrollo
-Accesibilidad, diseño universal y usabilidad. Acceso y usabilidad de las tecnologías, productos y servicios relacionados con la sociedad de la información. Confidencialidad y disponibilidad de la información en puestos de usuario final. Conceptos de seguridad en el desarrollo de los sistemas.
+# Tema 23: Accesibilidad, usabilidad y seguridad en el desarrollo
 
-1 ley
-4 artículos
-1 artículo con preguntas de examen
-Actualizado a 1 de diciembre de 2026. Regístrate para recibir actualizaciones cuando la legislación cambie.
+> **Programa:** Accesibilidad, diseño universal y usabilidad. Acceso y usabilidad de las tecnologías, productos y servicios relacionados con la sociedad de la información. Confidencialidad y disponibilidad de la información en puestos de usuario final. Conceptos de seguridad en el desarrollo de los sistemas.
 
+> **Actualizado:** 1 de diciembre de 2026
 
 Accesibilidad, Usabilidad y Seguridad en Desarrollo
 Accesibilidad, Usabilidad y Seguridad en Desarrollo
 
-4 artículos
-1 artículo cayó en examen
-Escuchar
-
-Configurar
-🔊 Aprovecha el transporte, conducción, gimnasio, paseos, deporte y rutinas diarias para escuchar las leyes — todo suma
-
-AA
-Hacer test de Accesibilidad, Usabilidad y Seguridad en Desarrollo →
-🔧 Elegir qué artículos entran
-Art. 1
+### Artículo 1
 Accesibilidad y diseño universal
 
-Cayó en examen
-· 4
-TAI Bloque 3 · Tema 308
+> **Examen:** relacionado con 4 preguntas oficiales.
 Accesibilidad web y diseño universal
 La accesibilidad universal es la condición que deben cumplir los entornos, procesos, bienes, productos y servicios para ser comprensibles, utilizables y practicables por todas las personas en condiciones de seguridad y comodidad, de la forma más autónoma y natural posible. Aplicada a las tecnologías de la información, persigue que cualquier persona —incluidas las que tienen discapacidad o las de edad avanzada— pueda percibir, entender, navegar e interactuar con la web. La aplicación de la accesibilidad universal en el ámbito de las telecomunicaciones y la sociedad de la información está regulada por ley (en España, el Texto Refundido de la Ley General de derechos de las personas con discapacidad —RDL 1/2013— y su desarrollo reglamentario).
 
@@ -175,11 +160,8 @@ W3C — Web Content Accessibility Guidelines (WCAG) 2.2: https://www.w3.org/TR/W
 
 W3C — Accessible Rich Internet Applications (WAI-ARIA) 1.2: https://www.w3.org/TR/wai-aria-1.2/
 
-Elegir cuántas
-Hacer test Art. 1
-Art. 2
+### Artículo 2
 Usabilidad
-TAI Bloque 3 · Tema 308
 Usabilidad: concepto y marco normativo
 La usabilidad es, según la definición canónica de la norma ISO 9241-11:2018 (Ergonomics of human-system interaction — Part 11: Usability: Definitions and concepts), el grado en que un sistema, producto o servicio puede ser utilizado por usuarios específicos para alcanzar objetivos específicos con eficacia, eficiencia y satisfacción en un contexto de uso específico.
 
@@ -273,15 +255,12 @@ ISO/IEC 25010:2011 — Systems and software Quality Requirements and Evaluation 
 
 Nielsen, J. — 10 Usability Heuristics for User Interface Design (1994). Nielsen Norman Group. https://www.nngroup.com/articles/ten-usability-heuristics/
 
-Real Decreto 1112/2018, sobre accesibilidad de los sitios web y aplicaciones para dispositivos móviles del sector público (BOE). https://www.boe.es/eli/es/rd/2018/09/07/1112
+## Real Decreto 1112/2018, sobre accesibilidad de los sitios web y aplicaciones para dispositivos móviles del sector público (BOE). https://www.boe.es/eli/es/rd/2018/09/07/1112
 
 W3C — Web Content Accessibility Guidelines (WCAG). https://www.w3.org/WAI/standards-guidelines/wcag/
 
-Elegir cuántas
-Hacer test Art. 2
-Art. 3
+### Artículo 3
 Seguridad en el desarrollo
-TAI Bloque 3 · Tema 308
 Seguridad en el desarrollo de sistemas
 La seguridad en el desarrollo consiste en integrar controles y buenas prácticas de seguridad a lo largo de todo el ciclo de vida del software (SDLC), y no como una capa que se añade al final. Este enfoque se conoce como Secure SDLC o seguridad por diseño (Security by Design): la seguridad se considera un requisito desde el análisis, se plasma en el diseño (modelado de amenazas), se aplica en la codificación (codificación segura), se comprueba en la fase de pruebas (SAST/DAST) y se mantiene en la explotación (gestión de vulnerabilidades y parcheo). El principio rector es que corregir un defecto de seguridad es más barato cuanto antes se detecta.
 
@@ -365,11 +344,8 @@ NIST SP 800-218, Secure Software Development Framework (SSDF) v1.1 — https://c
 
 BOE, Real Decreto 311/2022 (Esquema Nacional de Seguridad) — https://www.boe.es/eli/es/rd/2022/05/03/311
 
-Elegir cuántas
-Hacer test Art. 3
-Art. 4
+### Artículo 4
 Confidencialidad y disponibilidad en el puesto de usuario
-TAI Bloque 3 · Tema 308
 Confidencialidad y disponibilidad en el puesto de usuario final
 El puesto de usuario final (ordenador de sobremesa, portátil corporativo, teléfono o tableta desde el que un empleado accede a los sistemas) es uno de los eslabones más expuestos de la cadena de seguridad. Proteger la información que se maneja en él exige combinar medidas técnicas, organizativas y de concienciación que garanticen los pilares clásicos de la seguridad de la información.
 
@@ -429,12 +405,10 @@ Ahora bien, una medida incorrecta —que no refuerza los pilares de seguridad—
 Fuentes
 Gobierno de España — Portal de la Firma Electrónica. Formatos de firma (firma múltiple: cofirma y contrafirma): https://firmaelectronica.gob.es/content/firmaelectronica/es/ciudadanos/cosas-deberias-saber/formatos-firma.html
 
-Real Decreto 311/2022, de 3 de mayo, por el que se regula el Esquema Nacional de Seguridad (dimensiones de seguridad: confidencialidad, integridad, disponibilidad, autenticidad y trazabilidad). BOE-A-2022-7191: https://www.boe.es/buscar/act.php?id=BOE-A-2022-7191
+## Real Decreto 311/2022, de 3 de mayo, por el que se regula el Esquema Nacional de Seguridad (dimensiones de seguridad: confidencialidad, integridad, disponibilidad, autenticidad y trazabilidad). BOE-A-2022-7191: https://www.boe.es/buscar/act.php?id=BOE-A-2022-7191
 
 ISO/IEC 27001 — Information security management systems (tríada confidencialidad, integridad y disponibilidad): https://www.iso.org/standard/27001
 
-Elegir cuántas
-Hacer test Art. 4
 Tema 7
 Tema 9
 Practicar este tema

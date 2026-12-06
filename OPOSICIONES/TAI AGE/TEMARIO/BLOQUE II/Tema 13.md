@@ -1,28 +1,14 @@
-Tema 4: Sistemas operativos: Windows, Unix/Linux y móviles
-Sistemas operativos. Características y elementos constitutivos. Sistemas Windows. Sistemas Unix y Linux. Sistemas operativos para dispositivos móviles.
+# Tema 13: Sistemas operativos: Windows, Unix/Linux y móviles
 
-1 ley
-4 artículos
-2 artículos con preguntas de examen
-Actualizado a 1 de diciembre de 2026. Regístrate para recibir actualizaciones cuando la legislación cambie.
+> **Programa:** Sistemas operativos. Características y elementos constitutivos. Sistemas Windows. Sistemas Unix y Linux. Sistemas operativos para dispositivos móviles.
 
+> **Actualizado:** 1 de diciembre de 2026
 
 Sistemas Operativos (técnico)
 Sistemas operativos: Windows, Unix/Linux y móviles (nivel técnico)
 
-4 artículos
-2 artículos cayeron en examen
-Escuchar
-
-Configurar
-🔊 Aprovecha el transporte, conducción, gimnasio, paseos, deporte y rutinas diarias para escuchar las leyes — todo suma
-
-AA
-Hacer test de Sistemas Operativos (técnico) →
-🔧 Elegir qué artículos entran
-Art. 1
+### Artículo 1
 Sistemas operativos: características y elementos constitutivos
-TAI Bloque II · Tema 204
 Concepto y funciones del sistema operativo
 La informática es el estudio del tratamiento automático de la información mediante dispositivos electrónicos. Dentro de un sistema informático (compuesto por hardware, software, datos y personas/usuarios), el sistema operativo (SO) es el software base que actúa de intermediario entre el hardware y las aplicaciones. La unidad de medida de la información (bit, byte) no es un componente del sistema informático, sino una magnitud.
 
@@ -115,11 +101,8 @@ OASIS OpenDocument Format (ODF) specification — https://docs.oasis-open.org/of
 
 W3C, PNG (Portable Network Graphics) Specification — https://www.w3.org/TR/png/
 
-Elegir cuántas
-Hacer test Art. 1
-Art. 2
+### Artículo 2
 Sistemas Windows
-TAI Bloque II · Tema 204
 Sistemas Windows: características, administración y la nube de Microsoft
 Windows es el sistema operativo de Microsoft destinado a computadoras personales (PC). Es un ejemplo característico de sistema operativo de propiedad privada (privativo o propietario): su código fuente no es abierto y su uso está sujeto a licencia, a diferencia de Unix/Linux. Windows es un sistema multitarea, es decir, capaz de ejecutar varias tareas de forma simultánea; una actividad que evidencia esta capacidad es, por ejemplo, redactar un documento en Word al tiempo que se escucha música y se navega por Internet.
 
@@ -180,14 +163,10 @@ Mozilla — Motor Gecko: https://developer.mozilla.org/es/docs/Glossary/Gecko
 
 Microsoft Learn — Microsoft Azure (documentación de servicios: Virtual Network, Traffic Manager, CDN, Marketplace): https://learn.microsoft.com/es-es/azure/
 
-Elegir cuántas
-Hacer test Art. 2
-Art. 3
+### Artículo 3
 Sistemas Unix y Linux
 
-Cayó en examen
-· 1
-TAI Bloque II · Tema 204
+> **Examen:** relacionado con 1 preguntas oficiales.
 Sistemas Unix y Linux
 Unix es una familia de sistemas operativos multiusuario y multitarea. GNU/Linux es un sistema operativo libre y de código abierto de tipo Unix: la parte GNU aporta las herramientas y el compilador, y Linux es estrictamente el kernel (núcleo). Una distribución de GNU/Linux es un sistema operativo construido sobre el núcleo Linux al que se añade un conjunto de aplicaciones, gestor de paquetes y entorno de escritorio.
 
@@ -280,14 +259,10 @@ GNU Coreutils / man-pages POSIX (chmod, touch, ls, du, df, grep, tar): https://w
 
 The Linux Kernel documentation (procesos, fork, clone): https://www.kernel.org/doc/html/latest/
 
-Elegir cuántas
-Hacer test Art. 3
-Art. 4
+### Artículo 4
 Sistemas operativos para dispositivos móviles
 
-Cayó en examen
-· 3
-TAI Bloque II · Tema 204
+> **Examen:** relacionado con 3 preguntas oficiales.
 Sistemas operativos para dispositivos móviles
 Un sistema operativo móvil gestiona los recursos de smartphones y tablets. Frente a los de escritorio, son más sencillos y están orientados a la interacción táctil (manipulación por contacto) y a la conectividad inalámbrica, optimizando la experiencia de usuario para tareas concretas y un uso eficiente de recursos limitados (batería, memoria). El diseño simplificado busca precisamente esa optimización, no una menor capacidad. Los dos ecosistemas dominantes son Android (Google) e iOS (Apple).
 
@@ -381,6 +356,3 @@ Apple Developer — SwiftUI: https://developer.apple.com/xcode/swiftui/
 Apple Support — Apple File System (APFS): https://support.apple.com/guide/security/apple-file-system-apfs-sec4ba1ea1cb/web
 
 Exchange ActiveSync (Wikipedia): https://en.wikipedia.org/wiki/Exchange_ActiveSync
-
-Elegir cuántas
-Hacer test Art. 4

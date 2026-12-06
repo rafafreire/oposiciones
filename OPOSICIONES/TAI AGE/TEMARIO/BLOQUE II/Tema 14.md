@@ -1,29 +1,14 @@
-Tema 5: Sistemas de gestión de bases de datos (relacionales, OO, NoSQL)
-Sistemas de gestión de bases de datos relacionales, orientados a objetos y NoSQL: características y componentes.
+# Tema 14: Sistemas de gestión de bases de datos (relacionales, OO, NoSQL)
 
-1 ley
-4 artículos de tu programa
-2 artículos con preguntas de examen
-Actualizado a 1 de diciembre de 2026. Regístrate para recibir actualizaciones cuando la legislación cambie.
+> **Programa:** Sistemas de gestión de bases de datos relacionales, orientados a objetos y NoSQL: características y componentes.
 
+> **Actualizado:** 1 de diciembre de 2026
 
 Sistemas Gestores de Bases de Datos
 SGBD: relacionales, orientados a objetos y NoSQL
 
-4 de 5 artículos (4 entran en este tema conforme a tu programa · 5 tiene la ley entera)
-2 artículos cayeron en examen
-¿Quieres verla completa? Lee la ley entera en Teoría →
-Escuchar
-
-Configurar
-🔊 Aprovecha el transporte, conducción, gimnasio, paseos, deporte y rutinas diarias para escuchar las leyes — todo suma
-
-AA
-Hacer test de Sistemas Gestores de Bases de Datos →
-🔧 Elegir qué artículos entran
-Art. 1
+### Artículo 1
 SGBD: concepto, características y componentes
-TAI Bloque II · Tema 205
 Sistema Gestor de Bases de Datos (SGBD): concepto
 Un Sistema Gestor de Bases de Datos (SGBD) —en inglés Database Management System, DBMS— es un sistema (software) para la creación y administración de bases de datos. Actúa como capa intermedia entre los usuarios o las aplicaciones y los datos almacenados físicamente, proporcionando los mecanismos para definir, construir, manipular, controlar y mantener la información de forma centralizada, consistente y segura.
 
@@ -108,11 +93,8 @@ HeidiSQL — sitio oficial: https://www.heidisql.com/
 
 ISO/IEC 9075 (SQL) — norma del lenguaje de bases de datos relacionales: https://www.iso.org/standard/76583.html
 
-Elegir cuántas
-Hacer test Art. 1
-Art. 2
+### Artículo 2
 Bases de datos relacionales
-TAI Bloque II · Tema 205
 Bases de datos relacionales
 Un Sistema Gestor de Bases de Datos Relacional (SGBDR o RDBMS) organiza la información en relaciones (tablas) formadas por filas (tuplas) y columnas (atributos), y se manipula mediante el lenguaje SQL. El modelo relacional fue formulado por Edgar Frank Codd (IBM, 1970), matemático británico que lo fundamentó sobre la teoría de conjuntos y la lógica de predicados.
 
@@ -211,14 +193,10 @@ E. F. Codd, "A Relational Model of Data for Large Shared Data Banks" (Communicat
 
 SQLite — About: https://www.sqlite.org/about.html
 
-Elegir cuántas
-Hacer test Art. 2
-Art. 3
+### Artículo 3
 Bases de datos orientadas a objetos
 
-Cayó en examen
-· 4
-TAI Bloque II · Tema 205
+> **Examen:** relacionado con 4 preguntas oficiales.
 Bases de datos orientadas a objetos (BDOO)
 Una base de datos orientada a objetos (BDOO / OODB) almacena la información directamente como objetos, tal y como se manejan en la programación orientada a objetos (POO), en lugar de descomponerla en filas y columnas de tablas relacionales. Un Sistema Gestor de Bases de Datos Orientadas a Objetos (SGBDOO / OODBMS) combina las capacidades de un SGBD (persistencia, concurrencia, recuperación, consultas) con el modelo de objetos (clases, herencia, encapsulación). Los objetos se almacenan y se recuperan a través de los métodos y atributos definidos en sus clases, preservando la estructura y el comportamiento sin necesidad de traducirlos a un modelo tabular.
 
@@ -284,14 +262,10 @@ PostGIS / PostgreSQL — tipo de dato GEOMETRY: https://postgis.net/docs/using_p
 
 Zope Object Database (ZODB): https://zodb.org/en/latest/
 
-Elegir cuántas
-Hacer test Art. 3
-Art. 4
+### Artículo 4
 Bases de datos NoSQL
 
-Cayó en examen
-· 2
-TAI Bloque II · Tema 205
+> **Examen:** relacionado con 2 preguntas oficiales.
 Bases de datos NoSQL
 Las bases de datos NoSQL (Not only SQL) son sistemas de gestión de datos que no siguen el modelo relacional clásico y su rasgo distintivo es que no requieren estructuras de datos fijas como tablas con un esquema rígido. Se emplean habitualmente para almacenar grandes cantidades de datos no estructurados o semi-estructurados y ofrecen mayor flexibilidad en la estructura de los datos, lo que las hace la razón principal para elegirlas frente a un SGBD relacional cuando el esquema es cambiante o desconocido de antemano.
 
@@ -362,6 +336,3 @@ Apache Cassandra — Documentación oficial: https://cassandra.apache.org/doc/la
 Amazon Aurora — Documentación oficial (SGBD relacional): https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/
 
 Azure Cosmos DB — Microsoft Learn: https://learn.microsoft.com/azure/cosmos-db/introduction
-
-Elegir cuántas
-Hacer test Art. 4

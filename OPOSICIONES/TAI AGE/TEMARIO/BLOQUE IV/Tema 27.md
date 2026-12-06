@@ -1,32 +1,18 @@
-Tema 3: Servidores de correo. Contenedores y microservicios
-Administración de servidores de correo electrónico y sus protocolos. Administración de contenedores y microservicios. Cloud Computing. IaaS, PaaS, SaaS. Nubes privadas, públicas e híbridas.
+# Tema 27: Servidores de correo. Contenedores y microservicios
 
-1 ley
-5 artículos
-3 artículos con preguntas de examen
-Temario de este tema actualizado el 30 de noviembre de 2026. Regístrate para recibir actualizaciones cuando la legislación cambie.
+> **Programa:** Administración de servidores de correo electrónico y sus protocolos. Administración de contenedores y microservicios. Cloud Computing. IaaS, PaaS, SaaS. Nubes privadas, públicas e híbridas.
 
-🆕 Qué ha cambiado en este tema (últimos 30 días)
+> **Actualizado:** 30 de noviembre de 2026
+
+## Cambios recientes
 
 Servidores de Correo y Contenedores
 Servidores de Correo y Contenedores
 
-5 artículos
-3 artículos cayeron en examen
-Escuchar
-
-Configurar
-🔊 Aprovecha el transporte, conducción, gimnasio, paseos, deporte y rutinas diarias para escuchar las leyes — todo suma
-
-AA
-Hacer test de Servidores de Correo y Contenedores →
-🔧 Elegir qué artículos entran
-Art. 1
+### Artículo 1
 Servidores de correo y protocolos
 
-Cayó en examen
-· 1
-TAI Bloque 4 · Tema 403
+> **Examen:** relacionado con 1 preguntas oficiales.
 Servidores de correo electrónico y sus protocolos
 Un sistema de correo electrónico distingue dos funciones básicas: el envío de mensajes (correo saliente) y la recepción/consulta de mensajes (correo entrante). Cada función la gestiona un protocolo distinto de la familia TCP/IP: SMTP para el correo saliente y POP3 o IMAP para el correo entrante. Conviene tener claro que SNMP (Simple Network Management Protocol) NO es un protocolo de correo electrónico, sino de gestión de red.
 
@@ -112,11 +98,8 @@ IANA Service Name and Transport Protocol Port Number Registry (puertos 25, 110, 
 
 Microsoft Learn, Exchange Server y Exchange ActiveSync: https://learn.microsoft.com/en-us/exchange/clients/exchange-activesync/exchange-activesync
 
-Elegir cuántas
-Hacer test Art. 1
-Art. 2
+### Artículo 2
 Administración de correo
-TAI Bloque 4 · Tema 403
 Administración de servidores de correo electrónico y sus protocolos
 La administración de correo electrónico abarca la configuración, el mantenimiento y la seguridad de los servidores que transportan, entregan y almacenan mensajes, así como la gestión de los mecanismos de autenticación que evitan la suplantación (spoofing) y el correo no solicitado. Un servidor de correo combina normalmente un MTA (Mail Transfer Agent, p. ej. Postfix, Exim, Sendmail) que enruta el correo entre dominios, un MDA (Mail Delivery Agent, p. ej. Dovecot) que lo entrega al buzón, y el MUA (Mail User Agent) del usuario final.
 
@@ -191,14 +174,10 @@ IETF — RFC 5321, Simple Mail Transfer Protocol (SMTP): https://datatracker.iet
 
 RFC Editor — Información RFC 7208: https://www.rfc-editor.org/info/rfc7208/
 
-Elegir cuántas
-Hacer test Art. 2
-Art. 3
+### Artículo 3
 Contenedores
 
-Cayó en examen
-· 2
-TAI Bloque 4 · Tema 403
+> **Examen:** relacionado con 2 preguntas oficiales.
 Contenedores: concepto y virtualización a nivel de sistema operativo
 Un contenedor es una unidad estándar de software que empaqueta el código de una aplicación junto con todas sus dependencias (bibliotecas, binarios, ficheros de configuración y entorno de ejecución) de forma que la aplicación se ejecute de manera rápida y fiable en cualquier entorno. Los contenedores son la expresión práctica de la llamada virtualización a nivel de sistema operativo (OS-level virtualization): en lugar de virtualizar el hardware completo, se aíslan procesos que comparten el mismo núcleo (kernel) del sistema operativo anfitrión, empleando mecanismos del propio kernel como namespaces (aislamiento) y cgroups (control de recursos) en Linux.
 
@@ -278,14 +257,10 @@ Vanilla-OS/apx — repositorio oficial: https://github.com/Vanilla-OS/apx
 
 Open Container Initiative (OCI) — especificaciones de imagen, runtime y distribución: https://opencontainers.org/
 
-Elegir cuántas
-Hacer test Art. 3
-Art. 4
+### Artículo 4
 Orquestación y microservicios
 
-Cayó en examen
-· 1
-TAI Bloque 4 · Tema 403
+> **Examen:** relacionado con 1 preguntas oficiales.
 Orquestación y microservicios
 Qué es la arquitectura de microservicios
 La arquitectura de microservicios es un estilo de diseño de software en el que las aplicaciones se descomponen en pequeños servicios independientes que se comunican entre sí mediante API (habitualmente REST/HTTP, gRPC o mensajería asíncrona). Cada uno de estos servicios es autónomo, se despliega por separado y es responsable de una tarea específica o de una capacidad de negocio concreta. Se opone al modelo monolítico, donde toda la funcionalidad reside en un único artefacto desplegable.
@@ -373,9 +348,7 @@ Microsoft Learn — Microservices architecture / API Gateway pattern: https://le
 
 Microsoft Learn — Saga pattern (orquestación y coreografía): https://learn.microsoft.com/azure/architecture/reference-architectures/saga/saga
 
-Elegir cuántas
-Hacer test Art. 4
-Art. 5
+### Artículo 5
 Cloud Computing: modelos de servicio y de despliegue
 Concepto de computación en la nube
 La definición de referencia es la de la NIST SP 800-145, The NIST Definition of Cloud Computing (NIST de EE. UU., septiembre de 2011, Peter Mell y Timothy Grance): la computación en la nube (cloud computing) es un modelo que permite el acceso ubicuo, cómodo y bajo demanda, a través de la red, a un conjunto compartido de recursos informáticos configurables (redes, servidores, almacenamiento, aplicaciones y servicios) que pueden aprovisionarse y liberarse rápidamente con un mínimo esfuerzo de gestión o de interacción con el proveedor.
@@ -456,5 +429,3 @@ Categoría del sistema	Exigencia
 BÁSICA	op.nub.1
 MEDIA	op.nub.1 + R1
 ALTA	op.nub.1 + R1 + R2
-Elegir cuántas
-Hacer test Art. 5

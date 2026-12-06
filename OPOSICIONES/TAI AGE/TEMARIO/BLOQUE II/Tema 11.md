@@ -1,32 +1,18 @@
-Tema 2: Periféricos: impresión, almacenamiento y visualización
-Periféricos: conectividad y administración. Elementos de impresión. Elementos de almacenamiento. Elementos de visualización y digitalización. Elementos de videoconferencia.
+# Tema 11: Periféricos: impresión, almacenamiento y visualización
 
-1 ley
-5 artículos
-4 artículos con preguntas de examen
-Temario de este tema actualizado el 30 de noviembre de 2026. Regístrate para recibir actualizaciones cuando la legislación cambie.
+> **Programa:** Periféricos: conectividad y administración. Elementos de impresión. Elementos de almacenamiento. Elementos de visualización y digitalización. Elementos de videoconferencia.
 
-🆕 Qué ha cambiado en este tema (últimos 30 días)
+> **Actualizado:** 30 de noviembre de 2026
+
+## Cambios recientes
 
 Periféricos y Almacenamiento
 Periféricos, impresión, almacenamiento y visualización (nivel técnico)
 
-5 artículos
-4 artículos cayeron en examen
-Escuchar
-
-Configurar
-🔊 Aprovecha el transporte, conducción, gimnasio, paseos, deporte y rutinas diarias para escuchar las leyes — todo suma
-
-AA
-Hacer test de Periféricos y Almacenamiento →
-🔧 Elegir qué artículos entran
-Art. 1
+### Artículo 1
 Periféricos: conectividad y administración
 
-Cayó en examen
-· 2
-TAI Bloque II · Tema 202
+> **Examen:** relacionado con 2 preguntas oficiales.
 Periféricos: concepto y clasificación
 Un periférico es todo dispositivo que se conecta a la unidad central de proceso para ampliar las capacidades funcionales del sistema. Su utilidad principal es facilitar la comunicación del procesador central con el entorno externo y resguardar (almacenar) datos; en otras palabras, comunican la CPU con el mundo exterior y almacenan información, actuando como puente entre el sistema y los elementos externos.
 
@@ -104,14 +90,10 @@ IEEE 1394 (FireWire), IEEE Standards Association: https://standards.ieee.org/
 
 VESA DisplayPort Standard: https://www.vesa.org/featured-technologies/displayport/
 
-Elegir cuántas
-Hacer test Art. 1
-Art. 2
+### Artículo 2
 Elementos de impresión
 
-Cayó en examen
-· 1
-TAI Bloque II · Tema 202
+> **Examen:** relacionado con 1 preguntas oficiales.
 Elementos de impresión
 La impresora es el periférico de salida que reproduce sobre un soporte físico (habitualmente papel) la información generada por el equipo. Se clasifica según su mecanismo de impresión en dos grandes familias: impresoras de impacto (el elemento impresor golpea el papel a través de una cinta entintada) e impresoras sin impacto (láser, inyección de tinta, térmicas, LED, sublimación). Conviene tener presente que «Ink Powered Impresión» no es ninguna categoría real de mecanismo de impresión.
 
@@ -173,14 +155,10 @@ ISO/ASTM 52900 — Fabricación aditiva, principios generales y categorías (pro
 
 W3C — CSS Color Module (modelos RGB) y perfiles de color: https://www.w3.org/TR/css-color-4/
 
-Elegir cuántas
-Hacer test Art. 2
-Art. 3
+### Artículo 3
 Elementos de almacenamiento
 
-Cayó en examen
-· 3
-TAI Bloque II · Tema 202
+> **Examen:** relacionado con 3 preguntas oficiales.
 Elementos de almacenamiento
 Un periférico de almacenamiento es aquel que permite guardar datos de forma persistente (disco duro, SSD, disco compacto CD/DVD, memoria USB, cinta). Se distingue de un SAI (Sistema de Alimentación Ininterrumpida, en inglés UPS), que no almacena datos: es un dispositivo protector de la energía eléctrica que mantiene el suministro ante cortes.
 
@@ -302,14 +280,10 @@ Microsoft Learn, exFAT file system specification: https://learn.microsoft.com/en
 
 BOE-A-2025-26262 (epígrafe oficial del temario TAI)
 
-Elegir cuántas
-Hacer test Art. 3
-Art. 4
+### Artículo 4
 Elementos de visualización y digitalización
 
-Cayó en examen
-· 1
-TAI Bloque II · Tema 202
+> **Examen:** relacionado con 1 preguntas oficiales.
 Elementos de visualización y digitalización
 Este apartado del temario cubre los periféricos y formatos relacionados con mostrar (visualización) y capturar (digitalización) información gráfica: interfaces y tecnologías de pantalla, escáneres, modelos de color, y los formatos de imagen y vídeo más habituales.
 
@@ -413,9 +387,7 @@ VESA — VGA (Video Graphics Array), señal analógica: https://vesa.org/
 
 OASIS — OpenDocument Format (ODT, documento de texto): https://www.oasis-open.org/committees/office/
 
-Elegir cuántas
-Hacer test Art. 4
-Art. 5
+### Artículo 5
 Elementos de videoconferencia
 Concepto
 Una videoconferencia es una comunicación en tiempo real y bidireccional de audio y vídeo (y, opcionalmente, de datos) entre dos o más puntos. Interesa en dos planos: los dispositivos que captan y reproducen imagen y sonido, y la infraestructura y los protocolos que los transportan por la red.
@@ -495,6 +467,3 @@ En WebRTC el cifrado es obligatorio: prohibido enviar medios por RTP sin cifrar.
 TLS protege la señalización SIP; en H.323, la seguridad se rige por H.235.
 
 Buenas prácticas: contraseña de acceso, sala de espera para que el anfitrión admita a cada asistente, bloqueo de la reunión, cifrado de extremo a extremo, control de la difusión de la convocatoria, compartir pantalla solo lo necesario, avisar antes de grabar y mantener la aplicación actualizada.
-
-Elegir cuántas
-Hacer test Art. 5

@@ -1,55 +1,33 @@
-Tema 8: Administración electrónica: procedimiento, ENS y ENI
-Acceso electrónico de los ciudadanos a los servicios públicos y normativa de desarrollo. La gestión electrónica de los procedimientos administrativos: registros, notificaciones y uso de medios electrónicos. Esquema Nacional de Seguridad y de Interoperabilidad. Guías CCN-STIC 800. Normas técnicas de Interoperabilidad.
+# Tema 8: Administración electrónica: procedimiento, ENS y ENI
 
-6 leyes
-163 artículos de tu programa
-8 artículos con preguntas de examen
-Temario de este tema actualizado el 30 de noviembre de 2026. Regístrate para recibir actualizaciones cuando la legislación cambie.
+> **Programa:** Acceso electrónico de los ciudadanos a los servicios públicos y normativa de desarrollo. La gestión electrónica de los procedimientos administrativos: registros, notificaciones y uso de medios electrónicos. Esquema Nacional de Seguridad y de Interoperabilidad. Guías CCN-STIC 800. Normas técnicas de Interoperabilidad.
 
-🆕 Qué ha cambiado en este tema (últimos 30 días)
-30 de noviembre de 2026 · Añadidos a Ley 39/2015: arts. 40, 42, 44, da4
-30 de noviembre de 2026 · Añadidos a Guías CCN-STIC y NTI (teoría propia): arts. 1-2
-30 de noviembre de 2026 · Añadidos a RD 203/2021: arts. 56-57
-2 de noviembre de 2026 · Añadidos a Ley 39/2015: arts. 13, 17, 26-27, 70
-Son cambios en qué artículos forman parte de este tema. Si una reforma cambia el texto de un artículo, se avisa aparte, en el propio artículo.
+> **Actualizado:** 30 de noviembre de 2026
 
+## Cambios recientes
+- 30 de noviembre de 2026 · Añadidos a Ley 39/2015: arts. 40, 42, 44, da4
+- 30 de noviembre de 2026 · Añadidos a Guías CCN-STIC y NTI (teoría propia): arts. 1-2
+- 30 de noviembre de 2026 · Añadidos a RD 203/2021: arts. 56-57
+- 2 de noviembre de 2026 · Añadidos a Ley 39/2015: arts. 13, 17, 26-27, 70
 
 RD 311/2022
-Real Decreto 311/2022, de 3 de mayo, por el que se regula el Esquema Nacional de Seguridad (2022)
+## Real Decreto 311/2022, de 3 de mayo, por el que se regula el Esquema Nacional de Seguridad (2022)
 
-54 artículos
-2 artículos cayeron en examen
-Audio:
-Esta ley
-Todo el tema
-Escuchar
-
-Configurar
-🔊 Aprovecha el transporte, conducción, gimnasio, paseos, deporte y rutinas diarias para escuchar las leyes — todo suma
-
-AA
-Hacer test de RD 311/2022 →
-🔧 Elegir qué artículos entran
-Art. 0
 Estructura - RD 311/2022
 El Esquema Nacional de Seguridad (ENS) fue aprobado por el Real Decreto 311/2022, de 3 de mayo. Sustituye al anterior RD 3/2010. Establece la política de seguridad en la utilización de medios electrónicos en el ámbito del sector público.
 
-Elegir cuántas
-Hacer test Art. 0
-Art. 1
+### Artículo 1
 Objeto
-Capítulo I. Disposiciones generales · Artículos 1 a 4
+#### Capítulo I. Disposiciones generales · Artículos 1 a 4
 Este real decreto tiene por objeto regular el Esquema Nacional de Seguridad (en adelante, ENS), establecido en el artículo 156.2 de la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público.
 
 El ENS está constituido por los principios básicos y requisitos mínimos necesarios para una protección adecuada de la información tratada y los servicios prestados por las entidades de su ámbito de aplicación, con objeto de asegurar el acceso, la confidencialidad, la integridad, la trazabilidad, la autenticidad, la disponibilidad y la conservación de los datos, la información y los servicios utilizados por medios electrónicos que gestionen en el ejercicio de sus competencias.
 
 Lo dispuesto en este real decreto, por cuanto afecta a los sistemas de información utilizados para la prestación de los servicios públicos, deberá considerarse comprendido en los recursos y procedimientos integrantes del Sistema de Seguridad Nacional recogidos en la Ley 36/2015, de 28 de septiembre, de Seguridad Nacional.
 
-Elegir cuántas
-Hacer test Art. 1
-Art. 2
+### Artículo 2
 Ámbito de aplicación
-Capítulo I. Disposiciones generales · Artículos 1 a 4
+#### Capítulo I. Disposiciones generales · Artículos 1 a 4
 El presente real decreto es de aplicación a todo el sector público, en los términos en que este se define por el artículo 2 de la Ley 40/2015, de 1 de octubre, y de acuerdo con lo previsto en el artículo 156.2 de la misma.
 
 Asimismo, sin perjuicio de la aplicación de la Ley 9/1968, de 5 de abril, de Secretos Oficiales y otra normativa especial, este real decreto será de aplicación a los sistemas que tratan información clasificada, pudiendo resultar necesario adoptar medidas complementarias de seguridad, específicas para dichos sistemas, derivadas de los compromisos internacionales contraídos por España o de su pertenencia a organismos o foros internacionales.
@@ -63,29 +41,23 @@ Los pliegos de prescripciones administrativas o técnicas de los contratos que c
 Esta cautela se extenderá también a la cadena de suministro de dichos contratistas, en la medida que sea necesario y de acuerdo con los resultados del correspondiente análisis de riesgos.
 
 Cuando las entidades del sector público lleven a cabo la instalación, despliegue y explotación de redes 5G o la prestación de servicios 5G, además de las previsiones de este real decreto será de aplicación lo establecido en el Real Decreto-ley 7/2022, de 29 de marzo, sobre requisitos para garantizar la seguridad de las redes y servicios de comunicaciones electrónicas de quinta generación, en particular, lo dispuesto en su artículo 17 relativo a la gestión de seguridad por las administraciones públicas, así como su normativa de desarrollo.
-Elegir cuántas
-Hacer test Art. 2
-Art. 3
+### Artículo 3
 Sistemas de información que traten datos personales
-Capítulo I. Disposiciones generales · Artículos 1 a 4
+#### Capítulo I. Disposiciones generales · Artículos 1 a 4
 Cuando un sistema de información trate datos personales le será de aplicación lo dispuesto en el Reglamento (UE) 2016/679 del Parlamento Europeo y del Consejo, de 27 de abril de 2016, relativo a la protección de las personas físicas en lo que respecta al tratamiento de datos personales y a la libre circulación de estos datos y por el que se deroga la Directiva 95/46/CE (Reglamento General de Protección de Datos) y en la Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales, o, en su caso, la Ley Orgánica 7/2021, de 26 de mayo, de protección de datos personales tratados para fines de prevención, detección, investigación y enjuiciamiento de infracciones penales y de ejecución de sanciones penales, el resto de normativa de aplicación, así como los criterios que se establezcan por la Agencia Española de Protección de Datos o en su ámbito competencial, por las autoridades autonómicas de protección de datos, sin perjuicio de los requisitos establecidos en el presente real decreto.
 
 En estos supuestos, el responsable o el encargado del tratamiento, asesorado por el delegado de protección de datos, realizarán un análisis de riesgos conforme al artículo 24 del Reglamento General de Protección de Datos y, en los supuestos de su artículo 35, una evaluación de impacto en la protección de datos.
 
 En todo caso, prevalecerán las medidas a implantar como consecuencia del análisis de riesgos y, en su caso, de la evaluación de impacto a los que se refiere el apartado anterior, en caso de resultar agravadas respecto de las previstas en el presente real decreto.
 
-Elegir cuántas
-Hacer test Art. 3
-Art. 4
+### Artículo 4
 Definiciones
-Capítulo I. Disposiciones generales · Artículos 1 a 4
+#### Capítulo I. Disposiciones generales · Artículos 1 a 4
 A los efectos previstos en este real decreto, las definiciones, palabras, expresiones y términos han de ser entendidos en el sentido indicado en el Glosario de términos incluido en el anexo IV.
 
-Elegir cuántas
-Hacer test Art. 4
-Art. 5
+### Artículo 5
 Principios básicos del Esquema Nacional de Seguridad
-Capítulo II. Principios básicos · Artículos 5 a 11
+#### Capítulo II. Principios básicos · Artículos 5 a 11
 El objeto último de la seguridad de la información es garantizar que una organización podrá cumplir sus objetivos, desarrollar sus funciones y ejercer sus competencias utilizando sistemas de información. Por ello, en materia de seguridad de la información deberán tenerse en cuenta los siguientes principios básicos:
 
 a) Seguridad como proceso integral.
@@ -102,29 +74,23 @@ f) Reevaluación periódica.
 
 g) Diferenciación de responsabilidades.
 
-Elegir cuántas
-Hacer test Art. 5
-Art. 6
+### Artículo 6
 La seguridad como un proceso integral
-Capítulo II. Principios básicos · Artículos 5 a 11
+#### Capítulo II. Principios básicos · Artículos 5 a 11
 La seguridad se entiende como un proceso integral constituido por todos los elementos humanos, materiales, técnicos, jurídicos y organizativos relacionados con el sistema de información. La aplicación del ENS estará presidida por este principio, que excluye cualquier actuación puntual o tratamiento coyuntural.
 
 Se prestará la máxima atención a la concienciación de las personas que intervienen en el proceso y la de los responsables jerárquicos, para evitar que, la ignorancia, la falta de organización y de coordinación o de instrucciones adecuadas, constituyan fuentes de riesgo para la seguridad.
 
-Elegir cuántas
-Hacer test Art. 6
-Art. 7
+### Artículo 7
 Gestión de la seguridad basada en los riesgos
-Capítulo II. Principios básicos · Artículos 5 a 11
+#### Capítulo II. Principios básicos · Artículos 5 a 11
 El análisis y la gestión de los riesgos es parte esencial del proceso de seguridad, debiendo constituir una actividad continua y permanentemente actualizada.
 
 La gestión de los riesgos permitirá el mantenimiento de un entorno controlado, minimizando los riesgos a niveles aceptables. La reducción a estos niveles se realizará mediante una apropiada aplicación de medidas de seguridad, de manera equilibrada y proporcionada a la naturaleza de la información tratada, de los servicios a prestar y de los riesgos a los que estén expuestos.
 
-Elegir cuántas
-Hacer test Art. 7
-Art. 8
+### Artículo 8
 Prevención, detección, respuesta y conservación
-Capítulo II. Principios básicos · Artículos 5 a 11
+#### Capítulo II. Principios básicos · Artículos 5 a 11
 La seguridad del sistema debe contemplar las acciones relativas a los aspectos de prevención, detección y respuesta, al objeto de minimizar sus vulnerabilidades y lograr que las amenazas sobre el mismo no se materialicen o que, en el caso de hacerlo, no afecten gravemente a la información que maneja o a los servicios que presta.
 
 Las medidas de prevención, que podrán incorporar componentes orientados a la disuasión o a la reducción de la superficie de exposición, deben eliminar o reducir la posibilidad de que las amenazas lleguen a materializarse.
@@ -137,44 +103,36 @@ Sin merma de los restantes principios básicos y requisitos mínimos establecido
 
 De igual modo, el sistema mantendrá disponibles los servicios durante todo el ciclo vital de la información digital, a través de una concepción y procedimientos que sean la base para la preservación del patrimonio digital.
 
-Elegir cuántas
-Hacer test Art. 8
-Art. 9
+### Artículo 9
 Existencia de líneas de defensa
-Capítulo II. Principios básicos · Artículos 5 a 11
+#### Capítulo II. Principios básicos · Artículos 5 a 11
 El sistema de información ha de disponer de una estrategia de protección constituida por múltiples capas de seguridad, dispuesta de forma que, cuando una de las capas sea comprometida, permita:
 a) Desarrollar una reacción adecuada frente a los incidentes que no han podido evitarse, reduciendo la probabilidad de que el sistema sea comprometido en su conjunto.
 
 b) Minimizar el impacto final sobre el mismo.
 
 Las líneas de defensa han de estar constituidas por medidas de naturaleza organizativa, física y lógica.
-Elegir cuántas
-Hacer test Art. 9
-Art. 10
+### Artículo 10
 Vigilancia continua y reevaluación periódica
-Capítulo II. Principios básicos · Artículos 5 a 11
+#### Capítulo II. Principios básicos · Artículos 5 a 11
 La vigilancia continua permitirá la detección de actividades o comportamientos anómalos y su oportuna respuesta.
 
 La evaluación permanente del estado de la seguridad de los activos permitirá medir su evolución, detectando vulnerabilidades e identificando deficiencias de configuración.
 
 Las medidas de seguridad se reevaluarán y actualizarán periódicamente, adecuando su eficacia a la evolución de los riesgos y los sistemas de protección, pudiendo llegar a un replanteamiento de la seguridad, si fuese necesario.
 
-Elegir cuántas
-Hacer test Art. 10
-Art. 11
+### Artículo 11
 Diferenciación de responsabilidades
-Capítulo II. Principios básicos · Artículos 5 a 11
+#### Capítulo II. Principios básicos · Artículos 5 a 11
 En los sistemas de información se diferenciará el responsable de la información, el responsable del servicio, el responsable de la seguridad y el responsable del sistema.
 
 La responsabilidad de la seguridad de los sistemas de información estará diferenciada de la responsabilidad sobre la explotación de los sistemas de información concernidos.
 
 La política de seguridad de la organización detallará las atribuciones de cada responsable y los mecanismos de coordinación y resolución de conflictos.
 
-Elegir cuántas
-Hacer test Art. 11
-Art. 12
+### Artículo 12
 Política de seguridad y requisitos mínimos de seguridad
-Capítulo III. Política de seguridad y requisitos mínimos de seguridad · Artículos 12 a 30
+#### Capítulo III. Política de seguridad y requisitos mínimos de seguridad · Artículos 12 a 30
 La política de seguridad de la información es el conjunto de directrices que rigen la forma en que una organización gestiona y protege la información que trata y los servicios que presta. A tal efecto, el instrumento que apruebe dicha política de seguridad deberá incluir, como mínimo, los siguientes extremos:
 a) Los objetivos o misión de la organización.
 
@@ -230,14 +188,11 @@ n) Continuidad de la actividad.
 ñ) Mejora continua del proceso de seguridad.
 
 Los requisitos mínimos se exigirán en proporción a los riesgos identificados en cada sistema, de conformidad con lo dispuesto en el artículo 28, alguno de los cuales podrá obviarse en sistemas sin riesgos significativos.
-Elegir cuántas
-Hacer test Art. 12
-Art. 13
+### Artículo 13
 Organización e implantación del proceso de seguridad
 
-Cayó en examen
-· 1
-Capítulo III. Política de seguridad y requisitos mínimos de seguridad · Artículos 12 a 30
+> **Examen:** relacionado con 1 preguntas oficiales.
+#### Capítulo III. Política de seguridad y requisitos mínimos de seguridad · Artículos 12 a 30
 La seguridad de los sistemas de información deberá comprometer a todos los miembros de la organización.
 
 La política de seguridad, en aplicación del principio de diferenciación de responsabilidades a que se refiere el artículo 11 y según se detalla en la sección 3.1 del anexo II, deberá ser conocida por todas las personas que formen parte de la organización e identificar de forma inequívoca a los responsables de velar por su cumplimiento, los cuales tendrán las siguientes funciones:
@@ -258,56 +213,44 @@ En el caso de servicios externalizados, salvo por causa justificada y documentad
 
 Dicho POC de seguridad será el propio Responsable de Seguridad de la organización contratada, formará parte de su área o tendrá comunicación directa con la misma. Todo ello sin perjuicio de que la responsabilidad última resida en la entidad del sector público destinataria de los citados servicios.
 
-Elegir cuántas
-Hacer test Art. 13
-Art. 14
+### Artículo 14
 Análisis y gestión de los riesgos
-Capítulo III. Política de seguridad y requisitos mínimos de seguridad · Artículos 12 a 30
+#### Capítulo III. Política de seguridad y requisitos mínimos de seguridad · Artículos 12 a 30
 Cada organización que desarrolle e implante sistemas para el tratamiento de la información o la prestación de servicios realizará su propia gestión de riesgos.
 
 Esta gestión se realizará por medio del análisis y tratamiento de los riesgos a los que está expuesto el sistema. Sin perjuicio de lo dispuesto en el anexo II, se empleará alguna metodología reconocida internacionalmente.
 
 Las medidas adoptadas para mitigar o suprimir los riesgos deberán estar justificadas y, en todo caso, existirá una proporcionalidad entre ellas y los riesgos.
 
-Elegir cuántas
-Hacer test Art. 14
-Art. 15
+### Artículo 15
 Gestión de personal
-Capítulo III. Política de seguridad y requisitos mínimos de seguridad · Artículos 12 a 30
+#### Capítulo III. Política de seguridad y requisitos mínimos de seguridad · Artículos 12 a 30
 El personal, propio o ajeno, relacionado con los sistemas de información sujetos a lo dispuesto en este real decreto, deberá ser formado e informado de sus deberes, obligaciones y responsabilidades en materia de seguridad. Su actuación, que deberá ser supervisada para verificar que se siguen los procedimientos establecidos, aplicará las normas y procedimientos operativos de seguridad aprobados en el desempeño de sus cometidos.
 
 El significado y alcance del uso seguro del sistema se concretará y plasmará en unas normas de seguridad que serán aprobadas por la dirección o el órgano superior correspondiente.
 
-Elegir cuántas
-Hacer test Art. 15
-Art. 16
+### Artículo 16
 Profesionalidad
-Capítulo III. Política de seguridad y requisitos mínimos de seguridad · Artículos 12 a 30
+#### Capítulo III. Política de seguridad y requisitos mínimos de seguridad · Artículos 12 a 30
 La seguridad de los sistemas de información estará atendida y será revisada y auditada por personal cualificado, dedicado e instruido en todas las fases de su ciclo de vida: planificación, diseño, adquisición, construcción, despliegue, explotación, mantenimiento, gestión de incidencias y desmantelamiento.
 
 Las entidades del ámbito de aplicación de este real decreto exigirán, de manera objetiva y no discriminatoria, que las organizaciones que les presten servicios de seguridad cuenten con profesionales cualificados y con unos niveles idóneos de gestión y madurez en los servicios prestados.
 
 Las organizaciones determinarán los requisitos de formación y experiencia necesaria del personal para el desarrollo de su puesto de trabajo.
 
-Elegir cuántas
-Hacer test Art. 16
-Art. 17
+### Artículo 17
 Autorización y control de los accesos
-Capítulo III. Política de seguridad y requisitos mínimos de seguridad · Artículos 12 a 30
+#### Capítulo III. Política de seguridad y requisitos mínimos de seguridad · Artículos 12 a 30
 El acceso controlado a los sistemas de información comprendidos en el ámbito de aplicación de este real decreto deberá estar limitado a los usuarios, procesos, dispositivos u otros sistemas de información, debidamente autorizados, y exclusivamente a las funciones permitidas.
 
-Elegir cuántas
-Hacer test Art. 17
-Art. 18
+### Artículo 18
 Protección de las instalaciones
-Capítulo III. Política de seguridad y requisitos mínimos de seguridad · Artículos 12 a 30
+#### Capítulo III. Política de seguridad y requisitos mínimos de seguridad · Artículos 12 a 30
 Los sistemas de información y su infraestructura de comunicaciones asociada deberán permanecer en áreas controladas y disponer de los mecanismos de acceso adecuados y proporcionales en función del análisis de riesgos, sin perjuicio de lo establecido en la Ley 8/2011, de 28 de abril, por la que se establecen medidas para la protección de las infraestructuras críticas y en el Real Decreto 704/2011, de 20 de mayo, por el que se aprueba el Reglamento de protección de las infraestructuras críticas.
 
-Elegir cuántas
-Hacer test Art. 18
-Art. 19
+### Artículo 19
 Adquisición de productos de seguridad y contratación de servicios de seguridad
-Capítulo III. Política de seguridad y requisitos mínimos de seguridad · Artículos 12 a 30
+#### Capítulo III. Política de seguridad y requisitos mínimos de seguridad · Artículos 12 a 30
 En la adquisición de productos de seguridad o contratación de servicios de seguridad de las tecnologías de la información y la comunicación que vayan a ser empleados en los sistemas de información del ámbito de aplicación de este real decreto, se utilizarán, de forma proporcionada a la categoría del sistema y el nivel de seguridad determinados, aquellos que tengan certificada la funcionalidad de seguridad relacionada con el objeto de su adquisición.
 
 El Organismo de Certificación del Esquema Nacional de Evaluación y Certificación de Seguridad de las Tecnologías de la Información del Centro Criptológico Nacional (en adelante, CCN), constituido al amparo de lo dispuesto en el artículo 2.2.c) del Real Decreto 421/2004, de 12 de marzo, por el que se regula el Centro Criptológico Nacional, teniendo en cuenta los criterios y metodologías de evaluación nacionales e internacionales reconocidas por este organismo y en función del uso previsto del producto o servicio concreto dentro de sus competencias, determinará los siguientes aspectos:
@@ -319,11 +262,9 @@ b) Otras certificaciones de seguridad adicionales que se requieran normativament
 c) Excepcionalmente, el criterio a seguir en los casos en que no existan productos o servicios certificados.
 
 Para la contratación de servicios de seguridad se estará a lo señalado en los apartados anteriores y a lo dispuesto en el artículo 16.
-Elegir cuántas
-Hacer test Art. 19
-Art. 20
+### Artículo 20
 Mínimo privilegio
-Capítulo III. Política de seguridad y requisitos mínimos de seguridad · Artículos 12 a 30
+#### Capítulo III. Política de seguridad y requisitos mínimos de seguridad · Artículos 12 a 30
 Los sistemas de información deben diseñarse y configurarse otorgando los mínimos privilegios necesarios para su correcto desempeño, lo que implica incorporar los siguientes aspectos:
 
 a) El sistema proporcionará la funcionalidad imprescindible para que la organización alcance sus objetivos competenciales o contractuales.
@@ -334,74 +275,58 @@ c) Se eliminarán o desactivarán, mediante el control de la configuración, las
 
 d) Se aplicarán guías de configuración de seguridad para las diferentes tecnologías, adaptadas a la categorización del sistema, al efecto de eliminar o desactivar las funciones que sean innecesarias o inadecuadas.
 
-Elegir cuántas
-Hacer test Art. 20
-Art. 21
+### Artículo 21
 Integridad y actualización del sistema
-Capítulo III. Política de seguridad y requisitos mínimos de seguridad · Artículos 12 a 30
+#### Capítulo III. Política de seguridad y requisitos mínimos de seguridad · Artículos 12 a 30
 La inclusión de cualquier elemento físico o lógico en el catálogo actualizado de activos del sistema, o su modificación, requerirá autorización formal previa.
 
 La evaluación y monitorización permanentes permitirán adecuar el estado de seguridad de los sistemas atendiendo a las deficiencias de configuración, las vulnerabilidades identificadas y las actualizaciones que les afecten, así como la detección temprana de cualquier incidente que tenga lugar sobre los mismos.
 
-Elegir cuántas
-Hacer test Art. 21
-Art. 22
+### Artículo 22
 Protección de información almacenada y en tránsito
-Capítulo III. Política de seguridad y requisitos mínimos de seguridad · Artículos 12 a 30
+#### Capítulo III. Política de seguridad y requisitos mínimos de seguridad · Artículos 12 a 30
 En la organización e implantación de la seguridad se prestará especial atención a la información almacenada o en tránsito a través de los equipos o dispositivos portátiles o móviles, los dispositivos periféricos, los soportes de información y las comunicaciones sobre redes abiertas, que deberán analizarse especialmente para lograr una adecuada protección.
 
 Se aplicarán procedimientos que garanticen la recuperación y conservación a largo plazo de los documentos electrónicos producidos por los sistemas de información comprendidos en el ámbito de aplicación de este real decreto, cuando ello sea exigible.
 
 Toda información en soporte no electrónico que haya sido causa o consecuencia directa de la información electrónica a la que se refiere este real decreto, deberá estar protegida con el mismo grado de seguridad que ésta. Para ello, se aplicarán las medidas que correspondan a la naturaleza del soporte, de conformidad con las normas que resulten de aplicación.
 
-Elegir cuántas
-Hacer test Art. 22
-Art. 23
+### Artículo 23
 Prevención ante otros sistemas de información interconectados
-Capítulo III. Política de seguridad y requisitos mínimos de seguridad · Artículos 12 a 30
+#### Capítulo III. Política de seguridad y requisitos mínimos de seguridad · Artículos 12 a 30
 Se protegerá el perímetro del sistema de información, especialmente, si se conecta a redes públicas, tal y como se definen en la Ley 9/2014, de 9 de mayo, General de Telecomunicaciones, reforzándose las tareas de prevención, detección y respuesta a incidentes de seguridad.
 
 En todo caso, se analizarán los riesgos derivados de la interconexión del sistema con otros sistemas y se controlará su punto de unión. Para la adecuada interconexión entre sistemas se estará a lo dispuesto en la Instrucción Técnica de Seguridad correspondiente.
 
-Elegir cuántas
-Hacer test Art. 23
-Art. 24
+### Artículo 24
 Registro de actividad y detección de código dañino
-Capítulo III. Política de seguridad y requisitos mínimos de seguridad · Artículos 12 a 30
+#### Capítulo III. Política de seguridad y requisitos mínimos de seguridad · Artículos 12 a 30
 Con el propósito de satisfacer el objeto de este real decreto, con plenas garantías del derecho al honor, a la intimidad personal y familiar y a la propia imagen de los afectados, y de acuerdo con la normativa sobre protección de datos personales, de función pública o laboral, y demás disposiciones que resulten de aplicación, se registrarán las actividades de los usuarios, reteniendo la información estrictamente necesaria para monitorizar, analizar, investigar y documentar actividades indebidas o no autorizadas, permitiendo identificar en cada momento a la persona que actúa.
 
 Al objeto de preservar la seguridad de los sistemas de información, garantizando la rigurosa observancia de los principios de actuación de las Administraciones públicas, y de conformidad con lo dispuesto en el Reglamento General de Protección de Datos y el respeto a los principios de limitación de la finalidad, minimización de los datos y limitación del plazo de conservación allí enunciados, los sujetos comprendidos en el artículo 2 podrán, en la medida estrictamente necesaria y proporcionada, analizar las comunicaciones entrantes o salientes, y únicamente para los fines de seguridad de la información, de forma que sea posible impedir el acceso no autorizado a las redes y sistemas de información, detener los ataques de denegación de servicio, evitar la distribución malintencionada de código dañino así como otros daños a las antedichas redes y sistemas de información.
 
 Para corregir o, en su caso, exigir responsabilidades, cada usuario que acceda al sistema de información deberá estar identificado de forma única, de modo que se sepa, en todo momento, quién recibe derechos de acceso, de qué tipo son éstos, y quién ha realizado una determinada actividad.
 
-Elegir cuántas
-Hacer test Art. 24
-Art. 25
+### Artículo 25
 Incidentes de seguridad
-Capítulo III. Política de seguridad y requisitos mínimos de seguridad · Artículos 12 a 30
+#### Capítulo III. Política de seguridad y requisitos mínimos de seguridad · Artículos 12 a 30
 La entidad titular de los sistemas de información del ámbito de este real decreto dispondrá de procedimientos de gestión de incidentes de seguridad de acuerdo con lo previsto en el artículo 33, la Instrucción Técnica de Seguridad correspondiente y, en caso de tratarse de un operador de servicios esenciales o de un proveedor de servicios digitales, de acuerdo con lo previsto en el anexo del Real Decreto 43/2021, de 26 de enero, por el que se desarrolla el Real Decreto-ley 12/2018, de 7 de septiembre, de seguridad de las redes y sistemas de información.
 
 Asimismo, se dispondrá de mecanismos de detección, criterios de clasificación, procedimientos de análisis y resolución, así como de los cauces de comunicación a las partes interesadas y el registro de las actuaciones. Este registro se empleará para la mejora continua de la seguridad del sistema.
 
-Elegir cuántas
-Hacer test Art. 25
-Art. 26
+### Artículo 26
 Continuidad de la actividad
-Capítulo III. Política de seguridad y requisitos mínimos de seguridad · Artículos 12 a 30
+#### Capítulo III. Política de seguridad y requisitos mínimos de seguridad · Artículos 12 a 30
 Los sistemas dispondrán de copias de seguridad y se establecerán los mecanismos necesarios para garantizar la continuidad de las operaciones en caso de pérdida de los medios habituales.
 
-Elegir cuántas
-Hacer test Art. 26
-Art. 27
+### Artículo 27
 Mejora continua del proceso de seguridad
-Capítulo III. Política de seguridad y requisitos mínimos de seguridad · Artículos 12 a 30
+#### Capítulo III. Política de seguridad y requisitos mínimos de seguridad · Artículos 12 a 30
 El proceso integral de seguridad implantado deberá ser actualizado y mejorado de forma continua. Para ello, se aplicarán los criterios y métodos reconocidos en la práctica nacional e internacional relativos a la gestión de la seguridad de las tecnologías de la información.
 
-Elegir cuántas
-Hacer test Art. 27
-Art. 28
+### Artículo 28
 Cumplimiento de los requisitos mínimos
-Capítulo III. Política de seguridad y requisitos mínimos de seguridad · Artículos 12 a 30
+#### Capítulo III. Política de seguridad y requisitos mínimos de seguridad · Artículos 12 a 30
 Para dar cumplimiento a los requisitos mínimos establecidos en el presente real decreto, las entidades comprendidas en su ámbito de aplicación adoptarán las medidas y refuerzos de seguridad correspondientes indicados en el anexo II, teniendo en cuenta:
 a) Los activos que constituyen los sistemas de información concernidos.
 
@@ -413,18 +338,14 @@ Las medidas a las que se refiere el apartado 1 tendrán la condición de mínimo
 
 Las medidas de seguridad referenciadas en el anexo II podrán ser reemplazadas por otras compensatorias, siempre y cuando se justifique documentalmente que protegen, igual o mejor, del riesgo sobre los activos (anexo I) y se satisfacen los principios básicos y los requisitos mínimos previstos en los capítulos II y III. Como parte integral de la Declaración de Aplicabilidad se indicará, de forma detallada, la correspondencia entre las medidas compensatorias implantadas y las medidas del anexo II que compensan. El conjunto será objeto de la aprobación formal por parte del responsable de la seguridad. Una Guía CCN-STIC de las previstas en la disposición adicional segunda guiará en la selección de dichas medidas, así como su registro e inclusión en la Declaración de Aplicabilidad.
 
-Elegir cuántas
-Hacer test Art. 28
-Art. 29
+### Artículo 29
 Infraestructuras y servicios comunes
-Capítulo III. Política de seguridad y requisitos mínimos de seguridad · Artículos 12 a 30
+#### Capítulo III. Política de seguridad y requisitos mínimos de seguridad · Artículos 12 a 30
 La utilización de infraestructuras y servicios comunes de las administraciones públicas, incluidos los compartidos o transversales, facilitará el cumplimiento de lo dispuesto en este real decreto. Los supuestos concretos de utilización de estas infraestructuras y servicios serán determinados por cada administración pública.
 
-Elegir cuántas
-Hacer test Art. 29
-Art. 30
+### Artículo 30
 Perfiles de cumplimiento específicos y acreditación de entidades de implementación de configuraciones seguras
-Capítulo III. Política de seguridad y requisitos mínimos de seguridad · Artículos 12 a 30
+#### Capítulo III. Política de seguridad y requisitos mínimos de seguridad · Artículos 12 a 30
 En virtud del principio de proporcionalidad y buscando una eficaz y eficiente aplicación del ENS a determinadas entidades o sectores de actividad concretos, se podrán implementar perfiles de cumplimiento específicos que comprenderán aquel conjunto de medidas de seguridad que, trayendo causa del preceptivo análisis de riesgos, resulten idóneas para una concreta categoría de seguridad.
 
 De forma análoga a lo dispuesto en el apartado anterior, para posibilitar la adecuada implantación y configuración de soluciones o plataformas suministradas por terceros, que vayan a ser usadas por las entidades comprendidas en el ámbito de aplicación de este real decreto, se podrán implementar esquemas de acreditación de entidades y validación de personas, que garanticen la seguridad de dichas soluciones o plataformas y la conformidad con lo dispuesto en este real decreto.
@@ -433,11 +354,9 @@ El CCN, en el ejercicio de sus competencias, validará y publicará los correspo
 
 Las correspondientes instrucciones técnicas de seguridad o, en su caso, las guías de Seguridad CCN-STIC, precisarán las condiciones a las que deberán sujetarse las implementaciones en modo local de productos, sistemas o servicios originariamente prestados en la nube o en forma remota, así como las condiciones específicas para su evaluación y auditoría.
 
-Elegir cuántas
-Hacer test Art. 30
-Art. 31
+### Artículo 31
 Auditoría de la seguridad
-Capítulo IV. Seguridad de los sistemas: auditoría, informe e incidentes de seguridad · Artículos 31 a 34
+#### Capítulo IV. Seguridad de los sistemas: auditoría, informe e incidentes de seguridad · Artículos 31 a 34
 Los sistemas de información comprendidos en el ámbito de aplicación de este real decreto serán objeto de una auditoría regular ordinaria, al menos cada dos años, que verifique el cumplimiento de los requerimientos del ENS.
 Con carácter extraordinario, deberá realizarse dicha auditoría siempre que se produzcan modificaciones sustanciales en los sistemas de información, que puedan repercutir en las medidas de seguridad requeridas. La realización de la auditoria extraordinaria determinará la fecha de cómputo para el cálculo de los dos años, establecidos para la realización de la siguiente auditoría regular ordinaria, indicados en el párrafo anterior.
 
@@ -455,22 +374,18 @@ En el caso de los sistemas de categoría ALTA, visto el dictamen de auditoría y
 
 Los informes de auditoría podrán ser requeridos por los responsables de cada organización, con competencias sobre seguridad de las tecnologías de la información, y por el CCN.
 
-Elegir cuántas
-Hacer test Art. 31
-Art. 32
+### Artículo 32
 Informe del estado de la seguridad
-Capítulo IV. Seguridad de los sistemas: auditoría, informe e incidentes de seguridad · Artículos 31 a 34
+#### Capítulo IV. Seguridad de los sistemas: auditoría, informe e incidentes de seguridad · Artículos 31 a 34
 La Comisión Sectorial de Administración Electrónica recogerá la información relacionada con el estado de las principales variables de la seguridad en los sistemas de información a los que se refiere este real decreto, de forma que permita elaborar un perfil general del estado de la seguridad en las entidades titulares de los sistemas de información comprendidos en el ámbito de aplicación del artículo 2, que se plasmará en el informe correspondiente.
 
 El CCN articulará los procedimientos necesarios para la recogida y consolidación de la información, así como los aspectos metodológicos para su tratamiento y explotación, a través de los correspondientes grupos de trabajo que se constituyan al efecto en la Comisión Sectorial de Administración Electrónica y en los órganos colegiados competentes en el ámbito de la Administración General del Estado.
 
 Los resultados del informe serán utilizados por las autoridades competentes que impulsarán las medidas oportunas que faciliten la mejora continua del estado de la seguridad utilizando en su caso, cuadros de mando e indicadores que contribuyan a la toma de decisiones mediante el uso de las herramientas que el CCN provea para tal efecto.
 
-Elegir cuántas
-Hacer test Art. 32
-Art. 33
+### Artículo 33
 Capacidad de respuesta a incidentes de seguridad
-Capítulo IV. Seguridad de los sistemas: auditoría, informe e incidentes de seguridad · Artículos 31 a 34
+#### Capítulo IV. Seguridad de los sistemas: auditoría, informe e incidentes de seguridad · Artículos 31 a 34
 El CCN articulará la respuesta a los incidentes de seguridad en torno a la estructura denominada CCN-CERT (por su acrónimo en inglés de Computer Emergency Response Team), que actuará sin perjuicio de las capacidades de respuesta a incidentes de seguridad que pueda tener cada administración pública y de la función de coordinación a nivel nacional e internacional del CCN.
 
 Sin perjuicio de lo establecido en el artículo 19.4 del Real Decreto-ley 12/2018, de 7 de septiembre, las entidades del sector público notificarán al CCN aquellos incidentes que tengan un impacto significativo en la seguridad de los sistemas de información concernidos, de acuerdo con la correspondiente Instrucción Técnica de Seguridad.
@@ -488,11 +403,9 @@ Tras un incidente de seguridad, la Secretaría General de Administración Digita
 En caso de que se trate de un incidente de seguridad que afecte a un medio o servicio común bajo ámbito de responsabilidad de la Intervención General de la Administración del Estado, esta participará en el proceso de autorización de la reconexión a que se refiere el párrafo anterior.
 
 Las organizaciones del sector privado que presten servicios a las entidades públicas notificarán al INCIBE-CERT, centro de respuesta a incidentes de seguridad de referencia para los ciudadanos y entidades de derecho privado en España operado por la S.M.E. Instituto Nacional de Ciberseguridad de España M.P., S.A. (INCIBE) dependiente del Ministerio de Asuntos Económicos y Transformación Digital, los incidentes que les afecten a través de su equipo de respuesta a incidentes de seguridad informática, quien, sin perjuicio de sus competencias y de lo previsto en los artículos 9, 10 y 11 del Real Decreto 43/2021, de 26 de enero, en relación con la Plataforma de Notificación y Seguimiento de Ciberincidentes, lo pondrá inmediatamente en conocimiento del CCN-CERT.
-Elegir cuántas
-Hacer test Art. 33
-Art. 34
+### Artículo 34
 Prestación de servicios de respuesta a incidentes de seguridad a las entidades del sector público
-Capítulo IV. Seguridad de los sistemas: auditoría, informe e incidentes de seguridad · Artículos 31 a 34
+#### Capítulo IV. Seguridad de los sistemas: auditoría, informe e incidentes de seguridad · Artículos 31 a 34
 De acuerdo con lo previsto en el artículo 33, el CCN-CERT prestará los siguientes servicios:
 a) Soporte y coordinación para el tratamiento de vulnerabilidades y la resolución de incidentes de seguridad que tengan las entidades del ámbito de aplicación de este real decreto.
 
@@ -507,65 +420,49 @@ c) Formación destinada al personal del sector público especialista en el campo
 d) Información sobre vulnerabilidades, alertas y avisos de nuevas amenazas a los sistemas de información, recopiladas de diversas fuentes de reconocido prestigio, incluidas las propias.
 
 El CCN desarrollará un programa que ofrezca la información, formación, recomendaciones y herramientas necesarias para que las entidades del sector público puedan desarrollar sus propias capacidades de respuesta a incidentes de seguridad, y en el que, aquel, será coordinador a nivel público estatal.
-Elegir cuántas
-Hacer test Art. 34
-Art. 35
+### Artículo 35
 Administración digital
-Capítulo V. Normas de conformidad · Artículos 35 a 38
+#### Capítulo V. Normas de conformidad · Artículos 35 a 38
 La seguridad de los sistemas de información que sustentan la administración digital se regirá por lo establecido en este real decreto.
 
 El CCN es el órgano competente para garantizar la debida interoperabilidad en materia de ciberseguridad y criptografía, en relación con la aplicación del Real Decreto 4/2010, de 8 de enero, por el que se regula el Esquema Nacional de Interoperabilidad en el ámbito de la administración electrónica.
 
-Elegir cuántas
-Hacer test Art. 35
-Art. 36
+### Artículo 36
 Ciclo de vida de servicios y sistemas
-Capítulo V. Normas de conformidad · Artículos 35 a 38
+#### Capítulo V. Normas de conformidad · Artículos 35 a 38
 Las especificaciones de seguridad se incluirán en el ciclo de vida de los servicios y sistemas, acompañadas de los correspondientes procedimientos de control.
 
-Elegir cuántas
-Hacer test Art. 36
-Art. 37
+### Artículo 37
 Mecanismos de control
-Capítulo V. Normas de conformidad · Artículos 35 a 38
+#### Capítulo V. Normas de conformidad · Artículos 35 a 38
 Cada entidad titular de los sistemas de información comprendidos en el ámbito de aplicación de este real decreto y, en su caso, sus organismos, órganos, departamentos o unidades, establecerán sus mecanismos de control para garantizar de forma real y efectiva el cumplimiento del ENS.
 
-Elegir cuántas
-Hacer test Art. 37
-Art. 38
+### Artículo 38
 Procedimientos de determinación de la conformidad con el Esquema Nacional de Seguridad
-Capítulo V. Normas de conformidad · Artículos 35 a 38
+#### Capítulo V. Normas de conformidad · Artículos 35 a 38
 Los sistemas de información comprendidos en el ámbito del artículo 2 serán objeto de un proceso para determinar su conformidad con el ENS. A tal efecto, los sistemas de categoría MEDIA o ALTA precisarán de una auditoría para la certificación de su conformidad, sin perjuicio de la auditoría de la seguridad prevista en el artículo 31 que podrá servir asimismo para los fines de la certificación, mientras que los sistemas de categoría BÁSICA solo requerirán de una autoevaluación para su declaración de la conformidad, sin perjuicio de que se puedan someter igualmente a una auditoria de certificación.
 Tanto el procedimiento de autoevaluación como la auditoría de certificación se realizarán según lo dispuesto en el artículo 31 y el anexo III y en los términos que se determinen en la correspondiente Instrucción Técnica de Seguridad, que concretará asimismo los requisitos exigibles a las entidades certificadoras.
 
 Los sujetos responsables de los sistemas de información a que se refiere el apartado anterior darán publicidad, en los correspondientes portales de internet o sedes electrónicas a las declaraciones y certificaciones de conformidad con el ENS, atendiendo a lo dispuesto en la mencionada Instrucción Técnica de Seguridad.
-Elegir cuántas
-Hacer test Art. 38
-Art. 39
+### Artículo 39
 Actualización permanente
-Capítulo VI. Actualización del Esquema Nacional de Seguridad · Artículo 39
+#### Capítulo VI. Actualización del Esquema Nacional de Seguridad · Artículo 39
 El ENS se mantendrá actualizado de manera permanente, desarrollándose y perfeccionándose a lo largo del tiempo, en paralelo al avance de los servicios prestados por las entidades del sector público, la evolución tecnológica, la aparición o consolidación de nuevos estándares internacionales sobre seguridad y auditoría y los riesgos a los que estén expuestos los sistemas de información concernidos.
 
-Elegir cuántas
-Hacer test Art. 39
-Art. 40
+### Artículo 40
 Categorías de seguridad
-Capítulo VII. Categorización de los sistemas de información · Artículos 40 a 41
+#### Capítulo VII. Categorización de los sistemas de información · Artículos 40 a 41
 La categoría de seguridad de un sistema de información modulará el equilibrio entre la importancia de la información que maneja y los servicios que presta y el esfuerzo de seguridad requerido, en función de los riesgos a los que está expuesto, bajo el principio de proporcionalidad.
 
 La determinación de la categoría de seguridad se efectuará en función de la valoración del impacto que tendría un incidente que afectase a la seguridad de la información o de los servicios con perjuicio para la disponibilidad, autenticidad, integridad, confidencialidad o trazabilidad, siguiendo el procedimiento descrito en el anexo I.
 
-Elegir cuántas
-Hacer test Art. 40
-Art. 41
+### Artículo 41
 Facultades
-Capítulo VII. Categorización de los sistemas de información · Artículos 40 a 41
+#### Capítulo VII. Categorización de los sistemas de información · Artículos 40 a 41
 La facultad para efectuar las valoraciones a las que se refiere el artículo 40, así como, en su caso, su posterior modificación, corresponderá al responsable o responsables de la información o servicios afectados.
 
 Con base en las valoraciones señaladas en el apartado anterior, la determinación de la categoría de seguridad del sistema corresponderá al responsable o responsables de la seguridad.
 
-Elegir cuántas
-Hacer test Art. 41
 Art. DA1
 Formación
 El CCN y el Instituto Nacional de Administración Pública desarrollarán programas de sensibilización, concienciación y formación, dirigidos al personal de las entidades del sector público, para asegurar un adecuado despliegue de la información y las capacidades jurídicas, organizativas y técnicas relacionadas con la ciberseguridad de los sistemas de información públicos, y para garantizar el conocimiento permanente del ENS entre dichas entidades.
@@ -742,30 +639,30 @@ Las guías CCN-STIC, del CCN, podrán establecer perfiles de cumplimiento espec�
 
 La correspondencia entre los niveles de seguridad exigidos en cada dimensión y las medidas de seguridad con sus refuerzos, es la que se indica en la tabla siguiente:
 
-Medidas de Seguridad	Por categoría o dimensión(es)	Nivel de las dimensiones de seguridad			
-Medidas de Seguridad	Por categoría o dimensión(es)	BAJO	MEDIO	ALTO	
-Medidas de Seguridad	Por categoría o dimensión(es)	Categoría de seguridad del sistema			
-Medidas de Seguridad	Por categoría o dimensión(es)	BÁSICA	MEDIA	ALTA	
-org	Marco organizativo				
+Medidas de Seguridad	Por categoría o dimensión(es)	Nivel de las dimensiones de seguridad
+Medidas de Seguridad	Por categoría o dimensión(es)	BAJO	MEDIO	ALTO
+Medidas de Seguridad	Por categoría o dimensión(es)	Categoría de seguridad del sistema
+Medidas de Seguridad	Por categoría o dimensión(es)	BÁSICA	MEDIA	ALTA
+org	Marco organizativo
 org.1	Política de seguridad	Categoría	aplica	aplica	aplica
 org.2	Normativa de seguridad	Categoría	aplica	aplica	aplica
 org.3	Procedimientos de seguridad	Categoría	aplica	aplica	aplica
 org.4	Proceso de autorización	Categoría	aplica	aplica	aplica
-op	Marco operacional				
-op.pl	Planificación				
+op	Marco operacional
+op.pl	Planificación
 op.pl.1	Análisis de riesgos	Categoría	aplica	+ R1	+ R2
 op.pl.2	Arquitectura de Seguridad	Categoría	aplica	+ R1	+ R1 + R2 + R3
 op.pl.3	Adquisición de nuevos componentes	Categoría	aplica	aplica	aplica
 op.pl.4	Dimensionamiento/gestión de la capacidad	D	aplica	+ R1	+ R1
 op.pl.5	Componentes certificados	Categoría	n.a.	aplica	aplica
-op.acc	Control de acceso				
+op.acc	Control de acceso
 op.acc.1	Identificación	T A	aplica	+ R1	+ R1
 op.acc.2	Requisitos de acceso	C I T A	aplica	aplica	+ R1
 op.acc.3	Segregación de funciones y tareas	C I T A	n.a.	aplica	+ R1
 op.acc.4	Proceso de gestión de derechos de acceso	C I T A	aplica	aplica	aplica
 op.acc.5	Mecanismo de autenticación (usuarios externos)	C I T A	+ [R1 o R2 o R3 o R4]	+ [R2 o R3 o R4] + R5	+ [R2 o R3 o R4] + R5
 op.acc.6	Mecanismo de autenticación (usuarios de la organización)	C I T A	+ [R1 o R2 o R3 o R4] + R8 + R9	+ [R1 o R2 o R3 o R4] + R5 + R8 + R9	+ [R1 o R2 o R3 o R4] + R5 + R6 + R7 + R8 + R9
-op.exp	Explotación				
+op.exp	Explotación
 op.exp.1	Inventario de activos	Categoría	aplica	aplica	aplica
 op.exp.2	Configuración de seguridad	Categoría	aplica	aplica	aplica
 op.exp.3	Gestión de la configuración de seguridad	Categoría	aplica	+ R1	+ R1 + R2 + R3
@@ -776,24 +673,24 @@ op.exp.7	Gestión de incidentes	Categoría	aplica	+ R1 + R2	+ R1 + R2 + R3
 op.exp.8	Registro de la actividad	T	aplica	+ R1 + R2 + R3 + R4	+ R1 + R2 + R3 + R4 + R5
 op.exp.9	Registro de la gestión de incidentes	Categoría	aplica	aplica	aplica
 op.exp.10	Protección de claves criptográficas	Categoría	aplica	+ R1	+ R1
-op.ext	Recursos externos				
+op.ext	Recursos externos
 op.ext.1	Contratación y acuerdos de nivel de servicio	Categoría	n.a.	aplica	aplica
 op.ext.2	Gestión diaria	Categoría	n.a.	aplica	aplica
 op.ext.3	Protección de la cadena de suministro	Categoría	n.a.	n.a.	aplica
 op.ext.4	Interconexión de sistemas	Categoría	n.a.	aplica	+ R1
-op.nub	Servicios en la nube				
+op.nub	Servicios en la nube
 op.nub.1	Protección de servicios en la nube	Categoría	aplica	+ R1	+ R1 + R2
-op.cont	Continuidad del servicio				
+op.cont	Continuidad del servicio
 op.cont.1	Análisis de impacto	D	n.a.	aplica	aplica
 op.cont.2	Plan de continuidad	D	n.a.	n.a.	aplica
 op.cont.3	Pruebas periódicas	D	n.a.	n.a.	aplica
 op.cont.4	Medios alternativos	D	n.a.	n.a.	aplica
-op.mon	Monitorización del sistema				
+op.mon	Monitorización del sistema
 op.mon.1	Detección de intrusión	Categoría	aplica	+ R1	+ R1 + R2
 op.mon.2	Sistema de métricas	Categoría	aplica	+ R1 + R2	+ R1 + R2
 op.mon.3	Vigilancia	Categoría	aplica	+ R1 + R2	+ R1 + R2 + R3 + R4 + R5 + R6
-mp	Medidas de protección				
-mp.if	Protección de las instalaciones e infraestructuras				
+mp	Medidas de protección
+mp.if	Protección de las instalaciones e infraestructuras
 mp.if.1	Áreas separadas y con control de acceso	Categoría	aplica	aplica	aplica
 mp.if.2	Identificación de las personas	Categoría	aplica	aplica	aplica
 mp.if.3	Acondicionamiento de los locales	Categoría	aplica	aplica	aplica
@@ -801,38 +698,38 @@ mp.if.4	Energía eléctrica	D	aplica	+ R1	+ R1
 mp.if.5	Protección frente a incendios	D	aplica	aplica	aplica
 mp.if.6	Protección frente a inundaciones	D	n.a.	aplica	aplica
 mp.if.7	Registro de entrada y salida de equipamiento	Categoría	aplica	aplica	aplica
-mp.per	Gestión del personal				
+mp.per	Gestión del personal
 mp.per.1	Caracterización del puesto de trabajo	Categoría	n.a.	aplica	aplica
 mp.per.2	Deberes y obligaciones	Categoría	aplica	+ R1	+ R1
 mp.per.3	Concienciación	Categoría	aplica	aplica	aplica
 mp.per.4	Formación	Categoría	aplica	aplica	aplica
-mp.eq	Protección de los equipos				
+mp.eq	Protección de los equipos
 mp.eq.1	Puesto de trabajo despejado	Categoría	aplica	+ R1	+ R1
 mp.eq.2	Bloqueo de puesto de trabajo	A	n.a.	aplica	+ R1
 mp.eq.3	Protección de dispositivos portátiles	Categoría	aplica	aplica	+ R1 + R2
 mp.eq.4	Otros dispositivos conectados a la red	C	aplica	+ R1	+ R1
-mp.com	Protección de las comunicaciones				
+mp.com	Protección de las comunicaciones
 mp.com.1	Perímetro seguro	Categoría	aplica	aplica	aplica
 mp.com.2	Protección de la confidencialidad	C	aplica	+ R1	+ R1 + R2 + R3
 mp.com.3	Protección de la integridad y de la autenticidad	I A	aplica	+ R1 + R2	+ R1 + R2 + R3 + R4
 mp.com.4	Separación de flujos de información en la red	Categoría	n.a.	+ [R1 o R2 o R3]	+ [R2 o R3] + R4
-mp.si	Protección de los soportes de información				
+mp.si	Protección de los soportes de información
 mp.si.1	Marcado de soportes	C	n.a.	aplica	aplica
 mp.si.2	Criptografía	C I	n.a.	aplica	+ R1 + R2
 mp.si.3	Custodia	Categoría	aplica	aplica	aplica
 mp.si.4	Transporte	Categoría	aplica	aplica	aplica
 mp.si.5	Borrado y destrucción	C	aplica	+ R1	+ R1
-mp.sw	Protección de las aplicaciones informáticas				
+mp.sw	Protección de las aplicaciones informáticas
 mp.sw.1	Desarrollo de aplicaciones	Categoría	n.a.	+ R1 + R2 + R3 + R4	+ R1 + R2 + R3 + R4
 mp.sw.2	Aceptación y puesta en servicio	Categoría	aplica	+ R1	+ R1
-mp.info	Protección de la información				
+mp.info	Protección de la información
 mp.info.1	Datos personales	Categoría	aplica	aplica	aplica
 mp.info.2	Calificación de la información	C	n.a.	aplica	aplica
 mp.info.3	Firma electrónica	I A	aplica	+ R1 + R2 + R3	+ R1 + R2 + R3 + R4
 mp.info.4	Sellos de tiempo	T	n.a.	n.a.	aplica
 mp.info.5	Limpieza de documentos	C	aplica	aplica	aplica
 mp.info.6	Copias de seguridad	D	aplica	+ R1	+ R1 + R2
-mp.s	Protección de los servicios				
+mp.s	Protección de los servicios
 mp.s.1	Protección del correo electrónico	Categoría	aplica	aplica	aplica
 mp.s.2	Protección de servicios y aplicaciones web	Categoría	+ [R1 o R2]	+ [R1 o R2]	+ R2 + R3
 mp.s.3	Protección de la navegación web	Categoría	aplica	aplica	+ R1
@@ -866,7 +763,7 @@ El marco organizativo está constituido por un conjunto de medidas relacionadas 
 
 3.1 Política de seguridad [org.1].
 
-dimensiones	Todas		
+dimensiones	Todas
 categoría	BÁSICA	MEDIA	ALTA
 aplica	aplica	aplica
 Requisitos.
@@ -893,7 +790,7 @@ Aplicación de la medida.
 
 3.2 Normativa de seguridad [org.2].
 
-dimensiones	Todas		
+dimensiones	Todas
 categoría	BÁSICA	MEDIA	ALTA
 aplica	aplica	aplica
 Requisitos.
@@ -918,7 +815,7 @@ Aplicación de la medida.
 
 3.3 Procedimientos de seguridad [org.3].
 
-dimensiones	Todas		
+dimensiones	Todas
 categoría	BÁSICA	MEDIA	ALTA
 aplica	aplica	aplica
 Requisitos.
@@ -959,7 +856,7 @@ Aplicación de la medida.
 
 3.4 Proceso de autorización [org.4].
 
-dimensiones	Todas		
+dimensiones	Todas
 categoría	BÁSICA	MEDIA	ALTA
 aplica	aplica	aplica
 Requisitos.
@@ -997,7 +894,7 @@ El marco operacional está constituido por las medidas a tomar para proteger la 
 
 4.1.1 Análisis de riesgos [op.pl.1].
 
-dimensiones	Todas		
+dimensiones	Todas
 categoría	BÁSICA	MEDIA	ALTA
 aplica	+ R1	+ R2
 Requisitos.
@@ -1046,7 +943,7 @@ Aplicación de la medida.
 
 4.1.2 Arquitectura de seguridad [op.pl.2].
 
-dimensiones	Todas		
+dimensiones	Todas
 categoría	BÁSICA	MEDIA	ALTA
 aplica	+ R1	+R1+R2+R3
 Requisitos.
@@ -1083,7 +980,7 @@ Aplicación de la medida.
 
 4.1.3 Adquisición de nuevos componentes [op.pl.3].
 
-dimensiones	Todas		
+dimensiones	Todas
 categoría	BÁSICA	MEDIA	ALTA
 aplica	aplica	aplica
 Requisitos.
@@ -1106,7 +1003,7 @@ Aplicación de la medida.
 
 4.1.4 Dimensionamiento / gestión de la capacidad [op.pl.4].
 
-dimensiones	D		
+dimensiones	D
 nivel	BAJO	MEDIO	ALTO
 aplica	+ R1	+ R1
 Requisitos.
@@ -1139,7 +1036,7 @@ Aplicación de la medida (por disponibilidad):
 
 4.1.5 Componentes certificados [op.pl.5].
 
-dimensiones	Todas		
+dimensiones	Todas
 categoría	BÁSICA	MEDIA	ALTA
 n.a.	aplica	aplica
 Requisitos.
@@ -1178,7 +1075,7 @@ Cuando se interconecten sistemas en los que la identificación, autenticación y
 
 4.2.1 Identificación [op.acc.1].
 
-dimensiones	T A		
+dimensiones	T A
 nivel	BAJO	MEDIO	ALTO
 aplica	+ R1	+ R1
 Requisitos.
@@ -1225,7 +1122,7 @@ Aplicación de la medida (por trazabilidad y autenticidad).
 
 4.2.2 Requisitos de acceso [op.acc.2].
 
-dimensiones	C I T A		
+dimensiones	C I T A
 nivel	BAJO	MEDIO	ALTO
 aplica	aplica	+ R1
 Requisitos.
@@ -1256,7 +1153,7 @@ Aplicación de la medida (por confidencialidad, integridad, trazabilidad y auten
 
 4.2.3 Segregación de funciones y tareas [op.acc.3].
 
-dimensiones	C I T A		
+dimensiones	C I T A
 nivel	BAJO	MEDIO	ALTO
 n.a.	aplica	+ R1
 Requisitos.
@@ -1291,7 +1188,7 @@ Aplicación de la medida (por confidencialidad, integridad, trazabilidad y auten
 
 4.2.4 Proceso de gestión de derechos de acceso [op.acc.4].
 
-dimensiones	C I T A		
+dimensiones	C I T A
 nivel	BAJO	MEDIO	ALTO
 aplica	aplica	aplica
 Requisitos.
@@ -1322,7 +1219,7 @@ Referente a usuarios que no son usuarios de la organización.
 
 Las guías CCN-STIC desarrollarán los mecanismos y calidades exigibles a cada tipo de factor de autenticación en función de los niveles de seguridad requeridos por el sistema de información el que se accede y los privilegios concedidos al usuario.
 
-dimensiones	C I T A		
+dimensiones	C I T A
 nivel	BAJO	MEDIO	ALTO
 + [R1 o R2 o R3 o R4]	+ [R2 o R3 o R4] + R5	+ [R2 o R3 o R4] + R5
 Requisitos.
@@ -1399,7 +1296,7 @@ Esta medida se refiere a personal del organismo, propio o contratado, estable o 
 
 Las guías CCN-STIC desarrollarán los mecanismos y calidades exigibles a cada tipo de factor de autenticación, en función de los niveles de seguridad requeridos por el sistema de información el que se accede y los privilegios concedidos al usuario.
 
-dimensiones	C I T A		
+dimensiones	C I T A
 nivel	BAJO	MEDIO	ALTO
 + [R1 o R2 o R3 o R4] + R8 + R9	+ [R1 o R2 o R3 o R4] + R5 + R8 + R9	+ [R1 o R2 o R3 o R4] + R5 + R6 + R7 + R8 + R9
 Requisitos.
@@ -1490,7 +1387,7 @@ Aplicación de la medida (por confidencialidad, integridad, trazabilidad y auten
 
 4.3.1 Inventario de activos [op.exp.1].
 
-dimensiones	Todas		
+dimensiones	Todas
 categoría	BÁSICA	MEDIA	ALTA
 aplica	aplica	aplica
 Requisitos.
@@ -1523,7 +1420,7 @@ Aplicación de la medida.
 
 4.3.2 Configuración de seguridad [op.exp.2].
 
-dimensiones	Todas		
+dimensiones	Todas
 categoría	BÁSICA	MEDIA	ALTA
 aplica	aplica	aplica
 Requisitos.
@@ -1558,7 +1455,7 @@ Aplicación de la medida.
 
 4.3.3 Gestión de la configuración de seguridad [op.exp.3].
 
-dimensiones	Todas		
+dimensiones	Todas
 categoría	BÁSICA	MEDIA	ALTA
 aplica	+ R1	+R1+R2+R3
 Requisitos.
@@ -1611,7 +1508,7 @@ Aplicación de la medida.
 
 4.3.4 Mantenimiento y actualizaciones de seguridad [op.exp.4].
 
-dimensiones	Todas		
+dimensiones	Todas
 categoría	BÁSICA	MEDIA	ALTA
 aplica	+ R1	+R1+R2
 Requisitos.
@@ -1656,7 +1553,7 @@ Aplicación de la medida.
 
 4.3.5 Gestión de cambios [op.exp.5].
 
-dimensiones	Todas		
+dimensiones	Todas
 categoría	BÁSICA	MEDIA	ALTA
 n.a.	aplica	+ R1
 Requisitos.
@@ -1691,7 +1588,7 @@ Aplicación de la medida.
 
 4.3.6 Protección frente a código dañino [op.exp.6].
 
-dimensiones	Todas		
+dimensiones	Todas
 categoría	BÁSICA	MEDIA	ALTA
 aplica	+ R1+R2	+R1+R2+R3+R4
 Requisitos.
@@ -1738,7 +1635,7 @@ Aplicación de la medida.
 
 4.3.7 Gestión de incidentes [op.exp.7].
 
-dimensiones	Todas		
+dimensiones	Todas
 categoría	BÁSICA	MEDIA	ALTA
 aplica	+ R1+R2	+ R1+R2+ R3
 Requisitos.
@@ -1791,7 +1688,7 @@ Aplicación de la medida.
 
 4.3.8 Registro de la actividad [op.exp.8].
 
-dimensiones	T		
+dimensiones	T
 nivel	BAJO	MEDIO	ALTO
 aplica	+R1+R2+R3+R4	+R1+R2+R3+R4+R5
 Requisitos.
@@ -1834,7 +1731,7 @@ Aplicación de la medida (por trazabilidad).
 
 4.3.9 Registro de la gestión de incidentes [op.exp.9].
 
-dimensiones	Todas		
+dimensiones	Todas
 categoría	BÁSICA	MEDIA	ALTA
 aplica	aplica	aplica
 Requisitos.
@@ -1857,7 +1754,7 @@ Aplicación de la medida.
 
 4.3.10 Protección de claves criptográficas [op.exp.10].
 
-dimensiones	Todas		
+dimensiones	Todas
 categoría	BÁSICA	MEDIA	ALTA
 aplica	+ R1	+ R1
 Requisitos.
@@ -1890,7 +1787,7 @@ Cuando la organización utilice recursos externos (servicios, productos, instala
 
 4.4.1 Contratación y acuerdos de nivel de servicio [op.ext.1].
 
-dimensiones	Todas		
+dimensiones	Todas
 categoría	BÁSICA	MEDIA	ALTA
 n.a.	aplica	aplica
 Requisitos.
@@ -1907,7 +1804,7 @@ Aplicación de la medida.
 
 4.4.2 Gestión diaria [op.ext.2].
 
-dimensiones	Todas		
+dimensiones	Todas
 categoría	BÁSICA	MEDIA	ALTA
 n.a.	aplica	aplica
 Requisitos.
@@ -1928,7 +1825,7 @@ Aplicación de la medida.
 
 4.4.3 Protección de la cadena de suministro [op.ext.3].
 
-dimensiones	Todas		
+dimensiones	Todas
 categoría	BÁSICA	MEDIA	ALTA
 n.a.	n.a.	aplica
 Requisitos.
@@ -1965,7 +1862,7 @@ Aplicación de la medida.
 
 Se denomina interconexión al establecimiento de enlaces con otros sistemas de información para el intercambio de información y servicios.
 
-dimensiones	Todas		
+dimensiones	Todas
 categoría	BÁSICA	MEDIA	ALTA
 n.a.	aplica	+ R1
 Requisitos.
@@ -1990,7 +1887,7 @@ Aplicación de la medida.
 
 4.5.1 Protección de servicios en la nube [op.nub.1].
 
-dimensiones	Todas		
+dimensiones	Todas
 categoría	BÁSICA	MEDIA	ALTA
 aplica	+ R1	+R1+R2
 Requisitos.
@@ -2029,7 +1926,7 @@ Aplicación de la medida.
 
 4.6.1 Análisis de impacto [op.cont.1].
 
-dimensiones	D		
+dimensiones	D
 nivel	BAJO	MEDIO	ALTO
 n.a.	aplica	aplica
 Requisitos.
@@ -2046,7 +1943,7 @@ Aplicación de la medida (por disponibilidad).
 
 4.6.2 Plan de continuidad [op.cont.2].
 
-dimensiones	D		
+dimensiones	D
 nivel	BAJO	MEDIO	ALTO
 n.a.	n.a.	aplica
 Requisitos.
@@ -2081,7 +1978,7 @@ Aplicación de la medida (por disponibilidad).
 
 4.6.3 Pruebas periódicas [op.cont.3].
 
-dimensiones	D		
+dimensiones	D
 nivel	BAJO	MEDIO	ALTO
 n.a.	n.a.	aplica
 Requisitos.
@@ -2098,7 +1995,7 @@ Aplicación de la medida (por disponibilidad).
 
 4.6.4 Medios alternativos [op.cont.4].
 
-dimensiones	D		
+dimensiones	D
 nivel	BAJO	MEDIO	ALTO
 n.a.	n.a.	aplica
 Requisitos.
@@ -2137,7 +2034,7 @@ El sistema estará sujeto a medidas de monitorización de su actividad y ejecuta
 
 4.7.1 Detección de intrusión [op.mon.1].
 
-dimensiones	Todas		
+dimensiones	Todas
 categoría	BÁSICA	MEDIA	ALTA
 aplica	+ R1	+R1+R2
 Requisitos.
@@ -2166,7 +2063,7 @@ Aplicación de la medida.
 
 4.7.2 Sistema de métricas [op.mon.2].
 
-dimensiones	Todas		
+dimensiones	Todas
 categoría	BÁSICA	MEDIA	ALTA
 aplica	+ R1+R2	+ R1+R2
 Requisitos.
@@ -2191,7 +2088,7 @@ Aplicación de la medida.
 
 4.7.3 Vigilancia [op.mon.3].
 
-dimensiones	Todas		
+dimensiones	Todas
 categoría	BÁSICA	MEDIA	ALTA
 aplica	+ R1+R2	+ R1+R2+R3+R4+R5+R6
 Requisitos.
@@ -2253,7 +2150,7 @@ Las medidas de protección estarán dirigidas a proteger activos concretos, seg�
 
 5.1.1 Áreas separadas y con control de acceso [mp.if.1].
 
-dimensiones	Todas		
+dimensiones	Todas
 categoría	BÁSICA	MEDIA	ALTA
 aplica	aplica	aplica
 Requisitos.
@@ -2272,7 +2169,7 @@ Aplicación de la medida.
 
 5.1.2 Identificación de las personas [mp.if.2].
 
-dimensiones	Todas		
+dimensiones	Todas
 categoría	BÁSICA	MEDIA	ALTA
 aplica	aplica	aplica
 Requisitos.
@@ -2289,7 +2186,7 @@ Aplicación de la medida.
 
 5.1.3 Acondicionamiento de los locales [mp.if.3].
 
-dimensiones	Todas		
+dimensiones	Todas
 categoría	BÁSICA	MEDIA	ALTA
 aplica	aplica	aplica
 Requisitos.
@@ -2312,7 +2209,7 @@ Aplicación de la medida.
 
 5.1.4 Energía eléctrica [mp.if.4].
 
-dimensiones	D		
+dimensiones	D
 nivel	BAJO	MEDIO	ALTO
 aplica	+ R1	+ R1
 Requisitos.
@@ -2333,7 +2230,7 @@ Aplicación de la medida (por disponibilidad).
 
 5.1.5 Protección frente a incendios [mp.if.5].
 
-dimensiones	D		
+dimensiones	D
 nivel	BAJO	MEDIO	ALTO
 aplica	aplica	aplica
 Requisitos.
@@ -2350,7 +2247,7 @@ Aplicación de la medida (por disponibilidad).
 
 5.1.6 Protección frente a inundaciones [mp.if.6].
 
-dimensiones	D		
+dimensiones	D
 nivel	BAJO	MEDIO	ALTO
 n.a.	aplica	aplica
 Requisitos.
@@ -2367,7 +2264,7 @@ Aplicación de la medida (por disponibilidad).
 
 5.1.7 Registro de entrada y salida de equipamiento [mp.if.7].
 
-dimensiones	Todas		
+dimensiones	Todas
 categoría	BÁSICA	MEDIA	ALTA
 aplica	aplica	aplica
 Requisitos.
@@ -2386,7 +2283,7 @@ Aplicación de la medida.
 
 5.2.1 Caracterización del puesto de trabajo [mp.per.1].
 
-dimensiones	Todas		
+dimensiones	Todas
 categoría	BÁSICA	MEDIA	ALTA
 n.a.	aplica	aplica
 Requisitos.
@@ -2409,7 +2306,7 @@ Aplicación de la medida.
 
 5.2.2 Deberes y obligaciones [mp.per.2].
 
-dimensiones	Todas		
+dimensiones	Todas
 categoría	BÁSICA	MEDIA	ALTA
 aplica	+ R1	+ R1
 Requisitos.
@@ -2442,7 +2339,7 @@ Aplicación de la medida.
 
 5.2.3 Concienciación [mp.per.3].
 
-dimensiones	Todas		
+dimensiones	Todas
 categoría	BÁSICA	MEDIA	ALTA
 aplica	aplica	aplica
 Requisitos.
@@ -2465,7 +2362,7 @@ Aplicación de la medida.
 
 5.2.4 Formación [mp.per.4].
 
-dimensiones	Todas		
+dimensiones	Todas
 categoría	BÁSICA	MEDIA	ALTA
 aplica	aplica	aplica
 Requisitos.
@@ -2492,7 +2389,7 @@ Aplicación de la medida.
 
 5.3.1 Puesto de trabajo despejado [mp.eq.1].
 
-dimensiones	Todas		
+dimensiones	Todas
 categoría	BÁSICA	MEDIA	ALTA
 aplica	+ R1	+ R1
 Requisitos.
@@ -2513,7 +2410,7 @@ Aplicación de la medida.
 
 5.3.2 Bloqueo de puesto de trabajo [mp.eq.2].
 
-dimensiones	A		
+dimensiones	A
 nivel	BAJO	MEDIO	ALTO
 n.a.	aplica	+ R1
 Requisitos.
@@ -2536,7 +2433,7 @@ Aplicación de la medida (por autenticidad).
 
 5.3.3 Protección de dispositivos portátiles [mp.eq.3].
 
-dimensiones	Todas		
+dimensiones	Todas
 categoría	BÁSICA	MEDIA	ALTA
 aplica	aplica	+R1+R2
 Requisitos.
@@ -2571,7 +2468,7 @@ Aplicación de la medida.
 
 5.3.4 Otros dispositivos conectados a la red [mp.eq.4].
 
-dimensiones	C		
+dimensiones	C
 nivel	BAJO	MEDIO	ALTO
 aplica	+ R1	+ R1
 Esta medida afecta a todo tipo de dispositivos conectados a la red y que puedan tener en algún momento acceso a la información, tales como:
@@ -2612,7 +2509,7 @@ Aplicación de la medida (por confidencialidad).
 
 5.4.1 Perímetro seguro [mp.com.1].
 
-dimensiones	Todas		
+dimensiones	Todas
 categoría	BÁSICA	MEDIA	ALTA
 aplica	aplica	aplica
 Requisitos.
@@ -2633,7 +2530,7 @@ Aplicación de la medida.
 
 5.4.2 Protección de la confidencialidad [mp.com.2].
 
-dimensiones	C		
+dimensiones	C
 nivel	BAJO	MEDIO	ALTO
 aplica	+ R1	+R1+R2+R3
 Requisitos.
@@ -2670,7 +2567,7 @@ Aplicación de la medida (por confidencialidad).
 
 5.4.3 Protección de la integridad y de la autenticidad [mp.com.3].
 
-dimensiones	I A		
+dimensiones	I A
 nivel	BAJO	MEDIO	ALTO
 aplica	+ R1 + R2	+ R1 + R2 + R3 + R4
 Requisitos.
@@ -2717,7 +2614,7 @@ Aplicación de la medida (por integridad y autenticidad).
 
 5.4.4 Separación de flujos de información en la red [mp.com.4].
 
-dimensiones	Todas		
+dimensiones	Todas
 categoría	BÁSICA	MEDIA	ALTA
 n.a.	+[R1oR2oR3]	+[R2oR3]+R4
 La segmentación acota el acceso a la información y, consiguientemente, la propagación de los incidentes de seguridad, que quedan restringidos al entorno donde ocurren.
@@ -2770,7 +2667,7 @@ Aplicación de la medida.
 
 5.5.1 Marcado de soportes [mp.si.1].
 
-dimensiones	C		
+dimensiones	C
 nivel	BAJO	MEDIO	ALTO
 n.a.	aplica	aplica
 Requisitos.
@@ -2795,7 +2692,7 @@ Aplicación de la medida (por confidencialidad).
 
 5.5.2 Criptografía [mp.si.2].
 
-dimensiones	C I		
+dimensiones	C I
 nivel	BAJO	MEDIO	ALTO
 n.a.	aplica	+ R1 + R2
 Esta medida se aplica, en particular, a todos los dispositivos removibles cuando salen de un área controlada. Se entenderán por dispositivos removibles, los CD, DVD, discos extraíbles, pendrives, memorias USB u otros de naturaleza análoga.
@@ -2824,7 +2721,7 @@ Aplicación de la medida (por confidencialidad e integridad).
 
 5.5.3 Custodia [mp.si.3].
 
-dimensiones	Todas		
+dimensiones	Todas
 categoría	BÁSICA	MEDIA	ALTA
 aplica	aplica	aplica
 Requisitos.
@@ -2843,7 +2740,7 @@ Aplicación de la medida.
 
 5.5.4 Transporte [mp.si.4].
 
-dimensiones	Todas		
+dimensiones	Todas
 categoría	BÁSICA	MEDIA	ALTA
 aplica	aplica	aplica
 El responsable del sistema garantizará que los dispositivos permanecen bajo control y que satisfacen sus requisitos de seguridad mientras están siendo desplazados de un lugar a otro, fuera de las zonas controladas por la organización.
@@ -2868,7 +2765,7 @@ Aplicación de la medida.
 
 5.5.5 Borrado y destrucción [mp.si.5].
 
-dimensiones	C		
+dimensiones	C
 nivel	BAJO	MEDIO	ALTO
 aplica	+ R1	+ R1
 La medida de borrado y destrucción de soportes de información se aplicará a todo tipo de equipos y soportes susceptibles de almacenar información, incluyendo medios electrónicos y no electrónicos.
@@ -2899,7 +2796,7 @@ Aplicación de la medida (por confidencialidad).
 
 5.6.1 Desarrollo de aplicaciones [mp.sw.1].
 
-dimensiones	Todas		
+dimensiones	Todas
 categoría	BÁSICA	MEDIA	ALTA
 n.a.	+R1+R2+R3+R4	+R1+R2+R3+R4
 Requisitos.
@@ -2950,7 +2847,7 @@ Aplicación de la medida.
 
 5.6.2 Aceptación y puesta en servicio [mp.sw.2].
 
-dimensiones	Todas		
+dimensiones	Todas
 categoría	BÁSICA	MEDIA	ALTA
 aplica	+ R1	+ R1
 Requisitos.
@@ -2983,7 +2880,7 @@ Aplicación de la medida.
 
 5.7.1 Datos personales [mp.info.1].
 
-dimensiones	Todas		
+dimensiones	Todas
 categoría	BÁSICA	MEDIA	ALTA
 aplica	aplica	aplica
 Requisitos.
@@ -3000,7 +2897,7 @@ Aplicación de la medida.
 
 5.7.2 Calificación de la información [mp.info.2].
 
-dimensiones	C		
+dimensiones	C
 nivel	BAJO	MEDIO	ALTO
 n.a.	aplica	aplica
 Requisitos.
@@ -3025,7 +2922,7 @@ Aplicación de la medida (por confidencialidad).
 
 5.7.3 Firma electrónica [mp.info.3].
 
-dimensiones	I A		
+dimensiones	I A
 nivel	BAJO	MEDIO	ALTO
 aplica	+R1+R2+R3	+ R1+R2+R3+R4
 Requisitos.
@@ -3064,7 +2961,7 @@ Aplicación de la medida (por integridad y autenticidad).
 
 5.7.4 Sellos de tiempo [mp.info.4].
 
-dimensiones	T		
+dimensiones	T
 nivel	BAJO	MEDIO	ALTO
 n.a.	n.a.	aplica
 Requisitos.
@@ -3095,7 +2992,7 @@ Aplicación de la medida (por trazabilidad).
 
 5.7.5 Limpieza de documentos [mp.info.5].
 
-dimensiones	C		
+dimensiones	C
 nivel	BAJO	MEDIO	ALTO
 aplica	aplica	aplica
 Requisitos.
@@ -3114,7 +3011,7 @@ Aplicación de la medida (por confidencialidad).
 
 5.7.6 Copias de seguridad [mp.info.6].
 
-dimensiones	D		
+dimensiones	D
 nivel	BAJO	MEDIO	ALTO
 aplica	+ R1	+ R1 + R2
 Requisitos.
@@ -3149,7 +3046,7 @@ Refuerzo R2-Protección de las copias de seguridad.
 
 5.8.1 Protección del correo electrónico [mp.s.1].
 
-dimensiones	Todas		
+dimensiones	Todas
 categoría	BÁSICA	MEDIA	ALTA
 aplica	aplica	aplica
 Requisitos.
@@ -3184,7 +3081,7 @@ Aplicación de la medida.
 
 5.8.2 Protección de servicios y aplicaciones web [mp.s.2].
 
-dimensiones	Todas		
+dimensiones	Todas
 categoría	BÁSICA	MEDIA	ALTA
 +[R1oR2]	+[R1oR2]	+R2+R3
 Requisitos.
@@ -3233,7 +3130,7 @@ Aplicación de la medida.
 
 5.8.3 Protección de la navegación web [mp.s.3].
 
-dimensiones	Todas		
+dimensiones	Todas
 categoría	BÁSICA	MEDIA	ALTA
 aplica	aplica	+ R1
 Requisitos.
@@ -3276,7 +3173,7 @@ Aplicación de la medida.
 
 5.8.4 Protección frente a la denegación de servicio [mp.s.4].
 
-dimensiones	D		
+dimensiones	D
 nivel	BAJO	MEDIO	ALTO
 n.a.	aplica	+ R1
 Requisitos.
@@ -3410,8 +3307,7 @@ La interpretación de este anexo se realizará según el sentido propio de sus p
 Art. AIV
 Anexo IV — Glosario
 
-Cayó en examen
-· 1
+> **Examen:** relacionado con 1 preguntas oficiales.
 ANEXO IV
 
 Glosario
@@ -3548,26 +3444,13 @@ c) Seguridad física, seguridad lógica.
 
 – Usuarios externos: usuarios con acceso al sistema que no entran en el conjunto de usuarios de la organización. En particular, los ciudadanos administrados.
 
-Elegir cuántas
-Hacer test Art. AIV
+## Ley 40/2015
+## Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público (2015)
 
-Ley 40/2015
-Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público (2015)
-
-14 de 166 artículos (14 entran en este tema conforme a tu programa · 166 tiene la ley entera)
-¿Quieres verla completa? Lee la ley entera en Teoría →
-Escuchar
-
-Configurar
-🔊 Aprovecha el transporte, conducción, gimnasio, paseos, deporte y rutinas diarias para escuchar las leyes — todo suma
-
-AA
-Hacer test de Ley 40/2015 →
-🔧 Elegir qué artículos entran
-Art. 38
+### Artículo 38
 La sede electrónica
-Título Preliminar. Disposiciones generales, principios de actuación y funcionamiento del sector público · Artículos 1 a 53
-Capítulo V. Funcionamiento electrónico del sector público · Artículos 38 a 46
+#### Título Preliminar. Disposiciones generales, principios de actuación y funcionamiento del sector público · Artículos 1 a 53
+#### Capítulo V. Funcionamiento electrónico del sector público · Artículos 38 a 46
 La sede electrónica es aquella dirección electrónica, disponible para los ciudadanos a través de redes de telecomunicaciones, cuya titularidad corresponde a una Administración Pública, o bien a una o varios organismos públicos o entidades de Derecho Público en el ejercicio de sus competencias.
 
 El establecimiento de una sede electrónica conlleva la responsabilidad del titular respecto de la integridad, veracidad y actualización de la información y los servicios a los que pueda accederse a través de la misma.
@@ -3580,62 +3463,50 @@ La publicación en las sedes electrónicas de informaciones, servicios y transac
 
 Las sedes electrónicas utilizarán, para identificarse y garantizar una comunicación segura con las mismas, certificados reconocidos o cualificados de autenticación de sitio web o medio equivalente.
 
-Elegir cuántas
-Hacer test Art. 38
-Art. 39
+### Artículo 39
 Portal de internet
-Título Preliminar. Disposiciones generales, principios de actuación y funcionamiento del sector público · Artículos 1 a 53
-Capítulo V. Funcionamiento electrónico del sector público · Artículos 38 a 46
+#### Título Preliminar. Disposiciones generales, principios de actuación y funcionamiento del sector público · Artículos 1 a 53
+#### Capítulo V. Funcionamiento electrónico del sector público · Artículos 38 a 46
 Se entiende por portal de internet el punto de acceso electrónico cuya titularidad corresponda a una Administración Pública, organismo público o entidad de Derecho Público que permite el acceso a través de internet a la información publicada y, en su caso, a la sede electrónica correspondiente.
 
-Elegir cuántas
-Hacer test Art. 39
-Art. 40
+### Artículo 40
 Sistemas de identificación de las Administraciones Públicas
-Título Preliminar. Disposiciones generales, principios de actuación y funcionamiento del sector público · Artículos 1 a 53
-Capítulo V. Funcionamiento electrónico del sector público · Artículos 38 a 46
+#### Título Preliminar. Disposiciones generales, principios de actuación y funcionamiento del sector público · Artículos 1 a 53
+#### Capítulo V. Funcionamiento electrónico del sector público · Artículos 38 a 46
 Las Administraciones Públicas podrán identificarse mediante el uso de un sello electrónico basado en un certificado electrónico reconocido o cualificado que reúna los requisitos exigidos por la legislación de firma electrónica. Estos certificados electrónicos incluirán el número de identificación fiscal y la denominación correspondiente, así como, en su caso, la identidad de la persona titular en el caso de los sellos electrónicos de órganos administrativos. La relación de sellos electrónicos utilizados por cada Administración Pública, incluyendo las características de los certificados electrónicos y los prestadores que los expiden, deberá ser pública y accesible por medios electrónicos. Además, cada Administración Pública adoptará las medidas adecuadas para facilitar la verificación de sus sellos electrónicos.
 
 Se entenderá identificada la Administración Pública respecto de la información que se publique como propia en su portal de internet.
 
-Elegir cuántas
-Hacer test Art. 40
-Art. 41
+### Artículo 41
 Actuación administrativa automatizada
-Título Preliminar. Disposiciones generales, principios de actuación y funcionamiento del sector público · Artículos 1 a 53
-Capítulo V. Funcionamiento electrónico del sector público · Artículos 38 a 46
+#### Título Preliminar. Disposiciones generales, principios de actuación y funcionamiento del sector público · Artículos 1 a 53
+#### Capítulo V. Funcionamiento electrónico del sector público · Artículos 38 a 46
 Se entiende por actuación administrativa automatizada, cualquier acto o actuación realizada íntegramente a través de medios electrónicos por una Administración Pública en el marco de un procedimiento administrativo y en la que no haya intervenido de forma directa un empleado público.
 
 En caso de actuación administrativa automatizada deberá establecerse previamente el órgano u órganos competentes, según los casos, para la definición de las especificaciones, programación, mantenimiento, supervisión y control de calidad y, en su caso, auditoría del sistema de información y de su código fuente. Asimismo, se indicará el órgano que debe ser considerado responsable a efectos de impugnación.
 
-Elegir cuántas
-Hacer test Art. 41
-Art. 42
+### Artículo 42
 Sistemas de firma para la actuación administrativa automatizada
-Título Preliminar. Disposiciones generales, principios de actuación y funcionamiento del sector público · Artículos 1 a 53
-Capítulo V. Funcionamiento electrónico del sector público · Artículos 38 a 46
+#### Título Preliminar. Disposiciones generales, principios de actuación y funcionamiento del sector público · Artículos 1 a 53
+#### Capítulo V. Funcionamiento electrónico del sector público · Artículos 38 a 46
 En el ejercicio de la competencia en la actuación administrativa automatizada, cada Administración Pública podrá determinar los supuestos de utilización de los siguientes sistemas de firma electrónica:
 
 a) Sello electrónico de Administración Pública, órgano, organismo público o entidad de derecho público, basado en certificado electrónico reconocido o cualificado que reúna los requisitos exigidos por la legislación de firma electrónica.
 
 b) Código seguro de verificación vinculado a la Administración Pública, órgano, organismo público o entidad de Derecho Público, en los términos y condiciones establecidos, permitiéndose en todo caso la comprobación de la integridad del documento mediante el acceso a la sede electrónica correspondiente.
 
-Elegir cuántas
-Hacer test Art. 42
-Art. 43
+### Artículo 43
 Firma electrónica del personal al servicio de las Administraciones Públicas
-Título Preliminar. Disposiciones generales, principios de actuación y funcionamiento del sector público · Artículos 1 a 53
-Capítulo V. Funcionamiento electrónico del sector público · Artículos 38 a 46
+#### Título Preliminar. Disposiciones generales, principios de actuación y funcionamiento del sector público · Artículos 1 a 53
+#### Capítulo V. Funcionamiento electrónico del sector público · Artículos 38 a 46
 Sin perjuicio de lo previsto en los artículos 38, 41 y 42, la actuación de una Administración Pública, órgano, organismo público o entidad de derecho público, cuando utilice medios electrónicos, se realizará mediante firma electrónica del titular del órgano o empleado público.
 
 Cada Administración Pública determinará los sistemas de firma electrónica que debe utilizar su personal, los cuales podrán identificar de forma conjunta al titular del puesto de trabajo o cargo y a la Administración u órgano en la que presta sus servicios. Por razones de seguridad pública los sistemas de firma electrónica podrán referirse sólo el número de identificación profesional del empleado público.
 
-Elegir cuántas
-Hacer test Art. 43
-Art. 44
+### Artículo 44
 Intercambio electrónico de datos en entornos cerrados de comunicación
-Título Preliminar. Disposiciones generales, principios de actuación y funcionamiento del sector público · Artículos 1 a 53
-Capítulo V. Funcionamiento electrónico del sector público · Artículos 38 a 46
+#### Título Preliminar. Disposiciones generales, principios de actuación y funcionamiento del sector público · Artículos 1 a 53
+#### Capítulo V. Funcionamiento electrónico del sector público · Artículos 38 a 46
 Los documentos electrónicos transmitidos en entornos cerrados de comunicaciones establecidos entre Administraciones Públicas, órganos, organismos públicos y entidades de derecho público, serán considerados válidos a efectos de autenticación e identificación de los emisores y receptores en las condiciones establecidas en este artículo.
 
 Cuando los participantes en las comunicaciones pertenezcan a una misma Administración Pública, ésta determinará las condiciones y garantías por las que se regirá que, al menos, comprenderá la relación de emisores y receptores autorizados y la naturaleza de los datos a intercambiar.
@@ -3644,44 +3515,36 @@ Cuando los participantes pertenezcan a distintas Administraciones, las condicion
 
 En todo caso deberá garantizarse la seguridad del entorno cerrado de comunicaciones y la protección de los datos que se transmitan.
 
-Elegir cuántas
-Hacer test Art. 44
-Art. 45
+### Artículo 45
 Aseguramiento e interoperabilidad de la firma electrónica
-Título Preliminar. Disposiciones generales, principios de actuación y funcionamiento del sector público · Artículos 1 a 53
-Capítulo V. Funcionamiento electrónico del sector público · Artículos 38 a 46
+#### Título Preliminar. Disposiciones generales, principios de actuación y funcionamiento del sector público · Artículos 1 a 53
+#### Capítulo V. Funcionamiento electrónico del sector público · Artículos 38 a 46
 Las Administraciones Públicas podrán determinar los trámites e informes que incluyan firma electrónica reconocida o cualificada y avanzada basada en certificados electrónicos reconocidos o cualificados de firma electrónica.
 
 Con el fin de favorecer la interoperabilidad y posibilitar la verificación automática de la firma electrónica de los documentos electrónicos, cuando una Administración utilice sistemas de firma electrónica distintos de aquellos basados en certificado electrónico reconocido o cualificado, para remitir o poner a disposición de otros órganos, organismos públicos, entidades de Derecho Público o Administraciones la documentación firmada electrónicamente, podrá superponer un sello electrónico basado en un certificado electrónico reconocido o cualificado.
 
-Elegir cuántas
-Hacer test Art. 45
-Art. 46
+### Artículo 46
 Archivo electrónico de documentos
-Título Preliminar. Disposiciones generales, principios de actuación y funcionamiento del sector público · Artículos 1 a 53
-Capítulo V. Funcionamiento electrónico del sector público · Artículos 38 a 46
+#### Título Preliminar. Disposiciones generales, principios de actuación y funcionamiento del sector público · Artículos 1 a 53
+#### Capítulo V. Funcionamiento electrónico del sector público · Artículos 38 a 46
 Todos los documentos utilizados en las actuaciones administrativas se almacenarán por medios electrónicos, salvo cuando no sea posible.
 
 Los documentos electrónicos que contengan actos administrativos que afecten a derechos o intereses de los particulares deberán conservarse en soportes de esta naturaleza, ya sea en el mismo formato a partir del que se originó el documento o en otro cualquiera que asegure la identidad e integridad de la información necesaria para reproducirlo. Se asegurará en todo caso la posibilidad de trasladar los datos a otros formatos y soportes que garanticen el acceso desde diferentes aplicaciones.
 
 Los medios o soportes en que se almacenen documentos, deberán contar con medidas de seguridad, de acuerdo con lo previsto en el Esquema Nacional de Seguridad, que garanticen la integridad, autenticidad, confidencialidad, calidad, protección y conservación de los documentos almacenados. En particular, asegurarán la identificación de los usuarios y el control de accesos, el cumplimiento de las garantías previstas en la legislación de protección de datos, así como la recuperación y conservación a largo plazo de los documentos electrónicos producidos por las Administraciones Públicas que así lo requieran, de acuerdo con las especificaciones sobre el ciclo de vida de los servicios y sistemas utilizados.
 
-Elegir cuántas
-Hacer test Art. 46
 Art. 46 bis
 Ubicación de los sistemas de información y comunicaciones para el registro de datos
-Título Preliminar. Disposiciones generales, principios de actuación y funcionamiento del sector público · Artículos 1 a 53
-Capítulo V. Funcionamiento electrónico del sector público · Artículos 38 a 46
+#### Título Preliminar. Disposiciones generales, principios de actuación y funcionamiento del sector público · Artículos 1 a 53
+#### Capítulo V. Funcionamiento electrónico del sector público · Artículos 38 a 46
 Los sistemas de información y comunicaciones para la recogida, almacenamiento, procesamiento y gestión del censo electoral, los padrones municipales de habitantes y otros registros de población, datos fiscales relacionados con tributos propios o cedidos y datos de los usuarios del sistema nacional de salud, así como los correspondientes tratamientos de datos personales, deberán ubicarse y prestarse dentro del territorio de la Unión Europea.
 
 Los datos a que se refiere el apartado anterior no podrán ser objeto de transferencia a un tercer país u organización internacional, con excepción de los que hayan sido objeto de una decisión de adecuación de la Comisión Europea o cuando así lo exija el cumplimiento de las obligaciones internacionales asumidas por el Reino de España.
 
-Elegir cuántas
-Hacer test Art. 46 bis
-Art. 155
+### Artículo 155
 Transmisiones de datos entre Administraciones Públicas
-Título III. Relaciones interadministrativas · Artículos 140 a 158
-Capítulo IV. Relaciones electrónicas entre las Administraciones · Artículos 155 a 158
+#### Título III. Relaciones interadministrativas · Artículos 140 a 158
+#### Capítulo IV. Relaciones electrónicas entre las Administraciones · Artículos 155 a 158
 De conformidad con lo dispuesto en el Reglamento (UE) 2016/679 del Parlamento Europeo y del Consejo, de 27 de abril de 2016, relativo a la protección de las personas físicas en lo que respecta al tratamiento de datos personales y a la libre circulación de estos datos y por el que se deroga la Directiva 95/46/CE y en la Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales y su normativa de desarrollo, cada Administración deberá facilitar el acceso de las restantes Administraciones Públicas a los datos relativos a los interesados que obren en su poder, especificando las condiciones, protocolos y criterios funcionales o técnicos necesarios para acceder a dichos datos con las máximas garantías de seguridad, integridad y disponibilidad.
 
 En ningún caso podrá procederse a un tratamiento ulterior de los datos para fines incompatibles con el fin para el cual se recogieron inicialmente los datos personales. De acuerdo con lo previsto en el artículo 5.1.b) del Reglamento (UE) 2016/679, no se considerará incompatible con los fines iniciales el tratamiento ulterior de los datos personales con fines de archivo en interés público, fines de investigación científica e histórica o fines estadísticos.
@@ -3690,22 +3553,18 @@ Fuera del caso previsto en el apartado anterior y siempre que las leyes especial
 
 Se exceptúan de lo dispuesto en el párrafo anterior los supuestos en que el tratamiento para otro fin distinto de aquel para el que se recogieron los datos personales esté previsto en una norma con rango de ley de conformidad con lo previsto en el artículo 23.1 del Reglamento (UE) 2016/679.
 
-Elegir cuántas
-Hacer test Art. 155
-Art. 156
+### Artículo 156
 Esquema Nacional de Interoperabilidad y Esquema Nacional de Seguridad
-Título III. Relaciones interadministrativas · Artículos 140 a 158
-Capítulo IV. Relaciones electrónicas entre las Administraciones · Artículos 155 a 158
+#### Título III. Relaciones interadministrativas · Artículos 140 a 158
+#### Capítulo IV. Relaciones electrónicas entre las Administraciones · Artículos 155 a 158
 El Esquema Nacional de Interoperabilidad comprende el conjunto de criterios y recomendaciones en materia de seguridad, conservación y normalización de la información, de los formatos y de las aplicaciones que deberán ser tenidos en cuenta por las Administraciones Públicas para la toma de decisiones tecnológicas que garanticen la interoperabilidad.
 
 El Esquema Nacional de Seguridad tiene por objeto establecer la política de seguridad en la utilización de medios electrónicos en el ámbito de la presente Ley, y está constituido por los principios básicos y requisitos mínimos que garanticen adecuadamente la seguridad de la información tratada.
 
-Elegir cuántas
-Hacer test Art. 156
-Art. 157
+### Artículo 157
 Reutilización de sistemas y aplicaciones de propiedad de la Administración
-Título III. Relaciones interadministrativas · Artículos 140 a 158
-Capítulo IV. Relaciones electrónicas entre las Administraciones · Artículos 155 a 158
+#### Título III. Relaciones interadministrativas · Artículos 140 a 158
+#### Capítulo IV. Relaciones electrónicas entre las Administraciones · Artículos 155 a 158
 Las Administraciones pondrán a disposición de cualquiera de ellas que lo solicite las aplicaciones, desarrolladas por sus servicios o que hayan sido objeto de contratación y de cuyos derechos de propiedad intelectual sean titulares, salvo que la información a la que estén asociadas sea objeto de especial protección por una norma. Las Administraciones cedentes y cesionarias podrán acordar la repercusión del coste de adquisición o fabricación de las aplicaciones cedidas.
 
 Las aplicaciones a las que se refiere el apartado anterior podrán ser declaradas como de fuentes abiertas, cuando de ello se derive una mayor transparencia en el funcionamiento de la Administración Pública o se fomente con ello la incorporación de los ciudadanos a la Sociedad de la información.
@@ -3716,60 +3575,39 @@ En este directorio constarán tanto las aplicaciones disponibles de la Administr
 
 En el caso de existir una solución disponible para su reutilización total o parcial, las Administraciones Públicas estarán obligadas a su uso, salvo que la decisión de no reutilizarla se justifique en términos de eficiencia conforme al artículo 7 de la Ley Orgánica 2/2012, de 27 de abril, de Estabilidad Presupuestaria y Sostenibilidad Financiera.
 
-Elegir cuántas
-Hacer test Art. 157
-Art. 158
+### Artículo 158
 Transferencia de tecnología entre Administraciones
-Título III. Relaciones interadministrativas · Artículos 140 a 158
-Capítulo IV. Relaciones electrónicas entre las Administraciones · Artículos 155 a 158
+#### Título III. Relaciones interadministrativas · Artículos 140 a 158
+#### Capítulo IV. Relaciones electrónicas entre las Administraciones · Artículos 155 a 158
 Las Administraciones Públicas mantendrán directorios actualizados de aplicaciones para su libre reutilización, de conformidad con lo dispuesto en el Esquema Nacional de Interoperabilidad. Estos directorios deberán ser plenamente interoperables con el directorio general de la Administración General del Estado, de modo que se garantice su compatibilidad informática e interconexión.
 
 La Administración General del Estado, mantendrá un directorio general de aplicaciones para su reutilización, prestará apoyo para la libre reutilización de aplicaciones e impulsará el desarrollo de aplicaciones, formatos y estándares comunes en el marco de los esquemas nacionales de interoperabilidad y seguridad.
 
-Elegir cuántas
-Hacer test Art. 158
-
 RD 4/2010
-Real Decreto 4/2010, de 8 de enero, Esquema Nacional de Interoperabilidad (2010)
+## Real Decreto 4/2010, de 8 de enero, Esquema Nacional de Interoperabilidad (2010)
 
-30 artículos
-1 artículo cayó en examen
-Escuchar
-
-Configurar
-🔊 Aprovecha el transporte, conducción, gimnasio, paseos, deporte y rutinas diarias para escuchar las leyes — todo suma
-
-AA
-Hacer test de RD 4/2010 →
-🔧 Elegir qué artículos entran
-Art. 1
+### Artículo 1
 Objeto
-Capítulo I. Disposiciones generales · Artículos 1 a 3
+#### Capítulo I. Disposiciones generales · Artículos 1 a 3
 El presente real decreto tiene por objeto regular el Esquema Nacional de Interoperabilidad establecido en el artículo 42 de la Ley 11/2007, de 22 de junio.
 
 El Esquema Nacional de Interoperabilidad comprenderá los criterios y recomendaciones de seguridad, normalización y conservación de la información, de los formatos y de las aplicaciones que deberán ser tenidos en cuenta por las Administraciones públicas para asegurar un adecuado nivel de interoperabilidad organizativa, semántica y técnica de los datos, informaciones y servicios que gestionen en el ejercicio de sus competencias y para evitar la discriminación a los ciudadanos por razón de su elección tecnológica.
 
-Elegir cuántas
-Hacer test Art. 1
-Art. 2
+### Artículo 2
 Definiciones
-Capítulo I. Disposiciones generales · Artículos 1 a 3
+#### Capítulo I. Disposiciones generales · Artículos 1 a 3
 A los efectos previstos en este real decreto, las definiciones, palabras, expresiones y términos se entenderán en el sentido indicado en el Glosario de Términos incluido en el anexo.
 
-Elegir cuántas
-Hacer test Art. 2
-Art. 3
+### Artículo 3
 Ámbito de aplicación
-Capítulo I. Disposiciones generales · Artículos 1 a 3
+#### Capítulo I. Disposiciones generales · Artículos 1 a 3
 El ámbito de aplicación del presente real decreto será el establecido en el artículo 2 de la Ley 11/2007, de 22 de junio.
 
 El Esquema Nacional de Interoperabilidad y sus normas de desarrollo, prevalecerán sobre cualquier otro criterio en materia de política de interoperabilidad en la utilización de medios electrónicos para el acceso de los ciudadanos a los servicios públicos.
 
-Elegir cuántas
-Hacer test Art. 3
-Art. 4
+### Artículo 4
 Principios básicos del Esquema Nacional de Interoperabilidad
-Capítulo II. Principios básicos · Artículos 4 a 7
+#### Capítulo II. Principios básicos · Artículos 4 a 7
 La aplicación del Esquema Nacional de Interoperabilidad se desarrollará de acuerdo con los principios generales establecidos en el artículo 4 de la Ley 11/2007, de 22 de junio, y con los siguientes principios específicos de la interoperabilidad:
 
 a) La interoperabilidad como cualidad integral.
@@ -3778,32 +3616,24 @@ b) Carácter multidimensional de la interoperabilidad.
 
 c) Enfoque de soluciones multilaterales.
 
-Elegir cuántas
-Hacer test Art. 4
-Art. 5
+### Artículo 5
 La interoperabilidad como cualidad integral
-Capítulo II. Principios básicos · Artículos 4 a 7
+#### Capítulo II. Principios básicos · Artículos 4 a 7
 La interoperabilidad se tendrá presente de forma integral desde la concepción de los servicios y sistemas y a lo largo de su ciclo de vida: planificación, diseño, adquisición, construcción, despliegue, explotación, publicación, conservación y acceso o interconexión con los mismos.
 
-Elegir cuántas
-Hacer test Art. 5
-Art. 6
+### Artículo 6
 Carácter multidimensional de la interoperabilidad
-Capítulo II. Principios básicos · Artículos 4 a 7
+#### Capítulo II. Principios básicos · Artículos 4 a 7
 La interoperabilidad se entenderá contemplando sus dimensiones organizativa, semántica y técnica. La cadena de interoperabilidad se manifiesta en la práctica en los acuerdos interadministrativos, en el despliegue de los sistemas y servicios, en la determinación y uso de estándares, en las infraestructuras y servicios básicos de las Administraciones públicas y en la publicación y reutilización de las aplicaciones de las Administraciones públicas, de la documentación asociada y de otros objetos de información. Todo ello sin olvidar la dimensión temporal que ha de garantizar el acceso a la información a lo largo del tiempo.
 
-Elegir cuántas
-Hacer test Art. 6
-Art. 7
+### Artículo 7
 Enfoque de soluciones multilaterales
-Capítulo II. Principios básicos · Artículos 4 a 7
+#### Capítulo II. Principios básicos · Artículos 4 a 7
 Se favorecerá la aproximación multilateral a la interoperabilidad de forma que se puedan obtener las ventajas derivadas del escalado, de la aplicación de las arquitecturas modulares y multiplataforma, de compartir, de reutilizar y de colaborar.
 
-Elegir cuántas
-Hacer test Art. 7
-Art. 8
+### Artículo 8
 Servicios de las Administraciones públicas disponibles por medios electrónicos
-Capítulo III. Interoperabilidad organizativa · Artículos 8 a 9
+#### Capítulo III. Interoperabilidad organizativa · Artículos 8 a 9
 Las Administraciones públicas establecerán y publicarán las condiciones de acceso y utilización de los servicios, datos y documentos en formato electrónico que pongan a disposición del resto de Administraciones especificando las finalidades, las modalidades de consumo, consulta o interacción, los requisitos que deben satisfacer los posibles usuarios de los mismos, los perfiles de los participantes implicados en la utilización de los servicios, los protocolos y criterios funcionales o técnicos necesarios para acceder a dichos servicios, los necesarios mecanismos de gobierno de los sistemas interoperables, así como las condiciones de seguridad aplicables. Estas condiciones deberán en todo caso resultar conformes a los principios, derechos y obligaciones contenidos en la Ley Orgánica 15/1999 de 13 de diciembre, de Protección de Datos de Carácter Personal y su normativa de desarrollo, así como a lo dispuesto en el Esquema Nacional de Seguridad, y los instrumentos jurídicos que deberán suscribir las Administraciones públicas requeridoras de dichos servicios, datos y documentos.
 Se potenciará el establecimiento de convenios entre las Administraciones públicas emisoras y receptoras y, en particular, con los nodos de interoperabilidad previstos en el apartado 3 de este artículo, con el objetivo de simplificar la complejidad organizativa sin menoscabo de las garantías jurídicas.
 
@@ -3813,22 +3643,18 @@ Las Administraciones públicas publicarán aquellos servicios que pongan a dispo
 
 Las Administraciones públicas podrán utilizar nodos de interoperabilidad, entendidos como entidades a las cuales se les encomienda la gestión de apartados globales o parciales de la interoperabilidad organizativa, semántica o técnica.
 
-Elegir cuántas
-Hacer test Art. 8
-Art. 9
+### Artículo 9
 Inventarios de información administrativa
-Capítulo III. Interoperabilidad organizativa · Artículos 8 a 9
+#### Capítulo III. Interoperabilidad organizativa · Artículos 8 a 9
 Cada Administración Pública mantendrá actualizado el conjunto de sus inventarios de información administrativa que incluirá, al menos:
 a) La relación de los procedimientos administrativos y servicios prestados de forma clasificada y estructurada. Las Administraciones Públicas conectarán electrónicamente sus inventarios con el Sistema de Información Administrativa gestionado por el Ministerio de Política Territorial y Función Pública en colaboración con el Ministerio de Asuntos Económicos y Transformación Digital.
 
 b) La relación de sus órganos administrativos y oficinas orientadas al público y sus relaciones entre ellos. Dicho inventario se conectará electrónicamente con el Directorio Común de Unidades Orgánicas y Oficinas, gestionado por el Ministerio de Asuntos Económicos y Transformación Digital, en colaboración con el Ministerio de Política Territorial y Función Pública, que proveerá una codificación unívoca.
 
 Cada Administración Pública regulará la creación y mantenimiento de estos dos inventarios, en las condiciones que se determinen, con carácter general, por las normas técnicas de interoperabilidad correspondientes; en su caso, las Administraciones Públicas podrán hacer uso de los citados Sistema de Información Administrativa y Directorio Común de Unidades Orgánicas y Oficinas para la creación y mantenimiento de sus propios inventarios. Para la descripción y modelización de los procedimientos administrativos y de los procesos que los soportan será de aplicación lo previsto sobre estándares en el artículo 11.
-Elegir cuántas
-Hacer test Art. 9
-Art. 10
+### Artículo 10
 Activos semánticos
-Capítulo IV. Interoperabilidad semántica · Artículo 10
+#### Capítulo IV. Interoperabilidad semántica · Artículo 10
 Se establecerá y mantendrá actualizada la Relación de modelos de datos de intercambio que tengan el carácter de comunes, que serán de preferente aplicación para los intercambios de información en las Administraciones públicas, de acuerdo con el procedimiento establecido en disposición adicional primera.
 
 Los órganos de la Administración pública o Entidades de Derecho Público vinculadas o dependientes de aquélla, titulares de competencias en materias sujetas a intercambio de información con los ciudadanos y con otras Administraciones públicas, así como en materia de infraestructuras, servicios y herramientas comunes, establecerán y publicarán los correspondientes modelos de datos de intercambio que serán de obligatoria aplicación para los intercambios de información en las Administraciones públicas.
@@ -3837,11 +3663,9 @@ Los modelos de datos a los que se refieren los apartados 1 y 2, se ajustarán a 
 
 Las definiciones y codificaciones empleadas en los modelos de datos a los que se refieren los apartados anteriores tendrán en cuenta lo dispuesto en la Ley 12/1989, de 9 de mayo, de la Función Estadística Pública y el resto de disposiciones que regulan la función estadística.
 
-Elegir cuántas
-Hacer test Art. 10
-Art. 11
+### Artículo 11
 Estándares aplicables
-Capítulo V. Interoperabilidad técnica · Artículo 11
+#### Capítulo V. Interoperabilidad técnica · Artículo 11
 Las Administraciones públicas usarán estándares abiertos, así como, en su caso y de forma complementaria, estándares que sean de uso generalizado por los ciudadanos, al objeto de garantizar la independencia en la elección de alternativas tecnológicas por los ciudadanos y las Administraciones públicas y la adaptabilidad al progreso de la tecnología y, de forma que:
 a) Los documentos y servicios de administración electrónica que los órganos o Entidades de Derecho Público emisores pongan a disposición de los ciudadanos o de otras Administraciones públicas se encontrarán, como mínimo, disponibles mediante estándares abiertos.
 
@@ -3865,43 +3689,33 @@ Para el uso de los estándares complementarios a la selección indicada en el ap
 
 En cualquier caso los ciudadanos podrán elegir las aplicaciones o sistemas para relacionarse con las Administraciones públicas, o dirigirse a las mismas, siempre y cuando utilicen estándares abiertos o, en su caso, aquellos otros que sean de uso generalizado por los ciudadanos. Para facilitar la interoperabilidad con las Administraciones públicas el catálogo de estándares contendrá una relación de estándares abiertos y en su caso complementarios aplicables.
 
-Elegir cuántas
-Hacer test Art. 11
-Art. 12
+### Artículo 12
 Uso de infraestructuras y servicios comunes y herramientas genéricas
-Capítulo VI. Infraestructuras y servicios comunes · Artículo 12
+#### Capítulo VI. Infraestructuras y servicios comunes · Artículo 12
 Las Administraciones públicas enlazarán aquellas infraestructuras y servicios que puedan implantar en su ámbito de actuación con las infraestructuras y servicios comunes que proporcione la Administración General del Estado para facilitar la interoperabilidad y la relación multilateral en el intercambio de información y de servicios entre todas las Administraciones públicas.
 
-Elegir cuántas
-Hacer test Art. 12
-Art. 13
+### Artículo 13
 Red de comunicaciones de las Administraciones públicas españolas
-Capítulo VII. Comunicaciones de las Administraciones públicas · Artículos 13 a 15
+#### Capítulo VII. Comunicaciones de las Administraciones públicas · Artículos 13 a 15
 Al objeto de satisfacer lo previsto en el artículo 43 de la Ley 11/2007, de 22 de junio, las Administraciones públicas utilizarán preferentemente la Red de comunicaciones de las Administraciones públicas españolas para comunicarse entre sí, para lo cual conectarán a la misma, bien sus respectivas redes, bien sus nodos de interoperabilidad, de forma que se facilite el intercambio de información y de servicios entre las mismas, así como la interconexión con las redes de las Instituciones de la Unión Europea y de otros Estados miembros.
 La Red SARA prestará la citada Red de comunicaciones de las Administraciones públicas españolas.
 
 Para la conexión a la Red de comunicaciones de las Administraciones públicas españolas serán de aplicación los requisitos previstos en la disposición adicional primera.
-Elegir cuántas
-Hacer test Art. 13
-Art. 14
+### Artículo 14
 Plan de direccionamiento de la Administración
-Capítulo VII. Comunicaciones de las Administraciones públicas · Artículos 13 a 15
+#### Capítulo VII. Comunicaciones de las Administraciones públicas · Artículos 13 a 15
 Las Administraciones Públicas aplicarán el Plan de direccionamiento e interconexión de redes en la Administración, desarrollado en la norma técnica de interoperabilidad correspondiente, para su interconexión a través de las redes de comunicaciones.
 
-Elegir cuántas
-Hacer test Art. 14
-Art. 15
+### Artículo 15
 Hora oficial
-Capítulo VII. Comunicaciones de las Administraciones públicas · Artículos 13 a 15
+#### Capítulo VII. Comunicaciones de las Administraciones públicas · Artículos 13 a 15
 Los sistemas o aplicaciones implicados en la provisión de un servicio público por vía electrónica se sincronizarán con la hora oficial, con una precisión y desfase que garanticen la certidumbre de los plazos establecidos en el trámite administrativo que satisfacen.
 
 La sincronización de la fecha y la hora se realizará con el Real Instituto y Observatorio de la Armada, de conformidad con lo previsto sobre la hora legal en el Real Decreto 1308/1992, de 23 de octubre, por el que se declara al Laboratorio del Real Instituto y Observatorio de la Armada, como laboratorio depositario del patrón nacional de Tiempo y laboratorio asociado al Centro Español de Metrología y, cuando sea posible, con la hora oficial a nivel europeo.
 
-Elegir cuántas
-Hacer test Art. 15
-Art. 16
+### Artículo 16
 Condiciones de licenciamiento aplicables
-Capítulo VIII. Reutilización y transferencia de tecnología · Artículos 16 a 17
+#### Capítulo VIII. Reutilización y transferencia de tecnología · Artículos 16 a 17
 Las condiciones de licenciamiento de las aplicaciones informáticas, documentación asociada, y cualquier otro objeto de información cuya titularidad de los derechos de la propiedad intelectual sea de una Administración Pública y permita su puesta a disposición de otra Administración y de los ciudadanos tendrán en cuenta los siguientes aspectos:
 a) El fin perseguido es el aprovechamiento y la reutilización de recursos públicos.
 
@@ -3932,11 +3746,9 @@ a) Que la Administración contratante adquiera los derechos completos de propied
 
 b) Que en el caso de reutilizar activos previamente existentes, la Administración contratante reciba un producto que pueda ofrecer para su reutilización posterior a otras Administraciones Públicas. Además, en el caso de partir de productos de fuentes abiertas, que sea posible declarar como de fuentes abiertas la futura aplicación desarrollada.
 
-Elegir cuántas
-Hacer test Art. 16
-Art. 17
+### Artículo 17
 Directorios de aplicaciones reutilizables
-Capítulo VIII. Reutilización y transferencia de tecnología · Artículos 16 a 17
+#### Capítulo VIII. Reutilización y transferencia de tecnología · Artículos 16 a 17
 La Administración General del Estado mantendrá el Directorio general de aplicaciones para su libre reutilización, de acuerdo al artículo 158 de la Ley 40/2015, de 1 octubre, a través del Centro de Transferencia de Tecnología. Este directorio podrá ser utilizado por otras Administraciones Públicas. En el caso de disponer de un directorio propio, deberá garantizar que las aplicaciones disponibles en ese directorio propio se pueden consultar también a través del Centro de Transferencia de Tecnología.
 
 Las Administraciones Públicas conectarán los directorios de aplicaciones para su libre reutilización entre sí; y con instrumentos equivalentes del ámbito de la Unión Europea.
@@ -3952,11 +3764,9 @@ c) Condiciones de licenciamiento de todos los activos, en el caso de ser reutili
 d) Los costes asociados a su reutilización, en el caso de que existieran.
 
 Las Administraciones procurarán la incorporación a la aplicación original de aquellas modificaciones o adaptaciones realizadas sobre cualquier aplicación que se haya obtenido desde un directorio de aplicaciones reutilizables.
-Elegir cuántas
-Hacer test Art. 17
-Art. 18
+### Artículo 18
 Interoperabilidad en la política de firma electrónica y de certificados
-Capítulo IX. Firma electrónica y certificados · Artículos 18 a 20
+#### Capítulo IX. Firma electrónica y certificados · Artículos 18 a 20
 La Administración General del Estado definirá una política de firma electrónica y de certificados que servirá de marco general de interoperabilidad para el reconocimiento mutuo de las firmas electrónicas basadas en certificados de documentos administrativos en las Administraciones Públicas.
 Todos los organismos y entidades de derecho público de la Administración General del Estado aplicarán la política de firma electrónica y de certificados a que se refiere el párrafo anterior. La no aplicación de dicha política deberá ser justificada por el órgano u organismo competente y autorizada por la Secretaría General de Administración Digital.
 
@@ -3974,11 +3784,9 @@ Los perfiles comunes de los campos de los certificados definidos por la polític
 
 Los procedimientos en los que se utilicen certificados de firma electrónica deberán atenerse a la política de firma electrónica y de certificados aplicable en su ámbito, particularmente en la aplicación de los datos obligatorios y opcionales, las reglas de creación y validación de firma electrónica, los algoritmos a utilizar y longitudes de clave mínimas aplicables.
 
-Elegir cuántas
-Hacer test Art. 18
-Art. 20
+### Artículo 20
 Plataformas de validación de certificados electrónicos y de firma electrónica
-Capítulo IX. Firma electrónica y certificados · Artículos 18 a 20
+#### Capítulo IX. Firma electrónica y certificados · Artículos 18 a 20
 Las plataformas de validación de certificados electrónicos y de firma electrónica proporcionarán servicios de confianza a las aplicaciones usuarias o consumidoras de los servicios de certificación y firma, proporcionando servicios de validación de los certificados y firmas generadas y admitidas en diversos ámbitos de las Administraciones públicas.
 
 Proporcionarán, en un único punto de llamada, todos los elementos de confianza y de interoperabilidad organizativa, semántica y técnica necesarios para integrar los distintos certificados reconocidos y firmas que pueden encontrase en los dominios de dos administraciones diferentes.
@@ -3987,11 +3795,9 @@ Potenciarán la armonización técnica y la utilización común de formatos, est
 
 Incorporarán las listas de confianza de los certificados interoperables entre las distintas Administraciones públicas nacionales y europeas según el esquema operativo de gestión correspondiente de la lista de confianza.
 
-Elegir cuántas
-Hacer test Art. 20
-Art. 21
+### Artículo 21
 Condiciones para la recuperación y conservación de documentos
-Capítulo X. Recuperación y conservación del documento electrónico · Artículos 21 a 24
+#### Capítulo X. Recuperación y conservación del documento electrónico · Artículos 21 a 24
 Las Administraciones públicas adoptarán las medidas organizativas y técnicas necesarias con el fin de garantizar la interoperabilidad en relación con la recuperación y conservación de los documentos electrónicos a lo largo de su ciclo de vida. Tales medidas incluirán:
 a) La definición de una política de gestión de documentos en cuanto al tratamiento, de acuerdo con las normas y procedimientos específicos que se hayan de utilizar en la formación y gestión de los documentos y expedientes.
 
@@ -4020,11 +3826,9 @@ l) La formación tecnológica del personal responsable de la ejecución y del co
 m) La documentación de los procedimientos que garanticen la interoperabilidad a medio y largo plazo, así como las medidas de identificación, recuperación, control y tratamiento de los documentos electrónicos.
 
 A los efectos de lo dispuesto en el apartado 1, las Administraciones públicas crearán repositorios electrónicos, complementarios y equivalentes en cuanto a su función a los archivos convencionales, destinados a cubrir el conjunto del ciclo de vida de los documentos electrónicos.
-Elegir cuántas
-Hacer test Art. 21
-Art. 22
+### Artículo 22
 Seguridad
-Capítulo X. Recuperación y conservación del documento electrónico · Artículos 21 a 24
+#### Capítulo X. Recuperación y conservación del documento electrónico · Artículos 21 a 24
 Para asegurar la conservación de los documentos electrónicos se aplicará lo previsto en el Esquema Nacional de Seguridad en cuanto al cumplimento de los principios básicos y de los requisitos mínimos de seguridad mediante la aplicación de las medidas de seguridad adecuadas a los medios y soportes en los que se almacenen los documentos, de acuerdo con la categorización de los sistemas.
 
 Cuando los citados documentos electrónicos contengan datos de carácter personal les será de aplicación lo dispuesto en la Ley Orgánica 15/1999, de 13 de diciembre, y normativa de desarrollo.
@@ -4035,22 +3839,18 @@ Los aspectos relativos a la firma electrónica en la conservación del documento
 
 Cuando la firma y los certificados no puedan garantizar la autenticidad y la evidencia de los documentos electrónicos a lo largo del tiempo, éstas les sobrevendrán a través de su conservación y custodia en los repositorios y archivos electrónicos, así como de los metadatos de gestión de documentos y otros metadatos vinculados, de acuerdo con las características que se definirán en la Política de gestión de documentos.
 
-Elegir cuántas
-Hacer test Art. 22
-Art. 23
+### Artículo 23
 Formatos de los documentos
-Capítulo X. Recuperación y conservación del documento electrónico · Artículos 21 a 24
+#### Capítulo X. Recuperación y conservación del documento electrónico · Artículos 21 a 24
 Con el fin de garantizar la conservación, el documento se conservará en el formato en que haya sido elaborado, enviado o recibido, y preferentemente en un formato correspondiente a un estándar abierto que preserve a lo largo del tiempo la integridad del contenido del documento, de la firma electrónica y de los metadatos que lo acompañan.
 
 La elección de formatos de documento electrónico normalizados y perdurables para asegurar la independencia de los datos de sus soportes se realizará de acuerdo con lo previsto en el artículo 11.
 
 Cuando exista riesgo de obsolescencia del formato o bien deje de figurar entre los admitidos en el presente Esquema Nacional de Interoperabilidad, se aplicarán procedimientos normalizados de copiado auténtico de los documentos con cambio de formato, de etiquetado con información del formato utilizado y, en su caso, de las migraciones o conversiones de formatos.
 
-Elegir cuántas
-Hacer test Art. 23
-Art. 24
+### Artículo 24
 Digitalización de documentos en soporte papel
-Capítulo X. Recuperación y conservación del documento electrónico · Artículos 21 a 24
+#### Capítulo X. Recuperación y conservación del documento electrónico · Artículos 21 a 24
 La digitalización de documentos en soporte papel por parte de las Administraciones públicas se realizará de acuerdo con lo indicado en la norma técnica de interoperabilidad correspondiente en relación con los siguientes aspectos:
 a) Formatos estándares de uso común para la digitalización de documentos en soporte papel y técnica de compresión empleada, de acuerdo con lo previsto en el artículo 11.
 
@@ -4061,48 +3861,35 @@ c) Garantía de imagen fiel e íntegra.
 d) Metadatos mínimos obligatorios y complementarios, asociados al proceso de digitalización.
 
 La gestión y conservación del documento electrónico digitalizado atenderá a la posible existencia del mismo en otro soporte.
-Elegir cuántas
-Hacer test Art. 24
-Art. 25
+### Artículo 25
 Sedes y registros electrónicos
-Capítulo XI. Normas de conformidad · Artículos 25 a 28
+#### Capítulo XI. Normas de conformidad · Artículos 25 a 28
 La interoperabilidad de las sedes y registros electrónicos, así como la del acceso electrónico de los ciudadanos a los servicios públicos, se regirán por lo establecido en el Esquema Nacional de Interoperabilidad.
 
-Elegir cuántas
-Hacer test Art. 25
-Art. 26
+### Artículo 26
 Ciclo de vida de servicios y sistemas
-Capítulo XI. Normas de conformidad · Artículos 25 a 28
+#### Capítulo XI. Normas de conformidad · Artículos 25 a 28
 La conformidad con el Esquema Nacional de Interoperabilidad se incluirá en el ciclo de vida de los servicios y sistemas, acompañada de los correspondientes procedimientos de control.
 
-Elegir cuántas
-Hacer test Art. 26
-Art. 27
+### Artículo 27
 Mecanismo de control
-Capítulo XI. Normas de conformidad · Artículos 25 a 28
+#### Capítulo XI. Normas de conformidad · Artículos 25 a 28
 Cada órgano o Entidad de Derecho Público establecerá sus mecanismos de control para garantizar, de forma efectiva, el cumplimiento del Esquema Nacional de Interoperabilidad.
 
-Elegir cuántas
-Hacer test Art. 27
-Art. 28
+### Artículo 28
 Publicación de conformidad
-Capítulo XI. Normas de conformidad · Artículos 25 a 28
+#### Capítulo XI. Normas de conformidad · Artículos 25 a 28
 Los órganos y Entidades de Derecho Público de las Administraciones públicas darán publicidad, en las correspondientes sedes electrónicas, a las declaraciones de conformidad y a otros posibles distintivos de interoperabilidad de los que sean acreedores, obtenidos respecto al cumplimiento del Esquema Nacional de Interoperabilidad.
 
-Elegir cuántas
-Hacer test Art. 28
-Art. 29
+### Artículo 29
 Actualización permanente
-Capítulo XII. Actualización · Artículo 29
+#### Capítulo XII. Actualización · Artículo 29
 El Esquema Nacional de Interoperabilidad se deberá mantener actualizado de manera permanente. Se desarrollará y perfeccionará a lo largo del tiempo, en paralelo al progreso de los servicios de Administración Electrónica, de la evolución tecnológica y a medida que vayan consolidándose las infraestructuras que le apoyan.
 
-Elegir cuántas
-Hacer test Art. 29
 Art. DA1
 Desarrollo del Esquema Nacional de Interoperabilidad
 
-Cayó en examen
-· 1
+> **Examen:** relacionado con 1 preguntas oficiales.
 Se desarrollarán las siguientes normas técnicas de interoperabilidad que serán de obligado cumplimiento por parte de las Administraciones Públicas:
 a) Norma Técnica de Catálogo de estándares: establecerá un conjunto de estándares que satisfagan lo previsto en el artículo 11 de forma estructurada y con indicación de los criterios de selección y ciclo de vida aplicados.
 
@@ -4173,8 +3960,6 @@ Se añade la letra l) al apartado 1 por la disposición final 1.1 del Real Decre
 
 Redactado el apartado 1.e) conforme a la corrección de errores publicada en BOE núm. 61, de 11 de marzo de 2010. Ref. BOE-A-2010-4053
 
-Elegir cuántas
-Hacer test Art. DA1
 Art. ANEXO
 Anexo — Glosario de términos
 ANEXO
@@ -4285,22 +4070,10 @@ Uso generalizado por los ciudadanos: Usado por casi todas las personas físicas,
 
 Se modifica por la disposición final 2.11 del Real Decreto 203/2021, de 30 de marzo. Ref. BOE-A-2021-5032#df-2
 
-Elegir cuántas
-Hacer test Art. ANEXO
-
 Guías CCN-STIC y NTI (teoría propia)
 Seguridad e interoperabilidad: guías CCN-STIC y normas técnicas (teoría propia)
 
-2 artículos
-Escuchar
-
-Configurar
-🔊 Aprovecha el transporte, conducción, gimnasio, paseos, deporte y rutinas diarias para escuchar las leyes — todo suma
-
-AA
-Hacer test de Guías CCN-STIC y NTI (teoría propia) →
-🔧 Elegir qué artículos entran
-Art. 1
+### Artículo 1
 Las guías CCN-STIC de la serie 800
 El Centro Criptológico Nacional (CCN)
 El Centro Criptológico Nacional (CCN) es el organismo que elabora las guías CCN-STIC. Su régimen jurídico descansa en dos normas:
@@ -4427,9 +4200,7 @@ Herramienta	Finalidad
 INES	Adecuación, implantación, autoevaluación (emite la Declaración de Conformidad) e Informe del Estado de la Seguridad
 PILAR	Análisis y gestión de riesgos conforme a la metodología MAGERIT
 AMPARO	Plataforma con la que entidades de certificación y OAT realizan las auditorías del ENS
-Elegir cuántas
-Hacer test Art. 1
-Art. 2
+### Artículo 2
 Las Normas Técnicas de Interoperabilidad
 Base legal
 El Esquema Nacional de Interoperabilidad (ENI) está previsto en el art. 156.1 de la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público: comprende el conjunto de criterios y recomendaciones en materia de seguridad, conservación y normalización de la información, los formatos y las aplicaciones que las Administraciones deben tener en cuenta para que sus decisiones tecnológicas garanticen la interoperabilidad. Lo regula el Real Decreto 4/2010, de 8 de enero.
@@ -4525,38 +4296,21 @@ Fija las pautas para poner a disposición para su reutilización los documentos 
 Guías de aplicación y documentos de apoyo
 El Portal de Administración Electrónica (PAe) publica una guía de aplicación para casi todas las NTI (de SICRES, una para la versión 3.0 y otra para la 4.0). Publica además la Guía de adecuación al ENI y la Guía de auditoría de cumplimiento del ENI.
 
-Elegir cuántas
-Hacer test Art. 2
-
 RD 203/2021
-Real Decreto 203/2021, de 30 de marzo, por el que se aprueba el Reglamento de actuación y funcionamiento del sector público por medios electrónicos
+## Real Decreto 203/2021, de 30 de marzo, por el que se aprueba el Reglamento de actuación y funcionamiento del sector público por medios electrónicos
 
-44 de 65 artículos (44 entran en este tema conforme a tu programa · 65 tiene la ley entera)
-2 artículos cayeron en examen
-¿Quieres verla completa? Lee la ley entera en Teoría →
-Escuchar
-
-Configurar
-🔊 Aprovecha el transporte, conducción, gimnasio, paseos, deporte y rutinas diarias para escuchar las leyes — todo suma
-
-AA
-Hacer test de RD 203/2021 →
-🔧 Elegir qué artículos entran
-Art. 1
+### Artículo 1
 Objeto y ámbito de aplicación
-Título Preliminar. Disposiciones generales · Artículos 1 a 4
+#### Título Preliminar. Disposiciones generales · Artículos 1 a 4
 Este Reglamento tiene por objeto el desarrollo de la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas, y de la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público, en lo referido a la actuación y el funcionamiento electrónico del sector público.
 
 El ámbito subjetivo de aplicación es el establecido en el artículo 2 de la Ley 39/2015, de 1 de octubre, y el artículo 2 de la Ley 40/2015, de 1 de octubre.
 
-Elegir cuántas
-Hacer test Art. 1
-Art. 2
+### Artículo 2
 Principios generales
 
-Cayó en examen
-· 1
-Título Preliminar. Disposiciones generales · Artículos 1 a 4
+> **Examen:** relacionado con 1 preguntas oficiales.
+#### Título Preliminar. Disposiciones generales · Artículos 1 a 4
 El sector público deberá respetar los siguientes principios en sus actuaciones y relaciones electrónicas:
 
 a) Los principios de neutralidad tecnológica y de adaptabilidad al progreso de las tecnologías y sistemas de comunicaciones electrónicas, para garantizar tanto la independencia en la elección de las alternativas tecnológicas necesarias para relacionarse con las Administraciones Públicas por parte de las personas interesadas y por el propio sector público, como la libertad para desarrollar e implantar los avances tecnológicos en un ámbito de libre mercado. A estos efectos, el sector público utilizará estándares abiertos, así como, en su caso y de forma complementaria, estándares que sean de uso generalizado.
@@ -4573,11 +4327,9 @@ e) El principio de proporcionalidad, en cuya virtud sólo se exigirán las garan
 
 f) El principio de personalización y proactividad, entendido como la capacidad de las Administraciones Públicas para que, partiendo del conocimiento adquirido del usuario final del servicio, proporcione servicios precumplimentados y se anticipe a las posibles necesidades de los mismos.
 
-Elegir cuántas
-Hacer test Art. 2
-Art. 3
+### Artículo 3
 Derecho y obligación de relacionarse electrónicamente con las Administraciones Públicas
-Título Preliminar. Disposiciones generales · Artículos 1 a 4
+#### Título Preliminar. Disposiciones generales · Artículos 1 a 4
 Estarán obligados a relacionarse a través de medios electrónicos con las Administraciones Públicas para la realización de cualquier trámite de un procedimiento administrativo, al menos, los sujetos a los que se refiere el artículo 14.2 de la Ley 39/2015, de 1 de octubre.
 
 Las personas físicas no obligadas a relacionarse a través de medios electrónicos con las Administraciones Públicas podrán ejercitar su derecho a relacionarse electrónicamente con la Administración Pública de que se trate al inicio del procedimiento y, a tal efecto, lo comunicarán al órgano competente para la tramitación del mismo de forma que este pueda tener constancia de dicha decisión. La voluntad de relacionarse electrónicamente o, en su caso, de dejar de hacerlo cuando ya se había optado anteriormente por ello, podrá realizarse en una fase posterior del procedimiento, si bien deberá comunicarse a dicho órgano de forma que quede constancia de la misma. En ambos casos, los efectos de la comunicación se producirán a partir del quinto día hábil siguiente a aquel en que el órgano competente para tramitar el procedimiento haya tenido constancia de la misma.
@@ -4586,11 +4338,9 @@ De acuerdo con lo previsto en el apartado 3 del artículo 14 de la Ley 39/2015, 
 
 A tal efecto, en el ámbito estatal la mencionada obligatoriedad de relacionarse por medios electrónicos con sus órganos, organismos y entidades de derecho público podrá ser establecida por real decreto acordado en Consejo de Ministros o por orden de la persona titular del Departamento competente respecto de los procedimientos de que se trate que afecten al ámbito competencial de uno o varios Ministerios cuya regulación no requiera de norma con rango de real decreto. Asimismo, se publicará en el Punto de Acceso General electrónico (PAGe) de la Administración General del Estado y en la sede electrónica o sede asociada que corresponda.
 
-Elegir cuántas
-Hacer test Art. 3
-Art. 4
+### Artículo 4
 Canales de asistencia para el acceso a los servicios electrónicos
-Título Preliminar. Disposiciones generales · Artículos 1 a 4
+#### Título Preliminar. Disposiciones generales · Artículos 1 a 4
 Las Administraciones Públicas prestarán la asistencia necesaria para facilitar el acceso de las personas interesadas a los servicios electrónicos proporcionados en su ámbito competencial a través de alguno o algunos de los siguientes canales:
 
 a) Presencial, a través de las oficinas de asistencia que se determinen.
@@ -4605,22 +4355,18 @@ e) Correo electrónico.
 
 f) Cualquier otro canal que pueda establecerse de acuerdo con lo previsto en el artículo 12 de la Ley 39/2015, de 1 de octubre.
 
-Elegir cuántas
-Hacer test Art. 4
-Art. 5
+### Artículo 5
 Portales de internet de las Administraciones Públicas
-Título I. Portales de internet, Punto de Acceso General electrónico y sedes electrónicas · Artículos 5 a 12
+#### Título I. Portales de internet, Punto de Acceso General electrónico y sedes electrónicas · Artículos 5 a 12
 De acuerdo con lo previsto en el artículo 39 de la Ley 40/2015, de 1 de octubre, se entiende por portal de internet el punto de acceso electrónico cuya titularidad corresponda a una Administración Pública, organismo público o entidad de derecho público que permite el acceso a través de internet a la información y, en su caso, a la sede electrónica o sede electrónica asociada correspondiente.
 
 Cada Administración podrá determinar los contenidos y canales mínimos de atención a las personas interesadas y de difusión y prestación de servicios que deban tener sus portales, así como criterios obligatorios de imagen institucional. En cualquier caso, deberán tenerse en cuenta los contenidos, formatos y funcionalidades que en la normativa de reutilización, accesibilidad y transparencia se establezcan como obligatorios para los sitios web.
 
 Los portales de internet dispondrán de sistemas que permitan el establecimiento de medidas de seguridad de acuerdo con lo establecido en Real Decreto 3/2010, de 8 de enero, por el que se regula el Esquema Nacional de Seguridad en el ámbito de la Administración Electrónica.
 
-Elegir cuántas
-Hacer test Art. 5
-Art. 6
+### Artículo 6
 Creación y supresión de portales de internet en el ámbito estatal
-Título I. Portales de internet, Punto de Acceso General electrónico y sedes electrónicas · Artículos 5 a 12
+#### Título I. Portales de internet, Punto de Acceso General electrónico y sedes electrónicas · Artículos 5 a 12
 En el ámbito estatal, la creación o supresión de portales se llevará a cabo por orden de la persona titular del ministerio correspondiente o por resolución de la persona titular del órgano superior, en el caso de la Administración General del Estado, y por resolución de la persona titular de la Presidencia o de la Dirección en el caso de sus organismos públicos y entidades de derecho público vinculados o dependientes.
 La creación requerirá informe favorable de la Comisión Ministerial de Administración Digital respectiva y posterior comunicación al Ministerio de Política Territorial y Función Pública y al Ministerio de Asuntos Económicos y Transformación Digital. Para obtener dicho informe favorable, la propuesta de creación del nuevo portal se deberá justificar en términos de eficiencia en la asignación y utilización de los recursos públicos e interés prioritario para la implantación de una política pública o la aplicación de la normativa de la Unión Europea o nacional y a tal efecto el órgano promotor de la creación del nuevo portal remitirá una memoria justificativa y económica.
 
@@ -4630,11 +4376,9 @@ El acto o resolución de creación de un nuevo portal previsto en el apartado an
 
 En el ámbito estatal los portales de internet a los que se refiere este artículo deberán estar referenciados en el PAGe de la Administración General del Estado.
 
-Elegir cuántas
-Hacer test Art. 6
-Art. 7
+### Artículo 7
 Punto de Acceso General electrónico
-Título I. Portales de internet, Punto de Acceso General electrónico y sedes electrónicas · Artículos 5 a 12
+#### Título I. Portales de internet, Punto de Acceso General electrónico y sedes electrónicas · Artículos 5 a 12
 Las Administraciones Públicas contarán con un Punto de Acceso General electrónico (PAGe).
 
 El PAGe de cada Administración Pública facilitará el acceso a los servicios, trámites e información de los órganos, organismos públicos y entidades vinculados o dependientes de la Administración Pública correspondiente.
@@ -4649,11 +4393,9 @@ En dicha sede electrónica está alojada la Dirección Electrónica Habilitada �
 El PAGe de la Administración General del Estado, a través de su sede, permitirá la comprobación de la autenticidad e integridad de los documentos facilitados por el sector público estatal a través del Código Seguro de Verificación o de cualquier otro sistema de firma o sello basado en certificado electrónico cualificado que se haya utilizado en su generación. También permitirá, en su caso, su recuperación.
 
 El PAGe de la Administración General del Estado podrá interoperar con portales web oficiales de la Unión Europea.
-Elegir cuántas
-Hacer test Art. 7
-Art. 8
+### Artículo 8
 Carpeta Ciudadana del sector público estatal
-Título I. Portales de internet, Punto de Acceso General electrónico y sedes electrónicas · Artículos 5 a 12
+#### Título I. Portales de internet, Punto de Acceso General electrónico y sedes electrónicas · Artículos 5 a 12
 La Carpeta Ciudadana es el área personalizada de las personas interesadas a que se refiere el artículo 7.3 en su relación con el sector público estatal. Además del interesado podrán acceder a la Carpeta Ciudadana:
 a) Sus representantes legales.
 
@@ -4672,20 +4414,16 @@ El interesado accederá a la Carpeta Ciudadana mediante los sistemas de identifi
 
 El interesado deberá asegurar el buen uso de los sistemas de identificación y velar por que el acceso a su carpeta Ciudadana solo se haga por sí mismo o por tercero autorizado.
 
-Elegir cuántas
-Hacer test Art. 8
-Art. 9
+### Artículo 9
 Sedes electrónicas de las Administraciones Públicas
-Título I. Portales de internet, Punto de Acceso General electrónico y sedes electrónicas · Artículos 5 a 12
+#### Título I. Portales de internet, Punto de Acceso General electrónico y sedes electrónicas · Artículos 5 a 12
 De acuerdo con lo previsto en el artículo 38 de la Ley 40/2015, de 1 de octubre, una sede electrónica es aquella dirección electrónica disponible para la ciudadanía por medio de redes de telecomunicaciones. Mediante dicha sede electrónica se realizarán todas las actuaciones y trámites referidos a procedimientos o a servicios que requieran la identificación de la Administración Pública y, en su caso, la identificación o firma electrónica de las personas interesadas.
 
 La titularidad de la sede electrónica corresponde a una Administración Pública, o bien a uno o varios organismos públicos o entidades de derecho público en el ámbito de sus competencias.
 
-Elegir cuántas
-Hacer test Art. 9
-Art. 10
+### Artículo 10
 Creación y supresión de las sedes electrónicas y sedes electrónicas asociadas
-Título I. Portales de internet, Punto de Acceso General electrónico y sedes electrónicas · Artículos 5 a 12
+#### Título I. Portales de internet, Punto de Acceso General electrónico y sedes electrónicas · Artículos 5 a 12
 Se podrán crear una o varias sedes electrónicas asociadas a una sede electrónica atendiendo a razones técnicas y organizativas. La sede electrónica asociada tendrá consideración de sede electrónica a todos los efectos.
 
 El acto o resolución de creación o supresión de una sede electrónica o sede electrónica asociada será publicado en el boletín oficial que corresponda en función de cuál sea la Administración Pública titular de la sede o sede asociada y también en el directorio del Punto de Acceso General Electrónico que corresponda. En el caso de las entidades locales, el boletín oficial será el de la provincia al que pertenezca la entidad.
@@ -4704,14 +4442,11 @@ En el ámbito estatal, tanto la creación o supresión de una sede electrónica 
 
 Para obtener los informes previos favorables a que se refiere el apartado anterior, la propuesta de creación de la nueva sede electrónica o, en su caso, sede electrónica asociada se tendrá que justificar, en términos de eficiencia en la asignación y utilización de recursos públicos. A tal efecto, el órgano promotor de la creación de la sede electrónica remitirá una memoria justificativa y económica en que se explicite el volumen de trámites que está previsto gestionar a través de la misma, los efectos presupuestarios y económicos de su establecimiento, su incidencia en la reducción del tiempo de resolución de los procedimientos y de cargas administrativas para las personas interesadas y cualquier otra razón de interés general que justifique su creación.
 
-Elegir cuántas
-Hacer test Art. 10
-Art. 11
+### Artículo 11
 Contenido y servicios de las sedes electrónicas y sedes asociadas
 
-Cayó en examen
-· 1
-Título I. Portales de internet, Punto de Acceso General electrónico y sedes electrónicas · Artículos 5 a 12
+> **Examen:** relacionado con 1 preguntas oficiales.
+#### Título I. Portales de internet, Punto de Acceso General electrónico y sedes electrónicas · Artículos 5 a 12
 Toda sede electrónica o sede electrónica asociada dispondrá del siguiente contenido mínimo a disposición de las personas interesadas:
 a) La identificación de la sede electrónica o sede electrónica asociada, así como del órgano u organismo titular de la misma y los órganos competentes para la gestión de la información, servicios, procedimientos y trámites puestos a disposición en ella.
 
@@ -4751,35 +4486,29 @@ h) El acceso a los modelos normalizados de presentación de solicitudes que esta
 i) Un servicio de consulta del directorio geográfico de oficinas de asistencia en materia de registros, que permita al interesado identificar la más próxima a su dirección de consulta.
 
 De acuerdo con lo previsto en el artículo 66.1 de la Ley 39/2015, de 1 de octubre, las Administraciones Públicas deberán mantener y actualizar en la sede electrónica correspondiente un listado con los códigos de identificación vigentes de sus órganos, centros o unidades administrativas.
-Elegir cuántas
-Hacer test Art. 11
-Art. 12
+### Artículo 12
 Responsabilidad sobre la sede electrónica o sede electrónica asociada
-Título I. Portales de internet, Punto de Acceso General electrónico y sedes electrónicas · Artículos 5 a 12
+#### Título I. Portales de internet, Punto de Acceso General electrónico y sedes electrónicas · Artículos 5 a 12
 El titular de la sede electrónica y, en su caso, de la sede electrónica asociada, será responsable de la integridad, veracidad y actualización de la información y los servicios de su competencia a los que pueda accederse a través de la misma.
 
 En caso de que la sede electrónica o sede electrónica asociada contenga un enlace o vínculo a otra sede o sede asociada, será el titular de esta última el responsable de la integridad, veracidad y actualización de la información o procedimientos que figuren en la misma, sin perjuicio de la debida diligencia del titular de la primera respecto de la incorporación de los contenidos en la misma.
 
 En caso de que una sede electrónica o sede electrónica asociada contenga procedimientos, servicios o ambos, cuya competencia corresponda a otro órgano administrativo, organismo público o entidad de derecho público vinculado o dependiente, sea de la misma o de diferente Administración, el titular de la competencia será responsable de la integridad, veracidad y actualización de lo relativo a dichos procedimientos, servicios o ambos sin perjuicio de la debida diligencia del titular de la sede electrónica o sede electrónica asociada respecto de la incorporación de los contenidos en la misma.
 
-Elegir cuántas
-Hacer test Art. 12
-Art. 13
+### Artículo 13
 Actuación administrativa automatizada
-Título II. Procedimiento administrativo por medios electrónicos · Artículos 13 a 45
-Capítulo I. Disposiciones generales · Artículos 13 a 14
+#### Título II. Procedimiento administrativo por medios electrónicos · Artículos 13 a 45
+#### Capítulo I. Disposiciones generales · Artículos 13 a 14
 La tramitación electrónica de una actuación administrativa podrá llevarse a cabo, entre otras formas, de manera automatizada de acuerdo con lo previsto en el artículo 41 de la Ley 40/2015, de 1 de octubre.
 
 En el ámbito estatal la determinación de una actuación administrativa como automatizada se autorizará por resolución del titular del órgano administrativo competente por razón de la materia o del órgano ejecutivo competente del organismo o entidad de derecho público, según corresponda, y se publicará en la sede electrónica o sede electrónica asociada. La resolución expresará los recursos que procedan contra la actuación, el órgano administrativo o judicial, en su caso, ante el que hubieran de presentarse y plazo para interponerlos, sin perjuicio de que las personas interesadas puedan ejercitar cualquier otro que estimen oportuno y establecerá medidas adecuadas para salvaguardar los derechos y libertades y los intereses legítimos de las personas interesadas.
 
 En el ámbito de las Entidades Locales, en caso de actuación administrativa automatizada se estará a lo dispuesto en la disposición adicional octava del Real Decreto 128/2018, de 16 de marzo, por el que se regula el régimen jurídico de los funcionarios de Administración Local con habilitación de carácter nacional.
 
-Elegir cuántas
-Hacer test Art. 13
-Art. 14
+### Artículo 14
 Régimen de subsanación
-Título II. Procedimiento administrativo por medios electrónicos · Artículos 13 a 45
-Capítulo I. Disposiciones generales · Artículos 13 a 14
+#### Título II. Procedimiento administrativo por medios electrónicos · Artículos 13 a 45
+#### Capítulo I. Disposiciones generales · Artículos 13 a 14
 Si existe la obligación del interesado de relacionarse a través de medios electrónicos y aquel no los hubiese utilizado, el órgano administrativo competente en el ámbito de actuación requerirá la correspondiente subsanación, advirtiendo al interesado, o en su caso su representante, que, de no ser atendido el requerimiento en el plazo de diez días, se le tendrá por desistido de su solicitud o se le podrá declarar decaído en su derecho al trámite correspondiente, previa resolución que deberá ser dictada en los términos previstos en el artículo 21 de la Ley 39/2015, de 1 de octubre.
 Este régimen de subsanación será asimismo aplicable a las personas físicas no obligadas a relacionarse a través de medios electrónicos con las Administraciones Públicas que, de acuerdo con lo dispuesto en el artículo 3.2, hayan ejercitado su derecho a relacionarse electrónicamente con la Administración Pública de que se trate.
 
@@ -4789,12 +4518,10 @@ De acuerdo con lo establecido en el artículo 39.1 de este Reglamento, en el cas
 
 En el caso de que el escrito o solicitud presentada adolezca de cualquier otro defecto subsanable, por la falta de cumplimiento de los requisitos exigidos en los artículos 66, 67 y 73 de la Ley 39/2015, de 1 de octubre, o por la falta de otros requisitos exigidos por la legislación específica aplicable, se requerirá su subsanación en el plazo de diez días, en los términos de los artículos 68.1 y 73.1 de la citada ley. Este plazo podrá ser ampliado hasta cinco días, a petición del interesado o a iniciativa del órgano, cuando la aportación de los documentos requeridos, en su caso, presente dificultades especiales, siempre que no se trate de procedimientos selectivos o de concurrencia competitiva.
 
-Elegir cuántas
-Hacer test Art. 14
-Art. 15
+### Artículo 15
 Sistemas de identificación, firma y verificación
-Título II. Procedimiento administrativo por medios electrónicos · Artículos 13 a 45
-Capítulo II. De la identificación y autenticación de las Administraciones Públicas y las personas interesadas · Artículos 15 a 36
+#### Título II. Procedimiento administrativo por medios electrónicos · Artículos 13 a 45
+#### Capítulo II. De la identificación y autenticación de las Administraciones Públicas y las personas interesadas · Artículos 15 a 36
 Las Administraciones Públicas admitirán, en sus relaciones por medios electrónicos, sistemas de firma electrónica que sean conformes a lo establecido en la normativa vigente sobre firma electrónica y resulten adecuados para garantizar la identificación de las personas interesadas y, en su caso, la autenticidad e integridad de los documentos electrónicos.
 
 Las Administraciones Públicas podrán utilizar los siguientes sistemas para su identificación electrónica y para garantizar el origen e integridad de los documentos electrónicos:
@@ -4817,12 +4544,10 @@ b) Asimismo, se considerarán válidos a efectos de firma electrónica ante las 
 c) De acuerdo con lo previsto en el artículo 10.4 de la Ley 39/2015, de 1 de octubre, cuando así lo disponga expresamente la normativa reguladora aplicable, las Administraciones Públicas podrán admitir los sistemas de identificación previstos en dicha ley como sistema de firma cuando permitan acreditar la autenticidad de la expresión de la voluntad y consentimiento de los interesados.
 
 La Administración no será responsable de la utilización por terceras personas de los medios de identificación personal y firma electrónica del interesado, salvo que concurran los requisitos establecidos en el artículo 32 de la Ley 40/2015, de 1 de octubre, para la exigencia de responsabilidad patrimonial.
-Elegir cuántas
-Hacer test Art. 15
-Art. 16
+### Artículo 16
 Plataformas de verificación de certificados electrónicos y de otros sistemas de identificación
-Título II. Procedimiento administrativo por medios electrónicos · Artículos 13 a 45
-Capítulo II. De la identificación y autenticación de las Administraciones Públicas y las personas interesadas · Artículos 15 a 36
+#### Título II. Procedimiento administrativo por medios electrónicos · Artículos 13 a 45
+#### Capítulo II. De la identificación y autenticación de las Administraciones Públicas y las personas interesadas · Artículos 15 a 36
 La Administración General del Estado dispondrá de una plataforma para la verificación de la vigencia y del contenido de los certificados cualificados admitidos en el sector público. El sistema deberá permitir que tal verificación se pueda llevar a cabo de forma libre y gratuita, para el sector público.
 La Secretaría General de Administración Digital será el órgano responsable de esta plataforma, que estará disponible para todo el sector público previa formalización del correspondiente instrumento de adhesión.
 
@@ -4830,12 +4555,10 @@ Esta plataforma dispondrá de una declaración de prácticas de validación en l
 
 Los prestadores cualificados de servicios de confianza deberán facilitar a esta plataforma el acceso electrónico y gratuito para la verificación de la vigencia de los certificados electrónicos emitidos por aquellos en virtud de su cualificación de acuerdo con la legislación aplicable en materia de servicios electrónicos de confianza.
 
-Elegir cuántas
-Hacer test Art. 16
-Art. 17
+### Artículo 17
 Política de firma electrónica y de certificados en el ámbito estatal
-Título II. Procedimiento administrativo por medios electrónicos · Artículos 13 a 45
-Capítulo II. De la identificación y autenticación de las Administraciones Públicas y las personas interesadas · Artículos 15 a 36
+#### Título II. Procedimiento administrativo por medios electrónicos · Artículos 13 a 45
+#### Capítulo II. De la identificación y autenticación de las Administraciones Públicas y las personas interesadas · Artículos 15 a 36
 La política de firma electrónica y de certificados en el ámbito estatal, está constituida por las directrices y normas técnicas aplicables a la utilización de certificados y firma electrónica.
 
 Sin perjuicio de las obligaciones de los prestadores de servicios de confianza previstas en la Ley 6/2020, de 11 de noviembre, reguladora de determinados aspectos de los servicios electrónicos de confianza y resto de normativa vigente, la política de firma electrónica y certificados deberá contener en todo caso:
@@ -4847,12 +4570,10 @@ b) Los requisitos de las firmas electrónicas presentadas ante los órganos de l
 c) Las especificaciones técnicas y operativas para la definición y prestación de los servicios de confianza asociados a las nuevas formas de identificación y autenticación de la Administración General del Estado y de sus organismos públicos y entidades vinculados o dependientes recogidas en este Reglamento.
 
 La política de firma electrónica y certificados en el ámbito estatal será aprobada por Resolución de la persona titular de la Secretaría de Estado de Digitalización e Inteligencia Artificial y se publicará en el «Boletín Oficial del Estado» y en la sede electrónica del PAGe de la Administración General del Estado.
-Elegir cuántas
-Hacer test Art. 17
-Art. 19
+### Artículo 19
 Identificación mediante sello electrónico basado en certificado electrónico cualificado que reúna los requisitos exigidos por la legislación de firma electrónica
-Título II. Procedimiento administrativo por medios electrónicos · Artículos 13 a 45
-Capítulo II. De la identificación y autenticación de las Administraciones Públicas y las personas interesadas · Artículos 15 a 36
+#### Título II. Procedimiento administrativo por medios electrónicos · Artículos 13 a 45
+#### Capítulo II. De la identificación y autenticación de las Administraciones Públicas y las personas interesadas · Artículos 15 a 36
 De acuerdo con lo previsto en el artículo 40 de la Ley 40/2015, de 1 de octubre, las Administraciones Públicas podrán identificarse mediante el uso de un sello electrónico basado en un certificado electrónico cualificado que reúna los requisitos exigidos por la legislación de firma electrónica. Estos certificados electrónicos incluirán el número de identificación fiscal y la denominación correspondiente, así como, en su caso, la identidad de la persona titular en el caso de los sellos electrónicos de órganos administrativos.
 
 La relación de sellos electrónicos utilizados por cada Administración Pública, incluyendo las características de los certificados electrónicos y los prestadores que los expiden, deberá ser pública y accesible por medios electrónicos, publicándose en la sede electrónica o sede asociada o en el portal de internet correspondiente. Además, cada Administración Pública adoptará las medidas adecuadas para facilitar la verificación de sus sellos electrónicos.
@@ -4874,12 +4595,10 @@ b) Nombre del suscriptor.
 
 c) Número de identificación fiscal del suscriptor.
 
-Elegir cuántas
-Hacer test Art. 19
-Art. 23
+### Artículo 23
 Certificados electrónicos de empleado público con número de identificación profesional
-Título II. Procedimiento administrativo por medios electrónicos · Artículos 13 a 45
-Capítulo II. De la identificación y autenticación de las Administraciones Públicas y las personas interesadas · Artículos 15 a 36
+#### Título II. Procedimiento administrativo por medios electrónicos · Artículos 13 a 45
+#### Capítulo II. De la identificación y autenticación de las Administraciones Públicas y las personas interesadas · Artículos 15 a 36
 Sin perjuicio de lo previsto en el artículo 22.3 de este Reglamento, de acuerdo con lo previsto en el artículo 43.2 de la Ley 40/2015, de 1 de octubre, los prestadores cualificados de servicios de confianza podrán consignar un número de identificación profesional en el certificado electrónico de empleado público, a petición de la Administración en la que presta servicios el empleado o empleada de que se trate, si dicho certificado se va a utilizar en actuaciones que afecten a información clasificada, a la seguridad pública, a la defensa nacional o a otras actuaciones para cuya realización esté legalmente justificado el anonimato. Estos certificados se denominarán «certificados electrónicos de empleado público con número de identificación profesional».
 
 En el ámbito estatal corresponderá solicitar la consignación de un número de identificación profesional del empleado o empleada público a la persona titular de la Subsecretaría del ministerio o a la persona titular de la Presidencia o de la Dirección del organismo público o entidad de derecho público en el que preste servicios el empleado o empleada público.
@@ -4890,12 +4609,10 @@ Los certificados electrónicos de empleado público con número de identificaci�
 
 Las autoridades públicas competentes y los órganos judiciales, en el ejercicio de sus funciones y de acuerdo con la normativa vigente, podrán solicitar la revelación de la identidad del titular de un certificado de empleado público con número de identificación profesional mediante petición oficial dirigida a la Administración responsable de su custodia.
 
-Elegir cuántas
-Hacer test Art. 23
-Art. 24
+### Artículo 24
 Sistemas de identificación y firma electrónica del personal al servicio de la Administración General del Estado y sus organismos públicos y entidades de derecho público vinculados o dependientes
-Título II. Procedimiento administrativo por medios electrónicos · Artículos 13 a 45
-Capítulo II. De la identificación y autenticación de las Administraciones Públicas y las personas interesadas · Artículos 15 a 36
+#### Título II. Procedimiento administrativo por medios electrónicos · Artículos 13 a 45
+#### Capítulo II. De la identificación y autenticación de las Administraciones Públicas y las personas interesadas · Artículos 15 a 36
 El personal al servicio de la Administración General del Estado y sus organismos públicos y entidades de derecho público vinculados o dependientes, podrá identificarse con aquellos sistemas que, entre los previstos en la Ley 39/2015, de 1 de octubre, se establezcan en función del nivel de seguridad que corresponda al trámite de que se trate de acuerdo al Esquema Nacional de Seguridad.
 
 Dicho personal podrá firmar mediante sistemas de firma electrónica basados en certificados electrónicos cualificados facilitados específicamente a sus empleados y empleadas. Estos sistemas podrán ser utilizados por estos en el desempeño efectivo de su puesto de trabajo, para los trámites y actuaciones que realicen por razón del mismo, o para relacionarse con las Administraciones públicas cuando estas lo admitan.
@@ -4904,24 +4621,20 @@ Se podrá disponer de sistemas de identificación de personal basados en reposit
 
 Los registros de personal de la Administración General del Estado podrán recoger los datos para la identificación electrónica de los empleados y empleadas públicos, así como su cesión a sistemas de identificación de personal basados en repositorios de identidades de empleados públicos.
 
-Elegir cuántas
-Hacer test Art. 24
-Art. 30
+### Artículo 30
 Identificación o firma electrónica de las personas interesadas mediante personal funcionario público habilitado
-Título II. Procedimiento administrativo por medios electrónicos · Artículos 13 a 45
-Capítulo II. De la identificación y autenticación de las Administraciones Públicas y las personas interesadas · Artículos 15 a 36
+#### Título II. Procedimiento administrativo por medios electrónicos · Artículos 13 a 45
+#### Capítulo II. De la identificación y autenticación de las Administraciones Públicas y las personas interesadas · Artículos 15 a 36
 De acuerdo con lo previsto en el segundo párrafo del artículo 12.2 de la Ley 39/2015 de 1 de octubre, si algún interesado no incluido en los apartados 2 y 3 del artículo 14 de la ley no dispusiera de los medios electrónicos necesarios para su identificación o firma electrónica en el procedimiento administrativo, estas podrán ser válidamente realizadas por personal funcionario público habilitado mediante el uso del sistema de firma electrónica del que esté dotado para ello. En este caso, será necesario que el interesado se identifique ante el funcionario o funcionaria y preste su consentimiento expreso para esta actuación, de lo que deberá quedar constancia por escrito para los casos de discrepancia o litigio.
 El funcionario habilitado entregará al interesado toda la documentación acreditativa del trámite realizado, así como una copia del documento de consentimiento expreso cumplimentado y firmado, cuyo formulario estará disponible en el Punto de Acceso General Electrónico de la respectiva Administración
 
 En el ámbito estatal la identificación y firma electrónica del interesado conforme al procedimiento descrito en el apartado anterior se realizará necesariamente por un funcionario público inscrito a tal efecto en el Registro de Funcionarios Habilitados de la Administración General del Estado.
 La identificación o firma electrónica en el procedimiento por personal funcionario público habilitado sólo será válida para los trámites y actuaciones que haya determinado con carácter previo cada ministerio, organismo público o entidad de derecho público vinculado o dependiente y en los términos que se especifiquen mediante orden conjunta de la persona titular del Ministerio de Política Territorial y Función Pública y de la persona titular del Ministerio de Asuntos Económicos y Transformación Digital. En el PAGe de la Administración General del Estado y en las sedes electrónicas asociadas de cada ministerio o en la sede electrónica o sede asociada del organismo público o entidad de derecho público en su ámbito de competencia, se mantendrá una relación pública, permanentemente actualizada, de dichos trámites y actuaciones.
 
-Elegir cuántas
-Hacer test Art. 30
-Art. 32
+### Artículo 32
 Acreditación en la actuación por medio de representante
-Título II. Procedimiento administrativo por medios electrónicos · Artículos 13 a 45
-Capítulo II. De la identificación y autenticación de las Administraciones Públicas y las personas interesadas · Artículos 15 a 36
+#### Título II. Procedimiento administrativo por medios electrónicos · Artículos 13 a 45
+#### Capítulo II. De la identificación y autenticación de las Administraciones Públicas y las personas interesadas · Artículos 15 a 36
 De acuerdo con lo previsto en el artículo 5 de la Ley 39/2015, de 1 de octubre, las personas interesadas con capacidad de obrar podrán actuar ante las Administraciones Públicas por medio de representante, bien sea una persona física con capacidad de obrar bien sea una persona jurídica cuando así esté previsto en sus Estatutos.
 
 Los representantes de las personas interesadas obligadas a relacionarse electrónicamente con las Administraciones Públicas están obligados a relacionarse electrónicamente en el ejercicio de dicha representación, de acuerdo con el artículo 14.2 de la Ley 39/2015, de 1 de octubre.
@@ -4940,12 +4653,10 @@ En el caso de actuaciones en nombre de persona jurídica, la capacidad de repres
 
 Asimismo, de acuerdo con lo previsto en el artículo 5.7 de la Ley 39/2015, de 1 de octubre, las Administraciones Públicas podrán habilitar con carácter general o específico a personas físicas o jurídicas autorizadas para la realización de determinadas transacciones por medios electrónicos en representación de las personas interesadas. En la sede electrónica o sede electrónica asociada de cada una de las Administraciones Públicas se publicarán los trámites electrónicos que podrán realizarse con esta representación.
 
-Elegir cuántas
-Hacer test Art. 32
-Art. 37
+### Artículo 37
 Registro electrónico
-Título II. Procedimiento administrativo por medios electrónicos · Artículos 13 a 45
-Capítulo III. Registros, comunicaciones y notificaciones electrónicas · Artículos 37 a 45
+#### Título II. Procedimiento administrativo por medios electrónicos · Artículos 13 a 45
+#### Capítulo III. Registros, comunicaciones y notificaciones electrónicas · Artículos 37 a 45
 Las Administraciones Públicas dispondrán de registros electrónicos para la recepción y remisión de solicitudes, escritos y comunicaciones, que deberán ser plenamente interoperables de manera que se garantice su compatibilidad informática e interconexión en los términos previstos en el artículo 16 de la Ley 39/2015, de 1 de octubre y en el artículo 60 de este Reglamento.
 
 Cada Administración dispondrá de un Registro Electrónico General en el que hará el asiento de todo documento que sea presentado o que se reciba en cualquier órgano administrativo, organismo público o entidad de derecho público vinculado o dependiente. Los organismos públicos y entidades de derecho público vinculados o dependientes de cada Administración podrán disponer de su propio registro electrónico plenamente interoperable e interconectado con el Registro Electrónico General de la Administración a la que estén vinculados o de la que dependan.
@@ -4957,12 +4668,10 @@ a) Documentos electrónicos normalizados correspondientes a los servicios, proce
 b) Cualquier solicitud, escrito o comunicación distinta de los mencionados en el párrafo anterior dirigido a cualquier Administración Pública.
 
 De acuerdo con el artículo 16.8 de la Ley 39/2015, de 1 de octubre, no se tendrán por presentados en el registro aquellos documentos e información cuyo régimen especial establezca otra forma de presentación. En estos supuestos, el órgano administrativo competente para la tramitación del procedimiento comunicará esta circunstancia al interesado e informará de los requisitos exigidos por la legislación específica aplicable
-Elegir cuántas
-Hacer test Art. 37
-Art. 38
+### Artículo 38
 Registro Electrónico General de la Administración General del Estado
-Título II. Procedimiento administrativo por medios electrónicos · Artículos 13 a 45
-Capítulo III. Registros, comunicaciones y notificaciones electrónicas · Artículos 37 a 45
+#### Título II. Procedimiento administrativo por medios electrónicos · Artículos 13 a 45
+#### Capítulo III. Registros, comunicaciones y notificaciones electrónicas · Artículos 37 a 45
 El Registro Electrónico General de la Administración General del Estado será gestionado por el Ministerio de Política Territorial y Función Pública en colaboración con el Ministerio de Asuntos Económicos y Transformación Digital y se configura como el conjunto agregado de:
 a) Los asientos practicados a través de las aplicaciones de que dispongan las unidades que realicen anotaciones en registro.
 
@@ -4971,12 +4680,10 @@ b) Las anotaciones que se realicen en cualquier aplicación que proporcione sopo
 c) Las anotaciones que se practiquen por medio del servicio electrónico para la presentación de solicitudes, escritos y comunicaciones que no dispongan de modelos normalizados de presentación, independientemente de las Administraciones Públicas u organismos públicos o entidades de derecho público vinculados o dependientes a las que vayan dirigidos. Dicho servicio electrónico será accesible desde la sede electrónica del PAGe de la Administración General del Estado.
 
 Las anotaciones en el Registro General de la Administración General del Estado tendrán plena eficacia y validez para todas las Administraciones Públicas.
-Elegir cuántas
-Hacer test Art. 38
-Art. 39
+### Artículo 39
 Presentación y tratamiento de documentos en registro
-Título II. Procedimiento administrativo por medios electrónicos · Artículos 13 a 45
-Capítulo III. Registros, comunicaciones y notificaciones electrónicas · Artículos 37 a 45
+#### Título II. Procedimiento administrativo por medios electrónicos · Artículos 13 a 45
+#### Capítulo III. Registros, comunicaciones y notificaciones electrónicas · Artículos 37 a 45
 Las Administraciones Públicas podrán determinar los formatos y estándares a los que deberán ajustarse los documentos presentados por las personas interesadas en el registro siempre que cumplan con lo previsto en el Esquema Nacional de Interoperabilidad y normativa correspondiente.
 
 En el caso de que se detecte código malicioso susceptible de afectar a la integridad o seguridad del sistema en documentos que ya hayan sido registrados, se requerirá su subsanación al interesado que los haya aportado de acuerdo con lo previsto en el artículo 14.3 de este Reglamento.
@@ -4991,12 +4698,10 @@ Los documentos presentados en las oficinas de asistencia en materia de registro 
 
 El archivo de los documentos intercambiados por registro corresponderá al órgano competente para la tramitación del procedimiento, de acuerdo al plazo que determine su normativa.
 
-Elegir cuántas
-Hacer test Art. 39
-Art. 40
+### Artículo 40
 Oficinas de asistencia en materia de registros en el ámbito de la Administración General del Estado
-Título II. Procedimiento administrativo por medios electrónicos · Artículos 13 a 45
-Capítulo III. Registros, comunicaciones y notificaciones electrónicas · Artículos 37 a 45
+#### Título II. Procedimiento administrativo por medios electrónicos · Artículos 13 a 45
+#### Capítulo III. Registros, comunicaciones y notificaciones electrónicas · Artículos 37 a 45
 Las Oficinas de asistencia en materia de registros tienen naturaleza de órgano administrativo de acuerdo con lo dispuesto en el artículo 5 de la Ley 40/2015, de 1 de octubre.
 La creación de nuevas Oficinas, así como la modificación o supresión de las existentes se realizará conforme a lo previsto en el artículo 59.2 de la Ley 40/2015, de 1 de octubre.
 
@@ -5024,12 +4729,10 @@ i) La iniciación de la tramitación del apoderamiento presencial apud acta en l
 
 j) Cualesquiera otras funciones que se les atribuyan legal o reglamentariamente.
 
-Elegir cuántas
-Hacer test Art. 40
-Art. 41
+### Artículo 41
 Comunicaciones administrativas a las personas interesadas por medios electrónicos
-Título II. Procedimiento administrativo por medios electrónicos · Artículos 13 a 45
-Capítulo III. Registros, comunicaciones y notificaciones electrónicas · Artículos 37 a 45
+#### Título II. Procedimiento administrativo por medios electrónicos · Artículos 13 a 45
+#### Capítulo III. Registros, comunicaciones y notificaciones electrónicas · Artículos 37 a 45
 Cuando de acuerdo con lo previsto en el artículo 14 de la Ley 39/2015, de 1 de octubre, la relación de las personas interesadas con las Administraciones Públicas deba realizarse por medios electrónicos, serán objeto de comunicación al interesado por medios electrónicos, al menos:
 
 a) La fecha y, en su caso, hora efectiva de inicio del cómputo de plazos que haya de cumplir la Administración tras la presentación del documento o documentos en el registro electrónico, de acuerdo con lo previsto en el artículo 31.2.c) de la Ley 39/2015, de 1 de octubre.
@@ -5046,12 +4749,10 @@ f) La solicitud de previo pronunciamiento de un órgano jurisdiccional, cuando e
 
 g) La realización del requerimiento de anulación o revisión de actos entre administraciones previsto en el artículo 22.2.a) de la Ley 39/2015, de 1 de octubre, así como su cumplimiento o, en su caso, la resolución del correspondiente recurso contencioso-administrativo.
 
-Elegir cuántas
-Hacer test Art. 41
-Art. 42
+### Artículo 42
 Práctica de las notificaciones a través de medios electrónicos
-Título II. Procedimiento administrativo por medios electrónicos · Artículos 13 a 45
-Capítulo III. Registros, comunicaciones y notificaciones electrónicas · Artículos 37 a 45
+#### Título II. Procedimiento administrativo por medios electrónicos · Artículos 13 a 45
+#### Capítulo III. Registros, comunicaciones y notificaciones electrónicas · Artículos 37 a 45
 De acuerdo con lo previsto en el artículo 43.1 de la Ley 39/2015, de 1 de octubre, las notificaciones por medios electrónicos se practicarán mediante comparecencia en la sede electrónica o sede electrónica asociada de la Administración, organismo público o entidad de derecho público vinculado o dependiente actuante, a través de la Dirección Electrónica Habilitada única o mediante ambos sistemas, según disponga cada Administración, organismo público o entidad de derecho público vinculado o dependiente, debiendo quedar constancia de la fecha y hora del acceso al contenido de la misma, o del rechazo de la notificación.
 En caso de que la Administración, organismo o entidad actuante lleve a cabo la puesta a disposición de las notificaciones por ambos sistemas, para el cómputo de plazos y el resto de efectos jurídicos se tomará la fecha y hora de acceso al contenido o el rechazo de la notificación por el interesado o su representante en el sistema en el que haya ocurrido en primer lugar. A tal efecto se habrá de disponer de los medios electrónicos necesarios para sincronizar de forma automatizada en uno y otro sistema la información sobre el estado de la notificación con objeto de garantizar la eficacia y seguridad jurídica en la tramitación del procedimiento.
 
@@ -5067,12 +4768,10 @@ El órgano responsable de la tramitación procederá, en su caso, en procedimien
 La persona o entidad que suceda al interesado en un procedimiento del que conozca su existencia debe comunicar, conforme a lo expuesto en los párrafos anteriores, la sucesión a la Administración Pública a la que corresponda la tramitación de aquel, en el plazo de 15 días hábiles, desde el día siguiente al de la efectividad de la sucesión o desde la inscripción de la defunción en el Registro Civil, en el caso de fallecimiento de persona física. Si la persona o entidad sucesora efectúa la comunicación después de dicho plazo, los defectos en la práctica de notificaciones que se deriven de este incumplimiento, que hubieran acaecido con anterioridad a dicha comunicación, le serán imputables al interesado; dándose por cumplida por la Administración, a todos los efectos, la obligación de puesta a disposición de la notificación electrónica en la sede electrónica o sede electrónica asociada, a través de la Dirección Electrónica Habilitada única o ambas, según proceda, a la persona jurídica o persona física cuya sucesión el interesado no ha hecho valer.
 
 Toda notificación cuyo emisor pertenezca al ámbito estatal a que se refiere el artículo 1.2 de este Reglamento se pondrá a disposición del interesado a través de la Dirección Electrónica Habilitada única, incluyendo el supuesto previsto en el artículo 42.1 de la Ley 39/2015, de 1 de octubre. Asimismo, los emisores de ámbito estatal podrán notificar en su sede electrónica o sede electrónica asociada de forma complementaria a la puesta a disposición en la Dirección Electrónica Habilitada única.
-Elegir cuántas
-Hacer test Art. 42
-Art. 43
+### Artículo 43
 Aviso de puesta a disposición de la notificación
-Título II. Procedimiento administrativo por medios electrónicos · Artículos 13 a 45
-Capítulo III. Registros, comunicaciones y notificaciones electrónicas · Artículos 37 a 45
+#### Título II. Procedimiento administrativo por medios electrónicos · Artículos 13 a 45
+#### Capítulo III. Registros, comunicaciones y notificaciones electrónicas · Artículos 37 a 45
 De acuerdo con lo previsto en el artículo 41.6 de la Ley 39/2015, de 1 de octubre, con independencia de que la notificación se realice en papel o por medios electrónicos, las Administraciones Públicas, organismos públicos o entidades de derecho público vinculados o dependientes enviarán al interesado o, en su caso, a su representante, aviso informándole de la puesta a disposición de la notificación bien en la Dirección Electrónica Habilitada única, bien en la sede electrónica o sede electrónica asociada de la Administración, u Organismo o Entidad o, en su caso, en ambas.
 La falta de práctica de este aviso, de carácter meramente informativo, no impedirá que la notificación sea considerada plenamente válida.
 
@@ -5086,12 +4785,10 @@ Cuando el interesado sea un sujeto obligado a relacionarse por medios electróni
 
 Las Administraciones podrán crear bases de datos de contacto electrónico para la práctica de los avisos de puesta a disposición de notificaciones en su respectivo ámbito.
 
-Elegir cuántas
-Hacer test Art. 43
-Art. 44
+### Artículo 44
 Notificación a través de la Dirección Electrónica Habilitada única
-Título II. Procedimiento administrativo por medios electrónicos · Artículos 13 a 45
-Capítulo III. Registros, comunicaciones y notificaciones electrónicas · Artículos 37 a 45
+#### Título II. Procedimiento administrativo por medios electrónicos · Artículos 13 a 45
+#### Capítulo III. Registros, comunicaciones y notificaciones electrónicas · Artículos 37 a 45
 La Dirección Electrónica Habilitada única es el sistema de información para la notificación electrónica cuya gestión corresponde al Ministerio de Asuntos Económicos y Transformación Digital en colaboración con el Ministerio de Política Territorial y Función Pública.
 
 De acuerdo con lo previsto en el artículo 7.4, la Dirección Electrónica Habilitada única se aloja en la sede electrónica del PAGe de la Administración General del Estado.
@@ -5110,12 +4807,10 @@ Para dar por efectuado el trámite de notificación a efectos jurídicos, en la 
 
 El estado del trámite de notificación en la Dirección Electrónica Habilitada única se sincronizará automáticamente con la sede electrónica o sede electrónica asociada en la que, en su caso, la notificación también se hubiera puesto a disposición del interesado.
 
-Elegir cuántas
-Hacer test Art. 44
-Art. 45
+### Artículo 45
 Notificación electrónica en sede electrónica o sede electrónica asociada
-Título II. Procedimiento administrativo por medios electrónicos · Artículos 13 a 45
-Capítulo III. Registros, comunicaciones y notificaciones electrónicas · Artículos 37 a 45
+#### Título II. Procedimiento administrativo por medios electrónicos · Artículos 13 a 45
+#### Capítulo III. Registros, comunicaciones y notificaciones electrónicas · Artículos 37 a 45
 Con carácter previo al acceso al contenido de la notificación puesta a disposición del interesado en la sede electrónica o sede electrónica asociada del emisor de la misma, este será informado de que de acuerdo con lo previsto en los artículos 41 y 43 de la Ley 39/2015, de 1 de octubre, la comparecencia y acceso al contenido, el rechazo expreso de la notificación o bien la presunción de rechazo por haber transcurrido el plazo de diez días naturales desde la puesta a disposición de la notificación sin acceder al contenido de la misma dará por efectuado el trámite de notificación y se continuará el procedimiento.
 
 Para dar por efectuado el trámite de notificación a efectos jurídicos, en la sede electrónica o sede electrónica asociada deberá quedar constancia, con indicación de fecha y hora, del momento del acceso al contenido de la notificación, del rechazo expreso de la misma o del vencimiento del plazo previsto en el artículo 43.2 de la Ley 39/2015, de 1 de octubre.
@@ -5123,32 +4818,26 @@ Para dar por efectuado el trámite de notificación a efectos jurídicos, en la 
 El estado del trámite de notificación en la sede electrónica o sede electrónica asociada se sincronizará automáticamente con la Dirección Electrónica Habilitada única si la notificación también se hubiera puesto a disposición del interesado en aquella.
 
 De conformidad con el artículo 43.3 de la Ley 39/2015, de 1 de octubre, se entenderá cumplida la obligación de notificar en plazo por parte de la Administración, a que se refiere el artículo 40.4 de dicha ley, con la puesta a disposición de la notificación en la sede o en la dirección electrónica habilitada única.
-Elegir cuántas
-Hacer test Art. 45
-Art. 46
+### Artículo 46
 Documento administrativo electrónico
-Título III. Expediente administrativo electrónico · Artículos 46 a 55
-Capítulo I. Documento administrativo electrónico y copias · Artículos 46 a 53
+#### Título III. Expediente administrativo electrónico · Artículos 46 a 55
+#### Capítulo I. Documento administrativo electrónico y copias · Artículos 46 a 53
 Se entiende por documento administrativo electrónico la información de cualquier naturaleza en forma electrónica, archivada en un soporte electrónico, según un formato determinado y susceptible de identificación y tratamiento diferenciado admitido en el Esquema Nacional de Interoperabilidad y normativa correspondiente, y que haya sido generada, recibida o incorporada por las Administraciones Públicas en el ejercicio de sus funciones sujetas a Derecho administrativo.
 
 Cuando en el marco de un procedimiento administrativo tramitado por medios electrónicos el órgano actuante esté obligado a facilitar al interesado un ejemplar de un documento administrativo electrónico, dicho documento se podrá sustituir por la entrega de los datos necesarios para su acceso por medios electrónicos adecuados.
 
-Elegir cuántas
-Hacer test Art. 46
-Art. 47
+### Artículo 47
 Requisitos de validez y eficacia de las copias auténticas de documentos
-Título III. Expediente administrativo electrónico · Artículos 46 a 55
-Capítulo I. Documento administrativo electrónico y copias · Artículos 46 a 53
+#### Título III. Expediente administrativo electrónico · Artículos 46 a 55
+#### Capítulo I. Documento administrativo electrónico y copias · Artículos 46 a 53
 De acuerdo con lo previsto en el artículo 27.2 de la Ley 39/2015, de 1 de octubre, tendrá la consideración de copia auténtica de un documento público administrativo o privado original o de otra copia auténtica, la realizada, cualquiera que sea su soporte, por los órganos competentes de las Administraciones Públicas en las que quede garantizada la identidad del órgano que ha realizado la copia y su contenido.
 
 Las copias auténticas se expedirán siempre a partir de un original o de otra copia auténtica y tendrán la misma validez y eficacia que los documentos originales.
 
-Elegir cuántas
-Hacer test Art. 47
-Art. 48
+### Artículo 48
 Órganos competentes para la emisión de copias auténticas de documentos en el ámbito estatal
-Título III. Expediente administrativo electrónico · Artículos 46 a 55
-Capítulo I. Documento administrativo electrónico y copias · Artículos 46 a 53
+#### Título III. Expediente administrativo electrónico · Artículos 46 a 55
+#### Capítulo I. Documento administrativo electrónico y copias · Artículos 46 a 53
 En el ámbito estatal, serán competentes para la expedición de copias auténticas de documentos públicos administrativos o documentos privados, que sean documentos originales o copias auténticas de documento original los siguientes órganos:
 a) Los órganos a los que corresponda la emisión de los documentos originales.
 
@@ -5162,20 +4851,16 @@ La expedición de copias auténticas de documentos públicos administrativos o d
 
 Los titulares de los órganos que se relacionan en los párrafos a), b) c) y d) del apartado 1 de este artículo designarán a los funcionarios y funcionarias habilitados para la emisión de las copias electrónicas auténticas, que se llevará a cabo mediante el correspondiente proceso de digitalización.
 
-Elegir cuántas
-Hacer test Art. 48
-Art. 49
+### Artículo 49
 Emisión de copias de documentos aportados en papel por el interesado
-Título III. Expediente administrativo electrónico · Artículos 46 a 55
-Capítulo I. Documento administrativo electrónico y copias · Artículos 46 a 53
+#### Título III. Expediente administrativo electrónico · Artículos 46 a 55
+#### Capítulo I. Documento administrativo electrónico y copias · Artículos 46 a 53
 Cuando el interesado presente en papel una copia de un documento público administrativo o de un documento privado para incorporarlo a un expediente administrativo, el proceso de digitalización por la Administración Pública generará una copia electrónica que tendrá el mismo valor que la copia presentada en papel.
 
-Elegir cuántas
-Hacer test Art. 49
-Art. 50
+### Artículo 50
 Referencia temporal de los documentos administrativos electrónicos
-Título III. Expediente administrativo electrónico · Artículos 46 a 55
-Capítulo I. Documento administrativo electrónico y copias · Artículos 46 a 53
+#### Título III. Expediente administrativo electrónico · Artículos 46 a 55
+#### Capítulo I. Documento administrativo electrónico y copias · Artículos 46 a 53
 Todos los documentos administrativos electrónicos deberán llevar asociadas una de las siguientes modalidades de referencia temporal, de acuerdo con lo que determinen las normas reguladoras de los respectivos procedimientos:
 a) Marca de tiempo, entendiendo por tal la asignación por medios electrónicos de la fecha y, en su caso, la hora a un documento electrónico.
 
@@ -5185,34 +4870,28 @@ La marca de tiempo será utilizada en todos aquellos casos en los que las normas
 La información relativa a las marcas y sellos electrónicos cualificados de tiempo se asociará a los documentos electrónicos en la forma que determine el Esquema Nacional de Interoperabilidad y normativa correspondiente.
 
 La relación de prestadores cualificados de servicios de confianza que prestan servicios de sellado de tiempo en el sector público deberá estar incluida en la «Lista de confianza de prestadores cualificados de servicios de confianza».
-Elegir cuántas
-Hacer test Art. 50
-Art. 51
+### Artículo 51
 Configuración del expediente administrativo electrónico
-Título III. Expediente administrativo electrónico · Artículos 46 a 55
-Capítulo I. Documento administrativo electrónico y copias · Artículos 46 a 53
+#### Título III. Expediente administrativo electrónico · Artículos 46 a 55
+#### Capítulo I. Documento administrativo electrónico y copias · Artículos 46 a 53
 El foliado de los expedientes administrativos electrónicos se llevará a cabo mediante un índice electrónico autenticado que garantizará la integridad del expediente y permitirá su recuperación siempre que sea preciso.
 
 Un mismo documento electrónico podrá formar parte de distintos expedientes administrativos.
 
 El índice electrónico autenticado será firmado por el titular del órgano que conforme el expediente para su tramitación o bien podrá ser sellado electrónicamente en el caso de expedientes electrónicos que se formen de manera automática, a través de un sistema que garantice su integridad.
 
-Elegir cuántas
-Hacer test Art. 51
-Art. 52
+### Artículo 52
 Ejercicio del derecho de acceso al expediente electrónico y obtención de copias de los documentos electrónicos
-Título III. Expediente administrativo electrónico · Artículos 46 a 55
-Capítulo I. Documento administrativo electrónico y copias · Artículos 46 a 53
+#### Título III. Expediente administrativo electrónico · Artículos 46 a 55
+#### Capítulo I. Documento administrativo electrónico y copias · Artículos 46 a 53
 De acuerdo con lo previsto en el artículo 53.1.a) de la Ley 39/2015, de 1 de octubre, el derecho de acceso de las personas interesadas que se relacionen electrónicamente con las Administraciones Públicas al expediente electrónico y, en su caso, a la obtención de copia total o parcial del mismo, se entenderá satisfecho mediante la puesta a disposición de dicho expediente en el Punto de Acceso General electrónico de la Administración competente o en la sede electrónica o sede electrónica asociada que corresponda.
 
 A tal efecto, la Administración destinataria de la solicitud remitirá al interesado o, en su caso a su representante, la dirección electrónica o localizador que dé acceso al expediente electrónico puesto a disposición, garantizando aquella el acceso durante el tiempo que determine la correspondiente política de gestión de documentos electrónicos siempre de acuerdo con el dictamen de valoración emitido por la autoridad calificadora correspondiente, y el cumplimiento de la normativa aplicable en materia de protección de datos de carácter personal y de transparencia y acceso a la información pública y de patrimonio documental, histórico y cultural.
 
-Elegir cuántas
-Hacer test Art. 52
-Art. 53
+### Artículo 53
 Tiempo de conservación y destrucción de documentos
-Título III. Expediente administrativo electrónico · Artículos 46 a 55
-Capítulo I. Documento administrativo electrónico y copias · Artículos 46 a 53
+#### Título III. Expediente administrativo electrónico · Artículos 46 a 55
+#### Capítulo I. Documento administrativo electrónico y copias · Artículos 46 a 53
 Los documentos presentados por el interesado en soporte papel que por cualquier circunstancia no le puedan ser devueltos en el momento de su presentación, una vez digitalizados serán conservados a su disposición durante seis meses para que pueda recogerlos, independientemente del procedimiento administrativo al que se incorporen o de la Administración Pública a que vayan dirigidos, salvo que reglamentariamente la Administración correspondiente establezca un plazo mayor.
 
 Los documentos presentados por el interesado en formato electrónico dentro de un dispositivo, que por cualquier circunstancia no le puedan ser devueltos en el momento de su presentación, una vez incorporados al expediente serán conservados a su disposición durante seis meses para que pueda recogerlos, independientemente del procedimiento administrativo al que se incorporen o de la Administración Pública a que vayan dirigidos, salvo que reglamentariamente la Administración correspondiente establezca un plazo mayor.
@@ -5223,12 +4902,10 @@ Cuando la generación de copias electrónicas auténticas se realice a partir de
 
 En el ámbito estatal, se estará a lo preceptuado en el Real Decreto 1164/2002, de 8 de noviembre, por el que se regula la conservación del patrimonio documental con valor histórico, el control de la eliminación de otros documentos de la Administración General del Estado y sus organismos públicos y entidades de derecho público y la conservación de documentos administrativos en soporte distinto al original.
 
-Elegir cuántas
-Hacer test Art. 53
-Art. 54
+### Artículo 54
 Conservación de documentos electrónicos
-Título III. Expediente administrativo electrónico · Artículos 46 a 55
-Capítulo II. Archivo electrónico de documentos · Artículos 54 a 55
+#### Título III. Expediente administrativo electrónico · Artículos 46 a 55
+#### Capítulo II. Archivo electrónico de documentos · Artículos 54 a 55
 De acuerdo con lo previsto en el artículo 46 de la Ley 40/2015, de 1 de octubre, las Administraciones Públicas, así como sus organismos públicos y entidades de derecho público vinculados o dependientes, deberán conservar en soporte electrónico todos los documentos que formen parte de un expediente administrativo y todos aquellos documentos con valor probatorio creados al margen de un procedimiento administrativo.
 La copia electrónica auténtica generada conforme a lo dispuesto en el artículo 27 de la Ley 39/2015, de 1 de octubre, tiene la consideración de patrimonio documental a efectos de aplicación de la Ley 16/1985, de 25 de junio, del Patrimonio Histórico Español o la normativa autonómica correspondiente, siendo el periodo de conservación de los documentos el establecido por las autoridades calificadoras que correspondan.
 
@@ -5244,71 +4921,51 @@ Para asegurar la conservación, acceso y consulta de los documentos electrónico
 Asimismo, se planificarán las actuaciones de preservación digital que garanticen la conservación a largo plazo de los documentos digitales y permitan de esta forma dar cumplimiento a lo establecido en el párrafo anterior
 
 En todo caso, bajo la supervisión de los responsables de la seguridad y de los responsables de la custodia y gestión del archivo electrónico y de los responsables de las unidades productoras de la documentación se establecerán los planes y se habilitarán los medios tecnológicos para la migración de los datos a otros formatos y soportes que permitan garantizar la autenticidad, integridad, disponibilidad, conservación y acceso al documento cuando el formato de los mismos deje de figurar entre los admitidos por el Esquema Nacional de Interoperabilidad y normativa correspondiente.
-Elegir cuántas
-Hacer test Art. 54
-Art. 55
+### Artículo 55
 Archivo electrónico único
-Título III. Expediente administrativo electrónico · Artículos 46 a 55
-Capítulo II. Archivo electrónico de documentos · Artículos 54 a 55
+#### Título III. Expediente administrativo electrónico · Artículos 46 a 55
+#### Capítulo II. Archivo electrónico de documentos · Artículos 54 a 55
 El archivo electrónico único de cada Administración es el conjunto de sistemas y servicios que sustenta la gestión, custodia y recuperación de los documentos y expedientes electrónicos así como de otras agrupaciones documentales o de información una vez finalizados los procedimientos administrativos o actuaciones correspondientes.
 
 En el archivo electrónico único de la Administración General del Estado serán accesibles todos los documentos y expedientes electrónicos del sector público estatal una vez finalizados los procedimientos y en los plazos determinados por la Comisión Superior Calificadora de Documentos Administrativos de acuerdo con lo que se desarrolle reglamentariamente.
 
 La gestión del archivo electrónico único garantizará la autenticidad, conservación, integridad, confidencialidad, disponibilidad y cadena de custodia de los expedientes y documentos almacenados, así como su acceso, en las condiciones exigidas por el Esquema Nacional de Interoperabilidad y el Esquema Nacional de Seguridad, por la normativa de transparencia, acceso a la información pública y buen gobierno, por la legislación de archivos y patrimonio histórico y cultural y por la normativa específica que sea de aplicación, de acuerdo con lo que se desarrolle reglamentariamente.
 
-Elegir cuántas
-Hacer test Art. 55
-Art. 56
+### Artículo 56
 Relaciones interadministrativas e interorgánicas por medios electrónicos
-Título IV. De las relaciones y colaboración entre las Administraciones Públicas para el funcionamiento del sector público por medios electrónicos · Artículos 56 a 65
-Capítulo I. Colaboración entre las Administraciones Públicas para la actuación administrativa por medios electrónicos · Artículos 56 a 63
+#### Título IV. De las relaciones y colaboración entre las Administraciones Públicas para el funcionamiento del sector público por medios electrónicos · Artículos 56 a 65
+#### Capítulo I. Colaboración entre las Administraciones Públicas para la actuación administrativa por medios electrónicos · Artículos 56 a 63
 De acuerdo con lo previsto en el artículo 3.2 de la Ley 40/2015, de 1 de octubre, las Administraciones Públicas, en el ejercicio de sus competencias, estarán obligadas a relacionarse a través de medios electrónicos entre sí y con sus órganos, organismos públicos y entidades vinculados o dependientes.
 
 Esta misma obligación será de aplicación a las entidades de derecho privado vinculadas o dependientes de las Administraciones públicas cuando actúen en el ejercicio de potestades administrativas.
 
-Elegir cuántas
-Hacer test Art. 56
-Art. 57
+### Artículo 57
 Comunicaciones en la Administración General del Estado
-Título IV. De las relaciones y colaboración entre las Administraciones Públicas para el funcionamiento del sector público por medios electrónicos · Artículos 56 a 65
-Capítulo I. Colaboración entre las Administraciones Públicas para la actuación administrativa por medios electrónicos · Artículos 56 a 63
+#### Título IV. De las relaciones y colaboración entre las Administraciones Públicas para el funcionamiento del sector público por medios electrónicos · Artículos 56 a 65
+#### Capítulo I. Colaboración entre las Administraciones Públicas para la actuación administrativa por medios electrónicos · Artículos 56 a 63
 Los órganos de la Administración General del Estado y los organismos públicos y entidades de derecho público vinculados o dependientes de esta deberán utilizar medios electrónicos para comunicarse entre sí.
 
 Las comunicaciones se efectuarán a través del Registro Electrónico General de la Administración General del Estado o registro del organismo público o entidad de derecho público de que se trate, o por cualquier otro medio electrónico que permita dejar constancia de su recepción.
 
 Esta misma obligación será de aplicación a las entidades de derecho privado vinculadas o dependientes de las Administraciones públicas cuando actúen en el ejercicio de potestades administrativas.
 
-Art. 60
+### Artículo 60
 Sistema de interconexión de Registros
-Título IV. De las relaciones y colaboración entre las Administraciones Públicas para el funcionamiento del sector público por medios electrónicos · Artículos 56 a 65
-Capítulo I. Colaboración entre las Administraciones Públicas para la actuación administrativa por medios electrónicos · Artículos 56 a 63
+#### Título IV. De las relaciones y colaboración entre las Administraciones Públicas para el funcionamiento del sector público por medios electrónicos · Artículos 56 a 65
+#### Capítulo I. Colaboración entre las Administraciones Públicas para la actuación administrativa por medios electrónicos · Artículos 56 a 63
 Las aplicaciones o sistemas de información para el tratamiento del Registro Electrónico General de cada Administración, así como del registro electrónico de cada organismo público o entidad de derecho público vinculado o dependiente, deberán ser interoperables.
 
 Las interconexiones entre Registros de las Administraciones Públicas deberán realizarse a través del Sistema de Interconexión de Registros (SIR) gestionado por el Ministerio de Asuntos Económicos y Transformación Digital en colaboración con el Ministerio de Política Territorial y Función Pública de acuerdo con lo previsto en el Esquema Nacional de Interoperabilidad y en la correspondiente Norma Técnica.
 
 En el ámbito de la Administración General del Estado y sus organismos públicos y entidades de derecho público vinculados o dependientes las aplicaciones o sistemas de información para el tratamiento del Registro Electrónico General de la Administración General del Estado, así como del registro electrónico de cada organismo público o entidad de derecho público vinculado o dependiente, deberán permitir la interoperabilidad con los sistemas de gestión de expedientes de las unidades de tramitación correspondientes.
 
-Elegir cuántas
-Hacer test Art. 60
+## Ley 39/2015
+## Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas (2015)
 
-Ley 39/2015
-Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas (2015)
-
-18 de 133 artículos (18 entran en este tema conforme a tu programa · 133 tiene la ley entera)
-3 artículos cayeron en examen
-¿Quieres verla completa? Lee la ley entera en Teoría →
-Escuchar
-
-Configurar
-🔊 Aprovecha el transporte, conducción, gimnasio, paseos, deporte y rutinas diarias para escuchar las leyes — todo suma
-
-AA
-Hacer test de Ley 39/2015 →
-🔧 Elegir qué artículos entran
-Art. 9
+### Artículo 9
 Sistemas de identificación de los interesados en el procedimiento
-Título I. De los interesados en el procedimiento · Artículos 3 a 12
-Capítulo II. Identificación y firma de los interesados en el procedimiento administrativo · Artículos 9 a 12
+#### Título I. De los interesados en el procedimiento · Artículos 3 a 12
+#### Capítulo II. Identificación y firma de los interesados en el procedimiento administrativo · Artículos 9 a 12
 Las Administraciones Públicas están obligadas a verificar la identidad de los interesados en el procedimiento administrativo, mediante la comprobación de su nombre y apellidos o denominación o razón social, según corresponda, que consten en el Documento Nacional de Identidad o documento identificativo equivalente.
 
 Los interesados podrán identificarse electrónicamente ante las Administraciones Públicas a través de los sistemas siguientes:
@@ -5325,12 +4982,10 @@ En relación con los sistemas de identificación previstos en la letra c) del ap
 Los datos a que se refiere el párrafo anterior no podrán ser objeto de transferencia a un tercer país u organización internacional, con excepción de los que hayan sido objeto de una decisión de adecuación de la Comisión Europea o cuando así lo exija el cumplimiento de las obligaciones internacionales asumidas por el Reino de España.
 
 En todo caso, la aceptación de alguno de estos sistemas por la Administración General del Estado servirá para acreditar frente a todas las Administraciones Públicas, salvo prueba en contrario, la identificación electrónica de los interesados en el procedimiento administrativo.
-Elegir cuántas
-Hacer test Art. 9
-Art. 10
+### Artículo 10
 Sistemas de firma admitidos por las Administraciones Públicas
-Título I. De los interesados en el procedimiento · Artículos 3 a 12
-Capítulo II. Identificación y firma de los interesados en el procedimiento administrativo · Artículos 9 a 12
+#### Título I. De los interesados en el procedimiento · Artículos 3 a 12
+#### Capítulo II. Identificación y firma de los interesados en el procedimiento administrativo · Artículos 9 a 12
 Los interesados podrán firmar a través de cualquier medio que permita acreditar la autenticidad de la expresión de su voluntad y consentimiento, así como la integridad e inalterabilidad del documento.
 
 En el caso de que los interesados optaran por relacionarse con las Administraciones Públicas a través de medios electrónicos, se considerarán válidos a efectos de firma:
@@ -5350,15 +5005,12 @@ Cuando así lo disponga expresamente la normativa reguladora aplicable, las Admi
 
 Cuando los interesados utilicen un sistema de firma de los previstos en este artículo, su identidad se entenderá ya acreditada mediante el propio acto de la firma.
 
-Elegir cuántas
-Hacer test Art. 10
-Art. 11
+### Artículo 11
 Uso de medios de identificación y firma en el procedimiento administrativo
 
-Cayó en examen
-· 1
-Título I. De los interesados en el procedimiento · Artículos 3 a 12
-Capítulo II. Identificación y firma de los interesados en el procedimiento administrativo · Artículos 9 a 12
+> **Examen:** relacionado con 1 preguntas oficiales.
+#### Título I. De los interesados en el procedimiento · Artículos 3 a 12
+#### Capítulo II. Identificación y firma de los interesados en el procedimiento administrativo · Artículos 9 a 12
 Con carácter general, para realizar cualquier actuación prevista en el procedimiento administrativo, será suficiente con que los interesados acrediten previamente su identidad a través de cualquiera de los medios de identificación previstos en esta Ley.
 
 Las Administraciones Públicas sólo requerirán a los interesados el uso obligatorio de firma para:
@@ -5373,12 +5025,10 @@ d) Desistir de acciones.
 
 e) Renunciar a derechos.
 
-Elegir cuántas
-Hacer test Art. 11
-Art. 12
+### Artículo 12
 Asistencia en el uso de medios electrónicos a los interesados
-Título I. De los interesados en el procedimiento · Artículos 3 a 12
-Capítulo II. Identificación y firma de los interesados en el procedimiento administrativo · Artículos 9 a 12
+#### Título I. De los interesados en el procedimiento · Artículos 3 a 12
+#### Capítulo II. Identificación y firma de los interesados en el procedimiento administrativo · Artículos 9 a 12
 Las Administraciones Públicas deberán garantizar que los interesados pueden relacionarse con la Administración a través de medios electrónicos, para lo que pondrán a su disposición los canales de acceso que sean necesarios así como los sistemas y aplicaciones que en cada caso se determinen.
 
 Las Administraciones Públicas asistirán en el uso de medios electrónicos a los interesados no incluidos en los apartados 2 y 3 del artículo 14 que así lo soliciten, especialmente en lo referente a la identificación y firma electrónica, presentación de solicitudes a través del registro electrónico general y obtención de copias auténticas.
@@ -5388,12 +5038,10 @@ Asimismo, si alguno de estos interesados no dispone de los medios electrónicos 
 La Administración General del Estado, las Comunidades Autónomas y las Entidades Locales mantendrán actualizado un registro, u otro sistema equivalente, donde constarán los funcionarios habilitados para la identificación o firma regulada en este artículo. Estos registros o sistemas deberán ser plenamente interoperables y estar interconectados con los de las restantes Administraciones Públicas, a los efectos de comprobar la validez de las citadas habilitaciones.
 En este registro o sistema equivalente, al menos, constarán los funcionarios que presten servicios en las oficinas de asistencia en materia de registros.
 
-Elegir cuántas
-Hacer test Art. 12
-Art. 13
+### Artículo 13
 Derechos de las personas en sus relaciones con las Administraciones Públicas
-Título II. De la actividad de las Administraciones Públicas · Artículos 13 a 33
-Capítulo I. Normas generales de actuación · Artículos 13 a 28
+#### Título II. De la actividad de las Administraciones Públicas · Artículos 13 a 33
+#### Capítulo I. Normas generales de actuación · Artículos 13 a 28
 Quienes de conformidad con el artículo 3, tienen capacidad de obrar ante las Administraciones Públicas, son titulares, en sus relaciones con ellas, de los siguientes derechos:
 
 a) A comunicarse con las Administraciones Públicas a través de un Punto de Acceso General electrónico de la Administración.
@@ -5416,12 +5064,10 @@ i) Cualesquiera otros que les reconozcan la Constitución y las leyes.
 
 Estos derechos se entienden sin perjuicio de los reconocidos en el artículo 53 referidos a los interesados en el procedimiento administrativo.
 
-Elegir cuántas
-Hacer test Art. 13
-Art. 14
+### Artículo 14
 Derecho y obligación de relacionarse electrónicamente con las Administraciones Públicas
-Título II. De la actividad de las Administraciones Públicas · Artículos 13 a 33
-Capítulo I. Normas generales de actuación · Artículos 13 a 28
+#### Título II. De la actividad de las Administraciones Públicas · Artículos 13 a 33
+#### Capítulo I. Normas generales de actuación · Artículos 13 a 28
 Las personas físicas podrán elegir en todo momento si se comunican con las Administraciones Públicas para el ejercicio de sus derechos y obligaciones a través de medios electrónicos o no, salvo que estén obligadas a relacionarse a través de medios electrónicos con las Administraciones Públicas. El medio elegido por la persona para comunicarse con las Administraciones Públicas podrá ser modificado por aquella en cualquier momento.
 
 En todo caso, estarán obligados a relacionarse a través de medios electrónicos con las Administraciones Públicas para la realización de cualquier trámite de un procedimiento administrativo, al menos, los siguientes sujetos:
@@ -5437,12 +5083,10 @@ d) Quienes representen a un interesado que esté obligado a relacionarse electr�
 e) Los empleados de las Administraciones Públicas para los trámites y actuaciones que realicen con ellas por razón de su condición de empleado público, en la forma en que se determine reglamentariamente por cada Administración.
 
 Reglamentariamente, las Administraciones podrán establecer la obligación de relacionarse con ellas a través de medios electrónicos para determinados procedimientos y para ciertos colectivos de personas físicas que por razón de su capacidad económica, técnica, dedicación profesional u otros motivos quede acreditado que tienen acceso y disponibilidad de los medios electrónicos necesarios.
-Elegir cuántas
-Hacer test Art. 14
-Art. 16
+### Artículo 16
 Registros
-Título II. De la actividad de las Administraciones Públicas · Artículos 13 a 33
-Capítulo I. Normas generales de actuación · Artículos 13 a 28
+#### Título II. De la actividad de las Administraciones Públicas · Artículos 13 a 33
+#### Capítulo I. Normas generales de actuación · Artículos 13 a 28
 Cada Administración dispondrá de un Registro Electrónico General, en el que se hará el correspondiente asiento de todo documento que sea presentado o que se reciba en cualquier órgano administrativo, Organismo público o Entidad vinculado o dependiente a éstos. También se podrán anotar en el mismo, la salida de los documentos oficiales dirigidos a otros órganos o particulares.
 Los Organismos públicos vinculados o dependientes de cada Administración podrán disponer de su propio registro electrónico plenamente interoperable e interconectado con el Registro Electrónico General de la Administración de la que depende.
 
@@ -5479,24 +5123,20 @@ Las Administraciones Públicas deberán hacer pública y mantener actualizada un
 
 No se tendrán por presentados en el registro aquellos documentos e información cuyo régimen especial establezca otra forma de presentación.
 
-Elegir cuántas
-Hacer test Art. 16
-Art. 17
+### Artículo 17
 Archivo de documentos
-Título II. De la actividad de las Administraciones Públicas · Artículos 13 a 33
-Capítulo I. Normas generales de actuación · Artículos 13 a 28
+#### Título II. De la actividad de las Administraciones Públicas · Artículos 13 a 33
+#### Capítulo I. Normas generales de actuación · Artículos 13 a 28
 Cada Administración deberá mantener un archivo electrónico único de los documentos electrónicos que correspondan a procedimientos finalizados, en los términos establecidos en la normativa reguladora aplicable.
 
 Los documentos electrónicos deberán conservarse en un formato que permita garantizar la autenticidad, integridad y conservación del documento, así como su consulta con independencia del tiempo transcurrido desde su emisión. Se asegurará en todo caso la posibilidad de trasladar los datos a otros formatos y soportes que garanticen el acceso desde diferentes aplicaciones. La eliminación de dichos documentos deberá ser autorizada de acuerdo a lo dispuesto en la normativa aplicable.
 
 Los medios o soportes en que se almacenen documentos, deberán contar con medidas de seguridad, de acuerdo con lo previsto en el Esquema Nacional de Seguridad, que garanticen la integridad, autenticidad, confidencialidad, calidad, protección y conservación de los documentos almacenados. En particular, asegurarán la identificación de los usuarios y el control de accesos, así como el cumplimiento de las garantías previstas en la legislación de protección de datos.
 
-Elegir cuántas
-Hacer test Art. 17
-Art. 26
+### Artículo 26
 Emisión de documentos por las Administraciones Públicas
-Título II. De la actividad de las Administraciones Públicas · Artículos 13 a 33
-Capítulo I. Normas generales de actuación · Artículos 13 a 28
+#### Título II. De la actividad de las Administraciones Públicas · Artículos 13 a 33
+#### Capítulo I. Normas generales de actuación · Artículos 13 a 28
 Se entiende por documentos públicos administrativos los válidamente emitidos por los órganos de las Administraciones Públicas. Las Administraciones Públicas emitirán los documentos administrativos por escrito, a través de medios electrónicos, a menos que su naturaleza exija otra forma más adecuada de expresión y constancia.
 
 Para ser considerados válidos, los documentos electrónicos administrativos deberán:
@@ -5514,12 +5154,10 @@ e) Incorporar las firmas electrónicas que correspondan de acuerdo con lo previs
 Se considerarán válidos los documentos electrónicos, que cumpliendo estos requisitos, sean trasladados a un tercero a través de medios electrónicos.
 
 No requerirán de firma electrónica, los documentos electrónicos emitidos por las Administraciones Públicas que se publiquen con carácter meramente informativo, así como aquellos que no formen parte de un expediente administrativo. En todo caso, será necesario identificar el origen de estos documentos.
-Elegir cuántas
-Hacer test Art. 26
-Art. 27
+### Artículo 27
 Validez y eficacia de las copias realizadas por las Administraciones Públicas
-Título II. De la actividad de las Administraciones Públicas · Artículos 13 a 33
-Capítulo I. Normas generales de actuación · Artículos 13 a 28
+#### Título II. De la actividad de las Administraciones Públicas · Artículos 13 a 33
+#### Capítulo I. Normas generales de actuación · Artículos 13 a 28
 Cada Administración Pública determinará los órganos que tengan atribuidas las competencias de expedición de copias auténticas de los documentos públicos administrativos o privados.
 Las copias auténticas de documentos privados surten únicamente efectos administrativos. Las copias auténticas realizadas por una Administración Pública tendrán validez en las restantes Administraciones.
 
@@ -5550,12 +5188,10 @@ Cuando las Administraciones Públicas expidan copias auténticas electrónicas, 
 
 La expedición de copias auténticas de documentos públicos notariales, registrales y judiciales, así como de los diarios oficiales, se regirá por su legislación específica.
 
-Elegir cuántas
-Hacer test Art. 27
-Art. 28
+### Artículo 28
 Documentos aportados por los interesados al procedimiento administrativo
-Título II. De la actividad de las Administraciones Públicas · Artículos 13 a 33
-Capítulo I. Normas generales de actuación · Artículos 13 a 28
+#### Título II. De la actividad de las Administraciones Públicas · Artículos 13 a 33
+#### Capítulo I. Normas generales de actuación · Artículos 13 a 28
 Los interesados deberán aportar al procedimiento administrativo los datos y documentos exigidos por las Administraciones Públicas de acuerdo con lo dispuesto en la normativa aplicable. Asimismo, los interesados podrán aportar cualquier otro documento que estimen conveniente.
 
 Los interesados tienen derecho a no aportar documentos que ya se encuentren en poder de la Administración actuante o hayan sido elaborados por cualquier otra Administración. La administración actuante podrá consultar o recabar dichos documentos salvo que el interesado se opusiera a ello. No cabrá la oposición cuando la aportación del documento se exigiera en el marco del ejercicio de potestades sancionadoras o de inspección.
@@ -5575,15 +5211,12 @@ Las copias que aporten los interesados al procedimiento administrativo tendrán 
 
 Los interesados se responsabilizarán de la veracidad de los documentos que presenten.
 
-Elegir cuántas
-Hacer test Art. 28
-Art. 31
+### Artículo 31
 Cómputo de plazos en los registros
 
-Cayó en examen
-· 1
-Título II. De la actividad de las Administraciones Públicas · Artículos 13 a 33
-Capítulo II. Términos y plazos · Artículos 29 a 33
+> **Examen:** relacionado con 1 preguntas oficiales.
+#### Título II. De la actividad de las Administraciones Públicas · Artículos 13 a 33
+#### Capítulo II. Términos y plazos · Artículos 29 a 33
 Cada Administración Pública publicará los días y el horario en el que deban permanecer abiertas las oficinas que prestarán asistencia para la presentación electrónica de documentos, garantizando el derecho de los interesados a ser asistidos en el uso de medios electrónicos.
 
 El registro electrónico de cada Administración u Organismo se regirá a efectos de cómputo de los plazos, por la fecha y hora oficial de la sede electrónica de acceso, que deberá contar con las medidas de seguridad necesarias para garantizar su integridad y figurar de modo accesible y visible.
@@ -5599,12 +5232,10 @@ Los documentos se considerarán presentados por el orden de hora efectiva en el 
 c) El inicio del cómputo de los plazos que hayan de cumplir las Administraciones Públicas vendrá determinado por la fecha y hora de presentación en el registro electrónico de cada Administración u Organismo. En todo caso, la fecha y hora efectiva de inicio del cómputo de plazos deberá ser comunicada a quien presentó el documento.
 
 La sede electrónica del registro de cada Administración Pública u Organismo, determinará, atendiendo al ámbito territorial en el que ejerce sus competencias el titular de aquélla y al calendario previsto en el artículo 30.7, los días que se considerarán inhábiles a los efectos previstos en este artículo. Este será el único calendario de días inhábiles que se aplicará a efectos del cómputo de plazos en los registros electrónicos, sin que resulte de aplicación a los mismos lo dispuesto en el artículo 30.6.
-Elegir cuántas
-Hacer test Art. 31
-Art. 40
+### Artículo 40
 Notificación
-Título III. De los actos administrativos · Artículos 34 a 52
-Capítulo II. Eficacia de los actos · Artículos 37 a 46
+#### Título III. De los actos administrativos · Artículos 34 a 52
+#### Capítulo II. Eficacia de los actos · Artículos 37 a 46
 El órgano que dicte las resoluciones y actos administrativos los notificará a los interesados cuyos derechos e intereses sean afectados por aquéllos, en los términos previstos en los artículos siguientes.
 
 Toda notificación deberá ser cursada dentro del plazo de diez días a partir de la fecha en que el acto haya sido dictado, y deberá contener el texto íntegro de la resolución, con indicación de si pone fin o no a la vía administrativa, la expresión de los recursos que procedan, en su caso, en vía administrativa y judicial, el órgano ante el que hubieran de presentarse y el plazo para interponerlos, sin perjuicio de que los interesados puedan ejercitar, en su caso, cualquier otro que estimen procedente.
@@ -5615,12 +5246,10 @@ Sin perjuicio de lo establecido en el apartado anterior, y a los solos efectos d
 
 Las Administraciones Públicas podrán adoptar las medidas que consideren necesarias para la protección de los datos personales que consten en las resoluciones y actos administrativos, cuando éstos tengan por destinatarios a más de un interesado.
 
-Elegir cuántas
-Hacer test Art. 40
-Art. 41
+### Artículo 41
 Condiciones generales para la práctica de las notificaciones
-Título III. De los actos administrativos · Artículos 34 a 52
-Capítulo II. Eficacia de los actos · Artículos 37 a 46
+#### Título III. De los actos administrativos · Artículos 34 a 52
+#### Capítulo II. Eficacia de los actos · Artículos 37 a 46
 Las notificaciones se practicarán preferentemente por medios electrónicos y, en todo caso, cuando el interesado resulte obligado a recibirlas por esta vía.
 No obstante lo anterior, las Administraciones podrán practicar las notificaciones por medios no electrónicos en los siguientes supuestos:
 
@@ -5652,24 +5281,20 @@ Con independencia de que la notificación se realice en papel o por medios elect
 
 Cuando el interesado fuera notificado por distintos cauces, se tomará como fecha de notificación la de aquélla que se hubiera producido en primer lugar.
 
-Elegir cuántas
-Hacer test Art. 41
-Art. 42
+### Artículo 42
 Práctica de las notificaciones en papel
-Título III. De los actos administrativos · Artículos 34 a 52
-Capítulo II. Eficacia de los actos · Artículos 37 a 46
+#### Título III. De los actos administrativos · Artículos 34 a 52
+#### Capítulo II. Eficacia de los actos · Artículos 37 a 46
 Todas las notificaciones que se practiquen en papel deberán ser puestas a disposición del interesado en la sede electrónica de la Administración u Organismo actuante para que pueda acceder al contenido de las mismas de forma voluntaria.
 
 Cuando la notificación se practique en el domicilio del interesado, de no hallarse presente éste en el momento de entregarse la notificación, podrá hacerse cargo de la misma cualquier persona mayor de catorce años que se encuentre en el domicilio y haga constar su identidad. Si nadie se hiciera cargo de la notificación, se hará constar esta circunstancia en el expediente, junto con el día y la hora en que se intentó la notificación, intento que se repetirá por una sola vez y en una hora distinta dentro de los tres días siguientes. En caso de que el primer intento de notificación se haya realizado antes de las quince horas, el segundo intento deberá realizarse después de las quince horas y viceversa, dejando en todo caso al menos un margen de diferencia de tres horas entre ambos intentos de notificación. Si el segundo intento también resultara infructuoso, se procederá en la forma prevista en el artículo 44.
 
 Cuando el interesado accediera al contenido de la notificación en sede electrónica, se le ofrecerá la posibilidad de que el resto de notificaciones se puedan realizar a través de medios electrónicos.
 
-Elegir cuántas
-Hacer test Art. 42
-Art. 43
+### Artículo 43
 Práctica de las notificaciones a través de medios electrónicos
-Título III. De los actos administrativos · Artículos 34 a 52
-Capítulo II. Eficacia de los actos · Artículos 37 a 46
+#### Título III. De los actos administrativos · Artículos 34 a 52
+#### Capítulo II. Eficacia de los actos · Artículos 37 a 46
 Las notificaciones por medios electrónicos se practicarán mediante comparecencia en la sede electrónica de la Administración u Organismo actuante, a través de la dirección electrónica habilitada única o mediante ambos sistemas, según disponga cada Administración u Organismo.
 A los efectos previstos en este artículo, se entiende por comparecencia en la sede electrónica, el acceso por el interesado o su representante debidamente identificado al contenido de la notificación.
 
@@ -5680,27 +5305,22 @@ Se entenderá cumplida la obligación a la que se refiere el artículo 40.4 con 
 
 Los interesados podrán acceder a las notificaciones desde el Punto de Acceso General electrónico de la Administración, que funcionará como un portal de acceso.
 
-Elegir cuántas
-Hacer test Art. 43
-Art. 44
+### Artículo 44
 Notificación infructuosa
 
-Cayó en examen
-· 1
-Título III. De los actos administrativos · Artículos 34 a 52
-Capítulo II. Eficacia de los actos · Artículos 37 a 46
+> **Examen:** relacionado con 1 preguntas oficiales.
+#### Título III. De los actos administrativos · Artículos 34 a 52
+#### Capítulo II. Eficacia de los actos · Artículos 37 a 46
 Cuando los interesados en un procedimiento sean desconocidos, se ignore el lugar de la notificación o bien, intentada ésta, no se hubiese podido practicar, la notificación se hará por medio de un anuncio publicado en el «Boletín Oficial del Estado».
 
 Asimismo, previamente y con carácter facultativo, las Administraciones podrán publicar un anuncio en el boletín oficial de la Comunidad Autónoma o de la Provincia, en el tablón de edictos del Ayuntamiento del último domicilio del interesado o del Consulado o Sección Consular de la Embajada correspondiente.
 
 Las Administraciones Públicas podrán establecer otras formas de notificación complementarias a través de los restantes medios de difusión, que no excluirán la obligación de publicar el correspondiente anuncio en el «Boletín Oficial del Estado».
 
-Elegir cuántas
-Hacer test Art. 44
-Art. 70
+### Artículo 70
 Expediente Administrativo
-Título IV. De las disposiciones sobre el procedimiento administrativo común · Artículos 53 a 105
-Capítulo III. Ordenación del procedimiento · Artículos 70 a 74
+#### Título IV. De las disposiciones sobre el procedimiento administrativo común · Artículos 53 a 105
+#### Capítulo III. Ordenación del procedimiento · Artículos 70 a 74
 Se entiende por expediente administrativo el conjunto ordenado de documentos y actuaciones que sirven de antecedente y fundamento a la resolución administrativa, así como las diligencias encaminadas a ejecutarla.
 
 Los expedientes tendrán formato electrónico y se formarán mediante la agregación ordenada de cuantos documentos, pruebas, dictámenes, informes, acuerdos, notificaciones y demás diligencias deban integrarlos, así como un índice numerado de todos los documentos que contenga cuando se remita. Asimismo, deberá constar en el expediente copia electrónica certificada de la resolución adoptada.
@@ -5709,11 +5329,6 @@ Cuando en virtud de una norma sea preciso remitir el expediente electrónico, se
 
 No formará parte del expediente administrativo la información que tenga carácter auxiliar o de apoyo, como la contenida en aplicaciones, ficheros y bases de datos informáticas, notas, borradores, opiniones, resúmenes, comunicaciones e informes internos o entre órganos o entidades administrativas, así como los juicios de valor emitidos por las Administraciones Públicas, salvo que se trate de informes, preceptivos y facultativos, solicitados antes de la resolución administrativa que ponga fin al procedimiento.
 
-Elegir cuántas
-Hacer test Art. 70
 Art. da4
 Oficinas de asistencia en materia de registros
 Las Administraciones Públicas deberán mantener permanentemente actualizado en la correspondiente sede electrónica un directorio geográfico que permita al interesado identificar la oficina de asistencia en materia de registros más próxima a su domicilio.
-
-Elegir cuántas
-Hacer test Art. da4

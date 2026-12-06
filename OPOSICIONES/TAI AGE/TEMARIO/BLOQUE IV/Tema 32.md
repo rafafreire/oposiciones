@@ -1,32 +1,16 @@
-Tema 8: Internet: arquitectura, servicios y protocolos
-Internet: arquitectura de red. Origen, evolución y estado actual. Principales servicios. Protocolos HTTP, HTTPS y SSL/TLS.
+# Tema 32: Internet: arquitectura, servicios y protocolos
 
-1 ley
-4 artículos de tu programa
-4 artículos con preguntas de examen
-Actualizado a 1 de diciembre de 2026. Regístrate para recibir actualizaciones cuando la legislación cambie.
+> **Programa:** Internet: arquitectura de red. Origen, evolución y estado actual. Principales servicios. Protocolos HTTP, HTTPS y SSL/TLS.
 
+> **Actualizado:** 1 de diciembre de 2026
 
 Internet: Arquitectura y Protocolos
 Internet: Arquitectura y Protocolos
 
-4 de 5 artículos (4 entran en este tema conforme a tu programa · 5 tiene la ley entera)
-4 artículos cayeron en examen
-¿Quieres verla completa? Lee la ley entera en Teoría →
-Escuchar
-
-Configurar
-🔊 Aprovecha el transporte, conducción, gimnasio, paseos, deporte y rutinas diarias para escuchar las leyes — todo suma
-
-AA
-Hacer test de Internet: Arquitectura y Protocolos →
-🔧 Elegir qué artículos entran
-Art. 1
+### Artículo 1
 Arquitectura y evolución de Internet
 
-Cayó en examen
-· 1
-TAI Bloque 4 · Tema 408
+> **Examen:** relacionado con 1 preguntas oficiales.
 Arquitectura y evolución de Internet
 Internet es una red de redes de alcance mundial que interconecta equipos heterogéneos mediante la familia de protocolos TCP/IP. Su arquitectura es descentralizada y basada en la conmutación de paquetes: los datos se fragmentan, viajan de forma independiente por distintos caminos y se reensamblan en destino. Nació a finales de los años 60 con ARPANET (financiada por la agencia DARPA del Departamento de Defensa de EE. UU.), evolucionó con la adopción de TCP/IP como protocolo estándar en 1983, se abrió al ámbito académico con NSFNET y explotó a nivel global tras la creación de la World Wide Web por Tim Berners-Lee en el CERN (1989-1991). El estado actual se caracteriza por la coexistencia de IPv4 e IPv6, la banda ancha y móvil, la nube y el Internet de las Cosas.
 
@@ -98,14 +82,10 @@ Linux IP Masquerade HOWTO (The Linux Documentation Project): https://tldp.org/HO
 
 Microsoft Learn – comando getmac: https://learn.microsoft.com/en-us/windows-server/administration/windows-commands/getmac
 
-Elegir cuántas
-Hacer test Art. 1
-Art. 2
+### Artículo 2
 Servicios de Internet
 
-Cayó en examen
-· 1
-TAI Bloque 4 · Tema 408
+> **Examen:** relacionado con 1 preguntas oficiales.
 Servicios de Internet
 Internet se estructura sobre la arquitectura TCP/IP, cuyo modelo de cuatro capas (Acceso a red, Internet, Transporte y Aplicación) sostiene un conjunto de servicios que los usuarios consumen a diario. La inmensa mayoría de esos servicios (web, correo, transferencia de ficheros, resolución de nombres, sincronización horaria, gestión de red, etc.) residen en la capa de Aplicación: protocolos como Telnet, HTTP y FTP funcionan en la capa de Aplicación del modelo TCP/IP, apoyándose en la capa de Transporte (TCP/UDP) para el envío fiable o no fiable de datos.
 
@@ -134,8 +114,6 @@ DNS y sus registros de recursos
 El Sistema de Nombres de Dominio (DNS) traduce nombres a direcciones. Sus tipos de registro más relevantes:
 
 A — asocia un nombre de dominio a una dirección IPv4.
-
-AAAA — asocia un nombre de dominio a una dirección IPv6.
 
 MX (Mail eXchanger) — especifica y apunta a los servidores de correo electrónico de un dominio.
 
@@ -187,14 +165,10 @@ W3C — Web Content Accessibility Guidelines (WCAG) 2.1: https://www.w3.org/TR/W
 
 Microsoft Learn — Exchange ActiveSync: https://learn.microsoft.com/en-us/exchange/clients/exchange-activesync/exchange-activesync
 
-Elegir cuántas
-Hacer test Art. 2
-Art. 3
+### Artículo 3
 Protocolos HTTP y HTTPS
 
-Cayó en examen
-· 3
-TAI Bloque 4 · Tema 408
+> **Examen:** relacionado con 3 preguntas oficiales.
 Protocolos HTTP y HTTPS
 HTTP (HyperText Transfer Protocol) es el protocolo de nivel de aplicación sobre el que se sustenta la World Wide Web. Sigue un modelo cliente-servidor de tipo petición-respuesta (request-response): el cliente (típicamente un navegador) envía una solicitud y el servidor devuelve una respuesta con un código de estado y, normalmente, un cuerpo (el recurso solicitado). Es un protocolo sin estado (stateless), lo que se complementa con mecanismos como las cookies para mantener sesión. Por defecto, según la IANA, HTTP escucha en el puerto 80 y HTTPS en el puerto 443.
 
@@ -276,14 +250,10 @@ MDN Web Docs — HTTP response status codes: https://developer.mozilla.org/en-US
 
 MDN Web Docs — Set-Cookie / SameSite: https://developer.mozilla.org/en-US/docs/Web/HTTP/Reference/Headers/Set-Cookie
 
-Elegir cuántas
-Hacer test Art. 3
-Art. 4
+### Artículo 4
 SSL/TLS y certificados
 
-Cayó en examen
-· 1
-TAI Bloque 4 · Tema 408
+> **Examen:** relacionado con 1 preguntas oficiales.
 SSL/TLS y certificados
 SSL (Secure Sockets Layer) y TLS (Transport Layer Security) son los protocolos criptográficos que proporcionan comunicaciones seguras a través de una red (Internet). Su objetivo principal es cifrar la información enviada a través de Internet, ofreciendo autenticación y privacidad de la información entre extremos mediante el uso de criptografía. SSL fue desarrollado originalmente por Netscape; TLS es, en esencia, una versión actualizada y más segura de SSL (TLS 1.0 nació como "SSL 3.1"). Por eso la principal diferencia entre ambos es que TLS es más seguro que SSL. Hoy todas las versiones de SSL (2.0 y 3.0) están obsoletas y se emplea TLS, aunque coloquialmente se sigue hablando de "certificado SSL".
 
@@ -381,6 +351,3 @@ IETF — RFC 8551, S/MIME 4.0 Message Specification: https://datatracker.ietf.or
 NIST — FIPS 46-3 / SP 800-67, Data Encryption Standard (DES) y Triple DES (TDEA): https://csrc.nist.gov/pubs/sp/800/67/r2/final
 
 Wikipedia (referencia histórica cruzada con RFCs) — Transport Layer Security: https://en.wikipedia.org/wiki/Transport_Layer_Security
-
-Elegir cuántas
-Hacer test Art. 4

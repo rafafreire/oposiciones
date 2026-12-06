@@ -1,31 +1,16 @@
-Tema 7: Aplicaciones web. HTML, XML y lenguajes de script
-Aplicaciones web. Desarrollo web front-end y en servidor, multiplataforma y multidispositivo. Lenguajes: HTML, XML y sus derivaciones. Navegadores y lenguajes de programación web. Lenguajes de script.
+# Tema 22: Aplicaciones web. HTML, XML y lenguajes de script
 
-1 ley
-4 artículos
-3 artículos con preguntas de examen
-Actualizado a 1 de diciembre de 2026. Regístrate para recibir actualizaciones cuando la legislación cambie.
+> **Programa:** Aplicaciones web. Desarrollo web front-end y en servidor, multiplataforma y multidispositivo. Lenguajes: HTML, XML y sus derivaciones. Navegadores y lenguajes de programación web. Lenguajes de script.
 
+> **Actualizado:** 1 de diciembre de 2026
 
 Desarrollo Web
 Desarrollo Web
 
-4 artículos
-3 artículos cayeron en examen
-Escuchar
-
-Configurar
-🔊 Aprovecha el transporte, conducción, gimnasio, paseos, deporte y rutinas diarias para escuchar las leyes — todo suma
-
-AA
-Hacer test de Desarrollo Web →
-🔧 Elegir qué artículos entran
-Art. 1
+### Artículo 1
 HTML y CSS
 
-Cayó en examen
-· 1
-TAI Bloque 3 · Tema 307
+> **Examen:** relacionado con 1 preguntas oficiales.
 HTML y CSS: fundamentos del desarrollo web front-end
 HTML (HyperText Markup Language) es el lenguaje de marcado que estructura el contenido de las páginas web. No es un lenguaje de programación: es declarativo y estático; carece de estructuras de control, variables o lógica, por lo que NO es dinámico (el dinamismo lo aportan JavaScript o el servidor). CSS (Cascading Style Sheets) es el lenguaje que diseña la interfaz gráfica de usuario: separa la presentación del contenido, controlando color, tipografía, maquetación y diseño visual.
 
@@ -49,7 +34,6 @@ El elemento <abbr> representa una abreviatura o acrónimo. Comparte nivel semán
 Enlaces e imágenes
 El hiperenlace se crea con la etiqueta <a> y su atributo href. Envolviendo una imagen con un ancla se convierte la imagen en enlace:
 
-
 <a href="https://www.boe.es"><img src="foto.jpg" alt="Acceso al BOE"/></a>
 
 Esto muestra la imagen foto.jpg como hipervínculo a la página indicada. El atributo alt proporciona texto alternativo (accesibilidad).
@@ -62,7 +46,6 @@ Listas
 <ol> crea listas ordenadas (numeradas); <ul>, listas no ordenadas; ambas usan <li> para cada ítem.
 
 <dl> define una lista de descripción (términos <dt> y sus descripciones <dd>).
-
 
 <ol>
 
@@ -115,7 +98,6 @@ Preprocesadores CSS: Sass, Less y Stylus amplían CSS con variables, anidamiento
 Bootstrap
 Bootstrap es un framework de desarrollo web front-end cuya función es dar estilo y diseño a la página y facilitar la creación de aplicaciones web responsive de manera rápida y sencilla. Está construido con CSS y JavaScript. Se incluye enlazando su CSS por CDN, por ejemplo:
 
-
 <link rel='stylesheet' href='https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css'>
 
 Para la barra de navegación se emplea el elemento HTML <nav> con la clase .navbar.
@@ -150,25 +132,19 @@ W3C Web Accessibility Initiative (WAI): WCAG, ATAG — https://www.w3.org/WAI/st
 
 Bootstrap, documentación oficial — https://getbootstrap.com/
 
-Elegir cuántas
-Hacer test Art. 1
-Art. 2
+### Artículo 2
 XML y sus derivaciones
 
-Cayó en examen
-· 2
-TAI Bloque 3 · Tema 307
+> **Examen:** relacionado con 2 preguntas oficiales.
 XML y sus derivaciones
 XML son las siglas de Extensible Markup Language (Lenguaje de Marcado Extensible). Es un metalenguaje de marcado definido por el W3C cuyo propósito principal es almacenar y transferir datos de forma estructurada, legible tanto por humanos como por máquinas e independiente de plataforma. A diferencia de HTML, que describe la presentación, XML describe el contenido: el autor define sus propias etiquetas. Los documentos XML se guardan con la extensión .xml.
 
 Estructura de un documento XML
 Un documento XML suele comenzar por una declaración (prólogo) que indica versión y codificación:
 
-
 <?xml version="1.0" encoding="UTF-8" ?>
 
 La unidad básica es el elemento, delimitado por una etiqueta de apertura y otra de cierre. La sintaxis correcta para un elemento nombre con valor Juan es:
-
 
 <nombre>Juan</nombre>
 
@@ -188,7 +164,6 @@ Un documento puede además ser válido si se ajusta a una gramática. Existen do
 
 DTD (Document Type Definition). Define la estructura y las reglas de validación de un documento XML (qué elementos existen, su orden y su cardinalidad). Se puede invocar un DTD externo mediante una declaración DOCTYPE; una llamada correcta a un DTD externo es:
 
-
 <!DOCTYPE nombre SYSTEM "archivodtd.dtd">
 
 En un DTD, la cardinalidad de los hijos se indica con sufijos sobre el modelo de contenido. Por ejemplo, en <!ELEMENT libro (titulo, autor+, precio?, materia*)>:
@@ -201,7 +176,6 @@ Indicador	Significado	Ejemplo
 De esa definición se infiere que un libro tiene exactamente un título, al menos un autor, opcionalmente un precio y cero o más materias. Por tanto, es incorrecto afirmar que «todo libro deberá tener al menos una materia»: materia* admite también cero materias.
 
 XML Schema (XSD). Es más potente que el DTD (tipos de datos, namespaces). La ocurrencia múltiple de un elemento se declara con maxOccurs="unbounded". Por ejemplo, para que un pedido pueda tener varios artículos:
-
 
 <xs:element name="artículos">
 
@@ -240,7 +214,6 @@ Aunque no es una derivación de XML, JSON (JavaScript Object Notation) es el for
 
 Equivalencia XML ↔ JSON. Un mismo dato puede representarse en ambos. Por ejemplo, elementos repetidos en XML (<empleado> varias veces) se corresponden con un array JSON:
 
-
 {"empleados":{"empleado":[{"nombre":"Juan","apellido":"Español"},{"nombre":"Juana","apellido":"Española"}]}}
 
 A la inversa, un array JSON de objetos (p. ej. varios Hijos) se traduce a XML repitiendo el elemento contenedor, y los elementos de una lista de valores (actividades) se repiten como etiquetas hermanas dentro de él.
@@ -258,14 +231,10 @@ W3C — XML Schema Definition Language (XSD) 1.1 Part 1: Structures: https://www
 
 MDN Web Docs — JSON.parse(): https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/JSON/parse
 
-Elegir cuántas
-Hacer test Art. 2
-Art. 3
+### Artículo 3
 Front-end: JavaScript
 
-Cayó en examen
-· 1
-TAI Bloque 3 · Tema 307
+> **Examen:** relacionado con 1 preguntas oficiales.
 Front-end: JavaScript
 JavaScript es un lenguaje de programación ligero, interpretado o compilado justo-a-tiempo (just-in-time, JIT) con funciones de primera clase (first-class functions): las funciones pueden asignarse a variables, pasarse como argumentos y devolverse como resultado. Su objetivo principal en el desarrollo web es manipular el contenido de la página (el DOM) y gestionar eventos en el lado cliente. Es el lenguaje de script de las páginas web por excelencia: el código JavaScript del lado del cliente se descarga con la página y lo ejecuta el propio navegador (Chrome, Edge, Firefox…), sin instalar nada más, y por eso es el que permite la interacción dinámica en el front-end. Lenguajes como Python, Java o SQL se ejecutan en el servidor o en la base de datos, no de forma nativa en el navegador. Con él, por ejemplo, se puede mostrar una ventana emergente (pop-up) de confirmación en el navegador del usuario.
 
@@ -279,14 +248,12 @@ ECMAScript 2016 (ES7) fue una versión muy pequeña que añadió exactamente dos
 Clases y miembros estáticos (ES6)
 Una clase se declara con la palabra clave class seguida del nombre de la clase. Los métodos dentro de la clase se escriben de forma resumida, sin la palabra function. Con la palabra clave static antes del nombre se definen métodos y propiedades estáticas (pertenecientes a la clase, no a la instancia). No obstante, las propiedades estáticas en JavaScript ES6 tienen una limitación: se pueden definir, pero no de la misma manera que en otros lenguajes de programación más tradicionales.
 
-
 static area(r) { return Circulo.PI * r ** 2; }
 
 }
 
 Propiedades computadas vs getters
 Las propiedades computadas (introducidas en ES6/ES2015) son propiedades de objetos cuyos nombres se pueden determinar en tiempo de ejecución, calculados a partir de una variable. Su ventaja es precisamente crear propiedades con nombres calculados y definidos por una variable. Se diferencian de los getters: los getters computan el valor de una propiedad, mientras que las propiedades computadas determinan el nombre de la propiedad.
-
 
 const obj = { [clave]: 100 };  // propiedad computada: obj.stock
 
@@ -347,7 +314,6 @@ Angular: framework para crear aplicaciones web de una sola página (SPA).
 
 Bootstrap: conjunto de herramientas de interfaz potente y repleto de funciones, que aporta componentes de presentación, estilo y comportamiento para la parte dinámica del front-end HTML. Se apoya en JavaScript (por ejemplo, $('#myModal').modal() crea un modal) y usa un sistema de rejilla (grid) de 12 columnas con clases responsivas como col-md-6 para el tamaño medio (≥768px y <992px):
 
-
 <div class='row'>
 
 <div class='col-md-6'>Columna 1</div>
@@ -381,11 +347,8 @@ Babel (documentación oficial): https://babeljs.io/docs/
 
 Gulp.js (documentación oficial): https://gulpjs.com/
 
-Elegir cuántas
-Hacer test Art. 3
-Art. 4
+### Artículo 4
 Desarrollo en servidor y multiplataforma
-TAI Bloque 3 · Tema 307
 Desarrollo en servidor y multiplataforma
 El desarrollo web se estructura sobre la arquitectura cliente-servidor, un modelo de diseño de software en el que las tareas se reparten entre los proveedores de recursos o servicios, llamados servidores, y los demandantes, llamados clientes. Al cliente se le conoce también con el término front-end, mientras que al servidor se le denomina back-end. En una aplicación web, el lenguaje que se utiliza principalmente para el desarrollo de la parte del cliente es HTML, complementado con CSS y JavaScript; la lógica del servidor se resuelve con lenguajes como PHP, Java (JSP), Python o Ruby.
 
@@ -458,6 +421,3 @@ Atlassian — Bitbucket: https://www.atlassian.com/software/bitbucket
 Drupal.org — Licensing (GNU GPL): https://www.drupal.org/about/licensing
 
 Red Hat — JBoss Web Server: https://www.redhat.com/en/technologies/jboss-middleware/web-server
-
-Elegir cuántas
-Hacer test Art. 4

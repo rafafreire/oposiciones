@@ -1,31 +1,16 @@
-Tema 6: Comunicaciones. Medios y equipos
-Comunicaciones. Medios de transmisión. Modos de comunicación. Equipos terminales y equipos de interconexión y conmutación. Redes de comunicaciones. Redes de conmutación y redes de difusión. Comunicaciones móviles e inalámbricas.
+# Tema 30: Comunicaciones. Medios y equipos
 
-1 ley
-4 artículos
-3 artículos con preguntas de examen
-Actualizado a 1 de diciembre de 2026. Regístrate para recibir actualizaciones cuando la legislación cambie.
+> **Programa:** Comunicaciones. Medios de transmisión. Modos de comunicación. Equipos terminales y equipos de interconexión y conmutación. Redes de comunicaciones. Redes de conmutación y redes de difusión. Comunicaciones móviles e inalámbricas.
 
+> **Actualizado:** 1 de diciembre de 2026
 
 Comunicaciones y Medios de Transmisión
 Comunicaciones y Medios de Transmisión
 
-4 artículos
-3 artículos cayeron en examen
-Escuchar
-
-Configurar
-🔊 Aprovecha el transporte, conducción, gimnasio, paseos, deporte y rutinas diarias para escuchar las leyes — todo suma
-
-AA
-Hacer test de Comunicaciones y Medios de Transmisión →
-🔧 Elegir qué artículos entran
-Art. 1
+### Artículo 1
 Medios de transmisión
 
-Cayó en examen
-· 1
-TAI Bloque 4 · Tema 406
+> **Examen:** relacionado con 1 preguntas oficiales.
 Medios de transmisión
 En una red de comunicaciones, el medio de transmisión es el soporte físico o el espacio a través del cual viaja la señal (eléctrica, luminosa o electromagnética) entre el emisor y el receptor. Constituye el nivel físico (capa 1) del modelo de referencia y su elección condiciona la velocidad, el alcance, la fiabilidad y el coste de la red. Los medios se clasifican en guiados (la señal se confina en un conductor físico) y no guiados (la señal se propaga por el espacio libre).
 
@@ -112,11 +97,8 @@ ISO/IEC 11801 (fibra óptica OS2 monomodo, OM multimodo): https://www.iso.org/st
 
 Actelis Networks — EFM bonding de alta disponibilidad: https://actelis.com/technology-2/ethernet-networking/efm/
 
-Elegir cuántas
-Hacer test Art. 1
-Art. 2
+### Artículo 2
 Modos de comunicación y multiplexación
-TAI Bloque 4 · Tema 406
 Modos de comunicación y multiplexación
 El aprovechamiento eficiente del medio de transmisión exige compartir un mismo enlace físico entre varias comunicaciones. La multiplexación es precisamente ese conjunto de técnicas que permite la transmisión simultánea de múltiples señales a través de un único enlace (medio o canal), combinándolas en el origen (multiplexor, MUX) y separándolas en el destino (demultiplexor, DEMUX). Su finalidad es optimizar la utilización del medio de transmisión, aumentando el número de comunicaciones que caben en un mismo soporte (par de cobre, fibra, radio) sin necesidad de tender tantos enlaces como comunicaciones existan.
 
@@ -185,14 +167,10 @@ Multiplexación por división de frecuencia — Wikipedia: https://es.wikipedia.
 
 Multiplexación por división en el tiempo — Wikipedia: https://es.wikipedia.org/wiki/Multiplexaci%C3%B3n_por_divisi%C3%B3n_de_tiempo
 
-Elegir cuántas
-Hacer test Art. 2
-Art. 3
+### Artículo 3
 Equipos de interconexión y conmutación
 
-Cayó en examen
-· 1
-TAI Bloque 4 · Tema 406
+> **Examen:** relacionado con 1 preguntas oficiales.
 Equipos de interconexión y conmutación
 Las redes de comunicaciones se clasifican por su alcance geográfico en LAN (Local Area Network), CAN (Campus Area Network), MAN (Metropolitan Area Network) y WAN (Wide Area Network). La LAN permite la comunicación e intercambio de datos a nivel local y se usa principalmente en hogares privados y empresas. La CAN es mayor que una LAN pero menor que MAN/WAN; su propietario suele ser el arrendatario o propietario del campus (empresa, universidad, gobierno) y emplea tecnologías como FDDI y Gigabit Ethernet.
 
@@ -255,14 +233,10 @@ Metro Ethernet Forum (MEF): https://www.mef.net/
 
 ITU-T Recomendación H.323: https://www.itu.int/rec/T-REC-H.323
 
-Elegir cuántas
-Hacer test Art. 3
-Art. 4
+### Artículo 4
 Comunicaciones móviles e inalámbricas
 
-Cayó en examen
-· 3
-TAI Bloque 4 · Tema 406
+> **Examen:** relacionado con 3 preguntas oficiales.
 Comunicaciones móviles e inalámbricas
 Las comunicaciones inalámbricas transmiten información mediante ondas electromagnéticas (radiofrecuencia) sin soporte físico. Se apoyan en técnicas de espectro ensanchado (spread spectrum, también llamado espectro expandido, disperso o SS), una técnica de modulación empleada en telecomunicaciones para la transmisión de datos digitales y por radiofrecuencia, que reparte la señal sobre un ancho de banda mayor para ganar robustez frente al ruido y las interferencias.
 
@@ -336,6 +310,3 @@ Electronics Notes — «4G LTE Modulation: OFDM OFDMA SC-FDMA» (OFDMA descenden
 ITU (Unión Internacional de Telecomunicaciones): https://www.itu.int
 
 ETSI (GPRS/GSM): https://www.etsi.org
-
-Elegir cuántas
-Hacer test Art. 4

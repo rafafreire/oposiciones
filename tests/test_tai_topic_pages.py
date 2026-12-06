@@ -5,6 +5,7 @@ from pathlib import Path
 
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
+from clean_tai_topics import clean_topic_markdown
 from generate_topic_mp3 import topic_path
 
 
@@ -42,6 +43,30 @@ class TaiTopicPageTests(unittest.TestCase):
         self.assertEqual(topic_path(10, "tai-age"), self.temario / "BLOQUE II" / "Tema 10.md")
         self.assertEqual(topic_path(24, "tai-age"), self.temario / "BLOQUE III" / "Tema 24.md")
         self.assertEqual(topic_path(34, "tai-age"), self.temario / "BLOQUE IV" / "Tema 34.md")
+
+    def test_topic_cleanup_removes_interface_noise_and_preserves_study_text(self):
+        source = (self.temario / "BLOQUE I" / "Tema 01.md").read_text(encoding="utf-8-sig")
+        cleaned = clean_topic_markdown(source, 1)
+
+        self.assertIn("# Tema 1: La Constitución Española de 1978. La Corona", cleaned)
+        self.assertIn("> **Programa:** La Constitución Española de 1978. Derechos y deberes fundamentales.", cleaned)
+        self.assertIn("### Artículo 1", cleaned)
+        self.assertIn("La soberanía nacional reside en el pueblo español", cleaned)
+        self.assertNotIn("Elegir cuántas", cleaned)
+        self.assertNotIn("Hacer test Art.", cleaned)
+        self.assertNotIn("Regístrate para recibir actualizaciones", cleaned)
+        self.assertNotIn("Art. 0", cleaned)
+        self.assertEqual(clean_topic_markdown(cleaned, 1), cleaned)
+
+    def test_topic_cleanup_removes_repeated_navigation_labels_from_all_topics(self):
+        topics = sorted(self.temario.glob("BLOQUE */Tema *.md"))
+        topics += sorted(self.temario.glob("BLOQUE */TEMA *.md"))
+        self.assertEqual(len(topics), 34)
+
+        for path in topics:
+            number = int(re.search(r"\d+", path.stem).group())
+            cleaned = clean_topic_markdown(path.read_text(encoding="utf-8-sig"), number)
+            self.assertNotIn("TAI Bloque", cleaned, path.name)
 
 
 if __name__ == "__main__":

@@ -1,28 +1,14 @@
-Tema 9: Repositorios, control de versiones y metodologías
-Repositorios: estructura y actualización. Generación de código y documentación. Metodologías de desarrollo de aplicaciones: enfoques clásicos y ágiles. Modelos de integración continua: herramientas y aplicaciones. Pruebas. Programas para control de versiones. Plataformas de desarrollo colaborativo de software.
+# Tema 24: Repositorios, control de versiones y metodologías
 
-1 ley
-5 artículos
-3 artículos con preguntas de examen
-Temario de este tema actualizado el 8 de octubre de 2026. Regístrate para recibir actualizaciones cuando la legislación cambie.
+> **Programa:** Repositorios: estructura y actualización. Generación de código y documentación. Metodologías de desarrollo de aplicaciones: enfoques clásicos y ágiles. Modelos de integración continua: herramientas y aplicaciones. Pruebas. Programas para control de versiones. Plataformas de desarrollo colaborativo de software.
 
+> **Actualizado:** 8 de octubre de 2026
 
 Repositorios y Metodologías de Desarrollo
 Repositorios y Metodologías de Desarrollo
 
-5 artículos
-3 artículos cayeron en examen
-Escuchar
-
-Configurar
-🔊 Aprovecha el transporte, conducción, gimnasio, paseos, deporte y rutinas diarias para escuchar las leyes — todo suma
-
-AA
-Hacer test de Repositorios y Metodologías de Desarrollo →
-🔧 Elegir qué artículos entran
-Art. 1
+### Artículo 1
 Metodologías de desarrollo
-TAI Bloque 3 · Tema 309
 Metodologías de desarrollo de software
 Una metodología de desarrollo es un marco de trabajo estructurado que ordena las actividades de análisis, diseño, construcción, pruebas y mantenimiento de un sistema de información, definiendo roles, productos y técnicas. En el contexto de la Administración pública española conviven metodologías clásicas (predictivas, como Métrica v3), marcos ágiles (como Scrum) y marcos de gestión de servicios (como ITIL). No conviene confundirlas: describen fases distintas del ciclo de vida y persiguen objetivos diferentes.
 
@@ -117,14 +103,10 @@ La diferencia que más se confunde es la del nivel 2 y el nivel 3: en el 2 la ge
 
 Fuentes de CMMI
 CMMI Institute (ISACA) — CMMI Levels of Capability and Performance: https://cmmiinstitute.com/learning/appraisals/levels
-Elegir cuántas
-Hacer test Art. 1
-Art. 2
+### Artículo 2
 Control de versiones
 
-Cayó en examen
-· 1
-TAI Bloque 3 · Tema 309
+> **Examen:** relacionado con 1 preguntas oficiales.
 Control de versiones
 Un sistema de control de versiones (VCS, Version Control System) es una herramienta que registra los cambios realizados sobre uno o varios ficheros a lo largo del tiempo, de modo que pueda recuperarse cualquier estado anterior, compararse revisiones y coordinarse el trabajo de varios desarrolladores sobre la misma base de código. Son herramientas específicas de control de versiones de software: Git, Mercurial y Apache Subversion (SVN), a las que se suman los sistemas históricos CVS (Concurrent Versions System) y Microsoft Visual SourceSafe (VSS).
 
@@ -291,14 +273,10 @@ Auditoría física (PCA, physical configuration audit): verifica que el elemento
 
 Fuente de la gestión de la configuración
 IEEE Computer Society — SEVOCAB, vocabulario de ISO/IEC/IEEE 24765 (definiciones de configuration management, software configuration management, configuration item, baseline, version, version control, configuration identification, configuration control, configuration status accounting, configuration audit, functional configuration audit, physical configuration audit y configuration control board, con su norma de origen: IEEE 828-2012; ISO/IEC/IEEE 12207, 15288, 24765 y 26511; ISO/IEC TR 18018; ISO/IEC 16350; IEEE 1012): https://pascal.computer.org/sev_display/index.action
-Elegir cuántas
-Hacer test Art. 2
-Art. 3
+### Artículo 3
 Pruebas de software
 
-Cayó en examen
-· 3
-TAI Bloque 3 · Tema 309
+> **Examen:** relacionado con 3 preguntas oficiales.
 Pruebas de software
 Las pruebas constituyen el conjunto de actividades encaminadas a verificar y validar que un sistema de información cumple los requisitos especificados y funciona correctamente. En el contexto de la Administración española, la metodología de referencia es MÉTRICA Versión 3, que estructura las pruebas a lo largo del ciclo de vida (procesos de Construcción del Sistema de Información —CSI— e Implantación y Aceptación del Sistema —IAS—). Junto a ella conviven numerosas herramientas de software libre para automatizar los distintos niveles y tipos de prueba.
 
@@ -436,14 +414,10 @@ TDD produce como efecto una batería de pruebas automatizadas que acompaña al c
 
 Fuentes de TDD
 Martin Fowler — Test-Driven Development (bliki): https://martinfowler.com/bliki/TestDrivenDevelopment.html
-Elegir cuántas
-Hacer test Art. 3
-Art. 4
+### Artículo 4
 Integración continua y colaboración
 
-Cayó en examen
-· 1
-TAI Bloque 3 · Tema 309
+> **Examen:** relacionado con 1 preguntas oficiales.
 Integración continua y colaboración
 El desarrollo de software moderno se apoya en plataformas de desarrollo colaborativo, en sistemas de control de versiones y en un conjunto de herramientas que automatizan la construcción, la prueba y la entrega del código. Este bloque cubre los conceptos y productos que la práctica del desarrollo colaborativo y la integración continua (CI) utiliza a diario, distinguiendo con precisión qué es cada herramienta, porque la principal fuente de error es confundir categorías (control de versiones, plataforma de alojamiento, herramienta de construcción, servidor de CI/CD, análisis de código).
 
@@ -540,9 +514,7 @@ Sass (preprocesador CSS): https://sass-lang.com/documentation/
 
 OMG — Unified Modeling Language (UML) Specification: https://www.omg.org/spec/UML/
 
-Elegir cuántas
-Hacer test Art. 4
-Art. 5
+### Artículo 5
 Herramientas CASE y generación de código y documentación
 CASE son las siglas de Computer Aided Software Engineering, ingeniería del software asistida por ordenador. Una herramienta CASE es, según la norma ISO/IEC 14102:2008, un producto software que puede ayudar a los ingenieros de software proporcionando soporte automatizado a las actividades del ciclo de vida del software. La norma ISO/IEC 15940:2013 amplía la definición a los ingenieros de sistemas y a las actividades del ciclo de vida de los sistemas.
 
@@ -588,7 +560,7 @@ Generar código a partir de un diagrama de clases y, en sentido inverso, obtener
 Las dos últimas funciones, generación de código e ingeniería inversa, son las mismas que se atribuyen a las herramientas CASE: el módulo 0487 las sitúa dentro del entorno de desarrollo.
 
 Fuente del IDE
-Real Decreto 450/2010, de 16 de abril, por el que se establece el título de Técnico Superior en Desarrollo de Aplicaciones Multiplataforma. Anexo I, módulo profesional 0487 «Entornos de Desarrollo»: resultados de aprendizaje 2 a 5 y contenidos básicos «Instalación y uso de entornos de desarrollo». BOE-A-2010-8067: https://www.boe.es/buscar/act.php?id=BOE-A-2010-8067
+## Real Decreto 450/2010, de 16 de abril, por el que se establece el título de Técnico Superior en Desarrollo de Aplicaciones Multiplataforma. Anexo I, módulo profesional 0487 «Entornos de Desarrollo»: resultados de aprendizaje 2 a 5 y contenidos básicos «Instalación y uso de entornos de desarrollo». BOE-A-2010-8067: https://www.boe.es/buscar/act.php?id=BOE-A-2010-8067
 Generación de documentación
 La documentación forma parte del ciclo de vida: el Real Decreto 450/2010 incluye la documentación entre las fases del desarrollo de una aplicación (análisis, diseño, codificación, pruebas, documentación, explotación y mantenimiento, entre otras) y, en el módulo 0487 «Entornos de Desarrollo», exige utilizar herramientas del entorno de desarrollo para documentar las clases, con los contenidos «Documentación. Uso de comentarios. Alternativas».
 
@@ -601,13 +573,10 @@ Doxygen: el programa doxygen analiza las fuentes y genera la documentación. Adm
 Python: un docstring es una cadena literal que aparece como primera sentencia de la definición de un módulo, función, clase o método, y se convierte en su atributo especial __doc__ (PEP 257).
 
 Fuentes de la generación de documentación
-Real Decreto 450/2010, de 16 de abril (BOE-A-2010-8067), Anexo I, módulo profesional 0487 «Entornos de Desarrollo»: resultado de aprendizaje 4, criterio g), y contenidos básicos «Optimización y documentación».
+## Real Decreto 450/2010, de 16 de abril (BOE-A-2010-8067), Anexo I, módulo profesional 0487 «Entornos de Desarrollo»: resultado de aprendizaje 4, criterio g), y contenidos básicos «Optimización y documentación».
 
 Oracle, JavaDoc Guide y Documentation Comment Specification for the Standard Doclet (Java SE 21): https://docs.oracle.com/en/java/javase/21/docs/specs/man/javadoc.html y https://docs.oracle.com/en/java/javase/21/docs/specs/javadoc/doc-comment-spec.html
 
 Manual de Doxygen, «Getting started»: https://www.doxygen.nl/manual/starting.html
 
 PEP 257, «Docstring Conventions»: https://peps.python.org/pep-0257/
-
-Elegir cuántas
-Hacer test Art. 5

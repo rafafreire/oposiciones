@@ -1,31 +1,16 @@
-Tema 1: Modelado y diseño de bases de datos. Normalización
-Modelado de datos, metodologías y reglas. Entidades, atributos y relaciones. Diseño de bases de datos. Diseño lógico y físico. El modelo lógico relacional. Normalización.
+# Tema 16: Modelado y diseño de bases de datos. Normalización
 
-1 ley
-4 artículos
-3 artículos con preguntas de examen
-Actualizado a 1 de diciembre de 2026. Regístrate para recibir actualizaciones cuando la legislación cambie.
+> **Programa:** Modelado de datos, metodologías y reglas. Entidades, atributos y relaciones. Diseño de bases de datos. Diseño lógico y físico. El modelo lógico relacional. Normalización.
 
+> **Actualizado:** 1 de diciembre de 2026
 
 Modelado y Diseño de Bases de Datos
 Modelado y Diseño de Bases de Datos
 
-4 artículos
-3 artículos cayeron en examen
-Escuchar
-
-Configurar
-🔊 Aprovecha el transporte, conducción, gimnasio, paseos, deporte y rutinas diarias para escuchar las leyes — todo suma
-
-AA
-Hacer test de Modelado y Diseño de Bases de Datos →
-🔧 Elegir qué artículos entran
-Art. 1
+### Artículo 1
 Modelo entidad-relación
 
-Cayó en examen
-· 3
-TAI Bloque 3 · Tema 301
+> **Examen:** relacionado con 3 preguntas oficiales.
 El modelo Entidad/Relación
 El modelo Entidad/Relación (E/R), propuesto por Peter Chen (1976) y recogido por Métrica v3 como técnica de modelado de datos, es un mecanismo de abstracción que representa gráficamente el mundo real para su tratamiento informático. Un modelo de datos tiene como propósito principal servir de nexo de unión entre el mundo del usuario y el mundo del ordenador, permitiendo describir la información de forma comprensible antes de descender a la implementación.
 
@@ -98,14 +83,10 @@ Métrica v3 — Técnica Diagrama de Flujo de Datos (DFD) y consistencia: https:
 
 Notación de DFD, MÉTRICA 3 (Universidad de Castilla-La Mancha, ALARCOS): https://alarcos.esi.uclm.es/ipsw/metrica3/metrica_3/guidances/whitepapers/notacion_dfd_4D9FAE5F.html
 
-Elegir cuántas
-Hacer test Art. 1
-Art. 2
+### Artículo 2
 Diseño lógico relacional
 
-Cayó en examen
-· 2
-TAI Bloque 3 · Tema 301
+> **Examen:** relacionado con 2 preguntas oficiales.
 Diseño lógico relacional
 El modelo relacional fue formulado por Edgar Frank Codd (IBM, 1970) en su artículo "A Relational Model of Data for Large Shared Data Banks". Es el fundamento teórico de las bases de datos relacionales y de su lenguaje asociado (el álgebra relacional y, después, SQL).
 
@@ -208,14 +189,10 @@ Kimball Group — Outrigger Dimension (Data Warehouse glossary): https://www.kim
 
 ANSI/SPARC three-schema architecture — ISO/IEC: https://en.wikipedia.org/wiki/Three-schema_approach
 
-Elegir cuántas
-Hacer test Art. 2
-Art. 3
+### Artículo 3
 Normalización
 
-Cayó en examen
-· 1
-TAI Bloque 3 · Tema 301
+> **Examen:** relacionado con 1 preguntas oficiales.
 Normalización de bases de datos
 La normalización es el proceso, dentro del diseño lógico del modelo relacional, que consiste en organizar los datos en tablas (relaciones) para eliminar la redundancia y las dependencias no deseadas, evitando la duplicidad de datos y garantizando la integridad. Su objetivo principal es eliminar redundancias y garantizar la integridad de los datos; dicho de otro modo, el principal problema que busca resolver es la redundancia de datos. Como técnica del diseño lógico relacional, asegura que las relaciones (tablas) del modelo no contengan datos redundantes y organiza los datos en grupos lógicos, cada uno describiendo una pequeña parte del todo.
 
@@ -262,11 +239,8 @@ Métrica v3 — Técnica de Normalización (referencia consolidada): https://man
 
 Portal de Administración Electrónica (PAe), Gobierno de España — Metodología Métrica v3: https://administracionelectronica.gob.es/pae_Home/pae_Documentacion/pae_Metodolog/pae_Metrica_v3.html
 
-Elegir cuántas
-Hacer test Art. 3
-Art. 4
+### Artículo 4
 Diseño físico de bases de datos
-TAI Bloque 3 · Tema 301
 Diseño físico de bases de datos
 El diseño físico es la última de las tres grandes fases del diseño de una base de datos (conceptual → lógico → físico). Su propósito principal es implementar el esquema lógico en la memoria secundaria, definiendo las estructuras de almacenamiento y los métodos de acceso que permitirán al Sistema Gestor de Bases de Datos (SGBD) almacenar y recuperar los datos de forma eficiente. Mientras el modelo lógico describe qué datos se guardan y sus relaciones, el modelo físico describe cómo se guardan realmente sobre el hardware y el software concretos.
 
@@ -348,6 +322,3 @@ Métrica v3, Tarea DSI 6.1 «Diseño del Modelo Físico de Datos» (mirror docen
 ANSI/X3/SPARC Study Group on Data Base Management Systems — arquitectura de tres niveles (externo, conceptual, interno) e independencia de datos. https://en.wikipedia.org/wiki/ANSI-SPARC_Architecture
 
 ISO/IEC 9075 (SQL), propiedades ACID de las transacciones — ISO. https://www.iso.org/standard/76583.html
-
-Elegir cuántas
-Hacer test Art. 4

@@ -1,31 +1,13 @@
-Tema 2: Lenguajes de programación
-Lenguajes de programación. Representación de tipos de datos. Operadores. Instrucciones condicionales. Bucles y recursividad. Procedimientos, funciones y parámetros. Vectores y registros. Estructura de un programa.
+# Tema 17: Lenguajes de programación
 
-1 ley
-4 artículos
-3 artículos con preguntas de examen
-Actualizado a 1 de diciembre de 2026. Regístrate para recibir actualizaciones cuando la legislación cambie.
+> **Programa:** Lenguajes de programación. Representación de tipos de datos. Operadores. Instrucciones condicionales. Bucles y recursividad. Procedimientos, funciones y parámetros. Vectores y registros. Estructura de un programa.
 
+> **Actualizado:** 1 de diciembre de 2026
 
-Lenguajes de Programación
-Lenguajes de Programación
-
-4 artículos
-3 artículos cayeron en examen
-Escuchar
-
-Configurar
-🔊 Aprovecha el transporte, conducción, gimnasio, paseos, deporte y rutinas diarias para escuchar las leyes — todo suma
-
-AA
-Hacer test de Lenguajes de Programación →
-🔧 Elegir qué artículos entran
-Art. 1
+### Artículo 1
 Tipos de datos y operadores
 
-Cayó en examen
-· 2
-TAI Bloque 3 · Tema 302
+> **Examen:** relacionado con 2 preguntas oficiales.
 Tipos de datos y operadores
 Todo programa manipula datos almacenados en variables. El tipo de dato determina qué valores puede contener una variable, cuánta memoria ocupa y qué operaciones admite. Los tipos se dividen en primitivos (átomos que proporciona el propio lenguaje) y compuestos o estructurados (arrays/vectores, registros, objetos), que se construyen a partir de los primeros.
 
@@ -123,14 +105,10 @@ PHP Manual — «Variables Basics»: https://www.php.net/manual/es/language.vari
 
 Kotlin — «Null safety»: https://kotlinlang.org/docs/null-safety.html
 
-Elegir cuántas
-Hacer test Art. 1
-Art. 2
+### Artículo 2
 Estructuras de control
 
-Cayó en examen
-· 1
-TAI Bloque 3 · Tema 302
+> **Examen:** relacionado con 1 preguntas oficiales.
 Estructuras de control
 Las estructuras de control determinan el flujo de ejecución de un programa. Se clasifican en tres grandes familias: secuenciales (las instrucciones se ejecutan una tras otra), condicionales o de selección (se ejecuta un bloque u otro según una condición) y repetitivas o iterativas (un bloque se repite mientras se cumpla una condición). A partir de estas, junto con la recursividad, se construye cualquier algoritmo.
 
@@ -165,7 +143,6 @@ Se usa para iterar un número fijo de veces. Consta de tres partes: inicializaci
 
 Traza de ejemplo (Java):
 
-
 System.out.println(i);
 
 j++;
@@ -195,7 +172,6 @@ Un caso base (o condición de salida): es esencial para evitar un bucle/llamada 
 Un paso recursivo que reduzca el problema hacia el caso base.
 
 Ejemplo de función recursiva en Java:
-
 
 else return n + suma(n - 1);
 
@@ -229,14 +205,10 @@ cppreference, for loop (C++): https://en.cppreference.com/w/cpp/language/for
 
 cppreference, switch statement (C++): https://en.cppreference.com/w/cpp/language/switch
 
-Elegir cuántas
-Hacer test Art. 2
-Art. 3
+### Artículo 3
 Procedimientos, funciones y parámetros
 
-Cayó en examen
-· 1
-TAI Bloque 3 · Tema 302
+> **Examen:** relacionado con 1 preguntas oficiales.
 Procedimientos, funciones y parámetros
 La modularidad es un principio básico de la programación estructurada: en lugar de escribir todo el código en un único bloque, se descompone el problema en subrutinas (subprogramas) que resuelven tareas concretas. El principal beneficio de emplear procedimientos y funciones frente a un bloque monolítico es que facilita la comprensión, el mantenimiento y la reutilización del código, además de reducir la duplicación y aislar los errores.
 
@@ -270,7 +242,6 @@ Es INCORRECTO afirmar que, al recibir una variable por referencia, la modificaci
 En C++ conviven variables globales (declaradas fuera de toda función) y variables locales (declaradas dentro de un bloque). Cuando una variable local oculta (shadowing) a una global con el mismo nombre, dentro del bloque el identificador se refiere a la local.
 
 Para mostrar valores por pantalla se usa el flujo de salida std::cout con el operador de inserción <<. Considérese:
-
 
 /*sentencia*/ return 0;
 
@@ -306,11 +277,8 @@ cppreference / ISO C++. Scope resolution operator (::) y Overload resolution. ht
 
 cppreference. std::cout / basic_ostream operator<<. https://en.cppreference.com/w/cpp/io/cout
 
-Elegir cuántas
-Hacer test Art. 3
-Art. 4
+### Artículo 4
 Estructuras de datos y estructura de un programa
-TAI Bloque 3 · Tema 302
 Estructuras de datos y estructura de un programa
 En programación, los datos se organizan mediante estructuras de datos, que se clasifican según cómo se relacionan sus elementos y según si su tamaño puede variar en tiempo de ejecución.
 
@@ -387,6 +355,3 @@ Python Software Foundation — Data Structures / Built-in Types: https://docs.py
 Python Software Foundation — Preguntas frecuentes generales («¿Python es un buen lenguaje para principiantes?»): https://docs.python.org/es/3/faq/general.html · en inglés: https://docs.python.org/3/faq/general.html
 
 ISO/IEC — Publicly Available Standards (ISO/IEC 23270 C#): https://standards.iso.org/
-
-Elegir cuántas
-Hacer test Art. 4

@@ -1,31 +1,16 @@
-Tema 7: El modelo TCP/IP y el modelo OSI
-El modelo TCP/IP y el modelo de referencia de interconexión de sistemas abiertos (OSI) de ISO. Protocolos TCP/IP.
+# Tema 31: El modelo TCP/IP y el modelo OSI
 
-1 ley
-4 artículos
-2 artículos con preguntas de examen
-Actualizado a 1 de diciembre de 2026. Regístrate para recibir actualizaciones cuando la legislación cambie.
+> **Programa:** El modelo TCP/IP y el modelo de referencia de interconexión de sistemas abiertos (OSI) de ISO. Protocolos TCP/IP.
 
+> **Actualizado:** 1 de diciembre de 2026
 
 Modelos TCP/IP y OSI
 Modelos TCP/IP y OSI
 
-4 artículos
-2 artículos cayeron en examen
-Escuchar
-
-Configurar
-🔊 Aprovecha el transporte, conducción, gimnasio, paseos, deporte y rutinas diarias para escuchar las leyes — todo suma
-
-AA
-Hacer test de Modelos TCP/IP y OSI →
-🔧 Elegir qué artículos entran
-Art. 1
+### Artículo 1
 Modelo de referencia OSI
 
-Cayó en examen
-· 2
-TAI Bloque 4 · Tema 407
+> **Examen:** relacionado con 2 preguntas oficiales.
 Modelo de referencia OSI
 El modelo de referencia de Interconexión de Sistemas Abiertos (OSI, Open Systems Interconnection) es un modelo conceptual desarrollado por la Organización Internacional de Normalización (ISO) para entender, diseñar y estructurar la arquitectura de las redes de comunicaciones. No es una implementación concreta ni un protocolo, sino un marco teórico que estandariza las funciones de comunicación con independencia del fabricante, permitiendo la interconexión de sistemas heterogéneos («abiertos»).
 
@@ -96,11 +81,8 @@ IEEE Std 802.11 — Función de Coordinación Distribuida (DCF) y Puntual (PCF).
 
 OSI model — resumen normativo de las siete capas. https://en.wikipedia.org/wiki/OSI_model
 
-Elegir cuántas
-Hacer test Art. 1
-Art. 2
+### Artículo 2
 Modelo TCP/IP
-TAI Bloque 4 · Tema 407
 El modelo TCP/IP
 TCP/IP es la sigla de Protocolo de Control de Transmisión / Protocolo de Internet (Transmission Control Protocol / Internet Protocol). Es, en sentido estricto, un conjunto o pila de protocolos de comunicación de red que permite un intercambio de datos fiable entre equipos, y constituye el modelo de referencia de protocolos de red más utilizado en la actualidad: es el protocolo estándar que se emplea a nivel mundial para conectarse a Internet y a los servidores web.
 
@@ -172,14 +154,10 @@ ITU-T Recommendation X.200 (equivalente a ISO/IEC 7498-1): https://www.itu.int/r
 
 IETF, RFC 1123, Requirements for Internet Hosts — Application and Support: https://datatracker.ietf.org/doc/html/rfc1123
 
-Elegir cuántas
-Hacer test Art. 2
-Art. 3
+### Artículo 3
 Protocolos de nivel de red
 
-Cayó en examen
-· 5
-TAI Bloque 4 · Tema 407
+> **Examen:** relacionado con 5 preguntas oficiales.
 La capa de red (Internet) en el modelo TCP/IP
 En la arquitectura TCP/IP, la capa de Internet (equivalente a la capa 3 o de red del modelo OSI) es la responsable del encaminamiento (routing), es decir, del proceso de enviar datos a través de múltiples redes interconectadas hasta el destino final. Fragmenta cada mensaje en unidades llamadas datagramas IP y los entrega de forma independiente. Los protocolos que pertenecen a esta capa son, entre otros, IP, ICMP, ARP, NDP, IGMP y los protocolos de encaminamiento (OSPF, RIP, etc.).
 
@@ -276,11 +254,8 @@ IETF, RFC 2453 / RFC 2080 — RIP v2 y RIPng: https://datatracker.ietf.org/doc/h
 
 IETF, RFC 2328 — OSPF Version 2: https://datatracker.ietf.org/doc/html/rfc2328
 
-Elegir cuántas
-Hacer test Art. 3
-Art. 4
+### Artículo 4
 Protocolos de transporte y aplicación
-TAI Bloque 4 · Tema 407
 Protocolos de transporte y aplicación en TCP/IP y OSI
 La arquitectura de red se describe mediante dos modelos de referencia: el modelo OSI de ISO (siete capas: física, enlace, red, transporte, sesión, presentación y aplicación) y el modelo TCP/IP, que agrupa la funcionalidad en cuatro niveles (acceso al medio/enlace, internet/red, transporte y aplicación). Este sub-tema se centra en las dos capas superiores comunes a ambos: la capa de transporte y la capa de aplicación.
 
@@ -342,6 +317,3 @@ IETF RFC 854 — Telnet Protocol Specification (puerto 23): https://datatracker.
 IETF RFC 959 — File Transfer Protocol (FTP): https://datatracker.ietf.org/doc/html/rfc959
 
 ISO/IEC 7498-1 — Modelo de referencia OSI: https://www.iso.org/standard/20269.html
-
-Elegir cuántas
-Hacer test Art. 4

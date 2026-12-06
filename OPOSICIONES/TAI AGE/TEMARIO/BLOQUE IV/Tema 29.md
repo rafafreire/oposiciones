@@ -1,32 +1,16 @@
-Tema 5: Seguridad de los sistemas. Criptografía. CPD
-Conceptos de seguridad de los sistemas de información. Seguridad física. Seguridad lógica. Amenazas y vulnerabilidades. Técnicas criptográficas y protocolos seguros. Mecanismos de firma digital. Infraestructura física de un CPD: acondicionamiento y equipamiento. Sistemas de gestión de incidencias. Control remoto de puestos de usuario.
+# Tema 29: Seguridad de los sistemas. Criptografía. CPD
 
-1 ley
-4 artículos de tu programa
-4 artículos con preguntas de examen
-Actualizado a 1 de diciembre de 2026. Regístrate para recibir actualizaciones cuando la legislación cambie.
+> **Programa:** Conceptos de seguridad de los sistemas de información. Seguridad física. Seguridad lógica. Amenazas y vulnerabilidades. Técnicas criptográficas y protocolos seguros. Mecanismos de firma digital. Infraestructura física de un CPD: acondicionamiento y equipamiento. Sistemas de gestión de incidencias. Control remoto de puestos de usuario.
 
+> **Actualizado:** 1 de diciembre de 2026
 
 Seguridad de Sistemas y Criptografía
 Seguridad de Sistemas y Criptografía
 
-4 de 5 artículos (4 entran en este tema conforme a tu programa · 5 tiene la ley entera)
-4 artículos cayeron en examen
-¿Quieres verla completa? Lee la ley entera en Teoría →
-Escuchar
-
-Configurar
-🔊 Aprovecha el transporte, conducción, gimnasio, paseos, deporte y rutinas diarias para escuchar las leyes — todo suma
-
-AA
-Hacer test de Seguridad de Sistemas y Criptografía →
-🔧 Elegir qué artículos entran
-Art. 1
+### Artículo 1
 Seguridad física y lógica
 
-Cayó en examen
-· 2
-TAI Bloque 4 · Tema 405
+> **Examen:** relacionado con 2 preguntas oficiales.
 Seguridad física y lógica de los sistemas de información
 La seguridad de los sistemas de información es el conjunto de medidas técnicas, organizativas y físicas orientadas a proteger la información y los sistemas que la procesan. Se distingue tradicionalmente entre seguridad física (protección de las instalaciones, equipos y soportes frente a accesos no autorizados, incendios, inundaciones, cortes eléctricos, etc.) y seguridad lógica (control por software del acceso a los datos: autenticación, autorización, cifrado, cortafuegos, registros). Ambas son complementarias: de poco sirve cifrar un servidor si cualquiera puede llevárselo físicamente.
 
@@ -88,14 +72,10 @@ CCN-CERT — Glosario de abreviaturas (autenticación multifactor / autenticaci�
 
 ISO/IEC 27001 — Sistemas de gestión de seguridad de la información (modelo CIA): https://www.iso.org/standard/27001
 
-Elegir cuántas
-Hacer test Art. 1
-Art. 2
+### Artículo 2
 Amenazas y vulnerabilidades
 
-Cayó en examen
-· 3
-TAI Bloque 4 · Tema 405
+> **Examen:** relacionado con 3 preguntas oficiales.
 Amenazas y vulnerabilidades
 La seguridad de los sistemas de información se articula sobre un conjunto de conceptos que conviene delimitar con precisión, porque son la base tanto del análisis de riesgos como de la respuesta ante incidentes.
 
@@ -207,14 +187,10 @@ OISF, proyecto Suricata (IDS/IPS/NSM, IPv6, análisis de protocolos): https://su
 
 OWASP (referencia de vulnerabilidades web: SQL Injection, CSRF, Insecure Deserialization): https://owasp.org/www-project-top-ten/
 
-Elegir cuántas
-Hacer test Art. 2
-Art. 3
+### Artículo 3
 Criptografía y firma digital
 
-Cayó en examen
-· 2
-TAI Bloque 4 · Tema 405
+> **Examen:** relacionado con 2 preguntas oficiales.
 Criptografía y firma digital
 La criptografía es la disciplina que transforma la información de un formato legible (texto en claro) a uno codificado (texto cifrado) para proteger su confidencialidad, integridad y autenticidad. El objetivo principal del cifrado en ciberseguridad es transformar los datos de un formato legible a uno codificado, de modo que solo quien posea la clave adecuada pueda recuperarlos. La seguridad de un cifrado depende, sobre todo, de la complejidad (longitud y aleatoriedad) de la clave criptográfica, no del secreto del algoritmo (principio de Kerckhoffs).
 
@@ -306,14 +282,10 @@ ETSI — EN 319 122 (CAdES), EN 319 132 (XAdES), EN 319 142 (PAdES): https://www
 
 IETF — RFC 8551, S/MIME Version 4.0 Message Specification: https://datatracker.ietf.org/doc/html/rfc8551
 
-Elegir cuántas
-Hacer test Art. 3
-Art. 4
+### Artículo 4
 CPD, incidencias y control remoto
 
-Cayó en examen
-· 2
-TAI Bloque 4 · Tema 405
+> **Examen:** relacionado con 2 preguntas oficiales.
 Infraestructura física de un CPD: el estándar ANSI/TIA-942 y la clasificación TIER
 Un Centro de Proceso de Datos (CPD) o data center concentra los servidores, sistemas de almacenamiento y comunicaciones de una organización. Su diseño se rige por el estándar ANSI/TIA-942 (Telecommunications Infrastructure Standard for Data Centers), que define tanto la disposición física de los espacios como los niveles de fiabilidad.
 
@@ -385,8 +357,6 @@ ITIL / AXELOS, IT Service Management best practices: https://www.axelos.com/cert
 
 IETF RFC 4301, Security Architecture for the Internet Protocol (IPsec): https://datatracker.ietf.org/doc/html/rfc4301
 
-Elegir cuántas
-Hacer test Art. 4
 Tema 4
 Tema 6
 Practicar este tema

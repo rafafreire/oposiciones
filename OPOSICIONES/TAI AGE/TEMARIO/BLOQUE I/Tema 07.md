@@ -1,29 +1,15 @@
-Tema 7: Protección de datos personales. Derechos digitales
-La protección de datos personales y su régimen jurídico: principios, derechos y obligaciones. Derechos digitales. Reglamento europeo de inteligencia artificial y su adaptación al ordenamiento jurídico español.
+# Tema 7: Protección de datos personales. Derechos digitales
 
-4 leyes
-262 artículos de tu programa
-3 artículos con preguntas de examen
-Temario de este tema actualizado el 30 de noviembre de 2026. Regístrate para recibir actualizaciones cuando la legislación cambie.
+> **Programa:** La protección de datos personales y su régimen jurídico: principios, derechos y obligaciones. Derechos digitales. Reglamento europeo de inteligencia artificial y su adaptación al ordenamiento jurídico español.
 
-🆕 Qué ha cambiado en este tema (últimos 30 días)
+> **Actualizado:** 30 de noviembre de 2026
 
-Reglamento (UE) 2024/1689 IA
-Reglamento (UE) 2024/1689 del Parlamento Europeo y del Consejo, de 13 de junio de 2024, por el que se establecen normas armonizadas en materia de inteligencia artificial (Reglamento de Inteligencia Artificial) (2024)
+## Cambios recientes
 
-133 artículos
-Audio:
-Esta ley
-Todo el tema
-Escuchar
+## Reglamento (UE) 2024/1689 IA
+## Reglamento (UE) 2024/1689 del Parlamento Europeo y del Consejo, de 13 de junio de 2024, por el que se establecen normas armonizadas en materia de inteligencia artificial (Reglamento de Inteligencia Artificial) (2024)
 
-Configurar
-🔊 Aprovecha el transporte, conducción, gimnasio, paseos, deporte y rutinas diarias para escuchar las leyes — todo suma
-
-AA
-Hacer test de Reglamento (UE) 2024/1689 IA →
-🔧 Elegir qué artículos entran
-Art. 1
+### Artículo 1
 Objeto
 El objetivo del presente Reglamento es mejorar el funcionamiento del mercado interior y promover la adopción de una inteligencia artificial (IA) centrada en el ser humano y fiable, garantizando al mismo tiempo un elevado nivel de protección de la salud, la seguridad y los derechos fundamentales consagrados en la Carta, incluidos la democracia, el Estado de Derecho y la protección del medio ambiente, frente a los efectos perjudiciales de los sistemas de IA (en lo sucesivo, «sistemas de IA») en la Unión así como prestar apoyo a la innovación.
 
@@ -43,9 +29,7 @@ f) normas sobre el seguimiento del mercado, la vigilancia del mercado, la gobern
 
 g) medidas en apoyo de la innovación, prestando especial atención a las pequeñas empresas de mediana capitalización y a las pequeñas y medianas empresas (pymes), incluidas las empresas emergentes.
 
-Elegir cuántas
-Hacer test Art. 1
-Art. 2
+### Artículo 2
 Ámbito de aplicación
 El presente Reglamento se aplicará a:
 a) los proveedores que introduzcan en el mercado o pongan en servicio sistemas de IA o que introduzcan en el mercado modelos de IA de uso general en la Unión, con independencia de si dichos proveedores están establecidos o ubicados en la Unión o en un tercer país;
@@ -90,9 +74,7 @@ a) los actos legislativos de armonización de la Unión enumerados en el anexo I
 
 b) dicha limitación no reduzca el nivel global de protección previsto en el presente Reglamento. A más tardar el 2 de agosto de 2027, la Comisión adoptará actos delegados con arreglo al artículo 97 a fin de completar el presente Reglamento especificando los sistemas de IA de alto riesgo afectados, los requisitos u obligaciones que pueden limitarse, las condiciones en las que se aplica dicha limitación y el alcance de la limitación.
 
-Elegir cuántas
-Hacer test Art. 2
-Art. 3
+### Artículo 3
 Definiciones
 A los efectos del presente Reglamento, se entenderá por:
 
@@ -254,9 +236,7 @@ b) haya perjudicado, perjudique o pueda perjudicar los intereses colectivos de l
 
 «proveedor posterior»: un proveedor de un sistema de IA, también de un sistema de IA de uso general, que integra un modelo de IA, con independencia de que el modelo de IA lo proporcione él mismo y esté integrado verticalmente o lo proporcione otra entidad en virtud de relaciones contractuales.
 
-Elegir cuántas
-Hacer test Art. 3
-Art. 4
+### Artículo 4
 Alfabetización en materia de IA
 Los proveedores y responsables del despliegue de sistemas de IA adoptarán medidas para apoyar la promoción de la alfabetización en materia de IA de su personal y demás personas que se encarguen en su nombre del funcionamiento y la utilización de sistemas de IA, teniendo en cuenta sus conocimientos técnicos, su experiencia, su educación y su formación, así como el contexto previsto de uso de los sistemas de IA y las personas o los colectivos de personas en que se van a utilizar dichos sistemas. Esta obligación no exige que los proveedores o los responsables del despliegue garanticen un nivel específico de alfabetización en materia de IA de ninguna persona en particular.
 
@@ -264,8 +244,6 @@ La Comisión y los Estados miembros apoyarán y facilitarán los esfuerzos de lo
 
 El Consejo de IA adoptará recomendaciones, teniendo en cuenta los marcos europeos de competencias, con vistas a apoyar a la Comisión y a los Estados miembros en la promoción de la alfabetización en materia de IA exigida en virtud del apartado 1, incluido mediante el establecimiento de objetivos comunes.
 
-Elegir cuántas
-Hacer test Art. 4
 Art. 4 bis
 Tratamiento de categorías especiales de datos personales para la detección y corrección de sesgos
 En la medida en que sea estrictamente necesario para garantizar la detección y corrección de los sesgos asociados a los sistemas de IA de alto riesgo de conformidad con lo dispuesto en el artículo 10, apartado 2, letras f) y g), del presente Reglamento, los proveedores de dichos sistemas podrán tratar excepcionalmente las categorías especiales de datos personales siempre que ofrezcan las garantías adecuadas en relación con los derechos y las libertades fundamentales de las personas físicas. Además de las disposiciones establecidas en los Reglamentos (UE) 2016/679 y (UE) 2018/1725 y la Directiva (UE) 2016/680, según proceda, para que se produzca dicho tratamiento deberán cumplirse todas las condiciones siguientes:
@@ -286,9 +264,7 @@ a) dicho tratamiento sea estrictamente necesario para garantizar la detección y
 
 b) se apliquen todas las condiciones y garantías previstas en el apartado 1. El presente apartado no crea obligación alguna de llevar a cabo dicha detección y corrección de sesgos.
 
-Elegir cuántas
-Hacer test Art. 4 bis
-Art. 5
+### Artículo 5
 Prácticas de IA prohibidas
 Quedan prohibidas las siguientes prácticas de IA:
 a) la introducción en el mercado, la puesta en servicio o la utilización de un sistema de IA que se sirva de técnicas subliminales que trasciendan la conciencia de una persona o de técnicas deliberadamente manipuladoras o engañosas con el objetivo o el efecto de alterar de manera sustancial el comportamiento de una persona o un colectivo de personas, mermando de manera apreciable su capacidad para tomar una decisión informada y haciendo que tomen una decisión que de otro modo no habrían tomado, de un modo que provoque, o sea razonablemente probable que provoque, perjuicios considerables a esa persona, a otra persona o a un colectivo de personas;
@@ -342,9 +318,7 @@ La Comisión publicará informes anuales sobre el uso de sistemas de identificac
 
 El presente artículo no afectará a las prohibiciones aplicables cuando una práctica de IA infrinja otras disposiciones de Derecho de la Unión.
 
-Elegir cuántas
-Hacer test Art. 5
-Art. 6
+### Artículo 6
 Reglas de clasificación de los sistemas de IA de alto riesgo
 Con independencia de si se ha introducido en el mercado o se ha puesto en servicio sin estar integrado en los productos que se mencionan en las letras a) y b), un sistema de IA se considerará de alto riesgo cuando reúna las dos condiciones que se indican a continuación:
 a) que el sistema de IA esté destinado a ser utilizado como componente de seguridad de un producto que entre en el ámbito de aplicación de los actos legislativos de armonización de la Unión enumerados en el anexo I, o que el propio sistema de IA sea uno de dichos productos, y
@@ -379,9 +353,7 @@ La Comisión adoptará actos delegados con arreglo al artículo 97 al objeto de 
 
 Ninguna modificación de las condiciones establecidas en el apartado 3, párrafo segundo, adoptada de conformidad con los apartados 6 y 7 del presente artículo, reducirá el nivel global de protección de la salud, la seguridad y los derechos fundamentales previsto en el presente Reglamento, y cualquier modificación garantizará la coherencia con los actos delegados adoptados con arreglo al artículo 7, apartado 1, y tendrá en cuenta la evolución tecnológica y del mercado.
 
-Elegir cuántas
-Hacer test Art. 6
-Art. 7
+### Artículo 7
 Modificaciones del anexo III
 La Comisión estará facultada para adoptar actos delegados con arreglo al artículo 97 al objeto de modificar el anexo III mediante la adición o modificación de casos de uso de sistemas de IA de alto riesgo cuando se reúnan las dos condiciones siguientes:
 a) que los sistemas de IA estén destinados a ser utilizados en cualquiera de los ámbitos que figuran en el anexo III, y
@@ -418,15 +390,13 @@ a) que los sistemas de IA de alto riesgo de que se trate ya no planteen riesgos 
 
 b) que la supresión no reduzca el nivel general de protección de la salud, la seguridad y los derechos fundamentales con arreglo al Derecho de la Unión.
 
-Elegir cuántas
-Hacer test Art. 7
-Art. 8
+### Artículo 8
 Cumplimiento de los requisitos
 Los sistemas de IA de alto riesgo cumplirán los requisitos establecidos en la presente sección, teniendo en cuenta sus finalidades previstas, así como el estado actual de la técnica generalmente reconocido en materia de IA y tecnologías relacionadas con la IA. A la hora de garantizar el cumplimiento de dichos requisitos se tendrá en cuenta el sistema de gestión de riesgos a que se refiere el artículo 9.
 
 Cuando un producto contenga un sistema de IA al que se apliquen los requisitos del presente Reglamento, así como los requisitos de los actos legislativos de armonización de la Unión enumerados en el anexo I, sección A, los proveedores serán responsables de garantizar que su producto cumpla plenamente todos los requisitos aplicables en virtud de los actos legislativos de armonización de la Unión que sean aplicables. Para garantizar el cumplimiento de los sistemas de IA de alto riesgo a que se refiere el apartado 1 de los requisitos establecidos en la presente sección, y con el fin de garantizar la coherencia, evitar duplicidades y reducir al mínimo las cargas adicionales, los proveedores podrán optar por integrar, según proceda, los procesos de prueba y presentación de información necesarios, y la información y la documentación que faciliten con respecto a su producto en documentación y procedimientos que ya existan y exijan los actos legislativos de armonización de la Unión enumerados en el anexo I, sección A.
 
-Art. 9
+### Artículo 9
 Sistema de gestión de riesgos
 Se establecerá, implantará, documentará y mantendrá un sistema de gestión de riesgos en relación con los sistemas de IA de alto riesgo.
 
@@ -462,7 +432,7 @@ Cuando se implante el sistema de gestión de riesgos previsto en los apartados 1
 
 En el caso de los proveedores de sistemas de IA de alto riesgo que estén sujetos a requisitos relativos a procesos internos de gestión de riesgos con arreglo a otras disposiciones pertinentes del Derecho de la Unión, los aspectos previstos en los apartados 1 a 9 podrán formar parte de los procedimientos de gestión de riesgos establecidos con arreglo a dicho Derecho, o combinarse con ellos.
 
-Art. 10
+### Artículo 10
 Datos y gobernanza de datos
 Los sistemas de IA de alto riesgo que utilizan técnicas que implican el entrenamiento de modelos de IA con datos se desarrollarán a partir de conjuntos de datos de entrenamiento, validación y prueba que cumplan los criterios de calidad a que se refieren los apartados 2, 3 y 4 del presente artículo y el artículo 4 bis , apartado 1, siempre que se utilicen dichos conjuntos de datos.
 
@@ -490,7 +460,7 @@ Los conjuntos de datos tendrán en cuenta, en la medida necesaria para la finali
 
 6. Para el desarrollo de sistemas de IA de alto riesgo que no emplean técnicas que implican el entrenamiento de modelos de IA, los apartados 2, 3 y 4 del presente artículo y el artículo 4 bis , apartado 1, se aplicarán únicamente a los conjuntos de datos de prueba.
 
-Art. 11
+### Artículo 11
 Documentación técnica
 La documentación técnica de un sistema de IA de alto riesgo se elaborará antes de su introducción en el mercado o puesta en servicio, y se mantendrá actualizada. Dicha documentación técnica se redactará de modo que demuestre que el sistema de IA de alto riesgo cumple los requisitos establecidos en la presente sección y que proporcione de manera clara y completa a las autoridades nacionales competentes y a los organismos notificados la información necesaria para evaluar la conformidad del sistema de IA con dichos requisitos. Contendrá, como mínimo, los elementos contemplados en el anexo IV. Las pymes —incluidas las empresas emergentes— y las pequeñas empresas de mediana capitalización podrán presentar los elementos de la documentación técnica especificada en el anexo IV de manera simplificada. A tal fin, la Comisión establecerá un formulario simplificado de documentación técnica orientado a las necesidades de las pymes —incluidas las empresas emergentes— y las pequeñas empresas de mediana capitalización. Cuando una pyme —incluidas las empresas emergentes— o una pequeña empresa de mediana capitalización opte por presentar la información exigida en el anexo IV de manera simplificada, utilizará el formulario a que se refiere el presente apartado. Los organismos notificados aceptarán dicho formulario a efectos de la evaluación de la conformidad.
 
@@ -498,7 +468,7 @@ Cuando se introduzca en el mercado o se ponga en servicio un sistema de IA de al
 
 La Comisión estará facultada para adoptar actos delegados con arreglo al artículo 97 al objeto de modificar el anexo IV, cuando sea necesario, para garantizar que, en vista de los avances técnicos, la documentación técnica proporcione toda la información necesaria para evaluar si el sistema cumple los requisitos establecidos en la presente sección.
 
-Art. 12
+### Artículo 12
 Conservación de registros
 Los sistemas de IA de alto riesgo permitirán técnicamente el registro automático de acontecimientos (en lo sucesivo, «archivos de registro») a lo largo de todo el ciclo de vida del sistema.
 
@@ -519,7 +489,7 @@ c) los datos de entrada con los que la búsqueda ha arrojado una correspondencia
 
 d) la identificación de las personas físicas implicadas en la verificación de los resultados que se mencionan en el artículo 14, apartado 5.
 
-Art. 13
+### Artículo 13
 Transparencia y comunicación de información a los responsables del despliegue
 Los sistemas de IA de alto riesgo se diseñarán y desarrollarán de un modo que se garantice que funcionan con un nivel de transparencia suficiente para que los responsables del despliegue interpreten y usen correctamente sus resultados de salida. Se garantizará un tipo y un nivel de transparencia adecuados para que el proveedor y el responsable del despliegue cumplan las obligaciones pertinentes previstas en la sección 3.
 
@@ -543,7 +513,7 @@ e) los recursos informáticos y de hardware necesarios, la vida útil prevista d
 
 f) cuando proceda, una descripción de los mecanismos incluidos en el sistema de IA de alto riesgo que permita a los responsables del despliegue recabar, almacenar e interpretar correctamente los archivos de registro de conformidad con el artículo 12.
 
-Art. 14
+### Artículo 14
 Supervisión humana
 Los sistemas de IA de alto riesgo se diseñarán y desarrollarán de modo que puedan ser vigilados de manera efectiva por personas físicas durante el período que estén en uso, lo que incluye dotarlos de herramientas de interfaz humano-máquina adecuadas.
 
@@ -567,7 +537,7 @@ d) decidir, en cualquier situación concreta, no utilizar el sistema de IA de al
 e) intervenir en el funcionamiento del sistema de IA de alto riesgo o interrumpir el sistema pulsando un botón de parada o mediante un procedimiento similar que permita que el sistema se detenga de forma segura.
 
 En el caso de los sistemas de IA de alto riesgo mencionados en el anexo III, punto 1, letra a), las medidas a que se refiere el apartado 3 del presente artículo garantizarán, además, que el responsable del despliegue no actúe ni tome ninguna decisión basándose en la identificación generada por el sistema, salvo si al menos dos personas físicas con la competencia, formación y autoridad necesarias han verificado y confirmado por separado dicha identificación. El requisito de la verificación por parte de al menos dos personas físicas por separado no se aplicará a los sistemas de IA de alto riesgo utilizados con fines de garantía del cumplimiento del Derecho, de migración, de control fronterizo o de asilo cuando el Derecho nacional o de la Unión considere que la aplicación de este requisito es desproporcionada.
-Art. 15
+### Artículo 15
 Precisión, solidez y ciberseguridad
 Los sistemas de IA de alto riesgo se diseñarán y desarrollarán de modo que alcancen un nivel adecuado de precisión, solidez y ciberseguridad y funcionen de manera uniforme en esos sentidos durante todo su ciclo de vida.
 
@@ -579,7 +549,7 @@ Los sistemas de IA de alto riesgo serán lo más resistentes posible en lo que r
 
 Los sistemas de IA de alto riesgo serán resistentes a los intentos de terceros no autorizados de alterar su uso, sus resultados de salida o su funcionamiento aprovechando las vulnerabilidades del sistema. Las soluciones técnicas encaminadas a garantizar la ciberseguridad de los sistemas de IA de alto riesgo serán adecuadas a las circunstancias y los riesgos pertinentes. Entre las soluciones técnicas destinadas a subsanar vulnerabilidades específicas de la IA figurarán, según corresponda, medidas para prevenir, detectar, combatir, resolver y controlar los ataques que traten de manipular el conjunto de datos de entrenamiento («envenenamiento de datos»), o los componentes entrenados previamente utilizados en el entrenamiento («envenenamiento de modelos»), la información de entrada diseñada para hacer que el modelo de IA cometa un error («ejemplos adversarios» o «evasión de modelos»), los ataques a la confidencialidad o los defectos en el modelo.
 
-Art. 16
+### Artículo 16
 Obligaciones de los proveedores de sistemas de IA de alto riesgo
 Los proveedores de sistemas de IA de alto riesgo:
 
@@ -607,7 +577,7 @@ k) demostrarán, previa solicitud motivada de la autoridad nacional competente, 
 
 l) velarán por que el sistema de IA de alto riesgo cumpla requisitos de accesibilidad de conformidad con las Directivas (UE) 2016/2102 y (UE) 2019/882.
 
-Art. 17
+### Artículo 17
 Sistema de gestión de la calidad
 Los proveedores de sistemas de IA de alto riesgo establecerán un sistema de gestión de la calidad que garantice el cumplimiento del presente Reglamento. Dicho sistema deberá consignarse de manera sistemática y ordenada en documentación en la que se recojan las políticas, los procedimientos y las instrucciones e incluirá, al menos, los siguientes aspectos:
 a) una estrategia para el cumplimiento de la normativa, incluido el cumplimiento de los procedimientos de evaluación de la conformidad y de los procedimientos de gestión de las modificaciones de los sistemas de IA de alto riesgo;
@@ -642,7 +612,7 @@ Los proveedores de sistemas de IA de alto riesgo que estén sujetos a obligacion
 
 En el caso de los proveedores que sean entidades financieras sujetas a requisitos relativos a su gobernanza, sus sistemas o sus procesos internos en virtud del Derecho de la Unión en materia de servicios financieros, se considerará que se ha cumplido la obligación de establecer un sistema de gestión de la calidad, salvo en relación con lo dispuesto en el apartado 1, letras g), h) e i), del presente artículo cuando se respeten las normas sobre los sistemas o procesos de gobernanza interna de acuerdo con el Derecho pertinente de la Unión en materia de servicios financieros. A tal fin, se tendrán en cuenta todas las normas armonizadas que se mencionan en el artículo 40.
 
-Art. 18
+### Artículo 18
 Conservación de la documentación
 Durante un período de diez años a contar desde la introducción en el mercado o la puesta en servicio del sistema de IA de alto riesgo, el proveedor mantendrá a disposición de las autoridades nacionales competentes:
 a) la documentación técnica a que se refiere el artículo 11;
@@ -659,19 +629,19 @@ Cada Estado miembro determinará las condiciones en las que la documentación a 
 
 Los proveedores que sean entidades financieras sujetas a requisitos relativos a su gobernanza, sus sistemas o sus procesos internos en virtud del Derecho de la Unión en materia de servicios financieros mantendrán la documentación técnica como parte de la documentación conservada en virtud del Derecho pertinente de la Unión en materia de servicios financieros.
 
-Art. 19
+### Artículo 19
 Archivos de registro generados automáticamente
 Los proveedores de sistemas de IA de alto riesgo conservarán los archivos de registro a que se refiere el artículo 12, apartado 1, que los sistemas de IA de alto riesgo generen automáticamente en la medida en que dichos archivos estén bajo su control. Sin perjuicio del Derecho aplicable de la Unión o nacional, los archivos de registro se conservarán durante un período de tiempo adecuado para la finalidad prevista del sistema de IA de alto riesgo, de al menos seis meses, salvo que el Derecho de la Unión o nacional aplicable, en particular el Derecho de la Unión en materia de protección de datos personales, disponga otra cosa.
 
 Los proveedores que sean entidades financieras sujetas a requisitos relativos a su gobernanza, sus sistemas o sus procesos internos en virtud del Derecho de la Unión en materia de servicios financieros mantendrán los archivos de registro generados automáticamente por sus sistemas de IA de alto riesgo como parte de la documentación conservada en virtud del Derecho pertinente en materia de servicios financieros.
 
-Art. 20
+### Artículo 20
 Medidas correctoras y obligación de información
 Los proveedores de sistemas de IA de alto riesgo que consideren o tengan motivos para considerar que un sistema de IA de alto riesgo que han introducido en el mercado o puesto en servicio no es conforme con el presente Reglamento adoptarán inmediatamente las medidas correctoras necesarias para que sea conforme, para retirarlo del mercado, desactivarlo o recuperarlo, según proceda. Informarán de ello a los distribuidores del sistema de IA de alto riesgo de que se trate y, en su caso, a los responsables del despliegue, al representante autorizado y a los importadores.
 
 Cuando un sistema de IA de alto riesgo presente un riesgo en el sentido del artículo 79, apartado 1, y el proveedor tenga conocimiento de dicho riesgo, este investigará inmediatamente las causas, en colaboración con el responsable del despliegue que lo haya notificado, en su caso, e informará a las autoridades de vigilancia del mercado competentes respecto al sistema de IA de alto riesgo de que se trate y, cuando proceda, al organismo notificado que haya expedido un certificado para dicho sistema de conformidad con lo dispuesto en el artículo 44, en particular sobre la naturaleza del incumplimiento y sobre cualquier medida correctora adoptada.
 
-Art. 21
+### Artículo 21
 Cooperación con las autoridades competentes
 Los proveedores de sistemas de IA de alto riesgo, previa solicitud motivada de una autoridad competente, proporcionarán a dicha autoridad toda la información y la documentación necesarias para demostrar la conformidad del sistema de IA de alto riesgo con los requisitos establecidos en la sección 2, en una lengua que la autoridad pueda entender fácilmente y que sea una de las lenguas oficiales de las instituciones de la Unión, indicada por el Estado miembro de que se trate.
 
@@ -679,7 +649,7 @@ Previa solicitud motivada de una autoridad competente, los proveedores darán ta
 
 Toda información obtenida por una autoridad competente con arreglo al presente artículo se tratará de conformidad con las obligaciones de confidencialidad establecidas en el artículo 78.
 
-Art. 22
+### Artículo 22
 Representantes autorizados de los proveedores de sistemas de IA de alto riesgo
 Antes de comercializar sus sistemas de IA de alto riesgo en el mercado de la Unión, los proveedores establecidos en terceros países tendrán que nombrar, mediante un mandato escrito, a un representante autorizado que esté establecido en la Unión.
 
@@ -698,7 +668,7 @@ d) cooperar con las autoridades competentes, previa solicitud motivada, en todas
 e) cuando proceda, cumplir las obligaciones de registro a que se refiere el artículo 49, apartado 1, o si el registro lo lleva a cabo el propio proveedor, garantizar que la información a que se refiere el anexo VIII, sección A, punto 3, es correcta. El mandato habilitará al representante autorizado para que las autoridades competentes se pongan en contacto con él, además de con el proveedor o en lugar de con el proveedor, con referencia a todas las cuestiones relacionadas con la garantía del cumplimiento del presente Reglamento.
 
 El representante autorizado pondrá fin al mandato si considera o tiene motivos para considerar que el proveedor contraviene las obligaciones que le atañen con arreglo al presente Reglamento. En tal caso, además, informará de inmediato de la terminación del mandato y de los motivos de esta medida a la autoridad de vigilancia del mercado pertinente, así como, cuando proceda, al organismo notificado pertinente.
-Art. 23
+### Artículo 23
 Obligaciones de los importadores
 Antes de introducir un sistema de IA de alto riesgo en el mercado, los importadores se asegurarán de que el sistema sea conforme con el presente Reglamento verificando que:
 a) el proveedor del sistema de IA de alto riesgo haya llevado a cabo el procedimiento de evaluación de la conformidad pertinente a que se refiere el artículo 43;
@@ -721,7 +691,7 @@ Los importadores proporcionarán a las autoridades competentes pertinentes, prev
 
 Los importadores cooperarán con las autoridades competentes pertinentes en cualquier medida que estas adopten en relación con un sistema de IA de alto riesgo introducido en el mercado por los importadores, en particular para reducir y mitigar los riesgos que este presente.
 
-Art. 24
+### Artículo 24
 Obligaciones de los distribuidores
 Antes de comercializar un sistema de IA de alto riesgo, los distribuidores verificarán que este lleve el marcado CE exigido, que vaya acompañado de una copia de la declaración UE de conformidad a que se refiere el artículo 47 y de las instrucciones de uso, y que el proveedor y el importador de dicho sistema, según corresponda, hayan cumplido sus obligaciones establecidas en el artículo 16, letras b) y c), y el artículo 23, apartado 3, respectivamente.
 
@@ -735,7 +705,7 @@ Previa solicitud motivada de una autoridad competente pertinente, los distribuid
 
 Los distribuidores cooperarán con las autoridades competentes pertinentes en cualquier medida que estas adopten en relación con un sistema de IA de alto riesgo comercializado por los distribuidores, en particular para reducir o mitigar los riesgos que este presente.
 
-Art. 25
+### Artículo 25
 Responsabilidades a lo largo de la cadena de valor de la IA
 Cualquier distribuidor, importador, responsable del despliegue o tercero será considerado proveedor de un sistema de IA de alto riesgo a los efectos del presente Reglamento y estará sujeto a las obligaciones del proveedor previstas en el artículo 16 en cualquiera de las siguientes circunstancias:
 a) cuando ponga su nombre o marca en un sistema de IA de alto riesgo previamente introducido en el mercado o puesto en servicio, sin perjuicio de los acuerdos contractuales que estipulen que las obligaciones se asignan de otro modo;
@@ -760,7 +730,7 @@ El proveedor de un sistema de IA de alto riesgo y el tercero que suministre un s
 
 Los apartados 2 y 3 se entenderán sin perjuicio de la necesidad de observar y proteger los derechos de propiedad intelectual e industrial, la información empresarial confidencial y los secretos comerciales, de conformidad con el Derecho de la Unión y nacional.
 
-Art. 26
+### Artículo 26
 Obligaciones de los responsables del despliegue de sistemas de IA de alto riesgo
 Los responsables del despliegue de sistemas de IA de alto riesgo adoptarán medidas técnicas y organizativas adecuadas para garantizar que utilizan dichos sistemas con arreglo a las instrucciones de uso que los acompañen, de acuerdo con los apartados 3 y 6.
 
@@ -786,7 +756,7 @@ Sin perjuicio de lo dispuesto en el artículo 50 del presente Reglamento, los re
 
 Los responsables del despliegue cooperarán con las autoridades competentes pertinentes en cualquier medida que estas adopten en relación con el sistema de IA de alto riesgo con el objetivo de aplicar el presente Reglamento.
 
-Art. 27
+### Artículo 27
 Evaluación de impacto relativa a los derechos fundamentales para los sistemas de IA de alto riesgo
 Antes de desplegar uno de los sistemas de IA de alto riesgo a que se refiere el artículo 6, apartado 2, con excepción de los sistemas de IA de alto riesgo destinados a ser utilizados en el ámbito enumerado en el anexo III, punto 2, los responsables del despliegue que sean organismos de Derecho público, o entidades privadas que prestan servicios públicos, y los responsable del despliegue de sistemas de IA de alto riesgo a que se refiere el anexo III, punto 5, letras b) y c), llevarán a cabo una evaluación del impacto que la utilización de dichos sistemas puede tener en los derechos fundamentales. A tal fin, los responsables del despliegue llevarán a cabo una evaluación que consistirá en:
 a) una descripción de los procesos del responsable del despliegue en los que se utilizará el sistema de IA de alto riesgo en consonancia con su finalidad prevista;
@@ -809,7 +779,7 @@ Si ya se cumplen cualesquiera de las obligaciones establecidas en el presente ar
 
 La Oficina de IA elaborará un modelo de cuestionario, incluido mediante una herramienta automatizada, a fin de facilitar que los responsables del despliegue cumplan sus obligaciones en virtud del presente artículo de manera simplificada. Este modelo ofrecerá a los responsables del despliegue, cuando proceda, la posibilidad de incluir referencias cruzadas a las secciones pertinentes de la evaluación de impacto relativa a la protección de datos o de incluir las partes pertinentes de esta en la evaluación de impacto relativa a los derechos fundamentales, en virtud del apartado 4.
 
-Art. 28
+### Artículo 28
 Autoridades notificantes
 Cada Estado miembro nombrará o constituirá al menos una autoridad notificante que será responsable de establecer y llevar a cabo los procedimientos necesarios para la evaluación, designación y notificación de los organismos de evaluación de la conformidad, así como de su supervisión. Dichos procedimientos se desarrollarán por medio de la cooperación entre las autoridades notificantes de todos los Estados miembros.
 
@@ -829,7 +799,7 @@ Las autoridades notificantes designadas en virtud del presente Reglamento que se
 
 Una autoridad notificante que haya sido designada en virtud de los actos legislativos de armonización de la Unión enumerados en el anexo I, sección A, es también la autoridad notificante a efectos de la solicitud única y del procedimiento de evaluación unificado a que se refiere el apartado 8, a menos que el Estado miembro designe otra autoridad notificante a efectos del presente Reglamento.
 
-Art. 29
+### Artículo 29
 Solicitud de notificación por parte de un organismo de evaluación de la conformidad
 Los organismos de evaluación de la conformidad presentarán una solicitud de notificación ante la autoridad notificante del Estado miembro en el que estén establecidos.
 
@@ -839,7 +809,7 @@ Si el organismo de evaluación de la conformidad de que se trate no puede facili
 
 En lo que respecta a los organismos notificados designados en virtud de cualquier otro acto legislativo de armonización de la Unión, todos los documentos y certificados vinculados a dichas designaciones podrán utilizarse para apoyar y acelerar su procedimiento de designación en virtud del presente Reglamento, según proceda. Los organismos notificados que sean designados en virtud de cualquiera de los actos legislativos de armonización de la Unión enumerados en el anexo I, sección A, y se sometan a un procedimiento de evaluación unificado a que se refiere el artículo 28, apartado 8, presentarán la solicitud única de evaluación a la autoridad notificante designada en virtud de dichos actos legislativos de armonización de la Unión. El organismo notificado actualizará la documentación a que se refieren los apartados 2 y 3 del presente artículo cuando se produzcan cambios pertinentes, para que la autoridad responsable de los organismos notificados pueda supervisar y comprobar que se siguen cumpliendo todos los requisitos establecidos en el artículo 31.
 
-Art. 30
+### Artículo 30
 Procedimiento de notificación
 Las autoridades notificantes solo podrán notificar organismos de evaluación de la conformidad que hayan cumplido los requisitos establecidos en el artículo 31.
 
@@ -851,7 +821,7 @@ El organismo de evaluación de la conformidad de que se trate únicamente podrá
 
 Cuando se formulen objeciones, la Comisión iniciará sin demora consultas con los Estados miembros pertinentes y el organismo de evaluación de la conformidad. En vista de todo ello, la Comisión enviará su decisión al Estado miembro afectado y al organismo de evaluación de la conformidad pertinente.
 
-Art. 31
+### Artículo 31
 Requisitos relativos a los organismos notificados
 Los organismos notificados se establecerán de conformidad con el Derecho nacional de los Estados miembros y tendrán personalidad jurídica.
 
@@ -877,11 +847,11 @@ Los organismos notificados contarán con competencias técnicas internas suficie
 
 Los organismos notificados participarán en las actividades de coordinación según lo previsto en el artículo 38. Asimismo, tomarán parte directamente o mediante representación en organizaciones europeas de normalización, o se asegurarán de mantenerse al corriente de la situación actualizada de las normas pertinentes.
 
-Art. 32
+### Artículo 32
 Presunción de conformidad con los requisitos relativos a los organismos notificados
 Cuando un organismo de evaluación de la conformidad demuestre que cumple los criterios establecidos en las normas armonizadas pertinentes, o en partes de estas, cuyas referencias estén publicadas en el Diario Oficial de la Unión Europea , se presumirá que cumple los requisitos establecidos en el artículo 31 en la medida en que las normas armonizadas aplicables contemplen esos mismos requisitos.
 
-Art. 33
+### Artículo 33
 Filiales de organismos notificados y subcontratación
 Cuando un organismo notificado subcontrate tareas específicas relacionadas con la evaluación de la conformidad o recurra a una filial, se asegurará de que el subcontratista o la filial cumplan los requisitos establecidos en el artículo 31 e informará a la autoridad notificante en consecuencia.
 
@@ -891,7 +861,7 @@ Las actividades solo podrán subcontratarse o delegarse en una filial previo con
 
 Los documentos pertinentes sobre la evaluación de las cualificaciones del subcontratista o de la filial y el trabajo que estos realicen en virtud del presente Reglamento se mantendrán a disposición de la autoridad notificante durante un período de cinco años a partir de la fecha de finalización de la subcontratación.
 
-Art. 34
+### Artículo 34
 Obligaciones operativas de los organismos notificados
 Los organismos notificados verificarán la conformidad de los sistemas de IA de alto riesgo siguiendo los procedimientos de evaluación de la conformidad establecidos en el artículo 43.
 
@@ -899,13 +869,13 @@ Los organismos notificados evitarán cargas innecesarias para los proveedores cu
 
 Los organismos notificados pondrán a disposición de la autoridad notificante mencionada en el artículo 28, y le presentarán cuando se les pida, toda la documentación pertinente, incluida la documentación de los proveedores, a fin de que dicha autoridad pueda llevar a cabo sus actividades de evaluación, designación, notificación y supervisión, y de facilitar la evaluación descrita en la presente sección.
 
-Art. 35
+### Artículo 35
 Números de identificación y listas de organismos notificados
 La Comisión asignará un número de identificación único a cada organismo notificado, incluso cuando un organismo sea notificado con arreglo a más de un acto de la Unión.
 
 La Comisión hará pública la lista de organismos notificados con arreglo al presente Reglamento, incluidos sus números de identificación y las actividades para las que hayan sido notificados. La Comisión se asegurará de que la lista se mantenga actualizada.
 
-Art. 36
+### Artículo 36
 Cambios en las notificaciones
 La autoridad notificante notificará a la Comisión y a los demás Estados miembros cualquier cambio pertinente en la notificación de un organismo notificado a través del sistema de notificación electrónica a que se refiere el artículo 30, apartado 2.
 
@@ -941,7 +911,7 @@ a) la autoridad nacional competente del Estado miembro en el que tiene su domici
 
 b) otro organismo notificado ha confirmado por escrito que asumirá la responsabilidad inmediata de dichos sistemas de IA y completa su evaluación en el plazo de doce meses a partir de la retirada de la designación. En las circunstancias a que se refiere el párrafo primero, la autoridad nacional competente del Estado miembro en el que tenga su domicilio social el proveedor del sistema cubierto por el certificado podrá prorrogar la validez provisional de los certificados por plazos adicionales de tres meses, sin exceder de doce meses en total. La autoridad nacional competente o el organismo notificado que asuman las funciones del organismo notificado afectado por el cambio de la designación informarán de ello inmediatamente a la Comisión, a los demás Estados miembros y a los demás organismos notificados.
 
-Art. 37
+### Artículo 37
 Cuestionamiento de la competencia de los organismos notificados
 La Comisión investigará, cuando sea necesario, todos los casos en los que existan razones para dudar de la competencia de un organismo notificado o del cumplimiento continuo, por parte de un organismo notificado, de los requisitos establecidos en el artículo 31 y de sus responsabilidades aplicables.
 
@@ -951,7 +921,7 @@ La Comisión garantizará el tratamiento confidencial de acuerdo con el artícul
 
 Cuando la Comisión determine que un organismo notificado no cumple o ha dejado de cumplir los requisitos para su notificación, informará al Estado miembro notificante en consecuencia y le solicitará que adopte las medidas correctoras necesarias, incluidas la suspensión o la retirada de la designación en caso necesario. Si el Estado miembro no adopta las medidas correctoras necesarias, la Comisión, mediante un acto de ejecución, podrá suspender, limitar o retirar la designación. Dicho acto de ejecución se adoptará con arreglo al procedimiento de examen contemplado en el artículo 98, apartado 2.
 
-Art. 38
+### Artículo 38
 Coordinación de los organismos notificados
 La Comisión se asegurará de que se instaure y se mantenga convenientemente, en relación con los sistemas de IA de alto riesgo, una adecuada coordinación y cooperación entre los organismos notificados activos en los procedimientos de evaluación de la conformidad en virtud del presente Reglamento, en forma de grupo sectorial de organismos notificados.
 
@@ -959,11 +929,11 @@ Cada autoridad notificante se asegurará de que los organismos notificados por e
 
 La Comisión dispondrá que se organicen intercambios de conocimientos y mejores prácticas entre autoridades notificantes.
 
-Art. 39
+### Artículo 39
 Organismos de evaluación de la conformidad de terceros países
 Los organismos de evaluación de la conformidad establecidos en virtud del Derecho de un tercer país con el que la Unión haya celebrado un acuerdo podrán ser autorizados a desempeñar las actividades de los organismos notificados con arreglo al presente Reglamento, siempre que cumplan los requisitos establecidos en el artículo 31 o garanticen un nivel equivalente de cumplimiento.
 
-Art. 40
+### Artículo 40
 Normas armonizadas y documentos de normalización
 Los sistemas de IA de alto riesgo o los modelos de IA de uso general que sean conformes con normas armonizadas, o partes de estas, cuyas referencias estén publicadas en el Diario Oficial de la Unión Europea de conformidad con el Reglamento (UE) n.o 1025/2012 se presumirá que son conformes con los requisitos establecidos en la sección 2 del presente capítulo o, en su caso, con las obligaciones establecidas en el capítulo V, secciones 2 y 3, del presente Reglamento, en la medida en que dichas normas contemplen estos requisitos u obligaciones.
 
@@ -971,7 +941,7 @@ De conformidad con el artículo 10 del Reglamento (UE) n.o 1025/2012, la Comisi�
 
 Los participantes en el proceso de normalización tratarán de promover la inversión y la innovación en IA, también incrementando la seguridad jurídica, así como la competitividad y el crecimiento del mercado de la Unión, de contribuir al refuerzo de la cooperación mundial en pro de la normalización, teniendo en cuenta las normas internacionales existentes en el ámbito de la IA que son coherentes con los valores, derechos fundamentales e intereses de la Unión, y de mejorar la gobernanza multilateral, garantizando una representación equilibrada de los intereses y la participación efectiva de todas las partes interesadas pertinentes de conformidad con los artículos 5, 6 y 7 del Reglamento (UE) n.o 1025/2012.
 
-Art. 41
+### Artículo 41
 Especificaciones comunes
 La Comisión podrá adoptar actos de ejecución por los que se establezcan especificaciones comunes para los requisitos establecidos en la sección 2 del presente capítulo o, según corresponda, para las obligaciones establecidas en el capítulo V, secciones 2 y 3, siempre que se hayan cumplido las siguientes condiciones:
 a) la Comisión ha solicitado, de conformidad con el artículo 10, apartado 1, del Reglamento (UE) n.o 1025/2012, a una o varias organizaciones europeas de normalización que elaboren una norma armonizada para los requisitos establecidos en la sección 2 del presente capítulo, o según corresponda, para las obligaciones establecidas en el capítulo V, secciones 2 y 3, y:
@@ -990,7 +960,7 @@ Cuando los proveedores de sistemas de IA de alto riesgo o los modelos de IA de u
 
 Cuando un Estado miembro considere que una especificación común no cumple plenamente los requisitos establecidos en la sección 2, o, según corresponda, no cumple con las obligaciones establecidas en el capítulo V, secciones 2 y 3, informará de ello a la Comisión con una explicación detallada. La Comisión evaluará dicha información y, en su caso, modificará el acto de ejecución por el que se establece la especificación común de que se trate.
 
-Art. 42
+### Artículo 42
 Presunción de conformidad con determinados requisitos
 Se presumirá que los sistemas de IA de alto riesgo que hayan sido entrenados y probados con datos que reflejan el entorno geográfico, conductual, contextual o funcional específico en el que esté previsto su uso cumplen los requisitos pertinentes establecidos en el artículo 10, apartado 4.
 
@@ -998,7 +968,7 @@ Se presumirá que los sistemas de IA de alto riesgo que cuenten con un certifica
 
 Cuando un sistema de IA de alto riesgo entre en el ámbito de aplicación del Reglamento (UE) 2024/2847 y se cumplan las condiciones establecidas en el artículo 12, apartado 1, de dicho Reglamento, se considerará que dicho sistema cumple los requisitos de ciberseguridad establecidos en el artículo 15 del presente Reglamento.
 
-Art. 43
+### Artículo 43
 Evaluación de la conformidad
 En el caso de los sistemas de IA de alto riesgo enumerados en el anexo III, punto 1, cuando, al demostrar el cumplimiento de los requisitos establecidos en la sección 2 por parte de un sistema de IA de alto riesgo, el proveedor haya aplicado las normas armonizadas a que se refiere el artículo 40, o bien, en su caso, las especificaciones comunes a que se refiere el artículo 41, el proveedor optará por uno de los procedimientos de evaluación de la conformidad siguientes:
 a) el fundamentado en el control interno, mencionado en el anexo VI, o
@@ -1023,7 +993,7 @@ La Comisión estará facultada para adoptar actos delegados con arreglo al artí
 
 La Comisión estará facultada para adoptar actos delegados de conformidad con el artículo 97 al objeto de modificar los apartados 1 y 2 del presente artículo a fin de someter a los sistemas de IA de alto riesgo mencionados en el anexo III, puntos 2 a 8, al procedimiento de evaluación de la conformidad a que se refiere el anexo VII o a partes de este. La Comisión adoptará dichos actos delegados teniendo en cuenta la eficacia del procedimiento de evaluación de la conformidad fundamentado en un control interno mencionado en el anexo VI para prevenir o reducir al mínimo los riesgos para la salud, la seguridad y la protección de los derechos fundamentales que plantean estos sistemas, así como la disponibilidad de capacidades y recursos adecuados por parte de los organismos notificados.
 
-Art. 44
+### Artículo 44
 Certificados
 Los certificados expedidos por los organismos notificados con arreglo al anexo VII se redactarán en una lengua que las autoridades pertinentes del Estado miembro en el que esté establecido el organismo notificado puedan entender fácilmente.
 
@@ -1031,7 +1001,7 @@ Los certificados serán válidos para el período que indiquen, que no excederá
 
 Si un organismo notificado observa que un sistema de IA ya no cumple los requisitos establecidos en la sección 2, suspenderá o retirará, teniendo en cuenta el principio de proporcionalidad, el certificado expedido o le impondrá restricciones, a menos que se garantice el cumplimiento de dichos requisitos mediante medidas correctoras adecuadas adoptadas por el proveedor del sistema en un plazo adecuado determinado por el organismo notificado. El organismo notificado motivará su decisión. Existirá un procedimiento de recurso frente a las decisiones de los organismos notificados, también respecto a los certificados de conformidad expedidos.
 
-Art. 45
+### Artículo 45
 Obligaciones de información de los organismos notificados
 Los organismos notificados informarán a la autoridad notificante:
 a) de cualquier certificado de la Unión de evaluación de la documentación técnica, de cualquier suplemento a dichos certificados y de cualesquiera aprobaciones de sistemas de gestión de la calidad expedidas con arreglo a los requisitos establecidos en el anexo VII;
@@ -1053,7 +1023,7 @@ Cada organismo notificado proporcionará a los demás organismos notificados que
 
 Los organismos notificados preservarán la confidencialidad de la información obtenida, de conformidad con lo dispuesto en el artículo 78.
 
-Art. 46
+### Artículo 46
 Exención del procedimiento de evaluación de la conformidad
 Como excepción a lo dispuesto en el artículo 43 y previa solicitud debidamente motivada, cualquier autoridad de vigilancia del mercado podrá autorizar la introducción en el mercado o la puesta en servicio de sistemas de IA de alto riesgo específicos en el territorio del Estado miembro de que se trate por motivos excepcionales de seguridad pública o con el fin de proteger la vida y la salud de las personas, el medio ambiente o activos fundamentales de la industria y de las infraestructuras. Dicha autorización se concederá por un período limitado, mientras se lleven a cabo los procedimientos de evaluación de la conformidad necesarios, teniendo en cuenta los motivos excepcionales que justifiquen la exención. La conclusión de los procedimientos de que se trate se alcanzará sin demora indebida.
 
@@ -1069,7 +1039,7 @@ Si la Comisión considera que la autorización no está justificada, la autorida
 
 En el caso de los sistemas de IA de alto riesgo asociados a productos regulados por los actos legislativos de armonización de la Unión enumerados en el anexo I, sección A, solo se aplicarán las exenciones de la evaluación de la conformidad establecidas en dichos actos legislativos de armonización de la Unión.
 
-Art. 47
+### Artículo 47
 Declaración UE de conformidad
 El proveedor redactará una declaración UE de conformidad por escrito en un formato legible por máquina, con firma electrónica o manuscrita, para cada sistema de IA de alto riesgo y la mantendrá a disposición de las autoridades nacionales competentes durante un período de diez años a contar desde la introducción del sistema de IA de alto riesgo en el mercado o su puesta en servicio. En la declaración UE de conformidad se especificará el sistema de IA de alto riesgo para el que ha sido redactada. Se entregará una copia de la declaración UE de conformidad a las autoridades nacionales competentes pertinentes que lo soliciten.
 
@@ -1081,7 +1051,7 @@ Al elaborar la declaración UE de conformidad, el proveedor asumirá la responsa
 
 La Comisión estará facultada para adoptar actos delegados con arreglo al artículo 97 al objeto de modificar el anexo V actualizando el contenido de la declaración UE de conformidad establecida en dicho anexo, con el fin de introducir elementos que resulten necesarios a la luz del progreso técnico.
 
-Art. 48
+### Artículo 48
 Marcado CE
 El marcado CE estará sujeto a los principios generales establecidos en el artículo 30 del Reglamento (CE) n.o 765/2008.
 
@@ -1093,7 +1063,7 @@ En su caso, el marcado CE irá seguido del número de identificación del organi
 
 Cuando los sistemas de IA de alto riesgo estén sujetos a otras disposiciones del Derecho de la Unión que también requieran la colocación del marcado CE, este indicará que los sistemas de IA de alto riesgo también cumplen los requisitos de esas otras disposiciones.
 
-Art. 49
+### Artículo 49
 Registro
 Antes de introducir en el mercado o de poner en servicio un sistema de IA de alto riesgo enumerado en el anexo III, con excepción de los sistemas de IA de alto riesgo mencionados en el anexo III, punto 2, el proveedor o, en su caso, el representante autorizado, registrarán su sistema y a ellos mismos en la base de datos de la UE a que se refiere el artículo 71.
 
@@ -1112,7 +1082,7 @@ c) el anexo VIII, sección C, puntos 1 a 3;
 d) el anexo IX, puntos 1, 2, 3 y 5. Únicamente la Comisión y las autoridades nacionales a que se refiere el artículo 74, apartado 8, tendrán acceso a las secciones restringidas respectivas de la base de datos de la UE enumeradas en el párrafo primero del presente apartado.
 
 Los sistemas de IA de alto riesgo a que se refiere el anexo III, punto 2, se registrarán a nivel nacional.
-Art. 50
+### Artículo 50
 Obligaciones de transparencia de los proveedores y responsables del despliegue de determinados sistemas de IA
 Los proveedores garantizarán que los sistemas de IA destinados a interactuar directamente con personas físicas se diseñen y desarrollen de forma que las personas físicas de que se trate estén informadas de que están interactuando con un sistema de IA, excepto cuando resulte evidente desde el punto de vista de una persona física razonablemente informada, atenta y perspicaz, teniendo en cuenta las circunstancias y el contexto de utilización. Esta obligación no se aplicará a los sistemas de IA autorizados por ley para detectar, prevenir, investigar o enjuiciar delitos, con sujeción a las garantías adecuadas para los derechos y libertades de terceros, salvo que estos sistemas estén a disposición del público para denunciar un delito penal.
 
@@ -1128,9 +1098,7 @@ Los apartados 1 a 4 no afectarán a los requisitos y obligaciones establecidos e
 
 La Comisión fomentará y facilitará la elaboración de códigos de buenas prácticas en el ámbito de la Unión para promover la aplicación efectiva de las obligaciones relativas a la detección, el marcado y el etiquetado de contenidos generados o manipulados de manera artificial. La Comisión, teniendo en cuenta en la mayor medida posible el dictamen del Consejo de IA, evaluará si la observancia de dichos códigos de buenas prácticas es adecuada para garantizar el cumplimiento de las obligaciones previstas en los apartados 2 y 4 del presente artículo, de conformidad con el procedimiento establecido en el artículo 56, apartado 6. Si considera que el código de buenas prácticas es inadecuado, la Comisión podrá adoptar un acto de ejecución que especifique normas comunes para el cumplimiento de dichas obligaciones de conformidad con el procedimiento de examen establecido en el artículo 98, apartado 2.
 
-Elegir cuántas
-Hacer test Art. 50
-Art. 51
+### Artículo 51
 Reglas de clasificación de los modelos de IA de uso general como modelos de IA de uso general con riesgo sistémico
 Un modelo de IA de uso general se clasificará como modelo de IA de uso general con riesgo sistémico si reúne alguna de las siguientes condiciones:
 a) tiene capacidades de gran impacto evaluadas a partir de herramientas y metodologías técnicas adecuadas, como indicadores y parámetros de referencia;
@@ -1141,7 +1109,7 @@ Se presumirá que un modelo de IA de uso general tiene capacidades de gran impac
 
 La Comisión adoptará actos delegados de conformidad con el artículo 97 para modificar los umbrales a que se refieren los apartados 1 y 2 del presente artículo, así como para complementar los parámetros de referencia e indicadores en función de los avances tecnológicos, como las mejoras algorítmicas o la mayor eficiencia del hardware, cuando sea necesario, para que los umbrales reflejen el estado actual de la técnica.
 
-Art. 52
+### Artículo 52
 Procedimiento
 Cuando un modelo de IA de uso general cumpla la condición a que se refiere el artículo 51, apartado 1, letra a), el proveedor pertinente lo notificará a la Comisión sin demora y, en cualquier caso, antes de transcurridas dos semanas desde que se cumpla dicho requisito o desde que se sepa que va a cumplirse. Dicha notificación incluirá la información necesaria para demostrar que se cumple el requisito pertinente. Si la Comisión tiene conocimiento de un modelo de IA de uso general que presenta riesgos sistémicos y que no ha sido notificado, podrá decidir designarlo como modelo con riesgo sistémico.
 
@@ -1155,7 +1123,7 @@ Previa solicitud motivada de un proveedor cuyo modelo haya sido designado como m
 
 La Comisión velará por que se publique una lista de modelos de IA de uso general con riesgo sistémico, que mantendrá actualizada, sin perjuicio de la necesidad de respetar y proteger los derechos de propiedad intelectual e industrial y la información empresarial confidencial o los secretos comerciales de conformidad con el Derecho de la Unión y nacional.
 
-Art. 53
+### Artículo 53
 Obligaciones de los proveedores de modelos de IA de uso general
 Los proveedores de modelos de IA de uso general:
 a) elaborarán y mantendrán actualizada la documentación técnica del modelo, incluida la información relativa al proceso de entrenamiento y realización de pruebas y los resultados de su evaluación, que contendrá, como mínimo, la información establecida en el anexo XI con el fin de facilitarla, previa solicitud, a la Oficina de IA y a las autoridades nacionales competentes;
@@ -1180,7 +1148,7 @@ La Comisión estará facultada para adoptar actos delegados con arreglo al artí
 
 Toda información o documentación obtenida en virtud del presente artículo, incluidos los secretos comerciales, se tratarán de conformidad con las obligaciones de confidencialidad establecidas en el artículo 78.
 
-Art. 54
+### Artículo 54
 Representantes autorizados de los proveedores de modelos de IA de uso general
 Antes de introducir en el mercado de la Unión un modelo de IA de uso general, los proveedores establecidos en terceros países tendrán que nombrar, mediante un mandato escrito, a un representante autorizado que esté establecido en la Unión.
 
@@ -1202,7 +1170,7 @@ El representante autorizado pondrá fin al mandato si considera o tiene motivos 
 
 La obligación establecida en el presente artículo no se aplicará a los proveedores de modelos de IA de uso general que se divulguen con arreglo a una licencia libre y de código abierto que permita el acceso, la utilización, la modificación y la distribución del modelo y cuyos parámetros, incluidos los pesos, la información sobre la arquitectura del modelo y la información sobre el uso del modelo, se pongan a disposición del público, salvo si los citados modelos de IA de uso general presentan riesgos sistémicos.
 
-Art. 55
+### Artículo 55
 Obligaciones de los proveedores de modelos de IA de uso general con riesgo sistémico
 Además de las obligaciones enumeradas en los artículos 53 y 54, los proveedores de modelos de IA de uso general con riesgo sistémico:
 a) evaluarán los modelos de conformidad con protocolos y herramientas normalizados que reflejen el estado de la técnica, lo que incluye la realización y documentación de pruebas de simulación de adversarios con el modelo con vistas a detectar y mitigar riesgos sistémicos;
@@ -1217,7 +1185,7 @@ Los proveedores de modelos de IA de uso general con riesgo sistémico podrán re
 
 Toda información o documentación obtenida en virtud del presente artículo, incluidos los secretos comerciales, se tratarán de conformidad con las obligaciones de confidencialidad establecidas en el artículo 78.
 
-Art. 56
+### Artículo 56
 Códigos de buenas prácticas
 La Oficina de IA fomentará y facilitará la elaboración de códigos de buenas prácticas a escala de la Unión a fin de contribuir a la correcta aplicación del presente Reglamento, teniendo en cuenta los planteamientos internacionales.
 
@@ -1245,7 +1213,7 @@ La Oficina de IA también fomentará y facilitará, según proceda, la revisión
 
 Los códigos de buenas prácticas estarán finalizados a más tardar el 2 de mayo de 2025. La Oficina de IA adoptará las medidas necesarias, lo que incluye invitar a los proveedores a adherirse a los códigos de buenas prácticas con arreglo a lo dispuesto en el apartado 7. Si un código de buenas prácticas no se ha podido finalizar a más tardar el 2 de agosto de 2025, o si la Oficina de IA lo considera inadecuado tras su evaluación con arreglo al apartado 6 del presente artículo, la Comisión podrá establecer, mediante actos de ejecución, normas comunes para el cumplimiento de las obligaciones establecidas en los artículos 53 y 55, que incluyan las cuestiones establecidas en el apartado 2 del presente artículo. Dichos actos de ejecución se adoptarán de conformidad con el procedimiento de examen a que se refiere el artículo 98, apartado 2.
 
-Art. 57
+### Artículo 57
 Espacios controlados de pruebas para la IA
 Los Estados miembros se asegurarán de que sus autoridades competentes establezcan al menos un espacio controlado de pruebas para la IA a escala nacional, que estará operativo a más tardar el 2 de agosto de 2027. Dicho espacio controlado de pruebas para la IA también podrá establecerse conjuntamente con las autoridades competentes de otros Estados miembros. La Comisión podrá proporcionar apoyo técnico, asesoramiento y herramientas para el establecimiento y el funcionamiento de los espacios controlados de pruebas para la IA. La obligación prevista en el párrafo primero también podrá cumplirse mediante la participación en un espacio controlado de pruebas existente en la medida en que dicha participación proporcione un nivel de cobertura nacional equivalente a los Estados miembros participantes.
 
@@ -1293,7 +1261,7 @@ Las autoridades nacionales competentes presentarán informes anuales a la Oficin
 
 La Comisión desarrollará una interfaz única y específica que contenga toda la información pertinente relacionada con los espacios controlados de pruebas para la IA para que las partes interesadas puedan interactuar con los espacios controlados de pruebas para la IA y plantear consultas a las autoridades competentes, así como pedir orientaciones no vinculantes sobre la conformidad de productos, servicios y modelos de negocio innovadores que incorporen tecnologías de IA, de conformidad con el artículo 62, apartado 1, letra c). La Comisión se coordinará de forma proactiva con las autoridades nacionales competentes, cuando proceda.
 
-Art. 58
+### Artículo 58
 Disposiciones detalladas relativas a los espacios controlados de pruebas para la IA y al funcionamiento de dichos espacios
 A fin de evitar que se produzca una fragmentación en la Unión, la Comisión adoptará actos de ejecución que especifiquen las disposiciones detalladas para el establecimiento, el desarrollo, la puesta en práctica, el funcionamiento, la gobernanza y la supervisión de los espacios controlados de pruebas para la IA. Dichos actos de ejecución incluirán principios comunes sobre las cuestiones siguientes:
 a) los criterios de admisibilidad y selección para participar en el espacio controlado de pruebas para la IA;
@@ -1327,7 +1295,7 @@ Se ofrecerán a los proveedores potenciales que participen en los espacios contr
 
 Cuando las autoridades nacionales competentes estudien autorizar la realización de pruebas en condiciones reales supervisadas en el marco de un espacio controlado de pruebas para la IA que se establecerá en virtud del presente artículo, acordarán específicamente las condiciones de dichas pruebas y, en particular, las garantías adecuadas con los participantes, con vistas a proteger los derechos fundamentales, la salud y la seguridad. Cuando proceda, cooperarán con otras autoridades nacionales competentes con el fin de garantizar la coherencia de las prácticas en toda la Unión.
 
-Art. 59
+### Artículo 59
 Tratamiento ulterior de datos personales para el desarrollo de determinados sistemas de IA en favor del interés público en el espacio controlado de pruebas para la IA
 En el espacio controlado de pruebas, los datos personales recabados lícitamente con otros fines podrán tratarse únicamente con el objetivo de desarrollar, entrenar y probar determinados sistemas de IA en el espacio controlado de pruebas cuando se cumplan todas las condiciones siguientes:
 a) que los sistemas de IA se desarrollen para que una autoridad pública u otra persona física o jurídica proteja un interés público esencial en uno o varios de los siguientes ámbitos:
@@ -1358,7 +1326,7 @@ Cuando se lleve a cabo con fines de prevención, investigación, detección o en
 
 El apartado 1 se entiende sin perjuicio del Derecho de la Unión o nacional que proscriba el tratamiento de datos personales con fines distintos de los expresamente mencionados en dichos actos, así como sin perjuicio del Derecho de la Unión o nacional que establezca las bases para el tratamiento de datos personales necesario para desarrollar, probar o entrenar sistemas innovadores de IA o de cualquier otra base jurídica, de conformidad con el Derecho de la Unión en materia de protección de datos personales.
 
-Art. 60
+### Artículo 60
 Pruebas de sistemas de IA de alto riesgo en condiciones reales fuera de los espacios controlados de pruebas para la IA
 Los proveedores o proveedores potenciales de sistemas de IA de alto riesgo enumerados en el anexo III o regulados por los actos legislativos de armonización de la Unión enumerados en el anexo I, sección A, podrán realizar pruebas de sistemas de IA de alto riesgo en condiciones reales fuera de los espacios controlados de pruebas para la IA de conformidad con el presente artículo y con el plan de la prueba en condiciones reales a que se refiere el presente artículo, sin perjuicio de las prohibiciones establecidas en el artículo 5. La Comisión adoptará, mediante un acto de ejecución, los elementos detallados del plan de la prueba en condiciones reales. Dichos actos de ejecución se adoptarán de conformidad con el procedimiento de examen a que se refiere el artículo 98, apartado 2. El presente apartado se entiende sin perjuicio del Derecho de la Unión o nacional en materia de pruebas en condiciones reales de sistemas de IA de alto riesgo asociados a productos regulados por los actos legislativos de armonización de la Unión enumerados en el anexo I.
 
@@ -1421,7 +1389,7 @@ c) incluirán mecanismos eficaces de gobernanza y rendición de cuentas;
 d) garantizarán un elevado nivel de protección de la salud, la seguridad y los derechos fundamentales.
 
 La prueba en condiciones reales cumplirá las disposiciones aplicables establecidas en los actos legislativos de armonización de la Unión enumerados en el anexo I, sección B. Los requisitos establecidos en dichas disposiciones no afectarán a la aplicación del presente artículo en la medida necesaria para hacer posible las pruebas a que se refiere el apartado 1.
-Art. 61
+### Artículo 61
 Consentimiento informado para participar en pruebas en condiciones reales fuera de los espacios controlados de pruebas para la IA
 A los efectos de las pruebas en condiciones reales con arreglo al artículo 60, se obtendrá de los sujetos de las pruebas un consentimiento informado dado libremente antes de participar en dichas pruebas y después de haber recibido información concisa, clara, pertinente y comprensible en relación con:
 a) la naturaleza y los objetivos de las pruebas en condiciones reales y los posibles inconvenientes asociados a su participación;
@@ -1435,7 +1403,7 @@ d) las disposiciones para solicitar la reversión o el descarte de las prediccio
 e) el número de identificación único para toda la Unión de la prueba en condiciones reales de conformidad con el artículo 60, apartado 4, letra c), y la información de contacto del proveedor o de su representante legal, de quien se puede obtener más información.
 
 El consentimiento informado estará fechado y documentado, y se entregará una copia a los sujetos de la prueba o a sus representantes legales.
-Art. 62
+### Artículo 62
 Medidas dirigidas a proveedores y responsables del despliegue, en particular pymes, incluidas las empresas emergentes
 Los Estados miembros adoptarán las medidas siguientes:
 a) proporcionarán a las pymes, incluidas las empresas emergentes, que tengan un domicilio social o una sucursal en la Unión un acceso prioritario a los espacios controlados de pruebas para la IA, siempre que cumplan las condiciones de admisibilidad y los criterios de selección; el acceso prioritario no impedirá que otras pymes, incluidas las empresas emergentes, distintas de las mencionadas en el presente apartado accedan al espacio controlado de pruebas para la IA, siempre que también cumplan las condiciones de admisibilidad y los criterios de selección;
@@ -1458,13 +1426,13 @@ c) organizará campañas de comunicación adecuadas para sensibilizar sobre las 
 
 d) evaluará y fomentará la convergencia de las mejores prácticas en los procedimientos de contratación pública en relación con los sistemas de IA.
 
-Art. 63
+### Artículo 63
 Excepciones para operadores específicos
 Las pymes, incluidas las empresas emergentes, podrán cumplir determinados elementos del sistema de gestión de la calidad exigido por el artículo 17 del presente Reglamento de manera simplificada, siempre que no tengan empresas asociadas o empresas vinculadas en el sentido de la Recomendación 2003/361/CE. A tal fin, la Comisión elaborará directrices sobre los elementos del sistema de gestión de la calidad que puedan cumplirse de manera simplificada teniendo en cuenta las necesidades de las pymes sin que ello afecte al nivel de protección ni a la necesidad de cumplir los requisitos relativos a los sistemas de IA de alto riesgo.
 
 El apartado 1 del presente artículo no se interpretará en el sentido de que exime a dichos operadores de cumplir cualquier otro requisito u obligación establecidos en el presente Reglamento, incluidos aquellos que figuran en los artículos 9, 10, 11, 12, 13, 14, 15, 72 y 73.
 
-Art. 64
+### Artículo 64
 Oficina de IA
 La Comisión desarrollará los conocimientos especializados y las capacidades de la Unión en el ámbito de la IA mediante la Oficina de IA.
 
@@ -1472,7 +1440,7 @@ Los Estados miembros facilitarán las tareas encomendadas a la Oficina de IA, qu
 
 Sin perjuicio del procedimiento presupuestario, se asignarán a la Oficina de IA los recursos adecuados para que pueda desempeñar eficazmente sus funciones y ejercer sus competencias en relación con ejecución del presente Reglamento.
 
-Art. 65
+### Artículo 65
 Creación y estructura del Consejo Europeo de Inteligencia Artificial
 Se crea un Consejo Europeo de Inteligencia Artificial (en lo sucesivo, «Consejo de IA»).
 
@@ -1496,7 +1464,7 @@ El Consejo de IA se organizará y gestionará de manera que se preserve la objet
 
 El Consejo de IA estará presidido por uno de los representantes de los Estados miembros. La Oficina de IA asumirá las labores de secretaría del Consejo de IA, convocará las reuniones a petición de la presidencia y elaborará el orden del día de conformidad con las funciones del Consejo de IA en virtud del presente Reglamento y de su Reglamento Interno.
 
-Art. 66
+### Artículo 66
 Funciones del Consejo de IA
 El Consejo de IA prestará asesoramiento y asistencia a la Comisión y a los Estados miembros para facilitar la aplicación coherente y eficaz del presente Reglamento. A tal fin, el Consejo de IA podrá, en particular:
 
@@ -1534,7 +1502,7 @@ n) emitir dictámenes para la Comisión sobre las alertas cualificadas relativas
 
 o) recibir dictámenes de los Estados miembros sobre alertas cualificadas relativas a modelos de IA de uso general y sobre las experiencias y prácticas nacionales en materia de supervisión y ejecución de los sistemas de IA, en particular los sistemas que integran los modelos de IA de uso general.
 
-Art. 67
+### Artículo 67
 Foro consultivo
 Se creará un foro consultivo para proporcionar conocimientos técnicos y asesorar al Consejo de IA y a la Comisión, así como para contribuir a las funciones de estos en virtud del presente Reglamento.
 
@@ -1556,7 +1524,7 @@ El foro consultivo podrá crear subgrupos permanentes o temporales, según proce
 
 El foro consultivo redactará un informe anual de sus actividades. Dicho informe se pondrá a disposición del público.
 
-Art. 68
+### Artículo 68
 Grupo de expertos científicos independientes
 La Comisión adoptará, mediante un acto de ejecución, disposiciones sobre la creación de un grupo de expertos científicos independientes (en lo sucesivo, «grupo de expertos científicos») destinado a apoyar las actividades de garantía del cumplimiento previstas en el presente Reglamento. Dicho acto de ejecución se adoptará de conformidad con el procedimiento de examen a que se refiere el artículo 98, apartado 2.
 
@@ -1585,7 +1553,7 @@ Los expertos del grupo desempeñarán sus funciones con imparcialidad y objetivi
 
 El acto de ejecución a que se refiere el apartado 1 incluirá disposiciones sobre las condiciones, los procedimientos y las disposiciones detalladas para que el grupo de expertos científicos y sus miembros emitan alertas y soliciten la asistencia de la Oficina de IA para el desempeño de las funciones del grupo de expertos científicos.
 
-Art. 69
+### Artículo 69
 Acceso a expertos por parte de los Estados miembros
 Los Estados miembros podrán recurrir a expertos del grupo de expertos científicos para que apoyen sus actividades de garantía del cumplimiento previstas en el presente Reglamento.
 
@@ -1593,7 +1561,7 @@ Se podrá exigir a los Estados miembros que paguen tasas por el asesoramiento y 
 
 La Comisión facilitará el acceso oportuno de los Estados miembros a los expertos, según sea necesario, y garantizará que la combinación de las actividades de apoyo llevadas a cabo por las estructuras de apoyo a los ensayos de IA de la Unión con arreglo al artículo 84 y por expertos con arreglo al presente artículo se organice de manera eficiente y ofrezca el mayor valor añadido posible.
 
-Art. 70
+### Artículo 70
 Designación de las autoridades nacionales competentes y de los puntos de contacto único
 Cada Estado miembro establecerá o designará al menos una autoridad notificante y al menos una autoridad de vigilancia del mercado como autoridades nacionales competentes a los efectos del presente Reglamento. Dichas autoridades nacionales competentes ejercerán sus poderes de manera independiente, imparcial y sin sesgos, a fin de preservar la objetividad de sus actividades y funciones y de garantizar la aplicación y ejecución del presente Reglamento. Los miembros de dichas autoridades se abstendrán de todo acto incompatible con sus funciones. Siempre que se respeten esos principios, tales actividades y funciones podrán ser realizadas por una o varias autoridades designadas, de conformidad con las necesidades organizativas del Estado miembro.
 
@@ -1613,7 +1581,7 @@ Las autoridades nacionales competentes podrán proporcionar orientaciones y ases
 
 Cuando las instituciones, órganos y organismos de la Unión entren en el ámbito de aplicación del presente Reglamento, el Supervisor Europeo de Protección de Datos actuará como autoridad competente para su supervisión.
 
-Art. 71
+### Artículo 71
 Base de datos de la UE para los sistemas de IA de alto riesgo enumerados en el ANEXO III
 La Comisión, en colaboración con los Estados miembros, creará y mantendrá una base de datos de la UE que contendrá la información mencionada en los apartados 2 y 3 del presente artículo en relación con los sistemas de IA de alto riesgo a que se refiere el artículo 6, apartado 2, que estén registrados con arreglo a los artículos 49 y 60 y los sistemas de IA que no se consideren de alto riesgo en virtud del artículo 6, apartado 3, y que estén registrados con arreglo al artículo 6, apartado 4, y al artículo 49. La Comisión consultará a los expertos pertinentes a la hora de fijar las especificaciones funcionales de dicha base de datos y al Consejo de IA a la hora de actualizarlas.
 
@@ -1627,7 +1595,7 @@ La base de datos de la UE únicamente contendrá datos personales en la medida e
 
 La Comisión será la responsable del tratamiento de la base de datos de la UE, y proporcionará apoyo técnico y administrativo adecuado a los proveedores, proveedores potenciales y responsables del despliegue. La base de datos de la UE cumplirá los requisitos de accesibilidad aplicables.
 
-Art. 72
+### Artículo 72
 Vigilancia poscomercialización por parte de los proveedores y plan de vigilancia poscomercialización para sistemas de IA de alto riesgo
 Los proveedores establecerán y documentarán un sistema de vigilancia poscomercialización de forma proporcionada a la naturaleza de las tecnologías de IA y a los riesgos de los sistemas de IA de alto riesgo.
 
@@ -1637,7 +1605,7 @@ El sistema de vigilancia poscomercialización se basará en un plan de vigilanci
 
 En el caso de los sistemas de IA de alto riesgo regulados por los actos legislativos de armonización de la Unión enumerados en el anexo I, sección A, cuando ya se hayan establecido un sistema y un plan de vigilancia poscomercialización con arreglo a dichos actos, con el fin de garantizar la coherencia, evitar duplicidades y reducir al mínimo las cargas adicionales, los proveedores podrán optar por integrar, según proceda, los elementos necesarios descritos en los apartados 1, 2 y 3, utilizando el modelo a que se refiere el apartado 3, en los sistemas y planes que ya existan en virtud de dicha legislación, siempre que alcance un nivel de protección equivalente. El párrafo primero del presente apartado también se aplicará a los sistemas de IA de alto riesgo a que se refiere el anexo III, punto 5, introducidos en el mercado o puestos en servicio por entidades financieras sujetas a requisitos relativos a su gobernanza, sus sistemas o sus procesos internos en virtud del Derecho de la Unión en materia de servicios financieros.
 
-Art. 73
+### Artículo 73
 Notificación de incidentes graves
 Los proveedores de sistemas de IA de alto riesgo introducidos en el mercado de la Unión notificarán cualquier incidente grave a las autoridades de vigilancia del mercado de los Estados miembros en los que se haya producido dicho incidente.
 
@@ -1661,7 +1629,7 @@ En el caso de los sistemas de IA de alto riesgo que sean componentes de segurida
 
 Las autoridades nacionales competentes informarán de inmediato a la Comisión de todo incidente grave, independientemente de han adoptado medidas al respecto, de conformidad con el artículo 20 del Reglamento (UE) 2019/1020.
 
-Art. 74
+### Artículo 74
 Vigilancia del mercado y control de los sistemas de IA en el mercado de la Unión
 El Reglamento (UE) 2019/1020 se aplicará a los sistemas de IA regulados por el presente Reglamento. A efectos de garantía del cumplimiento efectivo del presente Reglamento:
 a) se entenderá que toda referencia a un operador económico con arreglo al Reglamento (UE) 2019/1020 incluye a todos los operadores mencionados en el artículo 2, apartado 1, del presente Reglamento;
@@ -1697,7 +1665,7 @@ a) el acceso al código fuente es necesario para evaluar la conformidad de un si
 b) se han agotado todos los procedimientos de prueba o auditoría y todas las comprobaciones basadas en los datos y la documentación facilitados por el proveedor, o han resultado insuficientes.
 
 Cualesquiera información o documentación obtenidas por las autoridades de vigilancia del mercado se tratarán de conformidad con las obligaciones de confidencialidad establecidas en el artículo 78.
-Art. 75
+### Artículo 75
 Vigilancia del mercado y control de los sistemas de IA y asistencia mutua
 La Oficina de IA tendrá competencia exclusiva para supervisar y garantizar el cumplimiento de las obligaciones derivadas del presente Reglamento en relación con los sistemas de IA siguientes:
 a) sistemas de IA basados en modelos de IA de uso general en los que el modelo y el sistema sean desarrollados por el mismo proveedor o por proveedores que formen parte de una misma empresa, con excepción de:
@@ -1817,7 +1785,7 @@ La Comisión estará facultada para adoptar actos de ejecución relativos a las 
 
 La Oficina de IA publicará las decisiones que adopte en virtud de los artículos 75 ter y 75 quater . Dicha publicación mencionará los nombres de las partes y el contenido principal de la decisión, incluidas las sanciones impuestas. La publicación tendrá en cuenta los derechos e intereses legítimos de cualquier persona interesada en la protección de su información confidencial.
 
-Art. 76
+### Artículo 76
 Supervisión de las pruebas en condiciones reales por las autoridades de vigilancia del mercado
 Las autoridades de vigilancia del mercado tendrán las competencias y los poderes necesarios para garantizar que las pruebas en condiciones reales se ajusten a lo dispuesto en el presente Reglamento. Cuando la prueba en condiciones reales se base en el artículo 60 bis , toda referencia a una autoridad de vigilancia del mercado en el presente artículo se interpretará como una referencia a la autoridad nacional competente o a la autoridad apropiada con arreglo a los actos legislativos de armonización de la Unión enumerados en el anexo I, sección B, y las referencias al artículo 60 se interpretarán como referencias al artículo 60 bis , según proceda.
 
@@ -1833,7 +1801,7 @@ Cuando una autoridad de vigilancia del mercado haya adoptado una decisión menci
 
 En su caso, cuando una autoridad de vigilancia del mercado haya adoptado una decisión mencionada en el apartado 3, comunicará los motivos de dicha decisión a las autoridades de vigilancia del mercado de los demás Estados miembros en que se haya probado el sistema de IA de conformidad con el plan de la prueba.
 
-Art. 77
+### Artículo 77
 Poderes de las autoridades encargadas de proteger los derechos fundamentales y cooperación con las autoridades de vigilancia del mercado
 Las autoridades u organismos públicos nacionales encargados de supervisar o hacer respetar las obligaciones contempladas en el Derecho de la Unión en materia de protección de los derechos fundamentales, incluido el derecho a la no discriminación, tendrán el poder de solicitar cualquier información o documentación creada o conservada por la autoridad de vigilancia del mercado pertinente en virtud del presente Reglamento y de acceder a ella, en un lenguaje accesible y en un formato legible por máquina por medios electrónicos, en caso de que el acceso a dicha información o documentación sea necesario para el cumplimiento efectivo de sus mandatos, dentro de los límites de su jurisdicción. Este artículo se entiende sin perjuicio de las competencias, tareas, poderes e independencia de las autoridades u organismos públicos nacionales pertinentes en el marco de sus mandatos.
 1 bis . En las condiciones especificadas en el presente artículo, la autoridad de vigilancia del mercado concederá a la autoridad u organismo público pertinente a que se refiere el apartado 1 acceso a esa información o documentación, incluso solicitando dicha información o documentación al proveedor o al responsable del despliegue, cuando sea necesario y sin demora indebida.
@@ -1846,7 +1814,7 @@ Cuando la documentación mencionada en el apartado 1 no baste para determinar si
 
 Cualquier información o documentación obtenidas por las autoridades u organismos públicos nacionales a que se refiere el apartado 1 del presente artículo con arreglo al presente artículo se tratará de conformidad con las obligaciones de confidencialidad dispuestas en el artículo 78.
 
-Art. 78
+### Artículo 78
 Confidencialidad
 La Comisión, las autoridades de vigilancia del mercado, los organismos notificados y cualquier otra persona física o jurídica que participe en la aplicación del presente Reglamento, de conformidad con el Derecho de la Unión o nacional, respetarán la confidencialidad de la información y los datos obtenidos en el ejercicio de sus funciones y actividades de modo que se protejan, en particular:
 a) los derechos de propiedad intelectual e industrial y la información empresarial confidencial o los secretos comerciales de una persona física o jurídica, incluido el código fuente, salvo en los casos mencionados en el artículo 5 de la Directiva (UE) 2016/943 del Parlamento Europeo y del Consejo ( 2 );
@@ -1867,7 +1835,7 @@ Los apartados 1, 2 y 3 no afectarán a los derechos u obligaciones de la Comisi�
 
 Cuando sea necesario y con arreglo a las disposiciones pertinentes de los acuerdos internacionales y comerciales, la Comisión y los Estados miembros podrán intercambiar información confidencial con autoridades reguladoras de terceros países con las que hayan celebrado acuerdos de confidencialidad bilaterales o multilaterales que garanticen un nivel de confidencialidad adecuado.
 
-Art. 79
+### Artículo 79
 Procedimiento aplicable a escala nacional a los sistemas de IA que presenten un riesgo
 Los sistemas de IA que presentan un riesgo se entenderán como «productos que presentan un riesgo» tal como se definen en el artículo 3, punto 19, del Reglamento (UE) 2019/1020, en la medida en que presenten riegos que afecten a la salud, la seguridad o los derechos fundamentales de las personas.
 
@@ -1895,7 +1863,7 @@ Si, en el plazo de tres meses desde la recepción de la notificación mencionada
 
 Las autoridades de vigilancia del mercado velarán por que se adopten sin demora indebida las medidas restrictivas adecuadas respecto del producto o del sistema de IA de que se trate, tales como la retirada del producto o del sistema de IA de su mercado.
 
-Art. 80
+### Artículo 80
 Procedimiento aplicable a los sistemas de IA clasificados por el proveedor como no de alto riesgo en aplicación del anexo III
 Cuando una autoridad de vigilancia del mercado tenga motivos suficientes para considerar que un sistema de IA que el proveedor haya clasificado como no de alto riesgo con arreglo al artículo 6, apartado 3, sí lo es, dicha autoridad realizará una evaluación del sistema de IA de que se trate por cuanto se refiere a su clasificación como sistema de IA de alto riesgo en función de las condiciones establecidas en el artículo 6, apartado 3, y las directrices de la Comisión.
 
@@ -1913,7 +1881,7 @@ Cuando, al realizar la evaluación con arreglo al apartado 1 del presente artíc
 
 En el ejercicio de su facultad de supervisión de la aplicación del presente artículo, y de conformidad con el artículo 11 del Reglamento (UE) 2019/1020, las autoridades de vigilancia del mercado podrán realizar los controles pertinentes, teniendo en cuenta, en particular, la información almacenada en la base de datos de la UE a que se refiere el artículo 71 del presente Reglamento.
 
-Art. 81
+### Artículo 81
 Procedimiento de salvaguardia de la Unión
 Cuando, en el plazo de tres meses desde la recepción de la notificación a que se refiere el artículo 79, apartado 5, o en el plazo de treinta días en caso de que no se respete la prohibición de las prácticas de IA a que se refiere el artículo 5, la autoridad de vigilancia del mercado de un Estado miembro formule objeciones sobre una medida adoptada por otra autoridad de vigilancia del mercado, o cuando la Comisión considere que la medida es contraria al Derecho de la Unión, la Comisión entablará consultas sin demora indebida con la autoridad de vigilancia del mercado del Estado miembro pertinente y el operador u operadores, y evaluará la medida nacional. Basándose en los resultados de la mencionada evaluación, la Comisión decidirá, en un plazo de seis meses a partir de la notificación a que se refiere el artículo 79, apartado 5, o de sesenta días en caso de que no se respete la prohibición de las prácticas de IA a que se refiere el artículo 5, si la medida nacional está justificada y notificará su decisión a la autoridad de vigilancia del mercado del Estado miembro interesado. La Comisión informará también a las demás autoridades de vigilancia del mercado de su decisión.
 
@@ -1921,7 +1889,7 @@ Cuando la Comisión considere que la medida adoptada por el Estado miembro corre
 
 Cuando se considere que la medida nacional está justificada y la no conformidad del sistema de IA se atribuya a deficiencias de las normas armonizadas o especificaciones comunes a las que se refieren los artículos 40 y 41 del presente Reglamento, la Comisión aplicará el procedimiento previsto en el artículo 11 del Reglamento (UE) n.o 1025/2012.
 
-Art. 82
+### Artículo 82
 Sistemas de IA conformes que presenten un riesgo
 Si, tras efectuar una evaluación con arreglo a lo dispuesto en el artículo 79 y consultar a la autoridad pública nacional a que se refiere el artículo 77, apartado 1, la autoridad de vigilancia del mercado de un Estado miembro concluye que un sistema de IA de alto riesgo, a pesar de cumplir con el presente Reglamento, presenta sin embargo un riesgo para la salud o la seguridad de las personas, para los derechos fundamentales o para otros aspectos de protección del interés público, pedirá al operador interesado que adopte todas las medidas adecuadas para garantizar que el sistema de IA de que se trate ya no presente ese riesgo cuando se introduzca en el mercado o se ponga en servicio sin demora indebida, dentro de un plazo que dicha autoridad podrá determinar.
 
@@ -1933,7 +1901,7 @@ La Comisión entablará sin demora indebida consultas con los Estados miembros a
 
 La Comisión comunicará inmediatamente su decisión a los Estados miembros afectados y a los operadores pertinentes. Informará asimismo a los demás Estados miembros.
 
-Art. 83
+### Artículo 83
 Incumplimiento formal
 Cuando la autoridad de vigilancia del mercado de un Estado miembro constate una de las situaciones indicadas a continuación, exigirá al proveedor correspondiente que subsane el incumplimiento de que se trate, dentro de un plazo que dicha autoridad podrá determinar:
 a) se ha colocado el marcado CE contraviniendo el artículo 48;
@@ -1951,17 +1919,17 @@ f) cuando proceda, no se ha designado a un representante autorizado;
 g) no se dispone de documentación técnica.
 
 Si el incumplimiento a que se refiere el apartado 1 persiste, la autoridad de vigilancia del mercado del Estado miembro de que se trate adoptará medidas adecuadas y proporcionadas para restringir o prohibir la comercialización del sistema de IA de alto riesgo o para asegurarse de que se recupera o retira del mercado sin demora.
-Art. 84
+### Artículo 84
 Estructuras de apoyo a los ensayos de IA de la Unión
 La Comisión designará una o varias estructuras de apoyo a los ensayos de IA de la Unión para realizar las actividades enumeradas en el artículo 21, apartado 6, del Reglamento (UE) 2019/1020 en el ámbito de la IA.
 
 Sin perjuicio de las actividades a que se refiere el apartado 1, las estructuras de apoyo a los ensayos de IA de la Unión también proporcionarán asesoramiento técnico o científico independiente a petición del Consejo de IA, la Comisión o de las autoridades de vigilancia del mercado.
 
-Art. 85
+### Artículo 85
 Derecho a presentar una reclamación ante una autoridad de vigilancia del mercado
 Sin perjuicio de otras vías administrativas o judiciales de recurso, toda persona física o jurídica que tenga motivos para considerar que se ha infringido lo dispuesto en el presente Reglamento podrá presentar reclamaciones ante la autoridad de vigilancia del mercado pertinente. De conformidad con el Reglamento (UE) 2019/1020, tales reclamaciones se tendrán en cuenta a la hora de llevar a cabo actividades de vigilancia del mercado y se tramitarán de conformidad con los procedimientos específicos establecidos con este fin por las autoridades de vigilancia del mercado.
 
-Art. 86
+### Artículo 86
 Derecho a explicación de decisiones tomadas individualmente
 Toda persona que se vea afectada por una decisión que el responsable del despliegue adopte basándose en los resultados de salida de un sistema de IA de alto riesgo que figure en el anexo III, con excepción de los sistemas enumerados en su punto 2, y que produzca efectos jurídicos o le afecte considerablemente del mismo modo, de manera que considere que tiene un efecto perjudicial para su salud, su seguridad o sus derechos fundamentales, tendrá derecho a obtener del responsable del despliegue explicaciones claras y significativas acerca del papel que el sistema de IA ha tenido en el proceso de toma de decisiones y los principales elementos de la decisión adoptada.
 
@@ -1969,17 +1937,17 @@ No se aplicará el apartado 1 a la utilización de sistemas de IA para los que e
 
 El presente artículo se aplicará únicamente en la medida en que el derecho a que se refiere el apartado 1 no esté previsto de otro modo en el Derecho de la Unión.
 
-Art. 87
+### Artículo 87
 Denuncia de infracciones y protección de los denunciantes
 La Directiva (UE) 2019/1937 se aplicará a la denuncia de infracciones del presente Reglamento y a la protección de las personas que denuncien tales infracciones.
 
-Art. 88
+### Artículo 88
 Cumplimiento de las obligaciones de los proveedores de modelos de IA de uso general
 La Comisión tendrá competencias exclusivas para supervisar y hacer cumplir el capítulo V, teniendo en cuenta las garantías procedimentales previstas en el artículo 94. La Comisión debe confiar la ejecución de estas tareas a la Oficina de IA, sin perjuicio de las competencias de organización de la Comisión y del reparto de competencias entre los Estados miembros y la Unión en virtud de los Tratados.
 
 Sin perjuicio de lo dispuesto en el artículo 75, apartado 3, las autoridades de vigilancia del mercado podrán solicitar a la Comisión que ejerza las facultades previstas en la presente sección, cuando resulte necesario y proporcionado para ayudar a que se lleven a cabo las actividades de su competencia en virtud del presente Reglamento.
 
-Art. 89
+### Artículo 89
 Medidas de seguimiento
 Con el fin de llevar a cabo los cometidos que se le atribuyen en la presente sección, la Oficina de IA podrá tomar las medidas necesarias para supervisar la aplicación y cumplimiento efectivos del presente Reglamento por parte de los proveedores de modelos de IA de uso general, incluida su observancia de los códigos de buenas prácticas aprobados.
 
@@ -1991,7 +1959,7 @@ b) una descripción de los hechos, las disposiciones del presente Reglamento afe
 
 c) cualquier otra información que el proveedor posterior que presente la reclamación considere pertinente, como, por ejemplo, en su caso, información que haya recopilado por iniciativa propia.
 
-Art. 90
+### Artículo 90
 Alertas del grupo de expertos científicos sobre riesgos sistémicos
 El grupo de expertos científicos podrá proporcionar alertas cualificadas a la Oficina de IA cuando tenga motivos para sospechar que:
 a) un modelo de IA de uso general plantea un riesgo concreto reconocible a escala de la Unión, o
@@ -2008,7 +1976,7 @@ b) una descripción de los hechos y los motivos por los que el grupo de expertos
 
 c) cualquier otra información que el grupo de expertos científicos considere pertinente, como, por ejemplo, en su caso, información que haya recopilado por iniciativa propia.
 
-Art. 91
+### Artículo 91
 Poderes para solicitar documentación e información
 La Comisión podrá solicitar al proveedor del modelo de IA de uso general interesado que facilite la documentación preparada por el proveedor de conformidad con los artículos 53 y 55, o cualquier otra información que sea necesaria para evaluar el cumplimiento del presente Reglamento por parte del proveedor.
 
@@ -2020,7 +1988,7 @@ La solicitud de información indicará la base jurídica y la finalidad de la so
 
 El proveedor del modelo de IA de uso general interesado, o su representante, facilitará la información solicitada. De tratarse de personas jurídicas, sociedades o empresas, o cuando el proveedor carezca de personalidad jurídica, las personas habilitadas por ley o por sus estatutos para representarlas facilitarán la información solicitada en nombre del proveedor del modelo de IA de uso general interesado. Los abogados debidamente habilitados podrán facilitar la información en nombre de sus representados. Los representados seguirán siendo, no obstante, plenamente responsables, si la información facilitada es incompleta, incorrecta o engañosa.
 
-Art. 92
+### Artículo 92
 Poderes para realizar evaluaciones
 La Oficina de IA, previa consulta al Consejo de IA, podrá realizar evaluaciones del modelo de IA de uso general de que se trate con el fin de:
 a) evaluar si el proveedor cumple sus obligaciones en virtud del presente Reglamento, cuando la información recabada con arreglo al artículo 91 resulte insuficiente, o
@@ -2039,7 +2007,7 @@ La Comisión adoptará actos de ejecución en los que se establezcan las modalid
 
 Antes de solicitar el acceso al modelo de IA de uso general de que se trate, la Oficina de IA podrá entablar un diálogo estructurado con el proveedor del modelo de IA de uso general para recabar más información sobre los ensayos internos del modelo, las salvaguardias internas para prevenir los riesgos sistémicos y otros procedimientos y medidas internos que el proveedor haya adoptado para mitigar tales riesgos.
 
-Art. 93
+### Artículo 93
 Poderes para solicitar la adopción de medidas
 Cuando resulte necesario y conveniente, la Comisión podrá solicitar a los proveedores que:
 a) adopten las medidas oportunas para cumplir las obligaciones establecidas en los artículos 53 y 54;
@@ -2052,11 +2020,11 @@ Antes de solicitar que se adopten medidas, la Oficina de IA podrá entablar un d
 
 Si, durante el diálogo estructurado a que se refiere el apartado 2, el proveedor del modelo de IA de uso general con riesgo sistémico se compromete a adoptar medidas de reducción para hacer frente a un riesgo sistémico a escala de la Unión, la Comisión podrá, mediante una decisión, hacer dichos compromisos vinculantes y declarar que no hay ya motivos para actuar.
 
-Art. 94
+### Artículo 94
 Garantías procesales de los operadores económicos del modelo de IA de uso general
 El artículo 18 del Reglamento (UE) 2019/1020 se aplicará mutatis mutandis a los proveedores del modelo de IA de uso general, sin perjuicio de las garantías procesales más específicas previstas en el presente Reglamento.
 
-Art. 95
+### Artículo 95
 Códigos de conducta para la aplicación voluntaria de requisitos específicos
 La Oficina de IA y los Estados miembros fomentarán y facilitarán la elaboración de códigos de conducta, con los correspondientes mecanismos de gobernanza, destinados a fomentar la aplicación voluntaria de alguno o de todos los requisitos establecidos en el capítulo III, sección 2, a los sistemas de IA que no sean de alto riesgo, teniendo en cuenta las soluciones técnicas disponibles y las mejores prácticas del sector que permitan la aplicación de dichos requisitos.
 
@@ -2076,7 +2044,7 @@ Los códigos de conducta podrán ser elaborados por proveedores o responsables d
 
 La Oficina de IA y los Estados miembros tendrán en cuenta los intereses y necesidades específicos de las pymes, incluidas las empresas emergentes y las pequeñas empresas de mediana capitalización, a la hora de fomentar y facilitar la elaboración de códigos de conducta.
 
-Art. 96
+### Artículo 96
 Directrices de la Comisión sobre la aplicación del presente Reglamento
 La Comisión elaborará directrices sobre la aplicación práctica del presente Reglamento y, en particular, sobre:
 a) la aplicación de los requisitos y obligaciones a que se refieren los artículos 8 a 15 y los artículos 25 y 26;
@@ -2094,7 +2062,7 @@ f) la aplicación de la definición de sistema de IA que figura en el artículo 
 g) la aplicación práctica del artículo 8, apartado 2, el artículo 9, apartado 10, y el artículo 17, apartado 3, de conformidad con los principios de complementariedad y proporcionalidad, con vistas a garantizar la coherencia, evitar duplicaciones y reducir al mínimo las cargas adicionales a la hora de cumplir los requisitos del presente Reglamento y los requisitos de los actos legislativos de armonización de la Unión enumerados en el anexo I, sección A; dichas directrices se publicarán a más tardar el 1 de agosto de 2027. Al publicar estas directrices, la Comisión implicará al Consejo de IA y prestará especial atención a las necesidades de las pymes, incluidas las empresas emergentes y las pequeñas empresas de mediana capitalización, de las autoridades públicas locales y de los sectores que tengan más probabilidades de verse afectados por el presente Reglamento. Las directrices a que se refiere el párrafo primero del presente apartado tendrán debidamente en cuenta el estado de la técnica generalmente reconocido en materia de IA, así como las normas armonizadas y especificaciones comunes pertinentes a que se refieren los artículos 40 y 41, o las normas armonizadas o especificaciones técnicas que se establezcan con arreglo al Derecho de armonización de la Unión.
 
 A petición de los Estados miembros o de la Oficina de IA, o por propia iniciativa, la Comisión actualizará las directrices anteriormente adoptadas cuando se considere necesario.
-Art. 97
+### Artículo 97
 Ejercicio de la delegación
 Se otorgan a la Comisión los poderes para adoptar actos delegados en las condiciones establecidas en el presente artículo.
 
@@ -2108,13 +2076,13 @@ Tan pronto como la Comisión adopte un acto delegado lo notificará simultáneam
 
 Los actos delegados adoptados en virtud del artículo 2, apartado 13, el artículo 6, apartados 6 o 7, el artículo 7, apartados 1 o 3, el artículo 11, apartado 3, el artículo 30, apartado 2, el artículo 43, apartados 5 o 6, el artículo 47, apartado 5, el artículo 51, apartado 3, el artículo 52, apartado 4, o el artículo 53, apartados 5 o 6, entrarán en vigor únicamente si, en un plazo de tres meses a partir de su notificación al Parlamento Europeo y al Consejo, ninguna de estas instituciones formula objeciones o si, antes del vencimiento de dicho plazo, ambas informan a la Comisión de que no las formularán. El plazo se prorrogará tres meses a iniciativa del Parlamento Europeo o del Consejo.
 
-Art. 98
+### Artículo 98
 Procedimiento de comité
 La Comisión estará asistida por un comité. Dicho comité será un comité en el sentido del Reglamento (UE) n.o 182/2011.
 
 En los casos en que se haga referencia al presente apartado, se aplicará el artículo 5 del Reglamento (UE) n.o 182/2011.
 
-Art. 99
+### Artículo 99
 Sanciones
 De conformidad con las condiciones previstas en el presente Reglamento, los Estados miembros establecerán el régimen de sanciones y otras medidas de garantía del cumplimiento, como multas administrativas, advertencias o medidas no pecuniarias, aplicable a cualquier infracción del presente Reglamento que cometan los operadores y adoptarán todas las medidas necesarias para garantizar que se aplican de forma adecuada y efectiva y teniendo así en cuenta las directrices emitidas por la Comisión en virtud del artículo 96. Tales sanciones establecidas serán efectivas, proporcionadas y disuasorias. A la hora de imponer sanciones, los Estados miembros tendrán en cuenta los intereses de las pymes, incluidas las empresas emergentes y las pequeñas empresas de mediana capitalización, así como su viabilidad económica.
 
@@ -2175,9 +2143,7 @@ El ejercicio de poderes en virtud del presente artículo estará sujeto a garant
 
 Los Estados miembros informarán anualmente a la Comisión de las multas administrativas que hayan impuesto durante ese año de conformidad con el presente artículo y de cualquier litigio o proceso judicial relacionados.
 
-Elegir cuántas
-Hacer test Art. 99
-Art. 100
+### Artículo 100
 Multas administrativas a instituciones, órganos y organismos de la Unión
 El Supervisor Europeo de Protección de Datos podrá imponer multas administrativas a las instituciones, órganos y organismos de la Unión comprendidos en el ámbito de aplicación del presente Reglamento. Al decidir la imposición de una multa administrativa y su cuantía en cada caso concreto se tomarán en consideración todas las circunstancias pertinentes de la situación de que se trate y se tendrá debidamente en cuenta lo siguiente:
 a) la naturaleza, la gravedad y la duración de la infracción y de sus consecuencias, teniendo en cuenta la finalidad del sistema de IA de que se trate, así como, cuando proceda, el número de personas afectadas y el nivel de los daños que hayan sufrido;
@@ -2206,7 +2172,7 @@ La recaudación proveniente de la imposición de multas con arreglo al presente 
 
 El Supervisor Europeo de Protección de Datos informará anualmente a la Comisión de las multas administrativas que haya impuesto en virtud del presente artículo y de cualquier litigio o proceso judicial que haya iniciado.
 
-Art. 101
+### Artículo 101
 Multas a proveedores de modelos de IA de uso general
 La Comisión podrá imponer multas a los proveedores de modelos de IA de uso general que no superen el 3 % de su volumen de negocios mundial total anual correspondiente al ejercicio financiero anterior o de 15 000 000 EUR, si esta cifra es superior, cuando la Comisión considere que, de forma deliberada o por negligencia:
 a) infringieron las disposiciones pertinentes del presente Reglamento;
@@ -2227,37 +2193,37 @@ El Tribunal de Justicia de la Unión Europea tendrá plena competencia jurisdicc
 
 La Comisión adoptará actos de ejecución que contengan disposiciones detalladas y garantías procesales para los procedimientos con vistas a la posible adopción de decisiones con arreglo al apartado 1 del presente artículo. Dichos actos de ejecución se adoptarán de conformidad con el procedimiento de examen a que se refiere el artículo 98, apartado 2.
 
-Art. 102
+### Artículo 102
 Modificación del Reglamento (CE) n.o 300/2008
 En el artículo 4, apartado 3, del Reglamento (CE) n.o 300/2008, se añade el párrafo siguiente: «Al adoptar medidas detalladas relativas a las especificaciones técnicas y los procedimientos de aprobación y utilización del equipo de seguridad en relación con sistemas de inteligencia artificial en el sentido del Reglamento (UE) 2024/1689 del Parlamento Europeo y del Consejo ( *1 ), se tendrán en cuenta los requisitos establecidos en el capítulo III, sección 2, de dicho Reglamento.
 
-Art. 103
+### Artículo 103
 Modificación del Reglamento (UE) n.o 167/2013
 En el artículo 17, apartado 5, del Reglamento (UE) n.o 167/2013, se añade el párrafo siguiente: «Al adoptar actos delegados en virtud del párrafo primero relativos a sistemas de inteligencia artificial que sean componentes de seguridad en el sentido del Reglamento (UE) 2024/1689 del Parlamento Europeo y del Consejo ( *2 ), se tendrán en cuenta los requisitos establecidos en el capítulo III, sección 2, de dicho Reglamento.
 
-Art. 104
+### Artículo 104
 Modificación del Reglamento (UE) n.o 168/2013
 En el artículo 22, apartado 5, del Reglamento (UE) n.o 168/2013, se añade el párrafo siguiente: «Al adoptar actos delegados en virtud del párrafo primero relativos a sistemas de inteligencia artificial que sean componentes de seguridad en el sentido del Reglamento (UE) 2024/1689 del Parlamento Europeo y del Consejo ( *3 ), se tendrán en cuenta los requisitos establecidos en el capítulo III, sección 2, de dicho Reglamento.
 
-Art. 105
+### Artículo 105
 Modificación de la Directiva 2014/90/UE
 En el artículo 8 de la Directiva 2014/90/UE, se añade el apartado siguiente:
 
 «5. En el caso de los sistemas de inteligencia artificial que sean componentes de seguridad en el sentido del Reglamento (UE) 2024/1689 del Parlamento Europeo y del Consejo ( *4 ), la Comisión tendrá en cuenta los requisitos establecidos en el capítulo III, sección 2, de dicho Reglamento al desempeñar sus actividades con arreglo al apartado 1 y al adoptar especificaciones técnicas y normas de ensayo de conformidad con los apartados 2 y 3.
 
-Art. 106
+### Artículo 106
 Modificación de la Directiva (UE) 2016/797
 En el artículo 5 de la Directiva (UE) 2016/797, se añade el apartado siguiente:
 
 «12. Al adoptar actos delegados en virtud del apartado 1 y actos de ejecución en virtud del apartado 11 relativos a sistemas de inteligencia artificial que sean componentes de seguridad en el sentido del Reglamento (UE) 2024/1689 del Parlamento Europeo y del Consejo ( *5 ), se tendrán en cuenta los requisitos establecidos en el capítulo III, sección 2, de dicho Reglamento.
 
-Art. 107
+### Artículo 107
 Modificación del Reglamento (UE) 2018/858
 En el artículo 5 del Reglamento (UE) 2018/858, se añade el apartado siguiente:
 
 «4. Al adoptar actos delegados en virtud del apartado 3 relativos a sistemas de inteligencia artificial que sean componentes de seguridad en el sentido del Reglamento (UE) 2024/… del Parlamento Europeo y del Consejo ( *6 ), se tendrán en cuenta los requisitos establecidos en el capítulo III, sección 2, de dicho Reglamento.
 
-Art. 108
+### Artículo 108
 Modificación del Reglamento (UE) 2018/1139
 El Reglamento (UE) 2018/1139 se modifica como sigue:
 
@@ -2279,19 +2245,19 @@ En el artículo 58, se añade el apartado siguiente:
 
 «3. Al adoptar actos delegados en virtud de los apartados 1 y 2 relativos a sistemas de inteligencia artificial que sean componentes de seguridad en el sentido del Reglamento (UE) 2024/1689, se tendrán en cuenta los requisitos establecidos en el capítulo III, sección 2, de dicho Reglamento.».
 
-Art. 109
+### Artículo 109
 Modificación del Reglamento (UE) 2019/2144
 En el artículo 11 del Reglamento (UE) 2019/2144, se añade el párrafo siguiente:
 
 «3. Al adoptar actos de ejecución en virtud del apartado 2 relativos a sistemas de inteligencia artificial que sean componentes de seguridad en el sentido del Reglamento (UE) 2024/1689 del Parlamento Europeo y del Consejo ( *8 ), se tendrán en cuenta los requisitos establecidos en el capítulo III, sección 2, de dicho Reglamento.
 
-Art. 110
+### Artículo 110
 Modificación de la Directiva (UE) 2020/1828
 En el anexo I de la Directiva (UE) 2020/1828 del Parlamento Europeo y del Consejo ( 3 ) se añade el punto siguiente:
 
 «68) Reglamento (UE) 2024/1689 del Parlamento Europeo y del Consejo, de 1689, por el que se establecen normas armonizadas en materia de inteligencia artificial y por el que se modifican los Reglamentos (CE) n.o 300/2008, (UE) n.o 167/2013, (UE) n.o 168/2013, (UE) 2018/858, (UE) 2018/1139 y (UE) 2019/2144 y las Directivas 2014/90/UE, (UE) 2016/797 y (UE) 2020/1828 (Reglamento de Inteligencia Artificial) (DO L, 2024/1689, 12.7.2024, ELI: http://data.europa.eu/eli/reg/2024/1689/oj).».
 
-Art. 111
+### Artículo 111
 Sistemas de IA ya introducidos en el mercado o puestos en servicio y modelos de IA de uso general ya introducidos en el mercado
 Sin perjuicio de que se aplique el artículo 5 con arreglo a lo dispuesto en el artículo 113, párrafo tercero, letra a), los sistemas de IA que sean componentes de los sistemas informáticos de gran magnitud establecidos en virtud de los actos legislativos enumerados en el anexo X que se hayan introducido en el mercado o se hayan puesto en servicio antes del 2 de agosto de 2027 deberán estar en conformidad con el presente Reglamento a más tardar el 31 de diciembre de 2030. Los requisitos establecidos en el presente Reglamento se tendrán en cuenta en la evaluación de cada sistema informático de gran magnitud establecido en virtud de los actos jurídicos enumerados en el anexo X que se efectúe de conformidad con lo dispuesto en dichos actos jurídicos y cuando dichos actos jurídicos hayan sido sustituidos o modificados.
 
@@ -2301,7 +2267,7 @@ Los proveedores de modelos de IA de uso general que se hayan introducido en el m
 
 Los proveedores de sistemas de IA, incluidos los sistemas de IA de uso general, que generen contenido sintético de audio, imagen, vídeo o texto y se hayan introducido en el mercado antes del 2 de agosto de 2026 adoptarán las medidas necesarias para cumplir lo dispuesto en el artículo 50, apartado 2, a más tardar el 2 de diciembre de 2026.
 
-Art. 112
+### Artículo 112
 Evaluación y revisión
 La Comisión evaluará la necesidad de modificar la lista del anexo III y la lista de prácticas de IA prohibidas previstas en el artículo 5 una vez al año a partir de la entrada en vigor del presente Reglamento y hasta el final del período de delegación de poderes previsto en el artículo 97. La Comisión presentará las conclusiones de dicha evaluación al Parlamento Europeo y al Consejo.
 
@@ -2349,7 +2315,7 @@ Las modificaciones del presente Reglamento con arreglo al apartado 10, o los act
 
 A más tardar el 2 de agosto de 2031, la Comisión evaluará la ejecución del presente Reglamento e informará al respecto al Parlamento Europeo, al Consejo y al Comité Económico y Social Europeo, teniendo en cuenta los primeros años de aplicación del presente Reglamento. En función de sus conclusiones, dicho informe irá acompañado, en su caso, de una propuesta de modificación del presente Reglamento en lo que respecta a la estructura de ejecución y a la necesidad de que una agencia de la Unión resuelva las deficiencias detectadas.
 
-Art. 113
+### Artículo 113
 Entrada en vigor y aplicación
 El presente Reglamento entrará en vigor a los veinte días de su publicación en el Diario Oficial de la Unión Europea . Será aplicable a partir del 2 de agosto de 2026. No obstante:
 
@@ -2365,7 +2331,7 @@ d) los artículos 102 a 110 serán aplicables a partir del 27 de julio de 2026.
 
 Art. AI
 Lista de actos legislativos de armonización de la Unión
-Sección A — Lista de actos legislativos de armonización de la Unión basados en el nuevo marco legislativo
+#### Sección A — Lista de actos legislativos de armonización de la Unión basados en el nuevo marco legislativo
 
 —————
 
@@ -2381,35 +2347,35 @@ Directiva 2014/53/UE del Parlamento Europeo y del Consejo, de 16 de abril de 201
 
 Directiva 2014/68/UE del Parlamento Europeo y del Consejo, de 15 de mayo de 2014, relativa a la armonización de las legislaciones de los Estados miembros sobre la comercialización de equipos a presión (DO L 189 de 27.6.2014, p. 164)
 
-Reglamento (UE) 2016/424 del Parlamento Europeo y del Consejo, de 9 de marzo de 2016, relativo a las instalaciones de transporte por cable y por el que se deroga la Directiva 2000/9/CE (DO L 81 de 31.3.2016, p. 1)
+## Reglamento (UE) 2016/424 del Parlamento Europeo y del Consejo, de 9 de marzo de 2016, relativo a las instalaciones de transporte por cable y por el que se deroga la Directiva 2000/9/CE (DO L 81 de 31.3.2016, p. 1)
 
-Reglamento (UE) 2016/425 del Parlamento Europeo y del Consejo, de 9 de marzo de 2016, relativo a los equipos de protección individual y por el que se deroga la Directiva 89/686/CEE del Consejo (DO L 81 de 31.3.2016, p. 51)
+## Reglamento (UE) 2016/425 del Parlamento Europeo y del Consejo, de 9 de marzo de 2016, relativo a los equipos de protección individual y por el que se deroga la Directiva 89/686/CEE del Consejo (DO L 81 de 31.3.2016, p. 51)
 
-Reglamento (UE) 2016/426 del Parlamento Europeo y del Consejo, de 9 de marzo de 2016, sobre los aparatos que queman combustibles gaseosos y por el que se deroga la Directiva 2009/142/CE (DO L 81 de 31.3.2016, p. 99)
+## Reglamento (UE) 2016/426 del Parlamento Europeo y del Consejo, de 9 de marzo de 2016, sobre los aparatos que queman combustibles gaseosos y por el que se deroga la Directiva 2009/142/CE (DO L 81 de 31.3.2016, p. 99)
 
-Reglamento (UE) 2017/745 del Parlamento Europeo y del Consejo, de 5 de abril de 2017, sobre los productos sanitarios, por el que se modifican la Directiva 2001/83/CE, el Reglamento (CE) n.o 178/2002 y el Reglamento (CE) n.o 1223/2009 y por el que se derogan las Directivas 90/385/CEE y 93/42/CEE del Consejo (DO L 117 de 5.5.2017, p. 1)
+## Reglamento (UE) 2017/745 del Parlamento Europeo y del Consejo, de 5 de abril de 2017, sobre los productos sanitarios, por el que se modifican la Directiva 2001/83/CE, el Reglamento (CE) n.o 178/2002 y el Reglamento (CE) n.o 1223/2009 y por el que se derogan las Directivas 90/385/CEE y 93/42/CEE del Consejo (DO L 117 de 5.5.2017, p. 1)
 
-Reglamento (UE) 2017/746 del Parlamento Europeo y del Consejo, de 5 de abril de 2017, sobre los productos sanitarios para diagnóstico in vitro y por el que se derogan la Directiva 98/79/CE y la Decisión 2010/227/UE de la Comisión (DO L 117 de 5.5.2017, p. 176)
+## Reglamento (UE) 2017/746 del Parlamento Europeo y del Consejo, de 5 de abril de 2017, sobre los productos sanitarios para diagnóstico in vitro y por el que se derogan la Directiva 98/79/CE y la Decisión 2010/227/UE de la Comisión (DO L 117 de 5.5.2017, p. 176)
 
-Sección B — Lista de otros actos legislativos de armonización de la Unión
+#### Sección B — Lista de otros actos legislativos de armonización de la Unión
 
-Reglamento (CE) n.o 300/2008 del Parlamento Europeo y del Consejo, de 11 de marzo de 2008, sobre normas comunes para la seguridad de la aviación civil y por el que se deroga el Reglamento (CE) n.o 2320/2002 (DO L 97 de 9.4.2008, p. 72)
+## Reglamento (CE) n.o 300/2008 del Parlamento Europeo y del Consejo, de 11 de marzo de 2008, sobre normas comunes para la seguridad de la aviación civil y por el que se deroga el Reglamento (CE) n.o 2320/2002 (DO L 97 de 9.4.2008, p. 72)
 
-Reglamento (UE) n.o 168/2013 del Parlamento Europeo y del Consejo, de 15 de enero de 2013, relativo a la homologación de los vehículos de dos o tres ruedas y los cuatriciclos, y a la vigilancia del mercado de dichos vehículos (DO L 60 de 2.3.2013, p. 52)
+## Reglamento (UE) n.o 168/2013 del Parlamento Europeo y del Consejo, de 15 de enero de 2013, relativo a la homologación de los vehículos de dos o tres ruedas y los cuatriciclos, y a la vigilancia del mercado de dichos vehículos (DO L 60 de 2.3.2013, p. 52)
 
-Reglamento (UE) n.o 167/2013 del Parlamento Europeo y del Consejo, de 5 de febrero de 2013, relativo a la homologación de los vehículos agrícolas o forestales, y a la vigilancia del mercado de dichos vehículos (DO L 60 de 2.3.2013, p. 1)
+## Reglamento (UE) n.o 167/2013 del Parlamento Europeo y del Consejo, de 5 de febrero de 2013, relativo a la homologación de los vehículos agrícolas o forestales, y a la vigilancia del mercado de dichos vehículos (DO L 60 de 2.3.2013, p. 1)
 
 Directiva 2014/90/UE del Parlamento Europeo y del Consejo, de 23 de julio de 2014, sobre equipos marinos, y por la que se deroga la Directiva 96/98/CE del Consejo (DO L 257 de 28.8.2014, p. 146)
 
 Directiva (UE) 2016/797 del Parlamento Europeo y del Consejo, de 11 de mayo de 2016, sobre la interoperabilidad del sistema ferroviario dentro de la Unión Europea (DO L 138 de 26.5.2016, p. 44)
 
-Reglamento (UE) 2018/858 del Parlamento Europeo y del Consejo, de 30 de mayo de 2018, sobre la homologación y la vigilancia del mercado de los vehículos de motor y sus remolques y de los sistemas, los componentes y las unidades técnicas independientes destinados a dichos vehículos, por el que se modifican los Reglamentos (CE) n.o 715/2007 y (CE) n.o 595/2009 y por el que se deroga la Directiva 2007/46/CE (DO L 151 de 14.6.2018, p. 1)
+## Reglamento (UE) 2018/858 del Parlamento Europeo y del Consejo, de 30 de mayo de 2018, sobre la homologación y la vigilancia del mercado de los vehículos de motor y sus remolques y de los sistemas, los componentes y las unidades técnicas independientes destinados a dichos vehículos, por el que se modifican los Reglamentos (CE) n.o 715/2007 y (CE) n.o 595/2009 y por el que se deroga la Directiva 2007/46/CE (DO L 151 de 14.6.2018, p. 1)
 
-Reglamento (UE) 2019/2144 del Parlamento Europeo y del Consejo, de 27 de noviembre de 2019, relativo a los requisitos de homologación de tipo de los vehículos de motor y de sus remolques, así como de los sistemas, componentes y unidades técnicas independientes destinados a esos vehículos, en lo que respecta a su seguridad general y a la protección de los ocupantes de los vehículos y de los usuarios vulnerables de la vía pública, por el que se modifica el Reglamento (UE) 2018/858 del Parlamento Europeo y del Consejo y se derogan los Reglamentos (CE) n.o 78/2009, (CE) n.o 79/2009 y (CE) n.o 661/2009 del Parlamento Europeo y del Consejo y los Reglamentos (CE) n.o 631/2009, (UE) n.o 406/2010, (UE) n.o 672/2010, (UE) n.o 1003/2010, (UE) n.o 1005/2010, (UE) n.o 1008/2010, (UE) n.o 1009/2010, (UE) n.o 19/2011, (UE) n.o 109/2011, (UE) n.o 458/2011, (UE) n.o 65/2012, (UE) n.o 130/2012, (UE) n.o 347/2012, (UE) n.o 351/2012, (UE) n.o 1230/2012 y (UE) 2015/166 de la Comisión (DO L 325 de 16.12.2019, p. 1)
+## Reglamento (UE) 2019/2144 del Parlamento Europeo y del Consejo, de 27 de noviembre de 2019, relativo a los requisitos de homologación de tipo de los vehículos de motor y de sus remolques, así como de los sistemas, componentes y unidades técnicas independientes destinados a esos vehículos, en lo que respecta a su seguridad general y a la protección de los ocupantes de los vehículos y de los usuarios vulnerables de la vía pública, por el que se modifica el Reglamento (UE) 2018/858 del Parlamento Europeo y del Consejo y se derogan los Reglamentos (CE) n.o 78/2009, (CE) n.o 79/2009 y (CE) n.o 661/2009 del Parlamento Europeo y del Consejo y los Reglamentos (CE) n.o 631/2009, (UE) n.o 406/2010, (UE) n.o 672/2010, (UE) n.o 1003/2010, (UE) n.o 1005/2010, (UE) n.o 1008/2010, (UE) n.o 1009/2010, (UE) n.o 19/2011, (UE) n.o 109/2011, (UE) n.o 458/2011, (UE) n.o 65/2012, (UE) n.o 130/2012, (UE) n.o 347/2012, (UE) n.o 351/2012, (UE) n.o 1230/2012 y (UE) 2015/166 de la Comisión (DO L 325 de 16.12.2019, p. 1)
 
-Reglamento (UE) 2018/1139 del Parlamento Europeo y del Consejo, de 4 de julio de 2018, sobre normas comunes en el ámbito de la aviación civil y por el que se crea una Agencia de la Unión Europea para la Seguridad Aérea y por el que se modifican los Reglamentos (CE) n.o 2111/2005, (CE) n.o 1008/2008, (UE) n.o 996/2010 y (UE) n.o 376/2014 y las Directivas 2014/30/UE y 2014/53/UE del Parlamento Europeo y del Consejo y se derogan los Reglamentos (CE) n.o 552/2004 y (CE) n.o 216/2008 del Parlamento Europeo y del Consejo y el Reglamento (CEE) n.o 3922/91 del Consejo (DO L 212 de 22.8.2018, p. 1), en la medida en que afecte al diseño, la producción y la introducción en el mercado de aeronaves a que se refiere el artículo 2, apartado 1, letras a) y b), por lo que respecta a las aeronaves no tripuladas y sus motores, hélices, componentes y equipos para controlarlas a distancia
+## Reglamento (UE) 2018/1139 del Parlamento Europeo y del Consejo, de 4 de julio de 2018, sobre normas comunes en el ámbito de la aviación civil y por el que se crea una Agencia de la Unión Europea para la Seguridad Aérea y por el que se modifican los Reglamentos (CE) n.o 2111/2005, (CE) n.o 1008/2008, (UE) n.o 996/2010 y (UE) n.o 376/2014 y las Directivas 2014/30/UE y 2014/53/UE del Parlamento Europeo y del Consejo y se derogan los Reglamentos (CE) n.o 552/2004 y (CE) n.o 216/2008 del Parlamento Europeo y del Consejo y el Reglamento (CEE) n.o 3922/91 del Consejo (DO L 212 de 22.8.2018, p. 1), en la medida en que afecte al diseño, la producción y la introducción en el mercado de aeronaves a que se refiere el artículo 2, apartado 1, letras a) y b), por lo que respecta a las aeronaves no tripuladas y sus motores, hélices, componentes y equipos para controlarlas a distancia
 
-Reglamento (UE) 2023/1230 del Parlamento Europeo y del Consejo, de 14 de junio de 2023, relativo a las máquinas, y por el que se derogan la Directiva 2006/42/CE del Parlamento Europeo y del Consejo y la Directiva 73/361/CEE del Consejo (DO L 165 de 29.6.2023, p. 1, ELI: http://data.europa.eu/eli/reg/2023/1230/oj ).
+## Reglamento (UE) 2023/1230 del Parlamento Europeo y del Consejo, de 14 de junio de 2023, relativo a las máquinas, y por el que se derogan la Directiva 2006/42/CE del Parlamento Europeo y del Consejo y la Directiva 73/361/CEE del Consejo (DO L 165 de 29.6.2023, p. 1, ELI: http://data.europa.eu/eli/reg/2023/1230/oj ).
 
 Art. AII
 Lista de los delitos a que se refiere el artículo 5, apartado 1, párrafo primero, letra h), inciso iii)
@@ -2511,8 +2477,6 @@ a) Sistemas de IA destinados a ser utilizados por una autoridad judicial, o en s
 
 b) Sistemas de IA destinados a ser utilizados para influir en el resultado de una elección o referéndum o en el comportamiento electoral de personas físicas que ejerzan su derecho de voto en elecciones o referendos. Quedan excluidos los sistemas de IA a cuyos resultados de salida no estén directamente expuestos las personas físicas, como las herramientas utilizadas para organizar, optimizar o estructurar campañas políticas desde un punto de vista administrativo o logístico.
 
-Elegir cuántas
-Hacer test Art. AIII
 Art. AIV
 Documentación técnica a que se refiere el artículo 11, apartado 1
 La documentación técnica a que se refiere el artículo 11, apartado 1, incluirá como mínimo la siguiente información, aplicable al sistema de IA pertinente:
@@ -2664,7 +2628,7 @@ Vigilancia del sistema de gestión de la calidad aprobado 5.1. La finalidad de l
 
 Art. AVIII
 Información que debe presentarse para la inscripción en el registro de sistemas de IA de alto riesgo de conformidad con el artículo 49
-Sección A — Información que deben presentar los proveedores de sistemas de IA de alto riesgo de conformidad con el artículo 49, apartado 1
+#### Sección A — Información que deben presentar los proveedores de sistemas de IA de alto riesgo de conformidad con el artículo 49, apartado 1
 
 Con respecto a los sistemas de IA de alto riesgo que vayan a inscribirse en el registro de conformidad con el artículo 49, apartado 1, se facilitará y se actualizará debidamente la información siguiente:
 
@@ -2694,7 +2658,7 @@ Las instrucciones de uso electrónicas. No se facilitará esta información en e
 
 Una URL para obtener información adicional (opcional).
 
-Sección B — Información que deben presentar los proveedores de sistemas de IA de alto riesgo de conformidad con el artículo 49, apartado 2
+#### Sección B — Información que deben presentar los proveedores de sistemas de IA de alto riesgo de conformidad con el artículo 49, apartado 2
 
 Con respecto a los sistemas de IA que vayan a inscribirse en el registro de conformidad con el artículo 49, apartado 2, se facilitará y se actualizará debidamente la información siguiente:
 
@@ -2715,7 +2679,7 @@ La condición o condiciones previstas en el artículo 6, apartado 3, con arreglo
 La situación del sistema de IA (comercializado o puesto en servicio, ha dejado de comercializarse o de estar en servicio, recuperado).
 —————
 
-Sección C — Información que deben presentar los responsables del despliegue de sistemas de IA de alto riesgo de conformidad con el artículo 49, apartado 3
+#### Sección C — Información que deben presentar los responsables del despliegue de sistemas de IA de alto riesgo de conformidad con el artículo 49, apartado 3
 
 Con respecto a los sistemas de IA de alto riesgo que vayan a inscribirse en el registro de conformidad con el artículo 49, apartado 3, se facilitará y se actualizará debidamente la información siguiente:
 
@@ -2758,10 +2722,10 @@ a) Reglamento (UE) 2021/1133 del Parlamento Europeo y del Consejo, de 7 de julio
 b) Reglamento (UE) 2021/1134 del Parlamento Europeo y del Consejo, de 7 de julio de 2021, por el que se modifican los Reglamentos (CE) n.o 767/2008, (CE) n.o 810/2009, (UE) 2016/399, (UE) 2017/2226, (UE) 2018/1240, (UE) 2018/1860, (UE) 2018/1861, (UE) 2019/817 y (UE) 2019/1896 del Parlamento Europeo y del Consejo y por el que se derogan las Decisiones 2004/512/CE y 2008/633/JAI del Consejo, a fin de reformar el Sistema de Información de Visados (DO L 248 de 13.7.2021, p. 11).
 
 Eurodac
-Reglamento (UE) 2024/1358 del Parlamento Europeo y del Consejo, de 14 de mayo de 2024, sobre la creación del sistema «Eurodac» para la comparación de datos biométricos a efectos de la aplicación efectiva de los Reglamentos (UE) 2024/1315 y (UE) 2024/1350 del Parlamento Europeo y del Consejo y de la Directiva 2001/55/CE del Consejo y de la identificación de nacionales de terceros países y apátridas en situación irregular, y sobre las solicitudes de comparación con los datos de Eurodac presentadas por los servicios de seguridad de los Estados miembros y Europol a efectos de garantía de cumplimiento del Derecho, por el que se modifican los Reglamentos (UE) 2018/1240 y (UE) 2019/818 del Parlamento Europeo y del Consejo y se deroga el Reglamento (UE) n.o 603/2013 del Parlamento Europeo y del Consejo (DO L, 2024/1358, 22.5.2024, ELI: http://data.europa.eu/eli/reg/2024/1358/oj).
+## Reglamento (UE) 2024/1358 del Parlamento Europeo y del Consejo, de 14 de mayo de 2024, sobre la creación del sistema «Eurodac» para la comparación de datos biométricos a efectos de la aplicación efectiva de los Reglamentos (UE) 2024/1315 y (UE) 2024/1350 del Parlamento Europeo y del Consejo y de la Directiva 2001/55/CE del Consejo y de la identificación de nacionales de terceros países y apátridas en situación irregular, y sobre las solicitudes de comparación con los datos de Eurodac presentadas por los servicios de seguridad de los Estados miembros y Europol a efectos de garantía de cumplimiento del Derecho, por el que se modifican los Reglamentos (UE) 2018/1240 y (UE) 2019/818 del Parlamento Europeo y del Consejo y se deroga el Reglamento (UE) n.o 603/2013 del Parlamento Europeo y del Consejo (DO L, 2024/1358, 22.5.2024, ELI: http://data.europa.eu/eli/reg/2024/1358/oj).
 
 Sistema de Entradas y Salidas
-Reglamento (UE) 2017/2226 del Parlamento Europeo y del Consejo, de 30 de noviembre de 2017, por el que se establece un Sistema de Entradas y Salidas (SES) para registrar los datos de entrada y salida y de denegación de entrada relativos a nacionales de terceros países que crucen las fronteras exteriores de los Estados miembros, se determinan las condiciones de acceso al SES con fines policiales y se modifican el Convenio de aplicación del Acuerdo de Schengen y los Reglamentos (CE) n.o 767/2008 y (UE) n.o 1077/2011 (DO L 327 de 9.12.2017, p. 20).
+## Reglamento (UE) 2017/2226 del Parlamento Europeo y del Consejo, de 30 de noviembre de 2017, por el que se establece un Sistema de Entradas y Salidas (SES) para registrar los datos de entrada y salida y de denegación de entrada relativos a nacionales de terceros países que crucen las fronteras exteriores de los Estados miembros, se determinan las condiciones de acceso al SES con fines policiales y se modifican el Convenio de aplicación del Acuerdo de Schengen y los Reglamentos (CE) n.o 767/2008 y (UE) n.o 1077/2011 (DO L 327 de 9.12.2017, p. 20).
 
 Sistema Europeo de Información y Autorización de Viajes
 a) Reglamento (UE) 2018/1240 del Parlamento Europeo y del Consejo, de 12 de septiembre de 2018, por el que se establece un Sistema Europeo de Información y Autorización de Viajes (SEIAV) y por el que se modifican los Reglamentos (UE) n.o 1077/2011, (UE) n.o 515/2014, (UE) 2016/399, (UE) 2016/1624 y (UE) 2017/2226 (DO L 236 de 19.9.2018, p. 1).
@@ -2769,7 +2733,7 @@ a) Reglamento (UE) 2018/1240 del Parlamento Europeo y del Consejo, de 12 de sept
 b) Reglamento (UE) 2018/1241 del Parlamento Europeo y del Consejo, de 12 de septiembre de 2018, por el que se modifica el Reglamento (UE) 2016/794 con objeto de establecer el Sistema Europeo de Información y Autorización de Viajes (SEIAV) (DO L 236 de 19.9.2018, p. 72).
 
 Sistema Europeo de Información de Antecedentes Penales en relación con los nacionales de terceros países y apátridas
-Reglamento (UE) 2019/816 del Parlamento Europeo y del Consejo, de 17 de abril de 2019, por el que se establece un sistema centralizado para la identificación de los Estados miembros que poseen información sobre condenas de nacionales de terceros países y apátridas (ECRIS-TCN) a fin de complementar el Sistema Europeo de Información de Antecedentes Penales, y por el que se modifica el Reglamento (UE) 2018/1726 (DO L 135 de 22.5.2019, p. 1).
+## Reglamento (UE) 2019/816 del Parlamento Europeo y del Consejo, de 17 de abril de 2019, por el que se establece un sistema centralizado para la identificación de los Estados miembros que poseen información sobre condenas de nacionales de terceros países y apátridas (ECRIS-TCN) a fin de complementar el Sistema Europeo de Información de Antecedentes Penales, y por el que se modifica el Reglamento (UE) 2018/1726 (DO L 135 de 22.5.2019, p. 1).
 
 Interoperabilidad
 a) Reglamento (UE) 2019/817 del Parlamento Europeo y del Consejo, de 20 de mayo de 2019, relativo al establecimiento de un marco para la interoperabilidad de los sistemas de información de la UE en el ámbito de las fronteras y los visados y por el que se modifican los Reglamentos (CE) n.o 767/2008, (UE) 2016/399, (UE) 2017/2226, (UE) 2018/1240, (UE) 2018/1726 y (UE) 2018/1861 del Parlamento Europeo y del Consejo, y las Decisiones 2004/512/CE y 2008/633/JAI del Consejo (DO L 135 de 22.5.2019, p. 27).
@@ -2778,7 +2742,7 @@ b) Reglamento (UE) 2019/818 del Parlamento Europeo y del Consejo, de 20 de mayo 
 
 Art. AXI
 Documentación técnica a que se refiere el artículo 53, apartado 1, letra a) — documentación técnica para proveedores de modelos de IA de uso general
-Sección 1
+#### Sección 1
 
 Información que deben presentar los proveedores de modelos de IA de uso general
 
@@ -2810,7 +2774,7 @@ e) el consumo de energía conocido o estimado del modelo.
 
 A propósito de la letra e), cuando se desconozca el consumo de energía del modelo, podrá hacerse una estimación del consumo de energía a partir de la información relativa a los recursos computacionales utilizados.
 
-Sección 2
+#### Sección 2
 
 Información adicional que deben presentar los proveedores de modelos de IA de uso general con riesgo sistémico
 
@@ -2988,24 +2952,11 @@ Sistemas de IA basados en otras tecnologías emergentes de IA no cubiertas por o
 Solicitud de designación
 Los organismos de evaluación de la conformidad utilizarán las listas de códigos, categorías y tipos correspondientes de sistemas de IA que figuran en el presente anexo al especificar los tipos de sistemas de IA en la solicitud de designación a que se refiere el artículo 29.
 
+## Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales (2018)
 
-LO 3/2018
-Ley Orgánica 3/2018, de 5 de diciembre, de Protección de Datos Personales y garantía de los derechos digitales (2018)
-
-58 de 98 artículos (58 entran en este tema conforme a tu programa · 98 tiene la ley entera)
-2 artículos cayeron en examen
-¿Quieres verla completa? Lee la ley entera en Teoría →
-Escuchar
-
-Configurar
-🔊 Aprovecha el transporte, conducción, gimnasio, paseos, deporte y rutinas diarias para escuchar las leyes — todo suma
-
-AA
-Hacer test de LO 3/2018 →
-🔧 Elegir qué artículos entran
-Art. 1
+### Artículo 1
 Objeto de la ley
-Título I. Disposiciones generales · Artículos 1 a 3
+#### Título I. Disposiciones generales · Artículos 1 a 3
 La presente ley orgánica tiene por objeto:
 
 a) Adaptar el ordenamiento jurídico español al Reglamento (UE) 2016/679 del Parlamento Europeo y el Consejo, de 27 de abril de 2016, relativo a la protección de las personas físicas en lo que respecta al tratamiento de sus datos personales y a la libre circulación de estos datos, y completar sus disposiciones.
@@ -3014,14 +2965,10 @@ El derecho fundamental de las personas físicas a la protección de datos person
 
 b) Garantizar los derechos digitales de la ciudadanía conforme al mandato establecido en el artículo 18.4 de la Constitución.
 
-Elegir cuántas
-Hacer test Art. 1
-Art. 2
+### Artículo 2
 Ámbito de aplicación de los Títulos I a IX y de los artículos 89 a 94
-Título I. Disposiciones generales · Artículos 1 a 3
+#### Título I. Disposiciones generales · Artículos 1 a 3
 Lo dispuesto en los Títulos I a IX y en los artículos 89 a 94 de la presente ley orgánica se aplica a cualquier tratamiento total o parcialmente automatizado de datos personales, así como al tratamiento no automatizado de datos personales contenidos o destinados a ser incluidos en un fichero.
-
-Esta ley orgánica no será de aplicación:
 
 a) A los tratamientos excluidos del ámbito de aplicación del Reglamento general de protección de datos por su artículo 2.2, sin perjuicio de lo dispuesto en los apartados 3 y 4 de este artículo.
 
@@ -3035,11 +2982,9 @@ El tratamiento de datos llevado a cabo con ocasión de la tramitación por los �
 
 El tratamiento de datos llevado a cabo con ocasión de la tramitación por el Ministerio Fiscal de los procesos de los que sea competente, así como el realizado con esos fines dentro de la gestión de la Oficina Fiscal, se regirán por lo dispuesto en el Reglamento (UE) 2016/679 y la presente Ley Orgánica, sin perjuicio de las disposiciones de la Ley 50/1981, de 30 de diciembre, reguladora del Estatuto Orgánico del Ministerio Fiscal, la Ley Orgánica 6/1985, de 1 de julio, del Poder Judicial y de las normas procesales que le sean aplicables.
 
-Elegir cuántas
-Hacer test Art. 2
-Art. 3
+### Artículo 3
 Datos de las personas fallecidas
-Título I. Disposiciones generales · Artículos 1 a 3
+#### Título I. Disposiciones generales · Artículos 1 a 3
 Las personas vinculadas al fallecido por razones familiares o de hecho así como sus herederos podrán dirigirse al responsable o encargado del tratamiento al objeto de solicitar el acceso a los datos personales de aquella y, en su caso, su rectificación o supresión.
 Como excepción, las personas a las que se refiere el párrafo anterior no podrán acceder a los datos del causante, ni solicitar su rectificación o supresión, cuando la persona fallecida lo hubiese prohibido expresamente o así lo establezca una ley. Dicha prohibición no afectará al derecho de los herederos a acceder a los datos de carácter patrimonial del causante.
 
@@ -3049,11 +2994,9 @@ Mediante real decreto se establecerán los requisitos y condiciones para acredit
 En caso de fallecimiento de menores, estas facultades podrán ejercerse también por sus representantes legales o, en el marco de sus competencias, por el Ministerio Fiscal, que podrá actuar de oficio o a instancia de cualquier persona física o jurídica interesada.
 En caso de fallecimiento de personas con discapacidad, estas facultades también podrán ejercerse, además de por quienes señala el párrafo anterior, por quienes hubiesen sido designados para el ejercicio de funciones de apoyo, si tales facultades se entendieran comprendidas en las medidas de apoyo prestadas por el designado.
 
-Elegir cuántas
-Hacer test Art. 3
-Art. 4
+### Artículo 4
 Exactitud de los datos
-Título II. Principios de protección de datos · Artículos 4 a 10
+#### Título II. Principios de protección de datos · Artículos 4 a 10
 Conforme al artículo 5.1.d) del Reglamento (UE) 2016/679 los datos serán exactos y, si fuere necesario, actualizados.
 
 A los efectos previstos en el artículo 5.1.d) del Reglamento (UE) 2016/679, no será imputable al responsable del tratamiento, siempre que este haya adoptado todas las medidas razonables para que se supriman o rectifiquen sin dilación, la inexactitud de los datos personales, con respecto a los fines para los que se tratan, cuando los datos inexactos:
@@ -3066,74 +3009,60 @@ c) Fuesen sometidos a tratamiento por el responsable por haberlos recibido de ot
 
 d) Fuesen obtenidos de un registro público por el responsable.
 
-Elegir cuántas
-Hacer test Art. 4
-Art. 5
+### Artículo 5
 Deber de confidencialidad
-Título II. Principios de protección de datos · Artículos 4 a 10
+#### Título II. Principios de protección de datos · Artículos 4 a 10
 Los responsables y encargados del tratamiento de datos así como todas las personas que intervengan en cualquier fase de este estarán sujetas al deber de confidencialidad al que se refiere el artículo 5.1.f) del Reglamento (UE) 2016/679.
 
 La obligación general señalada en el apartado anterior será complementaria de los deberes de secreto profesional de conformidad con su normativa aplicable.
 
 Las obligaciones establecidas en los apartados anteriores se mantendrán aun cuando hubiese finalizado la relación del obligado con el responsable o encargado del tratamiento.
 
-Elegir cuántas
-Hacer test Art. 5
-Art. 6
+### Artículo 6
 Tratamiento basado en el consentimiento del afectado
-Título II. Principios de protección de datos · Artículos 4 a 10
+#### Título II. Principios de protección de datos · Artículos 4 a 10
 De conformidad con lo dispuesto en el artículo 4.11 del Reglamento (UE) 2016/679, se entiende por consentimiento del afectado toda manifestación de voluntad libre, específica, informada e inequívoca por la que este acepta, ya sea mediante una declaración o una clara acción afirmativa, el tratamiento de datos personales que le conciernen.
 
 Cuando se pretenda fundar el tratamiento de los datos en el consentimiento del afectado para una pluralidad de finalidades será preciso que conste de manera específica e inequívoca que dicho consentimiento se otorga para todas ellas.
 
 No podrá supeditarse la ejecución del contrato a que el afectado consienta el tratamiento de los datos personales para finalidades que no guarden relación con el mantenimiento, desarrollo o control de la relación contractual.
 
-Elegir cuántas
-Hacer test Art. 6
-Art. 7
+### Artículo 7
 Consentimiento de los menores de edad
-Título II. Principios de protección de datos · Artículos 4 a 10
+#### Título II. Principios de protección de datos · Artículos 4 a 10
 El tratamiento de los datos personales de un menor de edad únicamente podrá fundarse en su consentimiento cuando sea mayor de catorce años.
 Se exceptúan los supuestos en que la ley exija la asistencia de los titulares de la patria potestad o tutela para la celebración del acto o negocio jurídico en cuyo contexto se recaba el consentimiento para el tratamiento.
 
 El tratamiento de los datos de los menores de catorce años, fundado en el consentimiento, solo será lícito si consta el del titular de la patria potestad o tutela, con el alcance que determinen los titulares de la patria potestad o tutela.
-Elegir cuántas
-Hacer test Art. 7
-Art. 8
+### Artículo 8
 Tratamiento de datos por obligación legal, interés público o ejercicio de poderes públicos
-Título II. Principios de protección de datos · Artículos 4 a 10
+#### Título II. Principios de protección de datos · Artículos 4 a 10
 El tratamiento de datos personales solo podrá considerarse fundado en el cumplimiento de una obligación legal exigible al responsable, en los términos previstos en el artículo 6.1.c) del Reglamento (UE) 2016/679, cuando así lo prevea una norma de Derecho de la Unión Europea o una norma con rango de ley, que podrá determinar las condiciones generales del tratamiento y los tipos de datos objeto del mismo así como las cesiones que procedan como consecuencia del cumplimiento de la obligación legal. Dicha norma podrá igualmente imponer condiciones especiales al tratamiento, tales como la adopción de medidas adicionales de seguridad u otras establecidas en el capítulo IV del Reglamento (UE) 2016/679.
 
 El tratamiento de datos personales solo podrá considerarse fundado en el cumplimiento de una misión realizada en interés público o en el ejercicio de poderes públicos conferidos al responsable, en los términos previstos en el artículo 6.1 e) del Reglamento (UE) 2016/679, cuando derive de una competencia atribuida por una norma con rango de ley.
 
-Elegir cuántas
-Hacer test Art. 8
-Art. 9
+### Artículo 9
 Categorías especiales de datos
-Título II. Principios de protección de datos · Artículos 4 a 10
+#### Título II. Principios de protección de datos · Artículos 4 a 10
 A los efectos del artículo 9.2.a) del Reglamento (UE) 2016/679, a fin de evitar situaciones discriminatorias, el solo consentimiento del afectado no bastará para levantar la prohibición del tratamiento de datos cuya finalidad principal sea identificar su ideología, afiliación sindical, religión, orientación sexual, creencias u origen racial o étnico.
 Lo dispuesto en el párrafo anterior no impedirá el tratamiento de dichos datos al amparo de los restantes supuestos contemplados en el artículo 9.2 del Reglamento (UE) 2016/679, cuando así proceda.
 
 Los tratamientos de datos contemplados en las letras g), h) e i) del artículo 9.2 del Reglamento (UE) 2016/679 fundados en el Derecho español deberán estar amparados en una norma con rango de ley, que podrá establecer requisitos adicionales relativos a su seguridad y confidencialidad.
 En particular, dicha norma podrá amparar el tratamiento de datos en el ámbito de la salud cuando así lo exija la gestión de los sistemas y servicios de asistencia sanitaria y social, pública y privada, o la ejecución de un contrato de seguro del que el afectado sea parte.
 
-Elegir cuántas
-Hacer test Art. 9
-Art. 10
+### Artículo 10
 Tratamiento de datos de naturaleza penal
-Título II. Principios de protección de datos · Artículos 4 a 10
+#### Título II. Principios de protección de datos · Artículos 4 a 10
 El tratamiento de datos personales relativos a condenas e infracciones penales, así como a procedimientos y medidas cautelares y de seguridad conexas, para fines distintos de los de prevención, investigación, detección o enjuiciamiento de infracciones penales o de ejecución de sanciones penales, solo podrá llevarse a cabo cuando se encuentre amparado en una norma de Derecho de la Unión, en esta ley orgánica o en otras normas de rango legal.
 
 El registro completo de los datos referidos a condenas e infracciones penales, así como a procedimientos y medidas cautelares y de seguridad conexas a que se refiere el artículo 10 del Reglamento (UE) 2016/679, podrá realizarse conforme con lo establecido en la regulación del Sistema de registros administrativos de apoyo a la Administración de Justicia.
 
 Fuera de los supuestos señalados en los apartados anteriores, los tratamientos de datos referidos a condenas e infracciones penales, así como a procedimientos y medidas cautelares y de seguridad conexas solo serán posibles cuando sean llevados a cabo por abogados y procuradores y tengan por objeto recoger la información facilitada por sus clientes para el ejercicio de sus funciones.
 
-Elegir cuántas
-Hacer test Art. 10
-Art. 11
+### Artículo 11
 Transparencia e información al afectado
-Título III. Derechos de las personas · Artículos 11 a 18
-Capítulo I. Transparencia e información · Artículo 11
+#### Título III. Derechos de las personas · Artículos 11 a 18
+#### Capítulo I. Transparencia e información · Artículo 11
 Cuando los datos personales sean obtenidos del afectado el responsable del tratamiento podrá dar cumplimiento al deber de información establecido en el artículo 13 del Reglamento (UE) 2016/679 facilitando al afectado la información básica a la que se refiere el apartado siguiente e indicándole una dirección electrónica u otro medio que permita acceder de forma sencilla e inmediata a la restante información.
 
 La información básica a la que se refiere el apartado anterior deberá contener, al menos:
@@ -3153,12 +3082,10 @@ a) Las categorías de datos objeto de tratamiento.
 
 b) Las fuentes de las que procedieran los datos.
 
-Elegir cuántas
-Hacer test Art. 11
-Art. 12
+### Artículo 12
 Disposiciones generales sobre ejercicio de los derechos
-Título III. Derechos de las personas · Artículos 11 a 18
-Capítulo II. Ejercicio de los derechos · Artículos 12 a 18
+#### Título III. Derechos de las personas · Artículos 11 a 18
+#### Capítulo II. Ejercicio de los derechos · Artículos 12 a 18
 Los derechos reconocidos en los artículos 15 a 22 del Reglamento (UE) 2016/679, podrán ejercerse directamente o por medio de representante legal o voluntario.
 
 El responsable del tratamiento estará obligado a informar al afectado sobre los medios a su disposición para ejercer los derechos que le corresponden. Los medios deberán ser fácilmente accesibles para el afectado. El ejercicio del derecho no podrá ser denegado por el solo motivo de optar el afectado por otro medio.
@@ -3173,12 +3100,10 @@ En cualquier caso, los titulares de la patria potestad podrán ejercitar en nomb
 
 Serán gratuitas las actuaciones llevadas a cabo por el responsable del tratamiento para atender las solicitudes de ejercicio de estos derechos, sin perjuicio de lo dispuesto en los artículos 12.5 y 15.3 del Reglamento (UE) 2016/679 y en los apartados 3 y 4 del artículo 13 de esta ley orgánica.
 
-Elegir cuántas
-Hacer test Art. 12
-Art. 13
+### Artículo 13
 Derecho de acceso
-Título III. Derechos de las personas · Artículos 11 a 18
-Capítulo II. Ejercicio de los derechos · Artículos 12 a 18
+#### Título III. Derechos de las personas · Artículos 11 a 18
+#### Capítulo II. Ejercicio de los derechos · Artículos 12 a 18
 El derecho de acceso del afectado se ejercitará de acuerdo con lo establecido en el artículo 15 del Reglamento (UE) 2016/679.
 Cuando el responsable trate una gran cantidad de datos relativos al afectado y este ejercite su derecho de acceso sin especificar si se refiere a todos o a una parte de los datos, el responsable podrá solicitarle, antes de facilitar la información, que el afectado especifique los datos o actividades de tratamiento a los que se refiere la solicitud.
 
@@ -3189,55 +3114,43 @@ A los efectos establecidos en el artículo 12.5 del Reglamento (UE) 2016/679 se 
 
 Cuando el afectado elija un medio distinto al que se le ofrece que suponga un coste desproporcionado, la solicitud será considerada excesiva, por lo que dicho afectado asumirá el exceso de costes que su elección comporte. En este caso, solo será exigible al responsable del tratamiento la satisfacción del derecho de acceso sin dilaciones indebidas.
 
-Elegir cuántas
-Hacer test Art. 13
-Art. 14
+### Artículo 14
 Derecho de rectificación
-Título III. Derechos de las personas · Artículos 11 a 18
-Capítulo II. Ejercicio de los derechos · Artículos 12 a 18
+#### Título III. Derechos de las personas · Artículos 11 a 18
+#### Capítulo II. Ejercicio de los derechos · Artículos 12 a 18
 Al ejercer el derecho de rectificación reconocido en el artículo 16 del Reglamento (UE) 2016/679, el afectado deberá indicar en su solicitud a qué datos se refiere y la corrección que haya de realizarse. Deberá acompañar, cuando sea preciso, la documentación justificativa de la inexactitud o carácter incompleto de los datos objeto de tratamiento.
 
-Elegir cuántas
-Hacer test Art. 14
-Art. 15
+### Artículo 15
 Derecho de supresión
-Título III. Derechos de las personas · Artículos 11 a 18
-Capítulo II. Ejercicio de los derechos · Artículos 12 a 18
+#### Título III. Derechos de las personas · Artículos 11 a 18
+#### Capítulo II. Ejercicio de los derechos · Artículos 12 a 18
 El derecho de supresión se ejercerá de acuerdo con lo establecido en el artículo 17 del Reglamento (UE) 2016/679.
 
 Cuando la supresión derive del ejercicio del derecho de oposición con arreglo al artículo 21.2 del Reglamento (UE) 2016/679, el responsable podrá conservar los datos identificativos del afectado necesarios con el fin de impedir tratamientos futuros para fines de mercadotecnia directa.
 
-Elegir cuántas
-Hacer test Art. 15
-Art. 16
+### Artículo 16
 Derecho a la limitación del tratamiento
-Título III. Derechos de las personas · Artículos 11 a 18
-Capítulo II. Ejercicio de los derechos · Artículos 12 a 18
+#### Título III. Derechos de las personas · Artículos 11 a 18
+#### Capítulo II. Ejercicio de los derechos · Artículos 12 a 18
 El derecho a la limitación del tratamiento se ejercerá de acuerdo con lo establecido en el artículo 18 del Reglamento (UE) 2016/679.
 
 El hecho de que el tratamiento de los datos personales esté limitado debe constar claramente en los sistemas de información del responsable.
 
-Elegir cuántas
-Hacer test Art. 16
-Art. 17
+### Artículo 17
 Derecho a la portabilidad
-Título III. Derechos de las personas · Artículos 11 a 18
-Capítulo II. Ejercicio de los derechos · Artículos 12 a 18
+#### Título III. Derechos de las personas · Artículos 11 a 18
+#### Capítulo II. Ejercicio de los derechos · Artículos 12 a 18
 El derecho a la portabilidad se ejercerá de acuerdo con lo establecido en el artículo 20 del Reglamento (UE) 2016/679.
 
-Elegir cuántas
-Hacer test Art. 17
-Art. 18
+### Artículo 18
 Derecho de oposición
-Título III. Derechos de las personas · Artículos 11 a 18
-Capítulo II. Ejercicio de los derechos · Artículos 12 a 18
+#### Título III. Derechos de las personas · Artículos 11 a 18
+#### Capítulo II. Ejercicio de los derechos · Artículos 12 a 18
 El derecho de oposición, así como los derechos relacionados con las decisiones individuales automatizadas, incluida la realización de perfiles, se ejercerán de acuerdo con lo establecido, respectivamente, en los artículos 21 y 22 del Reglamento (UE) 2016/679.
 
-Elegir cuántas
-Hacer test Art. 18
-Art. 19
+### Artículo 19
 Tratamiento de datos de contacto, de empresarios individuales y de profesionales liberales
-Título IV. Disposiciones aplicables a tratamientos concretos · Artículos 19 a 27
+#### Título IV. Disposiciones aplicables a tratamientos concretos · Artículos 19 a 27
 Salvo prueba en contrario, se presumirá amparado en lo dispuesto en el artículo 6.1.f) del Reglamento (UE) 2016/679 el tratamiento de los datos de contacto y en su caso los relativos a la función o puesto desempeñado de las personas físicas que presten servicios en una persona jurídica siempre que se cumplan los siguientes requisitos:
 a) Que el tratamiento se refiera únicamente a los datos necesarios para su localización profesional.
 
@@ -3247,11 +3160,9 @@ La misma presunción operará para el tratamiento de los datos relativos a los e
 
 Los responsables o encargados del tratamiento a los que se refiere el artículo 77.1 de esta ley orgánica podrán también tratar los datos mencionados en los dos apartados anteriores cuando ello se derive de una obligación legal o sea necesario para el ejercicio de sus competencias.
 
-Elegir cuántas
-Hacer test Art. 19
-Art. 20
+### Artículo 20
 Sistemas de información crediticia
-Título IV. Disposiciones aplicables a tratamientos concretos · Artículos 19 a 27
+#### Título IV. Disposiciones aplicables a tratamientos concretos · Artículos 19 a 27
 Salvo prueba en contrario, se presumirá lícito el tratamiento de datos personales relativos al incumplimiento de obligaciones dinerarias, financieras o de crédito por sistemas comunes de información crediticia cuando se cumplan los siguientes requisitos:
 a) Que los datos hayan sido facilitados por el acreedor o por quien actúe por su cuenta o interés.
 
@@ -3273,20 +3184,16 @@ Las entidades que mantengan el sistema y las acreedoras, respecto del tratamient
 Corresponderá al acreedor garantizar que concurren los requisitos exigidos para la inclusión en el sistema de la deuda, respondiendo de su inexistencia o inexactitud.
 
 La presunción a la que se refiere el apartado 1 de este artículo no ampara los supuestos en que la información crediticia fuese asociada por la entidad que mantuviera el sistema a informaciones adicionales a las contempladas en dicho apartado, relacionadas con el deudor y obtenidas de otras fuentes, a fin de llevar a cabo un perfilado del mismo, en particular mediante la aplicación de técnicas de calificación crediticia.
-Elegir cuántas
-Hacer test Art. 20
-Art. 21
+### Artículo 21
 Tratamientos relacionados con la realización de determinadas operaciones mercantiles
-Título IV. Disposiciones aplicables a tratamientos concretos · Artículos 19 a 27
+#### Título IV. Disposiciones aplicables a tratamientos concretos · Artículos 19 a 27
 Salvo prueba en contrario, se presumirán lícitos los tratamientos de datos, incluida su comunicación con carácter previo, que pudieran derivarse del desarrollo de cualquier operación de modificación estructural de sociedades o la aportación o transmisión de negocio o de rama de actividad empresarial, siempre que los tratamientos fueran necesarios para el buen fin de la operación y garanticen, cuando proceda, la continuidad en la prestación de los servicios.
 
 En el caso de que la operación no llegara a concluirse, la entidad cesionaria deberá proceder con carácter inmediato a la supresión de los datos, sin que sea de aplicación la obligación de bloqueo prevista en esta ley orgánica.
 
-Elegir cuántas
-Hacer test Art. 21
-Art. 22
+### Artículo 22
 Tratamientos con fines de videovigilancia
-Título IV. Disposiciones aplicables a tratamientos concretos · Artículos 19 a 27
+#### Título IV. Disposiciones aplicables a tratamientos concretos · Artículos 19 a 27
 Las personas físicas o jurídicas, públicas o privadas, podrán llevar a cabo el tratamiento de imágenes a través de sistemas de cámaras o videocámaras con la finalidad de preservar la seguridad de las personas y bienes, así como de sus instalaciones.
 
 Solo podrán captarse imágenes de la vía pública en la medida en que resulte imprescindible para la finalidad mencionada en el apartado anterior.
@@ -3308,11 +3215,9 @@ Lo regulado en el presente artículo se entiende sin perjuicio de lo previsto en
 
 El tratamiento por el empleador de datos obtenidos a través de sistemas de cámaras o videocámaras se somete a lo dispuesto en el artículo 89 de esta ley orgánica.
 
-Elegir cuántas
-Hacer test Art. 22
-Art. 23
+### Artículo 23
 Sistemas de exclusión publicitaria
-Título IV. Disposiciones aplicables a tratamientos concretos · Artículos 19 a 27
+#### Título IV. Disposiciones aplicables a tratamientos concretos · Artículos 19 a 27
 Será lícito el tratamiento de datos personales que tenga por objeto evitar el envío de comunicaciones comerciales a quienes hubiesen manifestado su negativa u oposición a recibirlas.
 A tal efecto, podrán crearse sistemas de información, generales o sectoriales, por parte de las asociaciones y organismos a los que se refiere el apartado 2 del artículo 40 del Reglamento (UE) 2016/679 del Parlamento Europeo y del Consejo, de 27 de abril, relativo a la protección de las personas físicas en lo que respecta al tratamiento de datos personales y a la libre circulación de estos datos y por el que se deroga la Directiva 95/46/CE (Reglamento general de protección de datos) que cuenten con una alta representatividad en los que solo se incluirán los datos imprescindibles para identificar a los afectados. Estos sistemas también podrán incluir servicios de preferencia, mediante los cuales los afectados limiten la recepción de comunicaciones comerciales a las procedentes de determinadas empresas. Para la creación y mantenimiento de estos sistemas se observarán las medidas que se establezcan mediante desarrollo reglamentario.
 
@@ -3325,20 +3230,16 @@ Quienes pretendan realizar comunicaciones de mercadotecnia directa, deberán pre
 
 No será necesario realizar la consulta a la que se refiere el párrafo anterior cuando el afectado hubiera prestado, conforme a lo dispuesto en esta ley orgánica, su consentimiento para recibir la comunicación a quien pretenda realizarla.
 
-Elegir cuántas
-Hacer test Art. 23
-Art. 24
+### Artículo 24
 Tratamiento de datos para la protección de las personas que informen sobre infracciones normativas
-Título IV. Disposiciones aplicables a tratamientos concretos · Artículos 19 a 27
+#### Título IV. Disposiciones aplicables a tratamientos concretos · Artículos 19 a 27
 Serán lícitos los tratamientos de datos personales necesarios para garantizar la protección de las personas que informen sobre infracciones normativas.
 
 Dichos tratamientos se regirán por lo dispuesto en el Reglamento (UE) 2016/679, del Parlamento Europeo y del Consejo, de 27 de abril de 2016, en esta ley orgánica y en la Ley reguladora de la protección de las personas que informen sobre infracciones normativas y de lucha contra la corrupción.
 
-Elegir cuántas
-Hacer test Art. 24
-Art. 25
+### Artículo 25
 Tratamiento de datos en el ámbito de la función estadística pública
-Título IV. Disposiciones aplicables a tratamientos concretos · Artículos 19 a 27
+#### Título IV. Disposiciones aplicables a tratamientos concretos · Artículos 19 a 27
 El tratamiento de datos personales llevado a cabo por los organismos que tengan atribuidas las competencias relacionadas con el ejercicio de la función estadística pública se someterá a lo dispuesto en su legislación específica, así como en el Reglamento (UE) 2016/679 y en la presente ley orgánica.
 
 La comunicación de los datos a los órganos competentes en materia estadística solo se entenderá amparada en el artículo 6.1 e) del Reglamento (UE) 2016/679 en los casos en que la estadística para la que se requiera la información venga exigida por una norma de Derecho de la Unión Europea o se encuentre incluida en los instrumentos de programación estadística legalmente previstos.
@@ -3346,18 +3247,14 @@ La comunicación de los datos a los órganos competentes en materia estadística
 De conformidad con lo dispuesto en el artículo 11.2 de la Ley 12/1989, de 9 de mayo, de la Función Estadística Pública, serán de aportación estrictamente voluntaria y, en consecuencia, solo podrán recogerse previo consentimiento expreso de los afectados los datos a los que se refieren los artículos 9 y 10 del Reglamento (UE) 2016/679.
 
 Los organismos competentes para el ejercicio de la función estadística pública podrán denegar las solicitudes de ejercicio por los afectados de los derechos establecidos en los artículos 15 a 22 del Reglamento (UE) 2016/679 cuando los datos se encuentren amparados por las garantías del secreto estadístico previstas en la legislación estatal o autonómica.
-Elegir cuántas
-Hacer test Art. 25
-Art. 26
+### Artículo 26
 Tratamiento de datos con fines de archivo en interés público por parte de las Administraciones Públicas
-Título IV. Disposiciones aplicables a tratamientos concretos · Artículos 19 a 27
+#### Título IV. Disposiciones aplicables a tratamientos concretos · Artículos 19 a 27
 Será lícito el tratamiento por las Administraciones Públicas de datos con fines de archivo en interés público, que se someterá a lo dispuesto en el Reglamento (UE) 2016/679 y en la presente ley orgánica con las especialidades que se derivan de lo previsto en la Ley 16/1985, de 25 de junio, del Patrimonio Histórico Español, en el Real Decreto 1708/2011, de 18 de noviembre, por el que se establece el Sistema Español de Archivos y se regula el Sistema de Archivos de la Administración General del Estado y de sus Organismos Públicos y su régimen de acceso, así como la legislación autonómica que resulte de aplicación.
 
-Elegir cuántas
-Hacer test Art. 26
-Art. 27
+### Artículo 27
 Tratamiento de datos relativos a infracciones y sanciones administrativas
-Título IV. Disposiciones aplicables a tratamientos concretos · Artículos 19 a 27
+#### Título IV. Disposiciones aplicables a tratamientos concretos · Artículos 19 a 27
 A los efectos del artículo 86 del Reglamento (UE) 2016/679, el tratamiento de datos relativos a infracciones y sanciones administrativas, incluido el mantenimiento de registros relacionados con las mismas, exigirá:
 a) Que los responsables de dichos tratamientos sean los órganos competentes para la instrucción del procedimiento sancionador, para la declaración de las infracciones o la imposición de las sanciones.
 
@@ -3367,12 +3264,10 @@ Cuando no se cumpla alguna de las condiciones previstas en el apartado anterior,
 
 Fuera de los supuestos señalados en los apartados anteriores, los tratamientos de datos referidos a infracciones y sanciones administrativas solo serán posibles cuando sean llevados a cabo por abogados y procuradores y tengan por objeto recoger la información facilitada por sus clientes para el ejercicio de sus funciones.
 
-Elegir cuántas
-Hacer test Art. 27
-Art. 28
+### Artículo 28
 Obligaciones generales del responsable y encargado del tratamiento
-Título V. Responsable y encargado del tratamiento · Artículos 28 a 39
-Capítulo I. Disposiciones generales. Medidas de responsabilidad activa · Artículos 28 a 32
+#### Título V. Responsable y encargado del tratamiento · Artículos 28 a 39
+#### Capítulo I. Disposiciones generales. Medidas de responsabilidad activa · Artículos 28 a 32
 Los responsables y encargados, teniendo en cuenta los elementos enumerados en los artículos 24 y 25 del Reglamento (UE) 2016/679, determinarán las medidas técnicas y organizativas apropiadas que deben aplicar a fin de garantizar y acreditar que el tratamiento es conforme con el citado reglamento, con la presente ley orgánica, sus normas de desarrollo y la legislación sectorial aplicable. En particular valorarán si procede la realización de la evaluación de impacto en la protección de datos y la consulta previa a que se refiere la Sección 3 del Capítulo IV del citado reglamento.
 
 Para la adopción de las medidas a que se refiere el apartado anterior los responsables y encargados del tratamiento tendrán en cuenta, en particular, los mayores riesgos que podrían producirse en los siguientes supuestos:
@@ -3393,42 +3288,34 @@ g) Cuando los datos personales fuesen a ser objeto de transferencia, con caráct
 
 h) Cualesquiera otros que a juicio del responsable o del encargado pudieran tener relevancia y en particular aquellos previstos en códigos de conducta y estándares definidos por esquemas de certificación.
 
-Elegir cuántas
-Hacer test Art. 28
-Art. 29
+### Artículo 29
 Supuestos de corresponsabilidad en el tratamiento
-Título V. Responsable y encargado del tratamiento · Artículos 28 a 39
-Capítulo I. Disposiciones generales. Medidas de responsabilidad activa · Artículos 28 a 32
+#### Título V. Responsable y encargado del tratamiento · Artículos 28 a 39
+#### Capítulo I. Disposiciones generales. Medidas de responsabilidad activa · Artículos 28 a 32
 La determinación de las responsabilidades a las que se refiere el artículo 26.1 del Reglamento (UE) 2016/679 se realizará atendiendo a las actividades que efectivamente desarrolle cada uno de los corresponsables del tratamiento.
 
-Elegir cuántas
-Hacer test Art. 29
-Art. 30
+### Artículo 30
 Representantes de los responsables o encargados del tratamiento no establecidos en la Unión Europea
-Título V. Responsable y encargado del tratamiento · Artículos 28 a 39
-Capítulo I. Disposiciones generales. Medidas de responsabilidad activa · Artículos 28 a 32
+#### Título V. Responsable y encargado del tratamiento · Artículos 28 a 39
+#### Capítulo I. Disposiciones generales. Medidas de responsabilidad activa · Artículos 28 a 32
 En los supuestos en que el Reglamento (UE) 2016/679 sea aplicable a un responsable o encargado del tratamiento no establecido en la Unión Europea en virtud de lo dispuesto en su artículo 3.2 y el tratamiento se refiera a afectados que se hallen en España, la Agencia Española de Protección de Datos o, en su caso, las autoridades autonómicas de protección de datos podrán imponer al representante, solidariamente con el responsable o encargado del tratamiento, las medidas establecidas en el Reglamento (UE) 2016/679.
 Dicha exigencia se entenderá sin perjuicio de la responsabilidad que pudiera en su caso corresponder al responsable o al encargado del tratamiento y del ejercicio por el representante de la acción de repetición frente a quien proceda.
 
 Asimismo, en caso de exigencia de responsabilidad en los términos previstos en el artículo 82 del Reglamento (UE) 2016/679, los responsables, encargados y representantes responderán solidariamente de los daños y perjuicios causados.
-Elegir cuántas
-Hacer test Art. 30
-Art. 31
+### Artículo 31
 Registro de las actividades de tratamiento
-Título V. Responsable y encargado del tratamiento · Artículos 28 a 39
-Capítulo I. Disposiciones generales. Medidas de responsabilidad activa · Artículos 28 a 32
+#### Título V. Responsable y encargado del tratamiento · Artículos 28 a 39
+#### Capítulo I. Disposiciones generales. Medidas de responsabilidad activa · Artículos 28 a 32
 Los responsables y encargados del tratamiento o, en su caso, sus representantes deberán mantener el registro de actividades de tratamiento al que se refiere el artículo 30 del Reglamento (UE) 2016/679, salvo que sea de aplicación la excepción prevista en su apartado 5.
 El registro, que podrá organizarse en torno a conjuntos estructurados de datos, deberá especificar, según sus finalidades, las actividades de tratamiento llevadas a cabo y las demás circunstancias establecidas en el citado reglamento.
 
 Cuando el responsable o el encargado del tratamiento hubieran designado un delegado de protección de datos deberán comunicarle cualquier adición, modificación o exclusión en el contenido del registro.
 
 Los sujetos enumerados en el artículo 77.1 de esta ley orgánica harán público un inventario de sus actividades de tratamiento accesible por medios electrónicos en el que constará la información establecida en el artículo 30 del Reglamento (UE) 2016/679 y su base legal.
-Elegir cuántas
-Hacer test Art. 31
-Art. 32
+### Artículo 32
 Bloqueo de los datos
-Título V. Responsable y encargado del tratamiento · Artículos 28 a 39
-Capítulo I. Disposiciones generales. Medidas de responsabilidad activa · Artículos 28 a 32
+#### Título V. Responsable y encargado del tratamiento · Artículos 28 a 39
+#### Capítulo I. Disposiciones generales. Medidas de responsabilidad activa · Artículos 28 a 32
 El responsable del tratamiento estará obligado a bloquear los datos cuando proceda a su rectificación o supresión.
 
 El bloqueo de los datos consiste en la identificación y reserva de los mismos, adoptando medidas técnicas y organizativas, para impedir su tratamiento, incluyendo su visualización, excepto para la puesta a disposición de los datos a los jueces y tribunales, el Ministerio Fiscal o las Administraciones Públicas competentes, en particular de las autoridades de protección de datos, para la exigencia de posibles responsabilidades derivadas del tratamiento y solo por el plazo de prescripción de las mismas.
@@ -3441,12 +3328,10 @@ Cuando para el cumplimiento de esta obligación, la configuración del sistema d
 
 La Agencia Española de Protección de Datos y las autoridades autonómicas de protección de datos, dentro del ámbito de sus respectivas competencias, podrán fijar excepciones a la obligación de bloqueo establecida en este artículo, en los supuestos en que, atendida la naturaleza de los datos o el hecho de que se refieran a un número particularmente elevado de afectados, su mera conservación, incluso bloqueados, pudiera generar un riesgo elevado para los derechos de los afectados, así como en aquellos casos en los que la conservación de los datos bloqueados pudiera implicar un coste desproporcionado para el responsable del tratamiento.
 
-Elegir cuántas
-Hacer test Art. 32
-Art. 33
+### Artículo 33
 Encargado del tratamiento
-Título V. Responsable y encargado del tratamiento · Artículos 28 a 39
-Capítulo II. Encargado del tratamiento · Artículo 33
+#### Título V. Responsable y encargado del tratamiento · Artículos 28 a 39
+#### Capítulo II. Encargado del tratamiento · Artículo 33
 El acceso por parte de un encargado de tratamiento a los datos personales que resulten necesarios para la prestación de un servicio al responsable no se considerará comunicación de datos siempre que se cumpla lo establecido en el Reglamento (UE) 2016/679, en la presente ley orgánica y en sus normas de desarrollo.
 
 Tendrá la consideración de responsable del tratamiento y no la de encargado quien en su propio nombre y sin que conste que actúa por cuenta de otro, establezca relaciones con los afectados aun cuando exista un contrato o acto jurídico con el contenido fijado en el artículo 28.3 del Reglamento (UE) 2016/679. Esta previsión no será aplicable a los encargos de tratamiento efectuados en el marco de la legislación de contratación del sector público.
@@ -3460,12 +3345,10 @@ El encargado del tratamiento podrá conservar, debidamente bloqueados, los datos
 
 En el ámbito del sector público podrán atribuirse las competencias propias de un encargado del tratamiento a un determinado órgano de la Administración General del Estado, la Administración de las comunidades autónomas, las Entidades que integran la Administración Local o a los Organismos vinculados o dependientes de las mismas mediante la adopción de una norma reguladora de dichas competencias, que deberá incorporar el contenido exigido por el artículo 28.3 del Reglamento (UE) 2016/679.
 
-Elegir cuántas
-Hacer test Art. 33
-Art. 34
+### Artículo 34
 Designación de un delegado de protección de datos
-Título V. Responsable y encargado del tratamiento · Artículos 28 a 39
-Capítulo III. Delegado de protección de datos · Artículos 34 a 37
+#### Título V. Responsable y encargado del tratamiento · Artículos 28 a 39
+#### Capítulo III. Delegado de protección de datos · Artículos 34 a 37
 Los responsables y encargados del tratamiento deberán designar un delegado de protección de datos en los supuestos previstos en el artículo 37.1 del Reglamento (UE) 2016/679 y, en todo caso, cuando se trate de las siguientes entidades:
 a) Los colegios profesionales y sus consejos generales.
 
@@ -3509,20 +3392,16 @@ La Agencia Española de Protección de Datos y las autoridades autonómicas de p
 
 En el cumplimiento de las obligaciones de este artículo los responsables y encargados del tratamiento podrán establecer la dedicación completa o a tiempo parcial del delegado, entre otros criterios, en función del volumen de los tratamientos, la categoría especial de los datos tratados o de los riesgos para los derechos o libertades de los interesados.
 
-Elegir cuántas
-Hacer test Art. 34
-Art. 35
+### Artículo 35
 Cualificación del delegado de protección de datos
-Título V. Responsable y encargado del tratamiento · Artículos 28 a 39
-Capítulo III. Delegado de protección de datos · Artículos 34 a 37
+#### Título V. Responsable y encargado del tratamiento · Artículos 28 a 39
+#### Capítulo III. Delegado de protección de datos · Artículos 34 a 37
 El cumplimiento de los requisitos establecidos en el artículo 37.5 del Reglamento (UE) 2016/679 para la designación del delegado de protección de datos, sea persona física o jurídica, podrá demostrarse, entre otros medios, a través de mecanismos voluntarios de certificación que tendrán particularmente en cuenta la obtención de una titulación universitaria que acredite conocimientos especializados en el derecho y la práctica en materia de protección de datos.
 
-Elegir cuántas
-Hacer test Art. 35
-Art. 36
+### Artículo 36
 Posición del delegado de protección de datos
-Título V. Responsable y encargado del tratamiento · Artículos 28 a 39
-Capítulo III. Delegado de protección de datos · Artículos 34 a 37
+#### Título V. Responsable y encargado del tratamiento · Artículos 28 a 39
+#### Capítulo III. Delegado de protección de datos · Artículos 34 a 37
 El delegado de protección de datos actuará como interlocutor del responsable o encargado del tratamiento ante la Agencia Española de Protección de Datos y las autoridades autonómicas de protección de datos. El delegado podrá inspeccionar los procedimientos relacionados con el objeto de la presente ley orgánica y emitir recomendaciones en el ámbito de sus competencias.
 
 Cuando se trate de una persona física integrada en la organización del responsable o encargado del tratamiento, el delegado de protección de datos no podrá ser removido ni sancionado por el responsable o el encargado por desempeñar sus funciones salvo que incurriera en dolo o negligencia grave en su ejercicio. Se garantizará la independencia del delegado de protección de datos dentro de la organización, debiendo evitarse cualquier conflicto de intereses.
@@ -3531,12 +3410,10 @@ En el ejercicio de sus funciones el delegado de protección de datos tendrá acc
 
 Cuando el delegado de protección de datos aprecie la existencia de una vulneración relevante en materia de protección de datos lo documentará y lo comunicará inmediatamente a los órganos de administración y dirección del responsable o el encargado del tratamiento.
 
-Elegir cuántas
-Hacer test Art. 36
-Art. 37
+### Artículo 37
 Intervención del delegado de protección de datos en caso de reclamación ante las autoridades de protección de datos
-Título V. Responsable y encargado del tratamiento · Artículos 28 a 39
-Capítulo III. Delegado de protección de datos · Artículos 34 a 37
+#### Título V. Responsable y encargado del tratamiento · Artículos 28 a 39
+#### Capítulo III. Delegado de protección de datos · Artículos 34 a 37
 Cuando el responsable o el encargado del tratamiento hubieran designado un delegado de protección de datos el afectado podrá, con carácter previo a la presentación de una reclamación contra aquéllos ante la Agencia Española de Protección de Datos o, en su caso, ante las autoridades autonómicas de protección de datos, dirigirse al delegado de protección de datos de la entidad contra la que se reclame.
 En este caso, el delegado de protección de datos comunicará al afectado la decisión que se hubiera adoptado en el plazo máximo de dos meses a contar desde la recepción de la reclamación.
 
@@ -3544,12 +3421,10 @@ Cuando el afectado presente una reclamación ante la Agencia Española de Protec
 Si transcurrido dicho plazo el delegado de protección de datos no hubiera comunicado a la autoridad de protección de datos competente la respuesta dada a la reclamación, dicha autoridad continuará el procedimiento con arreglo a lo establecido en el Título VIII de esta ley orgánica y en sus normas de desarrollo.
 
 El procedimiento ante la Agencia Española de Protección de Datos será el establecido en el Título VIII de esta ley orgánica y en sus normas de desarrollo. Asimismo, las comunidades autónomas regularán el procedimiento correspondiente ante sus autoridades autonómicas de protección de datos.
-Elegir cuántas
-Hacer test Art. 37
-Art. 38
+### Artículo 38
 Códigos de conducta
-Título V. Responsable y encargado del tratamiento · Artículos 28 a 39
-Capítulo IV. Códigos de conducta y certificación · Artículos 38 a 39
+#### Título V. Responsable y encargado del tratamiento · Artículos 28 a 39
+#### Capítulo IV. Códigos de conducta y certificación · Artículos 38 a 39
 Los códigos de conducta regulados por la sección 5.ª del Capítulo IV del Reglamento (UE) 2016/679 serán vinculantes para quienes se adhieran a los mismos.
 Dichos códigos podrán dotarse de mecanismos de resolución extrajudicial de conflictos.
 
@@ -3572,36 +3447,27 @@ La Agencia Española de Protección de Datos y las autoridades autonómicas de p
 El registro será accesible a través de medios electrónicos.
 
 Mediante real decreto se establecerán el contenido del registro y las especialidades del procedimiento de aprobación de los códigos de conducta.
-Elegir cuántas
-Hacer test Art. 38
-Art. 39
+### Artículo 39
 Acreditación de instituciones de certificación
-Título V. Responsable y encargado del tratamiento · Artículos 28 a 39
-Capítulo IV. Códigos de conducta y certificación · Artículos 38 a 39
+#### Título V. Responsable y encargado del tratamiento · Artículos 28 a 39
+#### Capítulo IV. Códigos de conducta y certificación · Artículos 38 a 39
 Sin perjuicio de las funciones y poderes de acreditación de la autoridad de control competente en virtud de los artículos 57 y 58 del Reglamento (UE) 2016/679, la acreditación de las instituciones de certificación a las que se refiere el artículo 43.1 del citado reglamento podrá ser llevada a cabo por la Entidad Nacional de Acreditación (ENAC), que comunicará a la Agencia Española de Protección de Datos y a las autoridades de protección de datos de las comunidades autónomas las concesiones, denegaciones o revocaciones de las acreditaciones, así como su motivación.
 
-Elegir cuántas
-Hacer test Art. 39
-Art. 79
+### Artículo 79
 Los derechos en la Era digital
 
-Cayó en examen
-· 1
-Título X. Garantía de los derechos digitales · Artículos 79 a 97
+> **Examen:** relacionado con 1 preguntas oficiales.
+#### Título X. Garantía de los derechos digitales · Artículos 79 a 97
 Los derechos y libertades consagrados en la Constitución y en los Tratados y Convenios Internacionales en que España sea parte son plenamente aplicables en Internet. Los prestadores de servicios de la sociedad de la información y los proveedores de servicios de Internet contribuirán a garantizar su aplicación.
 
-Elegir cuántas
-Hacer test Art. 79
-Art. 80
+### Artículo 80
 Derecho a la neutralidad de Internet
-Título X. Garantía de los derechos digitales · Artículos 79 a 97
+#### Título X. Garantía de los derechos digitales · Artículos 79 a 97
 Los usuarios tienen derecho a la neutralidad de Internet. Los proveedores de servicios de Internet proporcionarán una oferta transparente de servicios sin discriminación por motivos técnicos o económicos.
 
-Elegir cuántas
-Hacer test Art. 80
-Art. 81
+### Artículo 81
 Derecho de acceso universal a Internet
-Título X. Garantía de los derechos digitales · Artículos 79 a 97
+#### Título X. Garantía de los derechos digitales · Artículos 79 a 97
 Todos tienen derecho a acceder a Internet independientemente de su condición personal, social, económica o geográfica.
 
 Se garantizará un acceso universal, asequible, de calidad y no discriminatorio para toda la población.
@@ -3614,18 +3480,14 @@ La garantía efectiva del derecho de acceso a Internet atenderá la realidad esp
 
 El acceso a Internet deberá garantizar condiciones de igualdad para las personas que cuenten con necesidades especiales.
 
-Elegir cuántas
-Hacer test Art. 81
-Art. 82
+### Artículo 82
 Derecho a la seguridad digital
-Título X. Garantía de los derechos digitales · Artículos 79 a 97
+#### Título X. Garantía de los derechos digitales · Artículos 79 a 97
 Los usuarios tienen derecho a la seguridad de las comunicaciones que transmitan y reciban a través de Internet. Los proveedores de servicios de Internet informarán a los usuarios de sus derechos.
 
-Elegir cuántas
-Hacer test Art. 82
-Art. 83
+### Artículo 83
 Derecho a la educación digital
-Título X. Garantía de los derechos digitales · Artículos 79 a 97
+#### Título X. Garantía de los derechos digitales · Artículos 79 a 97
 El sistema educativo garantizará la plena inserción del alumnado en la sociedad digital y el aprendizaje de un consumo responsable y un uso crítico y seguro de los medios digitales y respetuoso con la dignidad humana, la justicia social y la sostenibilidad medioambiental, los valores constitucionales, los derechos fundamentales y, particularmente con el respeto y la garantía de la intimidad personal y familiar y la protección de datos personales. Las actuaciones realizadas en este ámbito tendrán carácter inclusivo, en particular en lo que respecta al alumnado con necesidades educativas especiales.
 Las Administraciones educativas deberán incluir en el desarrollo del currículo la competencia digital a la que se refiere el apartado anterior, así como los elementos relacionados con las situaciones de riesgo derivadas de la inadecuada utilización de las TIC, con especial atención a las situaciones de violencia en la red.
 
@@ -3635,40 +3497,32 @@ Los planes de estudio de los títulos universitarios, en especial, aquellos que 
 
 Las Administraciones Públicas incorporarán a los temarios de las pruebas de acceso a los cuerpos superiores y a aquéllos en que habitualmente se desempeñen funciones que impliquen el acceso a datos personales materias relacionadas con la garantía de los derechos digitales y en particular el de protección de datos.
 
-Elegir cuántas
-Hacer test Art. 83
-Art. 84
+### Artículo 84
 Protección de los menores en Internet
-Título X. Garantía de los derechos digitales · Artículos 79 a 97
+#### Título X. Garantía de los derechos digitales · Artículos 79 a 97
 Los padres, madres, tutores, curadores o representantes legales procurarán que los menores de edad hagan un uso equilibrado y responsable de los dispositivos digitales y de los servicios de la sociedad de la información a fin de garantizar el adecuado desarrollo de su personalidad y preservar su dignidad y sus derechos fundamentales.
 
 La utilización o difusión de imágenes o información personal de menores en las redes sociales y servicios de la sociedad de la información equivalentes que puedan implicar una intromisión ilegítima en sus derechos fundamentales determinará la intervención del Ministerio Fiscal, que instará las medidas cautelares y de protección previstas en la Ley Orgánica 1/1996, de 15 de enero, de Protección Jurídica del Menor.
 
-Elegir cuántas
-Hacer test Art. 84
-Art. 85
+### Artículo 85
 Derecho de rectificación en Internet
-Título X. Garantía de los derechos digitales · Artículos 79 a 97
+#### Título X. Garantía de los derechos digitales · Artículos 79 a 97
 Todos tienen derecho a la libertad de expresión en Internet.
 
 Los responsables de redes sociales y servicios equivalentes adoptarán protocolos adecuados para posibilitar el ejercicio del derecho de rectificación ante los usuarios que difundan contenidos que atenten contra el derecho al honor, la intimidad personal y familiar en Internet y el derecho a comunicar o recibir libremente información veraz, atendiendo a los requisitos y procedimientos previstos en la Ley Orgánica 2/1984, de 26 de marzo, reguladora del derecho de rectificación.
 
 Cuando los medios de comunicación digitales deban atender la solicitud de rectificación formulada contra ellos deberán proceder a la publicación en sus archivos digitales de un aviso aclaratorio que ponga de manifiesto que la noticia original no refleja la situación actual del individuo. Dicho aviso deberá aparecer en lugar visible junto con la información original.
 
-Elegir cuántas
-Hacer test Art. 85
-Art. 86
+### Artículo 86
 Derecho a la actualización de informaciones en medios de comunicación digitales
-Título X. Garantía de los derechos digitales · Artículos 79 a 97
+#### Título X. Garantía de los derechos digitales · Artículos 79 a 97
 Toda persona tiene derecho a solicitar motivadamente de los medios de comunicación digitales la inclusión de un aviso de actualización suficientemente visible junto a las noticias que le conciernan cuando la información contenida en la noticia original no refleje su situación actual como consecuencia de circunstancias que hubieran tenido lugar después de la publicación, causándole un perjuicio.
 
 En particular, procederá la inclusión de dicho aviso cuando las informaciones originales se refieran a actuaciones policiales o judiciales que se hayan visto afectadas en beneficio del interesado como consecuencia de decisiones judiciales posteriores. En este caso, el aviso hará referencia a la decisión posterior.
 
-Elegir cuántas
-Hacer test Art. 86
-Art. 87
+### Artículo 87
 Derecho a la intimidad y uso de dispositivos digitales en el ámbito laboral
-Título X. Garantía de los derechos digitales · Artículos 79 a 97
+#### Título X. Garantía de los derechos digitales · Artículos 79 a 97
 Los trabajadores y los empleados públicos tendrán derecho a la protección de su intimidad en el uso de los dispositivos digitales puestos a su disposición por su empleador.
 
 El empleador podrá acceder a los contenidos derivados del uso de medios digitales facilitados a los trabajadores a los solos efectos de controlar el cumplimiento de las obligaciones laborales o estatutarias y de garantizar la integridad de dichos dispositivos.
@@ -3679,22 +3533,18 @@ El acceso por el empleador al contenido de dispositivos digitales respecto de lo
 
 Los trabajadores deberán ser informados de los criterios de utilización a los que se refiere este apartado.
 
-Elegir cuántas
-Hacer test Art. 87
-Art. 88
+### Artículo 88
 Derecho a la desconexión digital en el ámbito laboral
-Título X. Garantía de los derechos digitales · Artículos 79 a 97
+#### Título X. Garantía de los derechos digitales · Artículos 79 a 97
 Los trabajadores y los empleados públicos tendrán derecho a la desconexión digital a fin de garantizar, fuera del tiempo de trabajo legal o convencionalmente establecido, el respeto de su tiempo de descanso, permisos y vacaciones, así como de su intimidad personal y familiar.
 
 Las modalidades de ejercicio de este derecho atenderán a la naturaleza y objeto de la relación laboral, potenciarán el derecho a la conciliación de la actividad laboral y la vida personal y familiar y se sujetarán a lo establecido en la negociación colectiva o, en su defecto, a lo acordado entre la empresa y los representantes de los trabajadores.
 
 El empleador, previa audiencia de los representantes de los trabajadores, elaborará una política interna dirigida a trabajadores, incluidos los que ocupen puestos directivos, en la que definirán las modalidades de ejercicio del derecho a la desconexión y las acciones de formación y de sensibilización del personal sobre un uso razonable de las herramientas tecnológicas que evite el riesgo de fatiga informática. En particular, se preservará el derecho a la desconexión digital en los supuestos de realización total o parcial del trabajo a distancia así como en el domicilio del empleado vinculado al uso con fines laborales de herramientas tecnológicas.
 
-Elegir cuántas
-Hacer test Art. 88
-Art. 89
+### Artículo 89
 Derecho a la intimidad frente al uso de dispositivos de videovigilancia y de grabación de sonidos en el lugar de trabajo
-Título X. Garantía de los derechos digitales · Artículos 79 a 97
+#### Título X. Garantía de los derechos digitales · Artículos 79 a 97
 Los empleadores podrán tratar las imágenes obtenidas a través de sistemas de cámaras o videocámaras para el ejercicio de las funciones de control de los trabajadores o los empleados públicos previstas, respectivamente, en el artículo 20.3 del Estatuto de los Trabajadores y en la legislación de función pública, siempre que estas funciones se ejerzan dentro de su marco legal y con los límites inherentes al mismo. Los empleadores habrán de informar con carácter previo, y de forma expresa, clara y concisa, a los trabajadores o los empleados públicos y, en su caso, a sus representantes, acerca de esta medida.
 En el supuesto de que se haya captado la comisión flagrante de un acto ilícito por los trabajadores o los empleados públicos se entenderá cumplido el deber de informar cuando existiese al menos el dispositivo al que se refiere el artículo 22.4 de esta ley orgánica.
 
@@ -3702,47 +3552,37 @@ En ningún caso se admitirá la instalación de sistemas de grabación de sonido
 
 La utilización de sistemas similares a los referidos en los apartados anteriores para la grabación de sonidos en el lugar de trabajo se admitirá únicamente cuando resulten relevantes los riesgos para la seguridad de las instalaciones, bienes y personas derivados de la actividad que se desarrolle en el centro de trabajo y siempre respetando el principio de proporcionalidad, el de intervención mínima y las garantías previstas en los apartados anteriores. La supresión de los sonidos conservados por estos sistemas de grabación se realizará atendiendo a lo dispuesto en el apartado 3 del artículo 22 de esta ley.
 
-Elegir cuántas
-Hacer test Art. 89
-Art. 90
+### Artículo 90
 Derecho a la intimidad ante la utilización de sistemas de geolocalización en el ámbito laboral
-Título X. Garantía de los derechos digitales · Artículos 79 a 97
+#### Título X. Garantía de los derechos digitales · Artículos 79 a 97
 Los empleadores podrán tratar los datos obtenidos a través de sistemas de geolocalización para el ejercicio de las funciones de control de los trabajadores o los empleados públicos previstas, respectivamente, en el artículo 20.3 del Estatuto de los Trabajadores y en la legislación de función pública, siempre que estas funciones se ejerzan dentro de su marco legal y con los límites inherentes al mismo.
 
 Con carácter previo, los empleadores habrán de informar de forma expresa, clara e inequívoca a los trabajadores o los empleados públicos y, en su caso, a sus representantes, acerca de la existencia y características de estos dispositivos. Igualmente deberán informarles acerca del posible ejercicio de los derechos de acceso, rectificación, limitación del tratamiento y supresión.
 
-Elegir cuántas
-Hacer test Art. 90
-Art. 91
+### Artículo 91
 Derechos digitales en la negociación colectiva
-Título X. Garantía de los derechos digitales · Artículos 79 a 97
+#### Título X. Garantía de los derechos digitales · Artículos 79 a 97
 Los convenios colectivos podrán establecer garantías adicionales de los derechos y libertades relacionados con el tratamiento de los datos personales de los trabajadores y la salvaguarda de derechos digitales en el ámbito laboral.
 
-Elegir cuántas
-Hacer test Art. 91
-Art. 92
+### Artículo 92
 Protección de datos de los menores en Internet
-Título X. Garantía de los derechos digitales · Artículos 79 a 97
+#### Título X. Garantía de los derechos digitales · Artículos 79 a 97
 Los centros educativos y cualesquiera personas físicas o jurídicas que desarrollen actividades en las que participen menores de edad garantizarán la protección del interés superior del menor y sus derechos fundamentales, especialmente el derecho a la protección de datos personales, en la publicación o difusión de sus datos personales a través de servicios de la sociedad de la información.
 
 Cuando dicha publicación o difusión fuera a tener lugar a través de servicios de redes sociales o servicios equivalentes deberán contar con el consentimiento del menor o sus representantes legales, conforme a lo prescrito en el artículo 7 de esta ley orgánica.
 
-Elegir cuántas
-Hacer test Art. 92
-Art. 93
+### Artículo 93
 Derecho al olvido en búsquedas de Internet
-Título X. Garantía de los derechos digitales · Artículos 79 a 97
+#### Título X. Garantía de los derechos digitales · Artículos 79 a 97
 Toda persona tiene derecho a que los motores de búsqueda en Internet eliminen de las listas de resultados que se obtuvieran tras una búsqueda efectuada a partir de su nombre los enlaces publicados que contuvieran información relativa a esa persona cuando fuesen inadecuados, inexactos, no pertinentes, no actualizados o excesivos o hubieren devenido como tales por el transcurso del tiempo, teniendo en cuenta los fines para los que se recogieron o trataron, el tiempo transcurrido y la naturaleza e interés público de la información.
 Del mismo modo deberá procederse cuando las circunstancias personales que en su caso invocase el afectado evidenciasen la prevalencia de sus derechos sobre el mantenimiento de los enlaces por el servicio de búsqueda en Internet.
 
 Este derecho subsistirá aun cuando fuera lícita la conservación de la información publicada en el sitio web al que se dirigiera el enlace y no se procediese por la misma a su borrado previo o simultáneo.
 
 El ejercicio del derecho al que se refiere este artículo no impedirá el acceso a la información publicada en el sitio web a través de la utilización de otros criterios de búsqueda distintos del nombre de quien ejerciera el derecho.
-Elegir cuántas
-Hacer test Art. 93
-Art. 94
+### Artículo 94
 Derecho al olvido en servicios de redes sociales y servicios equivalentes
-Título X. Garantía de los derechos digitales · Artículos 79 a 97
+#### Título X. Garantía de los derechos digitales · Artículos 79 a 97
 Toda persona tiene derecho a que sean suprimidos, a su simple solicitud, los datos personales que hubiese facilitado para su publicación por servicios de redes sociales y servicios de la sociedad de la información equivalentes.
 
 Toda persona tiene derecho a que sean suprimidos los datos personales que le conciernan y que hubiesen sido facilitados por terceros para su publicación por los servicios de redes sociales y servicios de la sociedad de la información equivalentes cuando fuesen inadecuados, inexactos, no pertinentes, no actualizados o excesivos o hubieren devenido como tales por el transcurso del tiempo, teniendo en cuenta los fines para los que se recogieron o trataron, el tiempo transcurrido y la naturaleza e interés público de la información.
@@ -3752,23 +3592,18 @@ Del mismo modo deberá procederse a la supresión de dichos datos cuando las cir
 Se exceptúan de lo dispuesto en este apartado los datos que hubiesen sido facilitados por personas físicas en el ejercicio de actividades personales o domésticas.
 
 En caso de que el derecho se ejercitase por un afectado respecto de datos que hubiesen sido facilitados al servicio, por él o por terceros, durante su minoría de edad, el prestador deberá proceder sin dilación a su supresión por su simple solicitud, sin necesidad de que concurran las circunstancias mencionadas en el apartado 2.
-Elegir cuántas
-Hacer test Art. 94
-Art. 95
+### Artículo 95
 Derecho de portabilidad en servicios de redes sociales y servicios equivalentes
-Título X. Garantía de los derechos digitales · Artículos 79 a 97
+#### Título X. Garantía de los derechos digitales · Artículos 79 a 97
 Los usuarios de servicios de redes sociales y servicios de la sociedad de la información equivalentes tendrán derecho a recibir y transmitir los contenidos que hubieran facilitado a los prestadores de dichos servicios, así como a que los prestadores los transmitan directamente a otro prestador designado por el usuario, siempre que sea técnicamente posible.
 
 Los prestadores podrán conservar, sin difundirla a través de Internet, copia de los contenidos cuando dicha conservación sea necesaria para el cumplimiento de una obligación legal.
 
-Elegir cuántas
-Hacer test Art. 95
-Art. 96
+### Artículo 96
 Derecho al testamento digital
 
-Cayó en examen
-· 1
-Título X. Garantía de los derechos digitales · Artículos 79 a 97
+> **Examen:** relacionado con 1 preguntas oficiales.
+#### Título X. Garantía de los derechos digitales · Artículos 79 a 97
 El acceso a contenidos gestionados por prestadores de servicios de la sociedad de la información sobre personas fallecidas se regirá por las siguientes reglas:
 a) Las personas vinculadas al fallecido por razones familiares o de hecho, así como sus herederos podrán dirigirse a los prestadores de servicios de la sociedad de la información al objeto de acceder a dichos contenidos e impartirles las instrucciones que estimen oportunas sobre su utilización, destino o supresión.
 
@@ -3787,11 +3622,9 @@ Mediante real decreto se establecerán los requisitos y condiciones para acredit
 
 Lo establecido en este artículo en relación con las personas fallecidas en las comunidades autónomas con derecho civil, foral o especial, propio se regirá por lo establecido por estas dentro de su ámbito de aplicación.
 
-Elegir cuántas
-Hacer test Art. 96
-Art. 97
+### Artículo 97
 Políticas de impulso de los derechos digitales
-Título X. Garantía de los derechos digitales · Artículos 79 a 97
+#### Título X. Garantía de los derechos digitales · Artículos 79 a 97
 El Gobierno, en colaboración con las comunidades autónomas, elaborará un Plan de Acceso a Internet con los siguientes objetivos:
 a) superar las brechas digitales y garantizar el acceso a Internet de colectivos vulnerables o con necesidades especiales y de entornos familiares y sociales económicamente desfavorecidos mediante, entre otras medidas, un bono social de acceso a Internet;
 
@@ -3803,37 +3636,21 @@ Asimismo se aprobará un Plan de Actuación dirigido a promover las acciones de 
 
 El Gobierno presentará un informe anual ante la comisión parlamentaria correspondiente del Congreso de los Diputados en el que se dará cuenta de la evolución de los derechos, garantías y mandatos contemplados en el presente Título y de las medidas necesarias para promover su impulso y efectividad.
 
-Elegir cuántas
-Hacer test Art. 97
-
 RGPD UE 2016/679
-Reglamento (UE) 2016/679 del Parlamento Europeo y del Consejo — Reglamento General de Protección de Datos
+## Reglamento (UE) 2016/679 del Parlamento Europeo y del Consejo — Reglamento General de Protección de Datos
 
-44 de 99 artículos (44 entran en este tema conforme a tu programa · 99 tiene la ley entera)
-1 artículo cayó en examen
-¿Quieres verla completa? Lee la ley entera en Teoría →
-Escuchar
-
-Configurar
-🔊 Aprovecha el transporte, conducción, gimnasio, paseos, deporte y rutinas diarias para escuchar las leyes — todo suma
-
-AA
-Hacer test de RGPD UE 2016/679 →
-🔧 Elegir qué artículos entran
-Art. 1
+### Artículo 1
 Objeto
-Capítulo I. Disposiciones generales · Artículos 1 a 4
+#### Capítulo I. Disposiciones generales · Artículos 1 a 4
 El presente Reglamento establece las normas relativas a la protección de las personas físicas en lo que respecta al tratamiento de los datos personales y las normas relativas a la libre circulación de tales datos.
 
 El presente Reglamento protege los derechos y libertades fundamentales de las personas físicas y, en particular, su derecho a la protección de los datos personales.
 
 La libre circulación de los datos personales en la Unión no podrá ser restringida ni prohibida por motivos relacionados con la protección de las personas físicas en lo que respecta al tratamiento de datos personales.
 
-Elegir cuántas
-Hacer test Art. 1
-Art. 2
+### Artículo 2
 Ámbito de aplicación material
-Capítulo I. Disposiciones generales · Artículos 1 a 4
+#### Capítulo I. Disposiciones generales · Artículos 1 a 4
 El presente Reglamento se aplica al tratamiento total o parcialmente automatizado de datos personales, así como al tratamiento no automatizado de datos personales contenidos o destinados a ser incluidos en un fichero.
 
 El presente Reglamento no se aplica al tratamiento de datos personales:
@@ -3850,11 +3667,9 @@ El Reglamento (CE) n.o 45/2001 es de aplicación al tratamiento de datos de car�
 
 El presente Reglamento se entenderá sin perjuicio de la aplicación de la Directiva 2000/31/CE, en particular sus normas relativas a la responsabilidad de los prestadores de servicios intermediarios establecidas en sus artículos 12 a 15.
 
-Elegir cuántas
-Hacer test Art. 2
-Art. 3
+### Artículo 3
 Ámbito territorial
-Capítulo I. Disposiciones generales · Artículos 1 a 4
+#### Capítulo I. Disposiciones generales · Artículos 1 a 4
 El presente Reglamento se aplica al tratamiento de datos personales en el contexto de las actividades de un establecimiento del responsable o del encargado en la Unión, independientemente de que el tratamiento tenga lugar en la Unión o no.
 
 El presente Reglamento se aplica al tratamiento de datos personales de interesados que se encuentren en la Unión por parte de un responsable o encargado no establecido en la Unión, cuando las actividades de tratamiento estén relacionadas con:
@@ -3864,11 +3679,9 @@ a) la oferta de bienes o servicios a dichos interesados en la Unión, independie
 b) el control de su comportamiento, en la medida en que este tenga lugar en la Unión.
 
 El presente Reglamento se aplica al tratamiento de datos personales por parte de un responsable que no esté establecido en la Unión sino en un lugar en que el Derecho de los Estados miembros sea de aplicación en virtud del Derecho internacional público.
-Elegir cuántas
-Hacer test Art. 3
-Art. 4
+### Artículo 4
 Definiciones
-Capítulo I. Disposiciones generales · Artículos 1 a 4
+#### Capítulo I. Disposiciones generales · Artículos 1 a 4
 A efectos del presente Reglamento se entenderá por: 1) «datos personales» : toda información sobre una persona física identificada o identificable («el interesado»); se considerará persona física identificable toda persona cuya identidad pueda determinarse, directa o indirectamente, en particular mediante un identificador, como por ejemplo un nombre, un número de identificación, datos de localización, un identificador en línea o uno o varios elementos propios de la identidad física, fisiológica, genética, psíquica, económica, cultural o social de dicha persona; 2) «tratamiento» : cualquier operación o conjunto de operaciones realizadas sobre datos personales o conjuntos de datos personales, ya sea por procedimientos automatizados o no, como la recogida, registro, organización, estructuración, conservación, adaptación o modificación, extracción, consulta, utilización, comunicación por transmisión, difusión o cualquier otra forma de habilitación de acceso, cotejo o interconexión, limitación, supresión o destrucción; 3) «limitación del tratamiento» : el marcado de los datos de carácter personal conservados con el fin de limitar su tratamiento en el futuro; 4) «elaboración de perfiles» : toda forma de tratamiento automatizado de datos personales consistente en utilizar datos personales para evaluar determinados aspectos personales de una persona física, en particular para analizar o predecir aspectos relativos al rendimiento profesional, situación económica, salud, preferencias personales, intereses, fiabilidad, comportamiento, ubicación o movimientos de dicha persona física; 5) «seudonimización» : el tratamiento de datos personales de manera tal que ya no puedan atribuirse a un interesado sin utilizar información adicional, siempre que dicha información adicional figure por separado y esté sujeta a medidas técnicas y organizativas destinadas a garantizar que los datos personales no se atribuyan a una persona física identificada o identificable; 6) «fichero» : todo conjunto estructurado de datos personales, accesibles con arreglo a criterios determinados, ya sea centralizado, descentralizado o repartido de forma funcional o geográfica; 7) «responsable del tratamiento» o «responsable» : la persona física o jurídica, autoridad pública, servicio u otro organismo que, solo o junto con otros, determine los fines y medios del tratamiento; si el Derecho de la Unión o de los Estados miembros determina los fines y medios del tratamiento, el responsable del tratamiento o los criterios específicos para su nombramiento podrá establecerlos el Derecho de la Unión o de los Estados miembros; 8) «encargado del tratamiento» o «encargado» : la persona física o jurídica, autoridad pública, servicio u otro organismo que trate datos personales por cuenta del responsable del tratamiento; 9) «destinatario» : la persona física o jurídica, autoridad pública, servicio u otro organismo al que se comuniquen datos personales, se trate o no de un tercero. No obstante, no se considerarán destinatarios las autoridades públicas que puedan recibir datos personales en el marco de una investigación concreta de conformidad con el Derecho de la Unión o de los Estados miembros; el tratamiento de tales datos por dichas autoridades públicas será conforme con las normas en materia de protección de datos aplicables a los fines del tratamiento; 10) «tercero» : persona física o jurídica, autoridad pública, servicio u organismo distinto del interesado, del responsable del tratamiento, del encargado del tratamiento y de las personas autorizadas para tratar los datos personales bajo la autoridad directa del responsable o del encargado; 11) «consentimiento del interesado» : toda manifestación de voluntad libre, específica, informada e inequívoca por la que el interesado acepta, ya sea mediante una declaración o una clara acción afirmativa, el tratamiento de datos personales que le conciernen; 12) «violación de la seguridad de los datos personales» : toda violación de la seguridad que ocasione la destrucción, pérdida o alteración accidental o ilícita de datos personales transmitidos, conservados o tratados de otra forma, o la comunicación o acceso no autorizados a dichos datos; 13) «datos genéticos» : datos personales relativos a las características genéticas heredadas o adquiridas de una persona física que proporcionen una información única sobre la fisiología o la salud de esa persona, obtenidos en particular del análisis de una muestra biológica de tal persona; 14) «datos biométricos» : datos personales obtenidos a partir de un tratamiento técnico específico, relativos a las características físicas, fisiológicas o conductuales de una persona física que permitan o confirmen la identificación única de dicha persona, como imágenes faciales o datos dactiloscópicos; 15) «datos relativos a la salud» : datos personales relativos a la salud física o mental de una persona física, incluida la prestación de servicios de atención sanitaria, que revelen información sobre su estado de salud; 16) «establecimiento principal» :
 
 a) en lo que se refiere a un responsable del tratamiento con establecimientos en más de un Estado miembro, el lugar de su administración central en la Unión, salvo que las decisiones sobre los fines y los medios del tratamiento se tomen en otro establecimiento del responsable en la Unión y este último establecimiento tenga el poder de hacer aplicar tales decisiones, en cuyo caso el establecimiento que haya adoptado tales decisiones se considerará establecimiento principal;
@@ -3885,14 +3698,11 @@ a) el tratamiento de datos personales realizado en el contexto de las actividade
 
 b) el tratamiento de datos personales realizado en el contexto de las actividades de un único establecimiento de un responsable o un encargado del tratamiento en la Unión, pero que afecta sustancialmente o es probable que afecte sustancialmente a interesados en más de un Estado miembro; 24) «objeción pertinente y motivada» : la objeción a una propuesta de decisión sobre la existencia o no de infracción del presente Reglamento, o sobre la conformidad con el presente Reglamento de acciones previstas en relación con el responsable o el encargado del tratamiento, que demuestre claramente la importancia de los riesgos que entraña el proyecto de decisión para los derechos y libertades fundamentales de los interesados y, en su caso, para la libre circulación de datos personales dentro de la Unión; 25) «servicio de la sociedad de la información» : todo servicio conforme a la definición del artículo 1, apartado 1, letra b), de la Directiva (UE) 2015/1535 del Parlamento Europeo y del Consejo ( 1 ); 26) «organización internacional» : una organización internacional y sus entes subordinados de Derecho internacional público o cualquier otro organismo creado mediante un acuerdo entre dos o más países o en virtud de tal acuerdo.
 
-Elegir cuántas
-Hacer test Art. 4
-Art. 5
+### Artículo 5
 Principios relativos al tratamiento
 
-Cayó en examen
-· 1
-Capítulo II. Principios · Artículos 5 a 11
+> **Examen:** relacionado con 1 preguntas oficiales.
+#### Capítulo II. Principios · Artículos 5 a 11
 Los datos personales serán:
 a) tratados de manera lícita, leal y transparente en relación con el interesado («licitud, lealtad y transparencia»);
 
@@ -3907,11 +3717,9 @@ e) mantenidos de forma que se permita la identificación de los interesados dura
 f) tratados de tal manera que se garantice una seguridad adecuada de los datos personales, incluida la protección contra el tratamiento no autorizado o ilícito y contra su pérdida, destrucción o daño accidental, mediante la aplicación de medidas técnicas u organizativas apropiadas («integridad y confidencialidad»).
 
 El responsable del tratamiento será responsable del cumplimiento de lo dispuesto en el apartado 1 y capaz de demostrarlo («responsabilidad proactiva»).
-Elegir cuántas
-Hacer test Art. 5
-Art. 6
+### Artículo 6
 Licitud del tratamiento
-Capítulo II. Principios · Artículos 5 a 11
+#### Capítulo II. Principios · Artículos 5 a 11
 El tratamiento solo será lícito si se cumple al menos una de las siguientes condiciones:
 a) el interesado dio su consentimiento para el tratamiento de sus datos personales para uno o varios fines específicos;
 
@@ -3944,11 +3752,9 @@ d) las posibles consecuencias para los interesados del tratamiento ulterior prev
 
 e) la existencia de garantías adecuadas, que podrán incluir el cifrado o la seudonimización.
 
-Elegir cuántas
-Hacer test Art. 6
-Art. 7
+### Artículo 7
 Condiciones para el consentimiento
-Capítulo II. Principios · Artículos 5 a 11
+#### Capítulo II. Principios · Artículos 5 a 11
 Cuando el tratamiento se base en el consentimiento del interesado, el responsable deberá ser capaz de demostrar que aquel consintió el tratamiento de sus datos personales.
 
 Si el consentimiento del interesado se da en el contexto de una declaración escrita que también se refiera a otros asuntos, la solicitud de consentimiento se presentará de tal forma que se distinga claramente de los demás asuntos, de forma inteligible y de fácil acceso y utilizando un lenguaje claro y sencillo. No será vinculante ninguna parte de la declaración que constituya infracción del presente Reglamento.
@@ -3957,11 +3763,9 @@ El interesado tendrá derecho a retirar su consentimiento en cualquier momento. 
 
 Al evaluar si el consentimiento se ha dado libremente, se tendrá en cuenta en la mayor medida posible el hecho de si, entre otras cosas, la ejecución de un contrato, incluida la prestación de un servicio, se supedita al consentimiento al tratamiento de datos personales que no son necesarios para la ejecución de dicho contrato.
 
-Elegir cuántas
-Hacer test Art. 7
-Art. 8
+### Artículo 8
 Condiciones aplicables al consentimiento del niño en relación con los servicios de la sociedad de la información
-Capítulo II. Principios · Artículos 5 a 11
+#### Capítulo II. Principios · Artículos 5 a 11
 Cuando se aplique el artículo 6, apartado 1, letra a), en relación con la oferta directa a niños de servicios de la sociedad de la información, el tratamiento de los datos personales de un niño se considerará lícito cuando tenga como mínimo 16 años. Si el niño es menor de 16 años, tal tratamiento únicamente se considerará lícito si el consentimiento lo dio o autorizó el titular de la patria potestad o tutela sobre el niño, y solo en la medida en que se dio o autorizó.
 Los Estados miembros podrán establecer por ley una edad inferior a tales fines, siempre que esta no sea inferior a 13 años.
 
@@ -3969,11 +3773,9 @@ El responsable del tratamiento hará esfuerzos razonables para verificar en tale
 
 El apartado 1 no afectará a las disposiciones generales del Derecho contractual de los Estados miembros, como las normas relativas a la validez, formación o efectos de los contratos en relación con un niño.
 
-Elegir cuántas
-Hacer test Art. 8
-Art. 9
+### Artículo 9
 Tratamiento de categorías especiales de datos personales
-Capítulo II. Principios · Artículos 5 a 11
+#### Capítulo II. Principios · Artículos 5 a 11
 Quedan prohibidos el tratamiento de datos personales que revelen el origen étnico o racial, las opiniones políticas, las convicciones religiosas o filosóficas, o la afiliación sindical, y el tratamiento de datos genéticos, datos biométricos dirigidos a identificar de manera unívoca a una persona física, datos relativos a la salud o datos relativos a la vida sexual o la orientación sexual de una persona física.
 
 El apartado 1 no será de aplicación cuando concurra una de las circunstancias siguientes:
@@ -4002,27 +3804,21 @@ Los datos personales a que se refiere el apartado 1 podrán tratarse a los fines
 
 Los Estados miembros podrán mantener o introducir condiciones adicionales, inclusive limitaciones, con respecto al tratamiento de datos genéticos, datos biométricos o datos relativos a la salud.
 
-Elegir cuántas
-Hacer test Art. 9
-Art. 10
+### Artículo 10
 Tratamiento de datos personales relativos a condenas e infracciones penales
-Capítulo II. Principios · Artículos 5 a 11
+#### Capítulo II. Principios · Artículos 5 a 11
 El tratamiento de datos personales relativos a condenas e infracciones penales o medidas de seguridad conexas sobre la base del artículo 6, apartado 1, solo podrá llevarse a cabo bajo la supervisión de las autoridades públicas o cuando lo autorice el Derecho de la Unión o de los Estados miembros que establezca garantías adecuadas para los derechos y libertades de los interesados. Solo podrá llevarse un registro completo de condenas penales bajo el control de las autoridades públicas.
 
-Elegir cuántas
-Hacer test Art. 10
-Art. 11
+### Artículo 11
 Tratamiento que no requiere identificación
-Capítulo II. Principios · Artículos 5 a 11
+#### Capítulo II. Principios · Artículos 5 a 11
 Si los fines para los cuales un responsable trata datos personales no requieren o ya no requieren la identificación de un interesado por el responsable, este no estará obligado a mantener, obtener o tratar información adicional con vistas a identificar al interesado con la única finalidad de cumplir el presente Reglamento.
 
 Cuando, en los casos a que se refiere el apartado 1 del presente artículo, el responsable sea capaz de demostrar que no está en condiciones de identificar al interesado, le informará en consecuencia, de ser posible. En tales casos no se aplicarán los artículos 15 a 20, excepto cuando el interesado, a efectos del ejercicio de sus derechos en virtud de dichos artículos, facilite información adicional que permita su identificación.
 
-Elegir cuántas
-Hacer test Art. 11
-Art. 12
+### Artículo 12
 Transparencia de la información, comunicación y modalidades de ejercicio de los derechos del interesado
-Capítulo III. Derechos del interesado · Artículos 12 a 23
+#### Capítulo III. Derechos del interesado · Artículos 12 a 23
 El responsable del tratamiento tomará las medidas oportunas para facilitar al interesado toda información indicada en los artículos 13 y 14, así como cualquier comunicación con arreglo a los artículos 15 a 22 y 34 relativa al tratamiento, en forma concisa, transparente, inteligible y de fácil acceso, con un lenguaje claro y sencillo, en particular cualquier información dirigida específicamente a un niño. La información será facilitada por escrito o por otros medios, inclusive, si procede, por medios electrónicos. Cuando lo solicite el interesado, la información podrá facilitarse verbalmente siempre que se demuestre la identidad del interesado por otros medios.
 
 El responsable del tratamiento facilitará al interesado el ejercicio de sus derechos en virtud de los artículos 15 a 22. En los casos a que se refiere el artículo 11, apartado 2, el responsable no se negará a actuar a petición del interesado con el fin de ejercer sus derechos en virtud de los artículos 15 a 22, salvo que pueda demostrar que no está en condiciones de identificar al interesado.
@@ -4043,11 +3839,9 @@ La información que deberá facilitarse a los interesados en virtud de los artí
 
 La Comisión estará facultada para adoptar actos delegados de conformidad con el artículo 92 a fin de especificar la información que se ha de presentar a través de iconos y los procedimientos para proporcionar iconos normalizados.
 
-Elegir cuántas
-Hacer test Art. 12
-Art. 13
+### Artículo 13
 Información que deberá facilitarse cuando los datos personales se obtengan del interesado
-Capítulo III. Derechos del interesado · Artículos 12 a 23
+#### Capítulo III. Derechos del interesado · Artículos 12 a 23
 Cuando se obtengan de un interesado datos personales relativos a él, el responsable del tratamiento, en el momento en que estos se obtengan, le facilitará toda la información indicada a continuación:
 a) la identidad y los datos de contacto del responsable y, en su caso, de su representante;
 
@@ -4078,11 +3872,9 @@ Cuando el responsable del tratamiento proyecte el tratamiento ulterior de datos 
 
 Las disposiciones de los apartados 1, 2 y 3 no serán aplicables cuando y en la medida en que el interesado ya disponga de la información.
 
-Elegir cuántas
-Hacer test Art. 13
-Art. 14
+### Artículo 14
 Información que deberá facilitarse cuando los datos personales no se hayan obtenido del interesado
-Capítulo III. Derechos del interesado · Artículos 12 a 23
+#### Capítulo III. Derechos del interesado · Artículos 12 a 23
 Cuando los datos personales no se hayan obtenidos del interesado, el responsable del tratamiento le facilitará la siguiente información:
 a) la identidad y los datos de contacto del responsable y, en su caso, de su representante;
 
@@ -4130,11 +3922,9 @@ c) la obtención o la comunicación esté expresamente establecida por el Derech
 
 d) cuando los datos personales deban seguir teniendo carácter confidencial sobre la base de una obligación de secreto profesional regulada por el Derecho de la Unión o de los Estados miembros, incluida una obligación de secreto de naturaleza legal.
 
-Elegir cuántas
-Hacer test Art. 14
-Art. 15
+### Artículo 15
 Derecho de acceso del interesado
-Capítulo III. Derechos del interesado · Artículos 12 a 23
+#### Capítulo III. Derechos del interesado · Artículos 12 a 23
 El interesado tendrá derecho a obtener del responsable del tratamiento confirmación de si se están tratando o no datos personales que le conciernen y, en tal caso, derecho de acceso a los datos personales y a la siguiente información:
 a) los fines del tratamiento;
 
@@ -4158,18 +3948,14 @@ El responsable del tratamiento facilitará una copia de los datos personales obj
 
 El derecho a obtener copia mencionado en el apartado 3 no afectará negativamente a los derechos y libertades de otros.
 
-Elegir cuántas
-Hacer test Art. 15
-Art. 16
+### Artículo 16
 Derecho de rectificación
-Capítulo III. Derechos del interesado · Artículos 12 a 23
+#### Capítulo III. Derechos del interesado · Artículos 12 a 23
 El interesado tendrá derecho a obtener sin dilación indebida del responsable del tratamiento la rectificación de los datos personales inexactos que le conciernan. Teniendo en cuenta los fines del tratamiento, el interesado tendrá derecho a que se completen los datos personales que sean incompletos, inclusive mediante una declaración adicional.
 
-Elegir cuántas
-Hacer test Art. 16
-Art. 17
+### Artículo 17
 Derecho de supresión («el derecho al olvido»)
-Capítulo III. Derechos del interesado · Artículos 12 a 23
+#### Capítulo III. Derechos del interesado · Artículos 12 a 23
 El interesado tendrá derecho a obtener sin dilación indebida del responsable del tratamiento la supresión de los datos personales que le conciernan, el cual estará obligado a suprimir sin dilación indebida los datos personales cuando concurra alguna de las circunstancias siguientes:
 a) los datos personales ya no sean necesarios en relación con los fines para los que fueron recogidos o tratados de otro modo;
 
@@ -4197,11 +3983,9 @@ d) con fines de archivo en interés público, fines de investigación científic
 
 e) para la formulación, el ejercicio o la defensa de reclamaciones.
 
-Elegir cuántas
-Hacer test Art. 17
-Art. 18
+### Artículo 18
 Derecho a la limitación del tratamiento
-Capítulo III. Derechos del interesado · Artículos 12 a 23
+#### Capítulo III. Derechos del interesado · Artículos 12 a 23
 El interesado tendrá derecho a obtener del responsable del tratamiento la limitación del tratamiento de los datos cuando se cumpla alguna de las condiciones siguientes:
 a) el interesado impugne la exactitud de los datos personales en un plazo que permita al responsable verificar la exactitud de los mismos;
 
@@ -4215,18 +3999,14 @@ Cuando el tratamiento de datos personales se haya limitado en virtud del apartad
 
 Todo interesado que haya obtenido la limitación del tratamiento con arreglo al apartado 1 será informado por el responsable antes del levantamiento de dicha limitación.
 
-Elegir cuántas
-Hacer test Art. 18
-Art. 19
+### Artículo 19
 Obligación de notificación relativa a la rectificación o supresión de datos personales o la limitación del tratamiento
-Capítulo III. Derechos del interesado · Artículos 12 a 23
+#### Capítulo III. Derechos del interesado · Artículos 12 a 23
 El responsable del tratamiento comunicará cualquier rectificación o supresión de datos personales o limitación del tratamiento efectuada con arreglo al artículo 16, al artículo 17, apartado 1, y al artículo 18 a cada uno de los destinatarios a los que se hayan comunicado los datos personales, salvo que sea imposible o exija un esfuerzo desproporcionado. El responsable informará al interesado acerca de dichos destinatarios, si este así lo solicita.
 
-Elegir cuántas
-Hacer test Art. 19
-Art. 20
+### Artículo 20
 Derecho a la portabilidad de los datos
-Capítulo III. Derechos del interesado · Artículos 12 a 23
+#### Capítulo III. Derechos del interesado · Artículos 12 a 23
 El interesado tendrá derecho a recibir los datos personales que le incumban, que haya facilitado a un responsable del tratamiento, en un formato estructurado, de uso común y lectura mecánica, y a transmitirlos a otro responsable del tratamiento sin que lo impida el responsable al que se los hubiera facilitado, cuando:
 a) el tratamiento esté basado en el consentimiento con arreglo al artículo 6, apartado 1, letra a), o el artículo 9, apartado 2, letra a), o en un contrato con arreglo al artículo 6, apartado 1, letra b), y
 
@@ -4238,11 +4018,9 @@ El ejercicio del derecho mencionado en el apartado 1 del presente artículo se e
 
 El derecho mencionado en el apartado 1 no afectará negativamente a los derechos y libertades de otros.
 
-Elegir cuántas
-Hacer test Art. 20
-Art. 21
+### Artículo 21
 Derecho de oposición
-Capítulo III. Derechos del interesado · Artículos 12 a 23
+#### Capítulo III. Derechos del interesado · Artículos 12 a 23
 El interesado tendrá derecho a oponerse en cualquier momento, por motivos relacionados con su situación particular, a que datos personales que le conciernan sean objeto de un tratamiento basado en lo dispuesto en el artículo 6, apartado 1, letras e) o f), incluida la elaboración de perfiles sobre la base de dichas disposiciones. El responsable del tratamiento dejará de tratar los datos personales, salvo que acredite motivos legítimos imperiosos para el tratamiento que prevalezcan sobre los intereses, los derechos y las libertades del interesado, o para la formulación, el ejercicio o la defensa de reclamaciones.
 
 Cuando el tratamiento de datos personales tenga por objeto la mercadotecnia directa, el interesado tendrá derecho a oponerse en todo momento al tratamiento de los datos personales que le conciernan, incluida la elaboración de perfiles en la medida en que esté relacionada con la citada mercadotecnia.
@@ -4255,11 +4033,9 @@ En el contexto de la utilización de servicios de la sociedad de la información
 
 Cuando los datos personales se traten con fines de investigación científica o histórica o fines estadísticos de conformidad con el artículo 89, apartado 1, el interesado tendrá derecho, por motivos relacionados con su situación particular, a oponerse al tratamiento de datos personales que le conciernan, salvo que sea necesario para el cumplimiento de una misión realizada por razones de interés público.
 
-Elegir cuántas
-Hacer test Art. 21
-Art. 22
+### Artículo 22
 Decisiones individuales automatizadas, incluida la elaboración de perfiles
-Capítulo III. Derechos del interesado · Artículos 12 a 23
+#### Capítulo III. Derechos del interesado · Artículos 12 a 23
 Todo interesado tendrá derecho a no ser objeto de una decisión basada únicamente en el tratamiento automatizado, incluida la elaboración de perfiles, que produzca efectos jurídicos en él o le afecte significativamente de modo similar.
 
 El apartado 1 no se aplicará si la decisión:
@@ -4274,11 +4050,9 @@ En los casos a que se refiere el apartado 2, letras a) y c), el responsable del 
 
 Las decisiones a que se refiere el apartado 2 no se basarán en las categorías especiales de datos personales contempladas en el artículo 9, apartado 1, salvo que se aplique el artículo 9, apartado 2, letra a) o g), y se hayan tomado medidas adecuadas para salvaguardar los derechos y libertades y los intereses legítimos del interesado.
 
-Elegir cuántas
-Hacer test Art. 22
-Art. 23
+### Artículo 23
 Limitaciones
-Capítulo III. Derechos del interesado · Artículos 12 a 23
+#### Capítulo III. Derechos del interesado · Artículos 12 a 23
 El Derecho de la Unión o de los Estados miembros que se aplique al responsable o el encargado del tratamiento podrá limitar, a través de medidas legislativas, el alcance de las obligaciones y de los derechos establecidos en los artículos 12 a 22 y el artículo 34, así como en el artículo 5 en la medida en que sus disposiciones se correspondan con los derechos y obligaciones contemplados en los artículos 12 a 22, cuando tal limitación respete en lo esencial los derechos y libertades fundamentales y sea una medida necesaria y proporcionada en una sociedad democrática para salvaguardar:
 a) la seguridad del Estado;
 
@@ -4317,44 +4091,36 @@ g) los riesgos para los derechos y libertades de los interesados, y
 
 h) el derecho de los interesados a ser informados sobre la limitación, salvo si puede ser perjudicial a los fines de esta.
 
-Elegir cuántas
-Hacer test Art. 23
-Art. 24
+### Artículo 24
 Responsabilidad del responsable del tratamiento
-Capítulo IV. Responsable del tratamiento y encargado del tratamiento · Artículos 24 a 43
+#### Capítulo IV. Responsable del tratamiento y encargado del tratamiento · Artículos 24 a 43
 Teniendo en cuenta la naturaleza, el ámbito, el contexto y los fines del tratamiento así como los riesgos de diversa probabilidad y gravedad para los derechos y libertades de las personas físicas, el responsable del tratamiento aplicará medidas técnicas y organizativas apropiadas a fin de garantizar y poder demostrar que el tratamiento es conforme con el presente Reglamento. Dichas medidas se revisarán y actualizarán cuando sea necesario.
 
 Cuando sean proporcionadas en relación con las actividades de tratamiento, entre las medidas mencionadas en el apartado 1 se incluirá la aplicación, por parte del responsable del tratamiento, de las oportunas políticas de protección de datos.
 
 La adhesión a códigos de conducta aprobados a tenor del artículo 40 o a un mecanismo de certificación aprobado a tenor del artículo 42 podrán ser utilizados como elementos para demostrar el cumplimiento de las obligaciones por parte del responsable del tratamiento.
 
-Elegir cuántas
-Hacer test Art. 24
-Art. 25
+### Artículo 25
 Protección de datos desde el diseño y por defecto
-Capítulo IV. Responsable del tratamiento y encargado del tratamiento · Artículos 24 a 43
+#### Capítulo IV. Responsable del tratamiento y encargado del tratamiento · Artículos 24 a 43
 Teniendo en cuenta el estado de la técnica, el coste de la aplicación y la naturaleza, ámbito, contexto y fines del tratamiento, así como los riesgos de diversa probabilidad y gravedad que entraña el tratamiento para los derechos y libertades de las personas físicas, el responsable del tratamiento aplicará, tanto en el momento de determinar los medios de tratamiento como en el momento del propio tratamiento, medidas técnicas y organizativas apropiadas, como la seudonimización, concebidas para aplicar de forma efectiva los principios de protección de datos, como la minimización de datos, e integrar las garantías necesarias en el tratamiento, a fin de cumplir los requisitos del presente Reglamento y proteger los derechos de los interesados.
 
 El responsable del tratamiento aplicará las medidas técnicas y organizativas apropiadas con miras a garantizar que, por defecto, solo sean objeto de tratamiento los datos personales que sean necesarios para cada uno de los fines específicos del tratamiento. Esta obligación se aplicará a la cantidad de datos personales recogidos, a la extensión de su tratamiento, a su plazo de conservación y a su accesibilidad. Tales medidas garantizarán en particular que, por defecto, los datos personales no sean accesibles, sin la intervención de la persona, a un número indeterminado de personas físicas.
 
 Podrá utilizarse un mecanismo de certificación aprobado con arreglo al artículo 42 como elemento que acredite el cumplimiento de las obligaciones establecidas en los apartados 1 y 2 del presente artículo.
 
-Elegir cuántas
-Hacer test Art. 25
-Art. 26
+### Artículo 26
 Corresponsables del tratamiento
-Capítulo IV. Responsable del tratamiento y encargado del tratamiento · Artículos 24 a 43
+#### Capítulo IV. Responsable del tratamiento y encargado del tratamiento · Artículos 24 a 43
 Cuando dos o más responsables determinen conjuntamente los objetivos y los medios del tratamiento serán considerados corresponsables del tratamiento. Los corresponsables determinarán de modo transparente y de mutuo acuerdo sus responsabilidades respectivas en el cumplimiento de las obligaciones impuestas por el presente Reglamento, en particular en cuanto al ejercicio de los derechos del interesado y a sus respectivas obligaciones de suministro de información a que se refieren los artículos 13 y 14, salvo, y en la medida en que, sus responsabilidades respectivas se rijan por el Derecho de la Unión o de los Estados miembros que se les aplique a ellos. Dicho acuerdo podrá designar un punto de contacto para los interesados.
 
 El acuerdo indicado en el apartado 1 reflejará debidamente las funciones y relaciones respectivas de los corresponsables en relación con los interesados. Se pondrán a disposición del interesado los aspectos esenciales del acuerdo.
 
 Independientemente de los términos del acuerdo a que se refiere el apartado 1, los interesados podrán ejercer los derechos que les reconoce el presente Reglamento frente a, y en contra de, cada uno de los responsables.
 
-Elegir cuántas
-Hacer test Art. 26
-Art. 27
+### Artículo 27
 Representantes de responsables o encargados del tratamiento no establecidos en la Unión
-Capítulo IV. Responsable del tratamiento y encargado del tratamiento · Artículos 24 a 43
+#### Capítulo IV. Responsable del tratamiento y encargado del tratamiento · Artículos 24 a 43
 Cuando sea de aplicación el artículo 3, apartado 2, el responsable o el encargado del tratamiento designará por escrito un representante en la Unión.
 
 La obligación establecida en el apartado 1 del presente artículo no será aplicable:
@@ -4369,11 +4135,9 @@ El responsable o el encargado del tratamiento encomendará al representante que 
 
 La designación de un representante por el responsable o el encargado del tratamiento se entenderá sin perjuicio de las acciones que pudieran emprenderse contra el propio responsable o encargado.
 
-Elegir cuántas
-Hacer test Art. 27
-Art. 28
+### Artículo 28
 Encargado del tratamiento
-Capítulo IV. Responsable del tratamiento y encargado del tratamiento · Artículos 24 a 43
+#### Capítulo IV. Responsable del tratamiento y encargado del tratamiento · Artículos 24 a 43
 Cuando se vaya a realizar un tratamiento por cuenta de un responsable del tratamiento, este elegirá únicamente un encargado que ofrezca garantías suficientes para aplicar medidas técnicas y organizativas apropiadas, de manera que el tratamiento sea conforme con los requisitos del presente Reglamento y garantice la protección de los derechos del interesado.
 
 El encargado del tratamiento no recurrirá a otro encargado sin la autorización previa por escrito, específica o general, del responsable. En este último caso, el encargado informará al responsable de cualquier cambio previsto en la incorporación o sustitución de otros encargados, dando así al responsable la oportunidad de oponerse a dichos cambios.
@@ -4410,18 +4174,14 @@ El contrato u otro acto jurídico a que se refieren los apartados 3 y 4 constar�
 
 Sin perjuicio de lo dispuesto en los artículos 82, 83 y 84, si un encargado del tratamiento infringe el presente Reglamento al determinar los fines y medios del tratamiento, será considerado responsable del tratamiento con respecto a dicho tratamiento.
 
-Elegir cuántas
-Hacer test Art. 28
-Art. 29
+### Artículo 29
 Tratamiento bajo la autoridad del responsable o del encargado del tratamiento
-Capítulo IV. Responsable del tratamiento y encargado del tratamiento · Artículos 24 a 43
+#### Capítulo IV. Responsable del tratamiento y encargado del tratamiento · Artículos 24 a 43
 El encargado del tratamiento y cualquier persona que actúe bajo la autoridad del responsable o del encargado y tenga acceso a datos personales solo podrán tratar dichos datos siguiendo instrucciones del responsable, a no ser que estén obligados a ello en virtud del Derecho de la Unión o de los Estados miembros.
 
-Elegir cuántas
-Hacer test Art. 29
-Art. 30
+### Artículo 30
 Registro de las actividades de tratamiento
-Capítulo IV. Responsable del tratamiento y encargado del tratamiento · Artículos 24 a 43
+#### Capítulo IV. Responsable del tratamiento y encargado del tratamiento · Artículos 24 a 43
 Cada responsable y, en su caso, su representante llevarán un registro de las actividades de tratamiento efectuadas bajo su responsabilidad. Dicho registro deberá contener toda la información indicada a continuación:
 a) el nombre y los datos de contacto del responsable y, en su caso, del corresponsable, del representante del responsable, y del delegado de protección de datos;
 
@@ -4452,18 +4212,14 @@ El responsable o el encargado del tratamiento y, en su caso, el representante de
 
 Las obligaciones indicadas en los apartados 1 y 2 no se aplicarán a ninguna empresa ni organización que emplee a menos de 250 personas, a menos que el tratamiento que realice pueda entrañar un riesgo para los derechos y libertades de los interesados, no sea ocasional, o incluya categorías especiales de datos personales indicadas en el artículo 9, apartado 1, o datos personales relativos a condenas e infracciones penales a que se refiere el artículo 10.
 
-Elegir cuántas
-Hacer test Art. 30
-Art. 31
+### Artículo 31
 Cooperación con la autoridad de control
-Capítulo IV. Responsable del tratamiento y encargado del tratamiento · Artículos 24 a 43
+#### Capítulo IV. Responsable del tratamiento y encargado del tratamiento · Artículos 24 a 43
 El responsable y el encargado del tratamiento y, en su caso, sus representantes cooperarán con la autoridad de control que lo solicite en el desempeño de sus funciones.
 
-Elegir cuántas
-Hacer test Art. 31
-Art. 32
+### Artículo 32
 Seguridad del tratamiento
-Capítulo IV. Responsable del tratamiento y encargado del tratamiento · Artículos 24 a 43
+#### Capítulo IV. Responsable del tratamiento y encargado del tratamiento · Artículos 24 a 43
 Teniendo en cuenta el estado de la técnica, los costes de aplicación, y la naturaleza, el alcance, el contexto y los fines del tratamiento, así como riesgos de probabilidad y gravedad variables para los derechos y libertades de las personas físicas, el responsable y el encargado del tratamiento aplicarán medidas técnicas y organizativas apropiadas para garantizar un nivel de seguridad adecuado al riesgo, que en su caso incluya, entre otros:
 a) la seudonimización y el cifrado de datos personales;
 
@@ -4479,11 +4235,9 @@ La adhesión a un código de conducta aprobado a tenor del artículo 40 o a un m
 
 El responsable y el encargado del tratamiento tomarán medidas para garantizar que cualquier persona que actúe bajo la autoridad del responsable o del encargado y tenga acceso a datos personales solo pueda tratar dichos datos siguiendo instrucciones del responsable, salvo que esté obligada a ello en virtud del Derecho de la Unión o de los Estados miembros.
 
-Elegir cuántas
-Hacer test Art. 32
-Art. 33
+### Artículo 33
 Notificación de una violación de la seguridad de los datos personales a la autoridad de control
-Capítulo IV. Responsable del tratamiento y encargado del tratamiento · Artículos 24 a 43
+#### Capítulo IV. Responsable del tratamiento y encargado del tratamiento · Artículos 24 a 43
 En caso de violación de la seguridad de los datos personales, el responsable del tratamiento la notificará a la autoridad de control competente de conformidad con el artículo 55 sin dilación indebida y, de ser posible, a más tardar 72 horas después de que haya tenido constancia de ella, a menos que sea improbable que dicha violación de la seguridad constituya un riesgo para los derechos y las libertades de las personas físicas. Si la notificación a la autoridad de control no tiene lugar en el plazo de 72 horas, deberá ir acompañada de indicación de los motivos de la dilación.
 
 El encargado del tratamiento notificará sin dilación indebida al responsable del tratamiento las violaciones de la seguridad de los datos personales de las que tenga conocimiento.
@@ -4502,11 +4256,9 @@ Si no fuera posible facilitar la información simultáneamente, y en la medida e
 
 El responsable del tratamiento documentará cualquier violación de la seguridad de los datos personales, incluidos los hechos relacionados con ella, sus efectos y las medidas correctivas adoptadas. Dicha documentación permitirá a la autoridad de control verificar el cumplimiento de lo dispuesto en el presente artículo.
 
-Elegir cuántas
-Hacer test Art. 33
-Art. 34
+### Artículo 34
 Comunicación de una violación de la seguridad de los datos personales al interesado
-Capítulo IV. Responsable del tratamiento y encargado del tratamiento · Artículos 24 a 43
+#### Capítulo IV. Responsable del tratamiento y encargado del tratamiento · Artículos 24 a 43
 Cuando sea probable que la violación de la seguridad de los datos personales entrañe un alto riesgo para los derechos y libertades de las personas físicas, el responsable del tratamiento la comunicará al interesado sin dilación indebida.
 
 La comunicación al interesado contemplada en el apartado 1 del presente artículo describirá en un lenguaje claro y sencillo la naturaleza de la violación de la seguridad de los datos personales y contendrá como mínimo la información y las medidas a que se refiere el artículo 33, apartado 3, letras b), c) y d).
@@ -4520,11 +4272,9 @@ b) el responsable del tratamiento ha tomado medidas ulteriores que garanticen qu
 c) suponga un esfuerzo desproporcionado. En este caso, se optará en su lugar por una comunicación pública o una medida semejante por la que se informe de manera igualmente efectiva a los interesados.
 
 Cuando el responsable todavía no haya comunicado al interesado la violación de la seguridad de los datos personales, la autoridad de control, una vez considerada la probabilidad de que tal violación entrañe un alto riesgo, podrá exigirle que lo haga o podrá decidir que se cumple alguna de las condiciones mencionadas en el apartado 3.
-Elegir cuántas
-Hacer test Art. 34
-Art. 35
+### Artículo 35
 Evaluación de impacto relativa a la protección de datos
-Capítulo IV. Responsable del tratamiento y encargado del tratamiento · Artículos 24 a 43
+#### Capítulo IV. Responsable del tratamiento y encargado del tratamiento · Artículos 24 a 43
 Cuando sea probable que un tipo de tratamiento, en particular si utiliza nuevas tecnologías, por su naturaleza, alcance, contexto o fines, entrañe un alto riesgo para los derechos y libertades de las personas físicas, el responsable del tratamiento realizará, antes del tratamiento, una evaluación del impacto de las operaciones de tratamiento en la protección de datos personales. Una única evaluación podrá abordar una serie de operaciones de tratamiento similares que entrañen altos riesgos similares.
 
 El responsable del tratamiento recabará el asesoramiento del delegado de protección de datos, si ha sido nombrado, al realizar la evaluación de impacto relativa a la protección de datos.
@@ -4561,11 +4311,9 @@ Cuando el tratamiento de conformidad con el artículo 6, apartado 1, letras c) o
 
 En caso necesario, el responsable examinará si el tratamiento es conforme con la evaluación de impacto relativa a la protección de datos, al menos cuando exista un cambio del riesgo que representen las operaciones de tratamiento.
 
-Elegir cuántas
-Hacer test Art. 35
-Art. 36
+### Artículo 36
 Consulta previa
-Capítulo IV. Responsable del tratamiento y encargado del tratamiento · Artículos 24 a 43
+#### Capítulo IV. Responsable del tratamiento y encargado del tratamiento · Artículos 24 a 43
 El responsable consultará a la autoridad de control antes de proceder al tratamiento cuando una evaluación de impacto relativa a la protección de los datos en virtud del artículo 35 muestre que el tratamiento entrañaría un alto riesgo si el responsable no toma medidas para mitigarlo.
 
 Cuando la autoridad de control considere que el tratamiento previsto a que se refiere el apartado 1 podría infringir el presente Reglamento, en particular cuando el responsable no haya identificado o mitigado suficientemente el riesgo, la autoridad de control deberá, en un plazo de ocho semanas desde la solicitud de la consulta, asesorar por escrito al responsable, y en su caso al encargado, y podrá utilizar cualquiera de sus poderes mencionados en el artículo 58. Dicho plazo podrá prorrogarse seis semanas, en función de la complejidad del tratamiento previsto. La autoridad de control informará al responsable y, en su caso, al encargado de tal prórroga en el plazo de un mes a partir de la recepción de la solicitud de consulta, indicando los motivos de la dilación. Estos plazos podrán suspenderse hasta que la autoridad de control haya obtenido la información solicitada a los fines de la consulta.
@@ -4588,11 +4336,9 @@ Los Estados miembros garantizarán que se consulte a la autoridad de control dur
 
 No obstante lo dispuesto en el apartado 1, el Derecho de los Estados miembros podrá obligar a los responsables del tratamiento a consultar a la autoridad de control y a recabar su autorización previa en relación con el tratamiento por un responsable en el ejercicio de una misión realizada en interés público, en particular el tratamiento en relación con la protección social y la salud pública.
 
-Elegir cuántas
-Hacer test Art. 36
-Art. 37
+### Artículo 37
 Designación del delegado de protección de datos
-Capítulo IV. Responsable del tratamiento y encargado del tratamiento · Artículos 24 a 43
+#### Capítulo IV. Responsable del tratamiento y encargado del tratamiento · Artículos 24 a 43
 El responsable y el encargado del tratamiento designarán un delegado de protección de datos siempre que:
 a) el tratamiento lo lleve a cabo una autoridad u organismo público, excepto los tribunales que actúen en ejercicio de su función judicial;
 
@@ -4612,11 +4358,9 @@ El delegado de protección de datos podrá formar parte de la plantilla del resp
 
 El responsable o el encargado del tratamiento publicarán los datos de contacto del delegado de protección de datos y los comunicarán a la autoridad de control.
 
-Elegir cuántas
-Hacer test Art. 37
-Art. 38
+### Artículo 38
 Posición del delegado de protección de datos
-Capítulo IV. Responsable del tratamiento y encargado del tratamiento · Artículos 24 a 43
+#### Capítulo IV. Responsable del tratamiento y encargado del tratamiento · Artículos 24 a 43
 El responsable y el encargado del tratamiento garantizarán que el delegado de protección de datos participe de forma adecuada y en tiempo oportuno en todas las cuestiones relativas a la protección de datos personales.
 
 El responsable y el encargado del tratamiento respaldarán al delegado de protección de datos en el desempeño de las funciones mencionadas en el artículo 39, facilitando los recursos necesarios para el desempeño de dichas funciones y el acceso a los datos personales y a las operaciones de tratamiento, y para el mantenimiento de sus conocimientos especializados.
@@ -4629,11 +4373,9 @@ El delegado de protección de datos estará obligado a mantener el secreto o la 
 
 El delegado de protección de datos podrá desempeñar otras funciones y cometidos. El responsable o encargado del tratamiento garantizará que dichas funciones y cometidos no den lugar a conflicto de intereses.
 
-Elegir cuántas
-Hacer test Art. 38
-Art. 39
+### Artículo 39
 Funciones del delegado de protección de datos
-Capítulo IV. Responsable del tratamiento y encargado del tratamiento · Artículos 24 a 43
+#### Capítulo IV. Responsable del tratamiento y encargado del tratamiento · Artículos 24 a 43
 El delegado de protección de datos tendrá como mínimo las siguientes funciones:
 a) informar y asesorar al responsable o al encargado del tratamiento y a los empleados que se ocupen del tratamiento de las obligaciones que les incumben en virtud del presente Reglamento y de otras disposiciones de protección de datos de la Unión o de los Estados miembros;
 
@@ -4646,11 +4388,9 @@ d) cooperar con la autoridad de control;
 e) actuar como punto de contacto de la autoridad de control para cuestiones relativas al tratamiento, incluida la consulta previa a que se refiere el artículo 36, y realizar consultas, en su caso, sobre cualquier otro asunto.
 
 El delegado de protección de datos desempeñará sus funciones prestando la debida atención a los riesgos asociados a las operaciones de tratamiento, teniendo en cuenta la naturaleza, el alcance, el contexto y fines del tratamiento.
-Elegir cuántas
-Hacer test Art. 39
-Art. 40
+### Artículo 40
 Códigos de conducta
-Capítulo IV. Responsable del tratamiento y encargado del tratamiento · Artículos 24 a 43
+#### Capítulo IV. Responsable del tratamiento y encargado del tratamiento · Artículos 24 a 43
 Los Estados miembros, las autoridades de control, el Comité y la Comisión promoverán la elaboración de códigos de conducta destinados a contribuir a la correcta aplicación del presente Reglamento, teniendo en cuenta las características específicas de los distintos sectores de tratamiento y las necesidades específicas de las microempresas y las pequeñas y medianas empresas.
 
 Las asociaciones y otros organismos representativos de categorías de responsables o encargados del tratamiento podrán elaborar códigos de conducta o modificar o ampliar dichos códigos con objeto de especificar la aplicación del presente Reglamento, como en lo que respecta a:
@@ -4695,11 +4435,9 @@ La Comisión dará publicidad adecuada a los códigos aprobados cuya validez gen
 
 El Comité archivará en un registro todos los códigos de conducta, modificaciones y ampliaciones que se aprueben, y los pondrá a disposición pública por cualquier medio apropiado.
 
-Elegir cuántas
-Hacer test Art. 40
-Art. 41
+### Artículo 41
 Supervisión de los códigos de conducta aprobados
-Capítulo IV. Responsable del tratamiento y encargado del tratamiento · Artículos 24 a 43
+#### Capítulo IV. Responsable del tratamiento y encargado del tratamiento · Artículos 24 a 43
 Sin perjuicio de las funciones y los poderes de la autoridad de control competente en virtud de los artículos 57 y 58, podrá supervisar el cumplimiento de un código de conducta en virtud del artículo 40 un organismo que tenga el nivel adecuado de pericia en relación con el objeto del código y que haya sido acreditado para tal fin por la autoridad de control competente.
 
 El organismo a que se refiere el apartado 1 podrá ser acreditado para supervisar el cumplimiento de un código de conducta si:
@@ -4720,11 +4458,9 @@ La autoridad de control competente revocará la acreditación de un organismo a 
 
 El presente artículo no se aplicará al tratamiento realizado por autoridades y organismos públicos.
 
-Elegir cuántas
-Hacer test Art. 41
-Art. 42
+### Artículo 42
 Certificación
-Capítulo IV. Responsable del tratamiento y encargado del tratamiento · Artículos 24 a 43
+#### Capítulo IV. Responsable del tratamiento y encargado del tratamiento · Artículos 24 a 43
 Los Estados miembros, las autoridades de control, el Comité y la Comisión promoverán, en particular a nivel de la Unión, la creación de mecanismos de certificación en materia de protección de datos y de sellos y marcas de protección de datos a fin de demostrar el cumplimiento de lo dispuesto en el presente Reglamento en las operaciones de tratamiento de los responsables y los encargados. Se tendrán en cuenta las necesidades específicas de las microempresas y las pequeñas y medianas empresas.
 
 Además de la adhesión de los responsables o encargados del tratamiento sujetos al presente Reglamento, podrán establecerse mecanismos de certificación, sellos o marcas de protección de datos aprobados de conformidad con el apartado 5, con objeto de demostrar la existencia de garantías adecuadas ofrecidas por los responsables o encargados no sujetos al presente Reglamento con arreglo al artículo 3 en el marco de transferencias de datos personales a terceros países u organizaciones internacionales a tenor del artículo 46, apartado 2, letra f). Dichos responsables o encargados deberán asumir compromisos vinculantes y exigibles, por vía contractual o mediante otros instrumentos jurídicamente vinculantes, para aplicar dichas garantías adecuadas, incluidas las relativas a los derechos de los interesados.
@@ -4741,11 +4477,9 @@ La certificación se expedirá a un responsable o encargado de tratamiento por u
 
 El Comité archivará en un registro todos los mecanismos de certificación y sellos y marcas de protección de datos y los pondrá a disposición pública por cualquier medio apropiado.
 
-Elegir cuántas
-Hacer test Art. 42
-Art. 43
+### Artículo 43
 Organismos de certificación
-Capítulo IV. Responsable del tratamiento y encargado del tratamiento · Artículos 24 a 43
+#### Capítulo IV. Responsable del tratamiento y encargado del tratamiento · Artículos 24 a 43
 Sin perjuicio de las funciones y poderes de la autoridad de control competente en virtud de los artículos 57 y 58, los organismos de certificación que tengan un nivel adecuado de pericia en materia de protección de datos expedirán y renovarán las certificaciones una vez informada la autoridad de control, a fin de esta que pueda ejercer, si así se requiere, sus poderes en virtud del artículo 58, apartado 2, letra h). Los Estados miembros garantizarán que dichos organismos de certificación sean acreditados por la autoridad o el organismo indicado a continuación, o por ambos:
 a) la autoridad de control que sea competente en virtud del artículo 55 o 56;
 
@@ -4776,54 +4510,33 @@ La Comisión estará facultada para adoptar actos delegados, de conformidad con 
 
 La Comisión podrá adoptar actos de ejecución que establezcan normas técnicas para los mecanismos de certificación y los sellos y marcas de protección de datos, y mecanismos para promover y reconocer dichos mecanismos de certificación, sellos y marcas. Dichos actos de ejecución se adoptarán con arreglo al procedimiento de examen a que se refiere el artículo 93, apartado 2.
 
-Elegir cuántas
-Hacer test Art. 43
-Art. 99
+### Artículo 99
 Entrada en vigor y aplicación
-Capítulo XI. Disposiciones finales · Artículos 94 a 99
+#### Capítulo XI. Disposiciones finales · Artículos 94 a 99
 El presente Reglamento entrará en vigor a los veinte días de su publicación en el Diario Oficial de la Unión Europea .
 
 Será aplicable a partir del 25 de mayo de 2018.
 
-Elegir cuántas
-Hacer test Art. 99
-
 RD 729/2023 Estatuto AESIA
-Real Decreto 729/2023, de 22 de agosto, por el que se aprueba el Estatuto de la Agencia Española de Supervisión de Inteligencia Artificial (2023)
+## Real Decreto 729/2023, de 22 de agosto, por el que se aprueba el Estatuto de la Agencia Española de Supervisión de Inteligencia Artificial (2023)
 
-27 de 51 artículos (27 entran en este tema conforme a tu programa · 51 tiene la ley entera)
-¿Quieres verla completa? Lee la ley entera en Teoría →
-Escuchar
-
-Configurar
-🔊 Aprovecha el transporte, conducción, gimnasio, paseos, deporte y rutinas diarias para escuchar las leyes — todo suma
-
-AA
-Hacer test de RD 729/2023 Estatuto AESIA →
-🔧 Elegir qué artículos entran
-Art. 1
+### Artículo 1
 Naturaleza jurídica de la Agencia Española de Supervisión de Inteligencia Artificial
 La Agencia Española de Supervisión de Inteligencia Artificial (en adelante, la Agencia) es una entidad de derecho público regulada en los artículos 108 bis a 108 sexies de la Ley 40/2015, de 1 de octubre, de Régimen Jurídico del Sector Público. La denominación de la Agencia Estatal es «Agencia Española de Supervisión de Inteligencia Artificial», y sus siglas AESIA. La Agencia se adscribe al Ministerio de Asuntos Económicos y Transformación Digital, a través de la Secretaría de Estado de Digitalización e Inteligencia Artificial.
 
 La Agencia tiene personalidad jurídica pública, patrimonio propio y autonomía en su gestión, con facultad para ejercer potestades administrativas para el cumplimiento de los programas correspondientes a las políticas públicas que desarrolle la Administración General del Estado en el ámbito de sus competencias.
 
-Elegir cuántas
-Hacer test Art. 1
-Art. 2
+### Artículo 2
 Sede
 La Agencia tendrá su sede institucional en la ciudad de A Coruña, en el edificio La Terraza cedido por la Administración Municipal. Todo cambio de sede deberá sujetarse al procedimiento establecido en el Real Decreto 209/2022, de 22 de marzo, por el que se establece el procedimiento para la determinación de las sedes físicas de las entidades pertenecientes al sector público institucional estatal y se crea la Comisión consultiva para la determinación de las sedes.
 
-Elegir cuántas
-Hacer test Art. 2
-Art. 3
+### Artículo 3
 Régimen jurídico
 La Agencia se rige por la Ley 40/2015, de 1 de octubre; por la Ley 39/2015, de 1 de octubre, del Procedimiento Administrativo Común de las Administraciones Públicas; por los presentes estatutos y por su Ley de creación, en virtud de la autorización prevista en la disposición adicional séptima de la Ley 28/2022, de 21 de diciembre, de fomento del ecosistema de las empresas emergentes; por la Ley 47/2003, de 26 de noviembre, General Presupuestaria; por la Ley 9/2017, de 8 de noviembre, de Contratos del Sector Público, por la que se transponen al ordenamiento jurídico español las Directivas del Parlamento Europeo y del Consejo 2014/23/UE y 2014/24/UE, de 26 de febrero de 2014; por la Ley 33/2003, de 3 de noviembre, del Patrimonio de las Administraciones Públicas, así como el resto de las normas de derecho administrativo general y especial que le sea de aplicación. En defecto de norma administrativa, se aplicará el derecho común.
 
 En cuanto al ejercicio de sus competencias debe estar sujeta a lo dispuesto en la normativa europea en lo que respecta a la supervisión de sistemas de Inteligencia Artificial.
 
-Elegir cuántas
-Hacer test Art. 3
-Art. 4
+### Artículo 4
 Objeto y fines
 Corresponde a la Agencia llevar a cabo tareas de supervisión, el asesoramiento, la concienciación y la formación dirigidas a entidades de derecho público y privado para la adecuada implementación de toda la normativa nacional y europea en torno al adecuado uso y desarrollo de los sistemas de inteligencia artificial, más concretamente, de los algoritmos. Además, la Agencia tendrá la función de inspección, comprobación, sanción y demás que le atribuya la normativa europea que le resulte de aplicación y, en especial, en materia de inteligencia artificial. Todo ello sin menoscabo de las competencias y funciones que en este ámbito vienen ejerciendo el Ministerio de Sanidad y la Agencia Española de Medicamentos y Productos Sanitarios, en el ámbito de los medicamentos, productos sanitarios y evaluación de nuevas tecnologías para inclusión en la Cartera de Servicios del Sistema Nacional de Salud así como el Ministerio de Trabajo y Economía Social y la Inspección de Trabajo y Seguridad Social, en su función de vigilancia del cumplimiento de las normas del orden social y exigencia de responsabilidades, en el ámbito de las relaciones laborales.
 
@@ -4841,29 +4554,21 @@ d) El fomento de entornos reales de prueba de los sistemas de inteligencia artif
 
 e) La supervisión de la puesta en marcha, uso o comercialización de sistemas que incluyan inteligencia artificial y, especialmente, aquellos que puedan suponer riesgos significativos para la salud, seguridad, la igualdad de trato y no discriminación, en particular entre mujeres y hombres, y para los demás derechos fundamentales.
 
-Elegir cuántas
-Hacer test Art. 4
-Art. 5
+### Artículo 5
 Cooperación, coordinación administrativa y acción exterior
 En el ejercicio de las funciones que tenga atribuidas para el cumplimiento de su objeto y fines, la Agencia cooperará con otros órganos de la Administración General del Estado y de las demás Administraciones Públicas, así como de las entidades vinculadas o dependientes de las mismas, y establecerá con ellos las relaciones necesarias al efecto de actuar coordinadamente.
 
 La Agencia podrá celebrar convenios, contratos, acuerdos, encargos, encomiendas de gestión y cuantos instrumentos jurídicos resulten precisos en el marco de la Ley 40/2015, de 1 de octubre y de la Ley 9/2017, de 8 de noviembre (LCSP, en adelante) con otras entidades públicas o privadas, nacionales o extranjeras, así como con organismos internacionales, en el ámbito propio de su objeto y fines, especialmente con las restantes organismos en el ámbito de la inteligencia artificial, de acuerdo con la legislación que resulte de aplicación, y específicamente, con la Ley 25/2014, de 27 de noviembre, de Tratados y otros Acuerdos Internacionales.
 
-Elegir cuántas
-Hacer test Art. 5
-Art. 6
+### Artículo 6
 Potestades administrativas
 De acuerdo con la legislación aplicable y con lo dispuesto en este Estatuto, corresponde a la Agencia el ejercicio de las potestades administrativas necesarias para la realización de su objeto y fines, salvo la potestad expropiatoria.
 
-Elegir cuántas
-Hacer test Art. 6
-Art. 7
+### Artículo 7
 Transparencia y publicidad
 Además de lo previsto en la Ley 19/2013, de 9 de diciembre, de transparencia, acceso a la información pública y buen gobierno, será igualmente objeto de publicación en la página web toda aquella información que la Presidencia considere relevante y que contribuya al mejor cumplimiento de sus funciones. El Plan de Actuación y los anuales, así como sus modificaciones, se hará público en la página web de la Agencia Española de Supervisión de Inteligencia Artificial, de conformidad con el apartado 3, del artículo 92 de la Ley 40/2015, de 1 de octubre.
 
-Elegir cuántas
-Hacer test Art. 7
-Art. 8
+### Artículo 8
 Principios de actuación de la Agencia
 La Agencia observará los principios de interés general por los que debe regirse la actuación. En el ejercicio de sus funciones específicas se regirá, además, por los siguientes principios básicos:
 
@@ -4881,9 +4586,7 @@ f) Cooperación interinstitucional, entendido como la búsqueda de sinergias en 
 
 g) Integración del principio de igualdad de trato entre mujeres y hombres, promoviendo la perspectiva de género y una composición equilibrada de mujeres y hombres en sus órganos, consejos y comités y actividades, de acuerdo con lo dispuesto en los artículos 14, 15 y 28 de la Ley Orgánica 3/2007, de 22 de marzo, para la igualdad efectiva de mujeres y hombres, la disposición adicional decimotercera de la Ley 14/2011, de 1 de junio, de la Ciencia, la Tecnología y la Innovación, el Real Decreto-ley 6/2019, de 1 de marzo, de medidas urgentes para garantía de la igualdad de trato y de oportunidades entre mujeres y hombres en el empleo y la ocupación y los Planes de igualdad para las Administraciones Públicas que sean de aplicación.
 
-Elegir cuántas
-Hacer test Art. 8
-Art. 9
+### Artículo 9
 Disposiciones y actos administrativos
 La Agencia dictará las normas internas necesarias para el cumplimiento de su objeto y para su funcionamiento, que podrán adoptar la forma de:
 a) Resoluciones de la persona titular de la Presidencia de la Agencia.
@@ -4896,9 +4599,7 @@ Para el ejercicio de las potestades administrativas de la Agencia sus órganos p
 
 Los actos y resoluciones dictados por el Consejo Rector, o las personas titulares de la Presidencia y la Dirección de la Agencia en el desarrollo de funciones públicas agotarán la vía administrativa, excepto los dictados en materia tributaria donde serán recurribles en vía económico-administrativa, sin perjuicio, en todos los casos, del posterior acceso a la jurisdicción contencioso-administrativa.
 
-Elegir cuántas
-Hacer test Art. 9
-Art. 10
+### Artículo 10
 Competencias
 La Agencia ejercerá las siguientes competencias:
 a) La promoción de entornos de prueba que permitan una correcta adaptación de sistemas innovadores de inteligencia artificial a los marcos jurídicos en vigor.
@@ -4928,9 +4629,7 @@ l) Cualquier otra función que pudiera ser atribuible a la Agencia por motivo de
 Asimismo, la Agencia de acuerdo a su naturaleza jurídica y el marco regulatorio vigente, puede ayudar en la ejecución de fondos, teniendo en su caso siempre presente los requerimientos legales exigidos para poder llevarla a cabo.
 La Agencia desarrollará estas y las demás funciones detalladas en los Estatutos aprobadas a través de este real decreto y serán detalladas en el Plan Inicial de Actuación de la misma.
 
-Elegir cuántas
-Hacer test Art. 10
-Art. 11
+### Artículo 11
 Órganos de la Agencia
 La Agencia se estructura en órganos de gobierno y órganos ejecutivos.
 
@@ -4938,15 +4637,11 @@ a) Los órganos de gobierno de la Agencia son: la Presidencia y el Consejo Recto
 
 b) Los órganos ejecutivos de la Agencia son: la Dirección, la Secretaría General, la Subdirección de Informes e Infraestructuras de Prueba y la Subdirección de Certificación, Evaluación de Tendencias, Coordinación y Formación en inteligencia artificial.
 
-Elegir cuántas
-Hacer test Art. 11
-Art. 12
+### Artículo 12
 La Presidencia de la Agencia Española de Supervisión de Inteligencia Artificial
 La Presidencia de la Agencia la ostentará la persona titular de la Secretaría de Estado de Digitalización e Inteligencia Artificial.
 
-Elegir cuántas
-Hacer test Art. 12
-Art. 13
+### Artículo 13
 Funciones de la Presidencia
 La persona titular de la Presidencia ostenta la representación del Consejo Rector, dirige y preside sus reuniones y ejercerá, además, las siguientes funciones:
 
@@ -4976,15 +4671,11 @@ l) Remitir a las Cortes Generales o a las Comisiones parlamentarias que correspo
 
 m) Ejercer las demás facultades y funciones que le atribuyan este Estatuto, el Consejo Rector y las disposiciones vigentes.
 
-Elegir cuántas
-Hacer test Art. 13
-Art. 14
+### Artículo 14
 Delegación de competencias
 La Presidencia de la Agencia podrá delegar sus funciones en la Dirección y en la Secretaría General en los términos previstos en el artículo 9 de la Ley 40/2015, de 1 de octubre, salvo aquellas que, por su propia naturaleza, no sean susceptibles de delegación.
 
-Elegir cuántas
-Hacer test Art. 14
-Art. 15
+### Artículo 15
 Composición del Consejo Rector
 El Consejo Rector estará integrado por la persona titular de la Presidencia de la Agencia, que lo presidirá, y por las siguientes vocalías:
 a) La persona titular de la Dirección de la Agencia.
@@ -5009,9 +4700,7 @@ Los miembros del Consejo Rector guardarán el debido sigilo respecto a los asunt
 
 La designación de los miembros del Consejo Rector se ajustará al principio de igualdad de género, promoviendo la perspectiva de género y una composición equilibrada de mujeres y hombres.
 
-Elegir cuántas
-Hacer test Art. 15
-Art. 16
+### Artículo 16
 Funciones del Consejo Rector
 Al Consejo Rector le corresponden, conforme al Estatuto y de acuerdo con lo establecido en la legislación vigente, las siguientes funciones:
 a) Realizar el seguimiento, la supervisión y el control superiores de la actuación de la Agencia.
@@ -5056,9 +4745,7 @@ s) Realizar la declaración de innecesaridad de los bienes y derechos adscritos 
 
 t) Las demás que se le atribuyan en este estatuto o en otras disposiciones.
 
-Elegir cuántas
-Hacer test Art. 16
-Art. 17
+### Artículo 17
 Convocatoria y quórum del Consejo Rector
 El Consejo Rector se reunirá, previa convocatoria de la persona titular de la Presidencia y a iniciativa suya o a petición al menos, de la mitad de vocalías, tantas veces como sea necesario para el desarrollo de las funciones de la Agencia y, al menos, cada seis meses.
 
@@ -5070,21 +4757,15 @@ Podrán asistir a las sesiones del Consejo Rector, con voz, pero sin voto, todas
 
 El funcionamiento del Consejo Rector se ajustará a lo establecido en la Ley 40/2015, de 1 de octubre, Sección 3.ª, Capítulo II.
 
-Elegir cuántas
-Hacer test Art. 17
-Art. 18
+### Artículo 18
 Adopción de acuerdos
 Los acuerdos del Consejo Rector se tomarán por mayoría de votos de sus miembros, presentes o representados. En caso de empate, la persona titular de la Presidencia tendrá voto de calidad.
 
-Elegir cuántas
-Hacer test Art. 18
-Art. 19
+### Artículo 19
 Desarrollo de la estructura
 El Consejo Rector podrá desarrollar y delimitar las funciones y competencias de las unidades organizativas con rango inferior a los órganos contenidos en este estatuto, siempre de acuerdo con lo establecido en el mismo y en el Contrato de gestión.
 
-Elegir cuántas
-Hacer test Art. 19
-Art. 20
+### Artículo 20
 Comisión de Control
 La Comisión de Control es el órgano de control de la Agencia. La Comisión estará compuesta por los siguientes miembros:
 a) Tres Vocalías, elegidas por el Consejo Rector entre sus miembros a propuesta de la persona titular de la Presidencia de la Agencia.
@@ -5097,9 +4778,7 @@ Los miembros de la Comisión de Control no deberán desempeñar responsabilidade
 
 La intervención delegada en la Agencia podrá asistir a las reuniones de la Comisión de Control, con voz, pero sin voto, siempre y cuando no afecte a los principios de autonomía e independencia establecidos en el artículo 140.2 de la Ley 47/2003, de 26 de noviembre.
 
-Elegir cuántas
-Hacer test Art. 20
-Art. 21
+### Artículo 21
 Funciones de la Comisión de Control
 Corresponde a la Comisión de Control informar al Consejo Rector sobre la ejecución del Contrato de Gestión, en materia económico-financiera, presupuestaria o contable, para lo que deberá:
 
@@ -5119,17 +4798,13 @@ g) Analizar todos los informes de control de la gestión económico - financiera
 
 h) Colaborar en la formulación de un marco normalizado, sencillo y claro de comunicación de la información financiera y de gestión que periódicamente debe presentar éste al Consejo Rector, para la evaluación periódica del nivel de cumplimiento del Contrato de gestión.
 
-Elegir cuántas
-Hacer test Art. 21
-Art. 22
+### Artículo 22
 Funcionamiento de la Comisión de Control
 La Comisión de Control se reunirá con la periodicidad que establezcan sus miembros para el adecuado cumplimiento de sus funciones, como mínimo una vez al año y siempre que su Presidente/a lo considere conveniente.
 
 El funcionamiento y régimen aplicable a la Comisión de Control se ajustará al régimen previsto en la Ley 40/2015, de 1 de octubre.
 
-Elegir cuántas
-Hacer test Art. 22
-Art. 23
+### Artículo 23
 La Dirección de la Agencia Española de Supervisión de Inteligencia Artificial
 La persona titular de la Dirección es el órgano ejecutivo de la Agencia y el responsable de la dirección y gestión ordinaria de la misma. La Dirección dependerá de la Presidencia.
 
@@ -5149,9 +4824,7 @@ b) La Subdirección de Informes e Infraestructuras de Prueba.
 
 c) La Subdirección de Certificación, Evaluación de Tendencias, Coordinación y Formación en inteligencia artificial.
 
-Elegir cuántas
-Hacer test Art. 23
-Art. 24
+### Artículo 24
 Funciones de la Dirección
 Como órgano ejecutivo de la Agencia, corresponden a la persona titular de la Dirección las siguientes funciones:
 a) Llevar a cabo la dirección y gestión ordinaria de la Agencia, velando por la consecución de los objetivos fijados en el Contrato de gestión y conforme a las directrices de actuación que fije el Ministerio de Asuntos Económicos y Transformación Digital como Ministerio de adscripción.
@@ -5221,9 +4894,7 @@ En el ejercicio de sus competencias, la persona titular de la Dirección de la A
 
 En caso de vacante, ausencia o enfermedad, el titular de la Dirección de la Agencia será sustituido por los titulares de los órganos ejecutivos enumerados en los artículos 24, 25 y 26 del presente Estatuto, en el orden en que allí figuran.
 
-Elegir cuántas
-Hacer test Art. 24
-Art. 25
+### Artículo 25
 La Subdirección de Informes e Infraestructuras de Prueba
 La Subdirección de Informes e Infraestructuras de Prueba desarrollará sus funciones a través del Departamento de Innovación de Sistemas de Inteligencia Artificial y del Departamento de Sistemas de Inteligencia Artificial:
 
@@ -5255,9 +4926,7 @@ b) Al Departamento de Sistemas de Inteligencia Artificial orientados a las Admin
 
 5.º Realizar actividades e implementar herramientas de colaboración para apoyar el uso de esta tecnología entre las entidades del sector público.
 
-Elegir cuántas
-Hacer test Art. 25
-Art. 26
+### Artículo 26
 La Subdirección de Certificación, Evaluación de Tendencias, Coordinación y Formación en inteligencia artificial
 La Subdirección de Certificación, Evaluación de Tendencias, Coordinación y Formación en inteligencia artificial desarrollará sus funciones a través del Departamento de certificación, instrucción y supervisión, el Departamento de instrumentalización de los mecanismos de identificación de tendencias y evaluación del impacto social, el Departamento de alineamiento y coordinación, y al Departamento de sensibilización, formación, difusión, promoción y concienciación:
 
@@ -5315,9 +4984,7 @@ d) Al Departamento de sensibilización, formación, difusión, promoción y conc
 
 7.º Apoyar en las relaciones institucionales a la persona titular de la Dirección de la Agencia.
 
-Elegir cuántas
-Hacer test Art. 26
-Art. 27
+### Artículo 27
 La Secretaría General de la Agencia Española de Supervisión de Inteligencia Artificial
 La Agencia contará con una Secretaría General, dependiente de la Dirección, a la que corresponde tener a su cargo los servicios comunes y de carácter administrativo de la entidad y con nivel orgánico de Subdirección.
 Sin perjuicio de las atribuciones asignadas en el Estatuto a otros órganos de la Agencia, la persona titular de la Secretaría General es responsable de coordinar las actividades para la elaboración del Contrato de gestión.
@@ -5392,6 +5059,3 @@ d) A la División de Asuntos Generales le corresponde:
 8.º El impulso de la profesionalización de la atención a la ciudadanía y empresas por diversos canales, así como la colaboración con la Dirección General de Gobernanza Pública del Ministerio de Hacienda y Función Pública en la gobernanza del teléfono 060.
 
 9.º El apoyo en las tareas de comunicación interna y externa.
-
-Elegir cuántas
-Hacer test Art. 27

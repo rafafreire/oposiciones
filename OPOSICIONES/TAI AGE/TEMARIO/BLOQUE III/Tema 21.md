@@ -1,31 +1,13 @@
-Tema 6: Arquitectura cliente/servidor y servicios web
-Arquitectura de sistemas cliente/servidor y multicapas: componentes y operación. Arquitecturas de servicios web y protocolos asociados.
+# Tema 21: Arquitectura cliente/servidor y servicios web
 
-1 ley
-4 artículos
-3 artículos con preguntas de examen
-Actualizado a 1 de diciembre de 2026. Regístrate para recibir actualizaciones cuando la legislación cambie.
+> **Programa:** Arquitectura de sistemas cliente/servidor y multicapas: componentes y operación. Arquitecturas de servicios web y protocolos asociados.
 
+> **Actualizado:** 1 de diciembre de 2026
 
-Arquitectura Cliente-Servidor y Servicios Web
-Arquitectura Cliente-Servidor y Servicios Web
-
-4 artículos
-3 artículos cayeron en examen
-Escuchar
-
-Configurar
-🔊 Aprovecha el transporte, conducción, gimnasio, paseos, deporte y rutinas diarias para escuchar las leyes — todo suma
-
-AA
-Hacer test de Arquitectura Cliente-Servidor y Servicios Web →
-🔧 Elegir qué artículos entran
-Art. 1
+### Artículo 1
 Modelo cliente-servidor
 
-Cayó en examen
-· 1
-TAI Bloque 3 · Tema 306
+> **Examen:** relacionado con 1 preguntas oficiales.
 El modelo cliente-servidor
 El modelo cliente-servidor es una arquitectura de red en la que un programa (el cliente) solicita servicios o recursos a otro programa (el servidor), que los proporciona desde un sistema centralizado. Su propósito principal es precisamente ese: permitir que los clientes soliciten y reciban servicios de un sistema centralizado, es decir, que un programa solicite servicios o recursos de otro programa. Constituye una estructura de red en la que los clientes solicitan servicios a un servidor central.
 
@@ -75,11 +57,8 @@ IETF, RFC 9293 — Transmission Control Protocol (TCP): https://www.rfc-editor.o
 
 IETF, RFC 791 — Internet Protocol (IP): https://www.rfc-editor.org/info/rfc791
 
-Elegir cuántas
-Hacer test Art. 1
-Art. 2
+### Artículo 2
 Arquitecturas multicapa
-TAI Bloque 3 · Tema 306
 Arquitecturas multicapa
 Una arquitectura multicapa (multi-tier o n-tier) es un patrón de diseño que descompone una aplicación en capas o niveles independientes, cada uno con una responsabilidad bien delimitada, de modo que puedan desarrollarse, desplegarse y evolucionar por separado. Es la evolución natural de la arquitectura cliente/servidor, orientada a mejorar la escalabilidad, el mantenimiento y la reutilización del software frente a los esquemas monolíticos.
 
@@ -151,14 +130,10 @@ Comparing Two-Tier and Three-Tier Networks — WWT. https://www.wwt.com/article/
 
 Portal de Administración Electrónica (MÉTRICA v3), Gobierno de España. https://administracionelectronica.gob.es/pae_Home/pae_Documentacion/pae_Metodolog/pae_Metrica_v3.html
 
-Elegir cuántas
-Hacer test Art. 2
-Art. 3
+### Artículo 3
 Servicios web SOAP
 
-Cayó en examen
-· 1
-TAI Bloque 3 · Tema 306
+> **Examen:** relacionado con 1 preguntas oficiales.
 Servicios web SOAP
 Un servicio web es un conjunto de métodos y estándares que permite que aplicaciones heterogéneas se comuniquen entre sí a través de Internet, con independencia de la plataforma y del lenguaje de programación. Los servicios web clásicos («big web services») se apoyan en una pila de estándares basados en texto y XML: SOAP para el transporte de mensajes, WSDL para describir la interfaz y UDDI para publicar y localizar servicios. El uso de estándares basados en texto aporta la ventaja de la legibilidad e interoperabilidad, pero supone un inconveniente de rendimiento, ya que obliga a convertir los datos primitivos a texto y a validar y parsear documentos XML.
 
@@ -179,7 +154,7 @@ SOAP (Simple Object Access Protocol) es un protocolo estándar, y una recomendac
 Estructura del mensaje SOAP
 Un mensaje SOAP se compone de tres partes bien definidas:
 
-Parte	Obligatoriedad	Contenido
+#### Parte	Obligatoriedad	Contenido
 Envelope (sobre)	Obligatorio	Elemento raíz que envuelve todo el mensaje
 Header (cabecera)	Opcional	Información de control (seguridad, enrutado, transacciones)
 Body (cuerpo)	Obligatorio	Datos de la llamada o respuesta; contiene el elemento Fault en caso de error
@@ -256,14 +231,10 @@ Oracle — SOA and Web Services (JAX-RPC/JAX-WS): https://www.oracle.com/technic
 
 Apache CXF: https://cxf.apache.org/ · Apache Axis: https://axis.apache.org/
 
-Elegir cuántas
-Hacer test Art. 3
-Art. 4
+### Artículo 4
 Servicios web REST y APIs
 
-Cayó en examen
-· 1
-TAI Bloque 3 · Tema 306
+> **Examen:** relacionado con 1 preguntas oficiales.
 Servicios web REST y APIs
 REST (Representational State Transfer, Transferencia de Estado Representacional) es un estilo de arquitectura para sistemas distribuidos definido por Roy Fielding en su tesis doctoral (2000). No es un protocolo ni un estándar oficial, sino un conjunto de principios de diseño para construir servicios web sobre el protocolo de aplicación HTTP. Un servicio o API que cumple estos principios se denomina RESTful. En este contexto, REST es una definición de arquitectura para el intercambio y manejo de datos a través de servicios web. Lo que es una interfaz es la API REST que sigue ese estilo: cuando se necesita una interfaz para conectar sistemas basados en HTTP, la respuesta natural es una interfaz REST.
 
@@ -315,7 +286,6 @@ La API comunica el resultado mediante códigos de estado. Los más relevantes pa
 Controladores REST en Spring Boot
 En Spring (y por tanto en Spring Boot), un controlador REST se declara con @RestController, una anotación compuesta que lleva a su vez @Controller y @ResponseBody: cada método escribe su resultado directamente en el cuerpo de la respuesta (por ejemplo, en JSON) en lugar de resolver una vista HTML. Para asociar un método a un verbo HTTP concreto existen atajos de @RequestMapping: @GetMapping, @PostMapping, @PutMapping, @DeleteMapping y @PatchMapping. Un endpoint que devuelve todos los alumnos con GET queda así:
 
-
 @RestController public class AlumnoController {
 
 @GetMapping("/alumnos")
@@ -352,6 +322,3 @@ IETF, RFC 5789 PATCH Method for HTTP: https://www.rfc-editor.org/rfc/rfc5789.htm
 R. T. Fielding, Architectural Styles and the Design of Network-based Software Architectures (tesis, capítulo 5: REST): https://ics.uci.edu/~fielding/pubs/dissertation/rest_arch_style.htm
 
 MDN Web Docs, HTTP request methods (W3C/WHATWG referencia): https://developer.mozilla.org/en-US/docs/Web/HTTP/Methods
-
-Elegir cuántas
-Hacer test Art. 4

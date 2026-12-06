@@ -1,32 +1,16 @@
-Tema 9: Seguridad en redes de comunicaciones. VPN
-Seguridad y protección en redes de comunicaciones. Seguridad perimetral. Acceso remoto seguro a redes. Redes privadas virtuales (VPN). Seguridad en el puesto del usuario.
+# Tema 33: Seguridad en redes de comunicaciones. VPN
 
-1 ley
-4 artículos de tu programa
-2 artículos con preguntas de examen
-Actualizado a 1 de diciembre de 2026. Regístrate para recibir actualizaciones cuando la legislación cambie.
+> **Programa:** Seguridad y protección en redes de comunicaciones. Seguridad perimetral. Acceso remoto seguro a redes. Redes privadas virtuales (VPN). Seguridad en el puesto del usuario.
 
+> **Actualizado:** 1 de diciembre de 2026
 
 Seguridad en Redes y VPN
 Seguridad en Redes y VPN
 
-4 de 5 artículos (4 entran en este tema conforme a tu programa · 5 tiene la ley entera)
-2 artículos cayeron en examen
-¿Quieres verla completa? Lee la ley entera en Teoría →
-Escuchar
-
-Configurar
-🔊 Aprovecha el transporte, conducción, gimnasio, paseos, deporte y rutinas diarias para escuchar las leyes — todo suma
-
-AA
-Hacer test de Seguridad en Redes y VPN →
-🔧 Elegir qué artículos entran
-Art. 1
+### Artículo 1
 Seguridad perimetral
 
-Cayó en examen
-· 3
-TAI Bloque 4 · Tema 409
+> **Examen:** relacionado con 3 preguntas oficiales.
 Seguridad perimetral
 La seguridad perimetral es el proceso mediante el cual se asegura el perímetro de una red combinando software, dispositivos y técnicas. Constituye la primera línea de defensa de la red frente a las amenazas externas que pueden dañar los sistemas conectados. Sus objetivos básicos son detectar a los intrusos que intentan acceder a las instalaciones, y sus características de calidad son resistencia, identificación, cuarentena y filtros. Los sistemas perimetrales abiertos tienen como principal desventaja su falta de sensibilidad en condiciones ambientales adversas.
 
@@ -140,11 +124,8 @@ el atacante no la ve, precisamente porque ha falsificado su dirección de origen
 Por qué importa: ataques de reflexión
 Esta propiedad es la base de los ataques de reflexión. En el ataque Smurf se envían solicitudes de eco falsificadas, con la dirección de origen de la víctima, a una dirección de difusión (broadcast) de una red intermediaria; todos los equipos de esa red contestan y envían sus respuestas a la máquina de la víctima, que queda congestionada. Las defensas pasan por filtrar en la salida los paquetes cuyo origen no pertenece a la propia red y por impedir que los routers reenvíen difusiones dirigidas.
 
-Elegir cuántas
-Hacer test Art. 1
-Art. 2
+### Artículo 2
 Redes privadas virtuales (VPN)
-TAI Bloque 4 · Tema 409
 Redes privadas virtuales (VPN): concepto
 Una VPN (Virtual Private Network, red privada virtual) es una conexión virtual entre dispositivos a través de Internet que permite crear una red local sin necesidad de estar físicamente conectados entre sí. Su propósito principal es establecer una red de transmisión de datos segura a través de Internet, protegiendo la privacidad en línea del usuario y garantizando la confidencialidad de la información. El componente "virtual" es precisamente esa red local lógica creada sobre una infraestructura pública compartida, sin cableado dedicado.
 
@@ -231,11 +212,8 @@ IETF RFC 3931 — Layer Two Tunneling Protocol version 3 (L2TP): https://datatra
 
 Microsoft Learn — Citrix / Virtual Desktop Infrastructure (VDI) y DaaS: https://learn.microsoft.com/en-us/azure/virtual-desktop/
 
-Elegir cuántas
-Hacer test Art. 2
-Art. 3
+### Artículo 3
 Protocolos seguros de red
-TAI Bloque 4 · Tema 409
 Protocolos seguros de red
 La seguridad en las redes de comunicaciones descansa sobre tres objetivos clásicos de la seguridad de la información: la confidencialidad (garantizar que los datos no puedan ser leídos por terceros no autorizados), la integridad (garantizar que los datos no puedan ser modificados durante la transmisión) y la autenticación. Los ataques a las redes se clasifican en pasivos (escucha sin alterar el tráfico, como el eavesdropping, en el que un individuo no autorizado usa herramientas —normalmente antenas de gran alcance— para capturar de forma pasiva el tráfico inalámbrico) y activos (modifican o inyectan tráfico, como el ataque Man-in-the-Middle (MitM), que intercepta y modifica el tráfico entre dos dispositivos). El cifrado de datos en tránsito protege la información mientras se transfiere de un dispositivo a otro; el cifrado integral garantiza la privacidad de los datos incluso si son interceptados. Los datos en reposo también resultan atractivos para los atacantes porque suelen contener información más valiosa.
 
@@ -295,14 +273,10 @@ strongSwan — Documentación oficial: https://strongswan.org/
 
 IEEE 802.1X — Port-Based Network Access Control: https://1.ieee802.org/security/802-1x/
 
-Elegir cuántas
-Hacer test Art. 3
-Art. 4
+### Artículo 4
 Seguridad en el puesto de usuario
 
-Cayó en examen
-· 1
-TAI Bloque 4 · Tema 409
+> **Examen:** relacionado con 1 preguntas oficiales.
 Seguridad en el puesto del usuario
 El puesto de usuario (estación de trabajo) es uno de los eslabones más expuestos de la cadena de seguridad, porque combina factores técnicos y humanos. Su protección exige medidas organizativas (normas y procedimientos) y medidas técnicas (antivirus, cifrado, control de acceso), complementadas por las soluciones que ofrecen organismos de referencia como el CCN-CERT y el INCIBE.
 
@@ -405,6 +379,3 @@ CCN-CERT — microCLAUDIA: https://www.ccn-cert.cni.es/es/soluciones-seguridad/m
 INCIBE — Gestión de contraseñas seguras (Ciudadanía): https://www.incibe.es/ciudadania/tematicas/contrasenas-seguras
 
 INCIBE — Contraseñas. Políticas de seguridad para la pyme (2024): https://www.incibe.es/empresas/blog/desempolvando-politicas-seguridad-las-contrasenas
-
-Elegir cuántas
-Hacer test Art. 4

@@ -1,32 +1,16 @@
-Tema 3: SQL. Procedimientos almacenados y disparadores
-Lenguajes de interrogación de bases de datos. Estándar ANSI SQL. Procedimientos almacenados. Eventos y disparadores.
+# Tema 18: SQL. Procedimientos almacenados y disparadores
 
-1 ley
-4 artículos de tu programa
-3 artículos con preguntas de examen
-Actualizado a 1 de diciembre de 2026. Regístrate para recibir actualizaciones cuando la legislación cambie.
+> **Programa:** Lenguajes de interrogación de bases de datos. Estándar ANSI SQL. Procedimientos almacenados. Eventos y disparadores.
 
+> **Actualizado:** 1 de diciembre de 2026
 
 SQL y Procedimientos Almacenados
 SQL y Procedimientos Almacenados
 
-4 de 5 artículos (4 entran en este tema conforme a tu programa · 5 tiene la ley entera)
-3 artículos cayeron en examen
-¿Quieres verla completa? Lee la ley entera en Teoría →
-Escuchar
-
-Configurar
-🔊 Aprovecha el transporte, conducción, gimnasio, paseos, deporte y rutinas diarias para escuchar las leyes — todo suma
-
-AA
-Hacer test de SQL y Procedimientos Almacenados →
-🔧 Elegir qué artículos entran
-Art. 1
+### Artículo 1
 Consultas SQL (DML)
 
-Cayó en examen
-· 1
-TAI Bloque 3 · Tema 303
+> **Examen:** relacionado con 1 preguntas oficiales.
 Consultas SQL (DML)
 SQL (Structured Query Language) es el lenguaje de interrogación y manipulación de bases de datos relacionales. Es el estándar de facto cuando hablamos de lenguajes de interrogación de bases de datos y su base es el álgebra relacional. Fue normalizado por ANSI/ISO (ISO/IEC 9075), con hitos como SQL-86, SQL-89 y SQL-92 (SQL2), y es hoy el lenguaje de manipulación de datos más utilizado en la actualidad.
 
@@ -34,7 +18,6 @@ Además de SQL existen otros lenguajes de manipulación de datos (DML, Data Mani
 
 La sentencia SELECT y el orden de las cláusulas
 Una consulta se estructura con cláusulas que deben escribirse en un orden fijo:
-
 
 SELECT columnas
 
@@ -82,7 +65,6 @@ CROSS JOIN	Producto cartesiano: cada fila de una con cada fila de la otra.
 A diferencia del INNER JOIN (intersección respetada por ambas), con LEFT JOIN se da prioridad a la tabla izquierda y se busca en la derecha; con RIGHT JOIN, prioridad a la derecha buscando en la izquierda. Si en un LEFT JOIN un cliente no tiene pedidos, aparecerá igualmente con valores nulos en las columnas de pedidos. Un CROSS JOIN entre tablas de 4 y 3 filas produce 12 filas (4 × 3). Escribir dos tablas separadas por comas en el FROM sin ninguna condición (SELECT * FROM ALUMNO, MATRICULA;) produce también ese producto cartesiano. Para obtener solo los alumnos que tienen matrículas se combinan las dos tablas por la columna común: SELECT * FROM ALUMNO INNER JOIN MATRICULA ON ALUMNO.id_alumno = MATRICULA.id_alumno;. Las tablas cuyas columnas se usan en la condición deben figurar en el FROM, y el operador IN comprueba la pertenencia a una lista de valores o a una subconsulta (WHERE id_alumno IN (SELECT id_alumno FROM MATRICULA)), no a un nombre de tabla suelto. Una auto-unión (self-join) une una tabla consigo misma (típicamente mediante un INNER JOIN con alias distintos) para relacionar filas de la propia tabla, como asociar cada trabajador con el nombre de su director.
 
 Sintaxis de referencia:
-
 
 SELECT * FROM tabla1 JOIN tabla2 ON tabla1.id = tabla2.id            -- INNER
 
@@ -137,14 +119,10 @@ ISO/IEC 9075 (SQL) — norma internacional del lenguaje SQL: https://www.iso.org
 
 Microsoft Learn — Transact-SQL: Comparison Operators / Aggregate Functions: https://learn.microsoft.com/en-us/sql/t-sql/language-elements/comparison-operators-transact-sql
 
-Elegir cuántas
-Hacer test Art. 1
-Art. 2
+### Artículo 2
 Definición y control (DDL, DCL, TCL)
 
-Cayó en examen
-· 4
-TAI Bloque 3 · Tema 303
+> **Examen:** relacionado con 4 preguntas oficiales.
 Definición y control en SQL: DDL, DCL y TCL
 El estándar ANSI/ISO SQL (formalizado como SQL-92, adoptado por ANSI e ISO en 1992, y continuado en ISO/IEC 9075) organiza las sentencias en varios sublenguajes. Además del DML (consulta y manipulación de datos, con SELECT, INSERT, UPDATE, DELETE), los tres sublenguajes de definición y control son:
 
@@ -166,7 +144,6 @@ DROP	Elimina un objeto existente por completo.
 TRUNCATE	Elimina todo el contenido de una tabla conservando su estructura.
 La sintaxis de CREATE TABLE exige el nombre de la tabla y, entre paréntesis y separadas por comas, la definición de cada columna con su tipo de dato; opcionalmente se añaden restricciones como NOT NULL, PRIMARY KEY o, en MySQL, AUTO_INCREMENT para generar un identificador numérico consecutivo. VARCHAR(n) es el tipo habitual para nombres y apellidos, porque su longitud varía. Por ejemplo:
 
-
 CREATE TABLE Alumnos (id INT NOT NULL PRIMARY KEY AUTO_INCREMENT, nombre VARCHAR(30), apellido1 VARCHAR(30));
 
 Las palabras clave de SQL son siempre en inglés y una columna declarada sin tipo de dato produce un error de sintaxis.
@@ -174,7 +151,6 @@ Las palabras clave de SQL son siempre en inglés y una columna declarada sin tip
 La sintaxis básica es CREATE TABLE nombre_tabla (columna1 tipo1, columna2 tipo2, ...);: tras CREATE TABLE va el nombre y, entre paréntesis y separadas por comas, las columnas con su tipo de datos, por ejemplo CREATE TABLE Alumno (IdAlumno bigint, Nombre varchar(100));. Variantes como CREATE NEW TABLE no existen, y omitir la palabra TABLE es un error. La forma CREATE TABLE nombre AS SELECT ... es distinta: crea la tabla copiando la estructura y las filas del resultado de una consulta, no a partir de una lista de columnas.
 
 ALTER TABLE modifica una tabla ya existente:
-
 
 -- Añadir una columna
 
@@ -214,7 +190,6 @@ GRANT ALL ON EMPLEADOS TO USUARIO1;
 GRANT SELECT, UPDATE ON EMPLEADOS TO USUARIO1;
 
 El privilegio se puede acotar a columnas concretas. Para permitir a un usuario actualizar solo la columna SALARIO sin poder dar de alta empleados:
-
 
 GRANT SELECT, UPDATE(SALARIO) ON EMPLEADOS TO USUARIO1;
 
@@ -270,11 +245,8 @@ ISO/IEC 9075 (ANSI/ISO SQL, base del estándar SQL-92): https://www.iso.org/stan
 
 PostgreSQL — DDL transaccional (Transactions): https://www.postgresql.org/docs/current/tutorial-transactions.html
 
-Elegir cuántas
-Hacer test Art. 2
-Art. 3
+### Artículo 3
 Procedimientos almacenados y funciones
-TAI Bloque 3 · Tema 303
 Procedimientos almacenados y funciones
 Un procedimiento almacenado (stored procedure) es un conjunto de sentencias SQL y de control de flujo, precompilado y guardado con nombre dentro del propio SGBD, que se puede invocar de forma repetida. Junto con las funciones almacenadas constituyen el mecanismo de programación del lado del servidor de los sistemas relacionales. El estándar ANSI/ISO SQL los recoge como SQL-invoked routines (SQL/PSM), pero cada fabricante añade su propio lenguaje procedural: PL/SQL en Oracle, Transact-SQL (T-SQL) en Microsoft SQL Server y el dialecto propio de MySQL/MariaDB.
 
@@ -302,7 +274,6 @@ Un procedimiento almacenado de Oracle puede ejecutarse de varias formas válidas
 Transact-SQL (SQL Server)
 T-SQL es un lenguaje procedural y declarativo que extiende SQL con variables, control de flujo, manejo de errores (TRY...CATCH) y creación de objetos. Las variables se declaran con DECLARE @nombre tipo, opcionalmente con un valor inicial, y se asignan con SET o SELECT. Por ejemplo:
 
-
 DECLARE @eliminacion INT = 0;
 
 SET @eliminacion = (SELECT COUNT(*) FROM Eliminaciones
@@ -312,7 +283,6 @@ WHERE fecha = CONVERT(date, GETDATE()));
 Este fragmento cuenta el número de eliminaciones registradas en la tabla Eliminaciones con fecha igual a la del día actual (GETDATE() convertida a tipo date), almacenando el resultado en la variable.
 
 Un procedimiento con parámetro se crea así:
-
 
 CREATE PROCEDURE getClientesPorPais @Pais nvarchar(30)
 
@@ -347,14 +317,10 @@ MySQL 8.0 Reference Manual — CALL Statement y DECLARE en rutinas almacenadas: 
 
 ISO/IEC 9075 (SQL/PSM) — SQL-invoked routines.
 
-Elegir cuántas
-Hacer test Art. 3
-Art. 4
+### Artículo 4
 Disparadores (triggers) y eventos
 
-Cayó en examen
-· 2
-TAI Bloque 3 · Tema 303
+> **Examen:** relacionado con 2 preguntas oficiales.
 Disparadores (triggers) y eventos
 Un disparador o trigger es un objeto con nombre almacenado en una base de datos que se asocia a una tabla (o vista) y se activa automáticamente cuando ocurre un evento en particular sobre esa tabla. A diferencia de un procedimiento almacenado, que se invoca de forma explícita mediante CALL/EXECUTE, el trigger no se llama: el propio gestor lo dispara cuando se produce el evento que lo define. Es la herramienta idónea cuando queremos que, por ejemplo, cada vez que se dé de alta un pedido se ejecute automáticamente y en ese mismo momento código que compruebe el stock: eso se resuelve con un disparador (TRIGGER), no con una consulta ni con una tarea programada externa.
 
@@ -393,7 +359,6 @@ Combinando ambos ejes: un trigger AFTER ROW ejecuta su acción después de modif
 Sintaxis ANSI SQL
 La forma canónica de la sentencia de creación es:
 
-
 CREATE TRIGGER nombre { BEFORE | AFTER | INSTEAD OF }
 
 { INSERT | DELETE | UPDATE [ OF columna [, ...] ] } ON tabla
@@ -406,11 +371,9 @@ CREATE TRIGGER nombre { BEFORE | AFTER | INSTEAD OF }
 
 Así, para validar un cambio de valor del campo Salario sobre la tabla Empleados, una forma válida de comenzar el trigger es:
 
-
 CREATE TRIGGER Validar_salario BEFORE UPDATE OF Salario ON Empleados
 
 Y para validar un cambio antes del evento sobre la tabla Departamento (sin restringir a columna):
-
 
 CREATE TRIGGER Validar_cambio BEFORE UPDATE ON Departamento
 
@@ -450,6 +413,3 @@ Oracle — Database PL/SQL Language Reference: CREATE TRIGGER / INSTEAD OF trigg
 PostgreSQL Documentation — CREATE TRIGGER. https://www.postgresql.org/docs/current/sql-createtrigger.html
 
 SQLite — CREATE TRIGGER (UPDATE OF column, FOR EACH ROW). https://www.sqlite.org/lang_createtrigger.html
-
-Elegir cuántas
-Hacer test Art. 4
