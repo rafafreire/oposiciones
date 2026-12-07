@@ -2,7 +2,7 @@ const CONFIG=window.oppositionConfig||{},$=s=>document.querySelector(s), KEY=CON
 const fresh=()=>({done:[],wrong:[],answers:{},topicProgress:{},testHistory:[],stats:{answered:0,correct:0}});
 let audioAvailable=new Set(),topicFilter='all';const audioHrefFor=n=>new URL(`assets/audio/tema-${String(n).padStart(2,'0')}.mp3`,location.href).href;
 function state(){try{return {...fresh(),...JSON.parse(localStorage.getItem(KEY)||'{}')}}catch{return fresh()}}
-function persist(s){localStorage.setItem(KEY,JSON.stringify(s));renderStats()}
+function persist(s){localStorage.setItem(KEY,JSON.stringify(s));renderStats();if($('#view-fallos')?.classList.contains('active-view'))renderAttemptHistory(s)}
 function view(name){document.querySelectorAll('.view').forEach(x=>x.classList.remove('active-view'));$(`#view-${name}`).classList.add('active-view');document.querySelectorAll('.nav-item').forEach(x=>x.classList.toggle('active',x.dataset.view===name));if(name==='fallos')renderReview();if(name==='audios')refreshAudioLibrary();if(name==='test'||name==='examenes')showResumePrompt();window.scrollTo({top:0,behavior:'smooth'})}
 document.querySelectorAll('[data-view]').forEach(x=>x.addEventListener('click',()=>view(x.dataset.view)));document.querySelector('#opposition-switch')?.addEventListener('change',e=>{if(e.target.value==='gva')window.location.href='index.html';if(e.target.value==='age')window.location.href='age.html';if(e.target.value==='admin-age')window.location.href='admin-age.html';if(e.target.value==='gsi-age')window.location.href='gsi-age.html';if(e.target.value==='admin-gva')window.location.href='admin-gva.html';if(e.target.value==='tai-age')window.location.href='tai-age.html'});
 const gvaOppositionSwitch = document.querySelector('#opposition-switch');
@@ -95,6 +95,7 @@ function formatTestTime(milliseconds){
  const seconds=Math.max(0,Math.floor(milliseconds/1000)),hours=Math.floor(seconds/3600),minutes=Math.floor(seconds%3600/60),remaining=seconds%60;
  return [hours,minutes,remaining].map(value=>String(value).padStart(2,'0')).join(':');
 }
+function formatTestScore(score){return new Intl.NumberFormat('es-ES',{minimumFractionDigits:2,maximumFractionDigits:2}).format(score)}
 function updateExamClock(){
  const active=currentTest();if(!active){if(examClockInterval){window.clearInterval(examClockInterval);examClockInterval=null}return}
  const elapsed=Math.max(0,Date.now()-active.startedAtMs),remaining=Math.max(0,active.timeLimitMs-elapsed);
@@ -121,7 +122,7 @@ function showResumePrompt(){
  const elapsed=Math.max(0,Date.now()-active.startedAtMs),remaining=Math.max(0,active.timeLimitMs-elapsed);
  ['#quiz-area','#exam-area'].forEach(selector=>{
   const area=$(selector);if(!area)return;
-  area.innerHTML=`<div class="active-exam-resume panel"><p class="eyebrow">PRUEBA GUARDADA EN ESTE DISPOSITIVO</p><h2>Tienes un examen en curso</h2><p>${escapeHtml(active.mode)} · ${escapeHtml(active.scope)} · ${active.questions.length} preguntas.</p><p data-resume-clock>Tiempo total: <strong data-clock-available>${formatTestTime(active.timeLimitMs)}</strong> · Transcurrido: <strong data-clock-elapsed>${formatTestTime(elapsed)}</strong> · Te queda: <strong data-clock-remaining>${formatTestTime(remaining)}</strong></p><div class="quiz-actions"><button class="primary-button" type="button" data-resume-attempt>Retomar prueba →</button><button class="secondary-button" type="button" data-discard-attempt>Descartar prueba</button></div></div>`;
+  area.innerHTML=`<div class="active-exam-resume panel"><p class="eyebrow">PRUEBA GUARDADA EN ESTE DISPOSITIVO</p><h2>Tienes una prueba en curso</h2><p>${escapeHtml(active.mode)} · ${escapeHtml(active.scope)} · ${active.questions.length} preguntas.</p><p data-resume-clock>Tiempo máximo: <strong data-clock-available>${formatTestTime(active.timeLimitMs)}</strong> · Transcurrido: <strong data-clock-elapsed>${formatTestTime(elapsed)}</strong> · Te queda: <strong data-clock-remaining>${formatTestTime(remaining)}</strong></p><div class="quiz-actions"><button class="primary-button" type="button" data-resume-attempt>Retomar prueba →</button><button class="secondary-button" type="button" data-discard-attempt>Descartar prueba</button></div></div>`;
  });
  startExamClock();
 }
@@ -145,7 +146,7 @@ function addTestAnswer(st,q,choice){
 }
 function finishTestAttempt(timedOut=false){
  const st=state(),attempt=st.testHistory?.find(item=>item.id===activeTestAttemptId);if(!attempt||attempt.completedAt)return;
- attempt.completedAt=new Date().toISOString();attempt.elapsedMs=Math.max(0,Date.now()-(st.activeTest?.startedAtMs||Date.now()));attempt.timedOut=timedOut;attempt.correct=session.right;attempt.incorrect=session.wrong;attempt.ungraded=session.ungraded||0;delete st.activeTest;activeTestAttemptId=null;activeTestRendered=false;persist(st);
+ attempt.completedAt=new Date().toISOString();attempt.elapsedMs=Math.max(0,Date.now()-(st.activeTest?.startedAtMs||Date.now()));attempt.timedOut=timedOut;attempt.correct=session.right;attempt.incorrect=session.wrong;attempt.score=session.right-session.wrong/3;attempt.ungraded=session.ungraded||0;delete st.activeTest;activeTestAttemptId=null;activeTestRendered=false;if(examClockInterval){window.clearInterval(examClockInterval);examClockInterval=null}persist(st);
 }
 
 function confirmReplaceActiveTest(){const active=currentTest();return !active||confirm('Hay una prueba sin terminar. Si comienzas otra, la actual quedará interrumpida. ¿Quieres continuar?')}
@@ -200,7 +201,7 @@ function renderQuestion(target=currentTest()?.target||'#quiz-area'){
  if(idx>=questions.length){
   const pending=(active.markedQuestionIds||[]).filter(id=>!Object.hasOwn(active.answers||{},id));
   if(pending.length){
-   area.innerHTML=`<div class="result-card panel"><span class="stat-icon yellow">↻</span><h2>Preguntas pendientes</h2><p>Tienes <strong>${pending.length}</strong> pregunta${pending.length===1?'':'s'} marcada${pending.length===1?'':'s'} para responder. Puedes volver a ellas o terminar la prueba ahora.</p><div class="quiz-actions"><button class="primary-button" id="review-pending">Revisar pendientes →</button><button class="secondary-button" id="finish-with-pending">Terminar prueba</button></div></div>`;
+   area.innerHTML=`<div class="result-card panel"><span class="stat-icon yellow">↻</span><h2>Preguntas pendientes</h2><p>Tienes <strong>${pending.length}</strong> pregunta${pending.length===1?'':'s'} marcada${pending.length===1?'':'s'} para responder. Puedes volver a ellas o terminar la prueba ahora.</p><div class="quiz-actions"><button class="primary-button" id="review-pending">Revisar pendientes →</button><button class="secondary-button" id="finish-with-pending">Finalizar prueba</button></div></div>`;
    $('#review-pending').addEventListener('click',()=>{idx=questions.findIndex(question=>question.id===pending[0]);saveActiveTest();renderQuestion(target)});
    $('#finish-with-pending').addEventListener('click',()=>completeCurrentTest(target,false));
    return;
@@ -208,10 +209,19 @@ function renderQuestion(target=currentTest()?.target||'#quiz-area'){
   completeCurrentTest(target,false);return;
  }
  activeTestRendered=true;saveActiveTest({target});
- const q=questions[idx],marked=(active.markedQuestionIds||[]).includes(q.id),answered=Object.hasOwn(active.answers||{},q.id),savedChoice=active.answers?.[q.id];
- area.innerHTML=`<div class="quiz-card panel"><div class="exam-clock" data-exam-clock role="timer" aria-live="off"><span>Tiempo total: <strong data-clock-available>02:00:00</strong></span><span>Transcurrido: <strong data-clock-elapsed>00:00:00</strong></span><span>Te queda: <strong data-clock-remaining>02:00:00</strong></span></div><div class="quiz-meta"><span>${q.year?`EXAMEN ${q.year} · `:''}PREGUNTA ${q.year?q.number:idx+1} ${q.year?'':`/ ${questions.length}`}</span><span>${q.year?'CUESTIONARIO OFICIAL':'TEMA '+String(q.n).padStart(2,'0')}</span></div><div class="quiz-progress"><span style="width:${(idx+1)/questions.length*100}%"></span></div><div class="quiz-question"><h2>${q.q}</h2><button class="secondary-button read-question" type="button" data-read-question aria-pressed="false" ${window.quizSpeechAvailable()?'':'disabled title="La lectura en voz alta no está disponible en este navegador"'}>🔊 Escuchar pregunta y respuestas</button></div><div class="answers">${q.opts.map((a,i)=>`<button class="answer" data-answer="${i}" ${answered?'disabled':''}><b>${String.fromCharCode(65+i)}</b>${a}</button>`).join('')}</div><div class="feedback-slot"></div><div class="quiz-actions"><button class="secondary-button" type="button" data-mark-question aria-pressed="${marked}">${marked?'✓ Marcada para después':'Dejar pregunta para después'}</button><button class="secondary-button" data-next ${answered||marked?'':'disabled'}>${idx+1===questions.length?'Ver pendientes / resultado':'Siguiente pregunta →'}</button></div></div>`;
+ const q=questions[idx],marked=(active.markedQuestionIds||[]).includes(q.id),answered=Object.hasOwn(active.answers||{},q.id),savedChoice=active.answers?.[q.id],markedOptions=new Set((active.markedOptions?.[q.id]||[]).map(Number));
+ area.innerHTML=`<div class="quiz-card panel"><div class="exam-clock" data-exam-clock role="timer" aria-live="off"><span>Tiempo máximo: <strong data-clock-available>02:00:00</strong></span><span>Transcurrido: <strong data-clock-elapsed>00:00:00</strong></span><span>Te queda: <strong data-clock-remaining>02:00:00</strong></span></div><div class="quiz-meta"><span>${q.year?`EXAMEN ${q.year} · `:''}PREGUNTA ${q.year?q.number:idx+1} ${q.year?'':`/ ${questions.length}`}</span><span>${q.year?'CUESTIONARIO OFICIAL':'TEMA '+String(q.n).padStart(2,'0')}</span></div><div class="quiz-progress"><span style="width:${(idx+1)/questions.length*100}%"></span></div><div class="quiz-question"><h2>${q.q}</h2><button class="secondary-button read-question" type="button" data-read-question aria-pressed="false" ${window.quizSpeechAvailable()?'':'disabled title="La lectura en voz alta no está disponible en este navegador"'}>🔊 Escuchar pregunta y respuestas</button></div><p class="option-mark-hint">Puedes marcar varias opciones para recordarlas; no cuentan como respuesta hasta que elijas una.</p><div class="answers">${q.opts.map((a,i)=>`<div class="answer-row"><button class="answer" data-answer="${i}" ${answered?'disabled':''}><b>${String.fromCharCode(65+i)}</b>${a}</button><button class="answer-option-mark ${markedOptions.has(i)?'is-marked':''}" type="button" data-mark-option="${i}" aria-pressed="${markedOptions.has(i)}" ${answered?'disabled':''}>${markedOptions.has(i)?'★ Marcada':'☆ Marcar'}</button></div>`).join('')}</div><div class="feedback-slot"></div><div class="quiz-actions"><button class="secondary-button" type="button" data-mark-question aria-pressed="${marked}">${marked?'✓ Marcada para después':'Dejar pregunta para después'}</button><button class="secondary-button" type="button" data-next>${idx+1===questions.length?'Ver pendientes / resultado':'Siguiente pregunta →'}</button><button class="primary-button" type="button" data-finish-test>Finalizar prueba</button></div></div>`;
  const next=area.querySelector('[data-next]');
  area.querySelectorAll('.answer').forEach(button=>button.addEventListener('click',()=>respond(q,Number(button.dataset.answer),area,target)));
+ area.querySelectorAll('[data-mark-option]').forEach(button=>button.addEventListener('click',()=>{
+  const st=state(),test=st.activeTest;if(!test||Object.hasOwn(test.answers||{},q.id))return;
+  test.markedOptions=test.markedOptions||{};
+  const indices=new Set(test.markedOptions[q.id]||[]),option=Number(button.dataset.markOption);
+  if(indices.has(option))indices.delete(option);else indices.add(option);
+  if(indices.size)test.markedOptions[q.id]=[...indices];else delete test.markedOptions[q.id];
+  const isMarked=indices.has(option);button.classList.toggle('is-marked',isMarked);button.textContent=isMarked?'★ Marcada':'☆ Marcar';button.setAttribute('aria-pressed',String(isMarked));
+  persist(st);
+ }));
  area.querySelector('[data-mark-question]').addEventListener('click',event=>{
   const st=state(),test=st.activeTest;if(!test)return;
   const ids=new Set(test.markedQuestionIds||[]);
@@ -219,9 +229,15 @@ function renderQuestion(target=currentTest()?.target||'#quiz-area'){
   test.markedQuestionIds=[...ids];persist(st);
   const isMarked=ids.has(q.id),markButton=area.querySelector('[data-mark-question]');
   markButton.textContent=isMarked?'✓ Marcada para después':'Dejar pregunta para después';markButton.setAttribute('aria-pressed',String(isMarked));
-  next.disabled=!(isMarked||answered);
  });
- next.addEventListener('click',()=>{idx++;saveActiveTest();renderQuestion(target)});
+ next.addEventListener('click',()=>{
+  const st=state(),test=st.activeTest;
+  if(test&&!Object.hasOwn(test.answers||{},q.id)){
+   const ids=new Set(test.markedQuestionIds||[]);ids.add(q.id);test.markedQuestionIds=[...ids];persist(st);
+  }
+  idx++;saveActiveTest();renderQuestion(target)
+ });
+ area.querySelector('[data-finish-test]').addEventListener('click',()=>completeCurrentTest(target,false));
  if(answered){
   area.querySelectorAll('.answer').forEach((button,index)=>{if(q.correct!==null&&q.correct!==undefined&&index===q.correct)button.classList.add('correct');else if(index===savedChoice)button.classList.add('incorrect')});
   area.querySelector('.feedback-slot').innerHTML=testFeedback(q,savedChoice);
@@ -235,25 +251,41 @@ function testFeedback(q,choice){
  return `<div class="feedback ${ok?'good':'bad'}"><strong>${ok?'&#161;Correcto!':'Respuesta incorrecta'}</strong><p>${q.why}</p>${questionReferences(q)}<a href="${q.source[1]}" target="_blank" rel="noopener">${q.year?'Abrir PDF del examen':'Consultar fuente oficial'} &#8599;</a>${ok?'':'<small>Se ha a&#241;adido a Repasar fallos.</small>'}</div>`;
 }
 function completeCurrentTest(target,timedOut){
- const active=currentTest(),unanswered=questions.filter(question=>!Object.hasOwn(active?.answers||{},question.id)).length,elapsed=Math.max(0,Date.now()-(active?.startedAtMs||Date.now()));
+ const active=currentTest();if(!active)return;
+ timedOut=timedOut||Date.now()-active.startedAtMs>=active.timeLimitMs;
+ const unanswered=questions.filter(question=>!Object.hasOwn(active.answers||{},question.id)).length,elapsed=Math.max(0,Date.now()-active.startedAtMs),score=session.right-session.wrong/3;
  finishTestAttempt(timedOut);
- $(target).innerHTML=`<div class="result-card panel"><span class="stat-icon ${timedOut?'yellow':'green'}">${timedOut?'◷':'✓'}</span><h2>${timedOut?'Tiempo agotado':'Test terminado'}</h2><p>Has acertado <strong>${session.right}</strong> y fallado <strong>${session.wrong}</strong> de ${questions.length} preguntas.${session.ungraded?` ${session.ungraded} no tenían respuesta en la plantilla y no se han puntuado.`:''}${unanswered?` ${unanswered} quedaron sin responder.`:''}</p><p>Tiempo empleado: <strong>${formatTestTime(elapsed)}</strong> de 02:00:00.</p><button class="primary-button" id="again-test">Hacer otro test →</button></div>`;
+ $(target).innerHTML=`<div class="result-card panel"><span class="stat-icon ${timedOut?'yellow':'green'}">${timedOut?'◷':'✓'}</span><h2>${timedOut?'Tiempo agotado':'Test terminado'}</h2><p>Has acertado <strong>${session.right}</strong> y fallado <strong>${session.wrong}</strong> de ${questions.length} preguntas.${session.ungraded?` ${session.ungraded} no tenían respuesta en la plantilla y no se han puntuado.`:''}${unanswered?` ${unanswered} quedaron sin responder.`:''}</p><p>Puntuación del examen: <strong>${formatTestScore(score)}</strong> puntos <small>(aciertos − fallos × 1/3; las no contestadas no puntúan).</small></p><p>Tiempo empleado: <strong>${formatTestTime(elapsed)}</strong> de ${formatTestTime(active?.timeLimitMs||EXAM_DURATION_MS)}.</p><button class="primary-button" id="again-test">Hacer otro test →</button></div>`;
  $('#again-test').addEventListener('click',target==='#exam-area'?beginPastExam:beginTest);
 }
 function respond(q,choice,area,target){
  const st=state(),hasKey=q.correct!==null&&q.correct!==undefined,ok=hasKey&&choice===q.correct;
  if(!hasKey)session.ungraded=(session.ungraded||0)+1;
  else{st.stats.answered++;if(ok){st.stats.correct++;session.right++;st.wrong=st.wrong.filter(item=>item.id!==q.id)}else{session.wrong++;if(!st.wrong.some(item=>item.id===q.id))st.wrong.push({id:q.id,n:q.n,year:q.year,number:q.number,q:q.q,opts:q.opts,correct:q.correct,why:q.why,topicNumber:q.topicNumber,officialSource:q.officialSource,source:q.source})}}
- st.answers[q.id]=choice;if(st.activeTest){st.activeTest.answers[q.id]=choice;st.activeTest.markedQuestionIds=(st.activeTest.markedQuestionIds||[]).filter(id=>id!==q.id);st.activeTest.right=session.right;st.activeTest.wrong=session.wrong;st.activeTest.ungraded=session.ungraded||0}addTestAnswer(st,q,choice);persist(st);
+ st.answers[q.id]=choice;if(st.activeTest){st.activeTest.answers[q.id]=choice;st.activeTest.markedQuestionIds=(st.activeTest.markedQuestionIds||[]).filter(id=>id!==q.id);if(st.activeTest.markedOptions)delete st.activeTest.markedOptions[q.id];st.activeTest.right=session.right;st.activeTest.wrong=session.wrong;st.activeTest.ungraded=session.ungraded||0}addTestAnswer(st,q,choice);persist(st);
  area.querySelectorAll('.answer').forEach((button,index)=>{button.disabled=true;if(hasKey&&index===q.correct)button.classList.add('correct');else if(index===choice)button.classList.add('incorrect')});
+ area.querySelectorAll('[data-mark-option]').forEach(button=>{button.disabled=true;button.classList.remove('is-marked');button.textContent='☆ Marcar';button.setAttribute('aria-pressed','false')});
  area.querySelector('.feedback-slot').innerHTML=testFeedback(q,choice);
  const markButton=area.querySelector('[data-mark-question]');markButton.textContent='Dejar pregunta para después';markButton.setAttribute('aria-pressed','false');
  area.querySelector('[data-next]').disabled=false;
 }
 document.addEventListener('click',event=>{
  if(event.target.closest('[data-resume-attempt]')){resumeActiveTest();return}
+ if(event.target.closest('[data-resume-history]')){resumeActiveTest();return}
+ const deleteButton=event.target.closest('[data-delete-attempt]');
+ if(deleteButton){
+  const id=deleteButton.dataset.deleteAttempt;
+  if(!confirm('¿Quieres borrar este intento del historial?'))return;
+  const st=state();st.testHistory=(st.testHistory||[]).filter(attempt=>attempt.id!==id);
+  if(st.activeTest?.attemptId===id){
+   delete st.activeTest;activeTestAttemptId=null;activeTestRendered=false;
+   if(examClockInterval){window.clearInterval(examClockInterval);examClockInterval=null}
+   $('#quiz-area').innerHTML='';$('#exam-area').innerHTML='';
+  }
+  persist(st);return;
+ }
  if(event.target.closest('[data-discard-attempt]')){
-  const st=state(),attempt=st.testHistory?.find(item=>item.id===st.activeTest?.attemptId);if(attempt)attempt.abandonedAt=new Date().toISOString();delete st.activeTest;persist(st);activeTestAttemptId=null;activeTestRendered=false;$('#quiz-area').innerHTML='';$('#exam-area').innerHTML='';return;
+  const st=state(),attempt=st.testHistory?.find(item=>item.id===st.activeTest?.attemptId);if(attempt)attempt.abandonedAt=new Date().toISOString();delete st.activeTest;persist(st);activeTestAttemptId=null;activeTestRendered=false;if(examClockInterval){window.clearInterval(examClockInterval);examClockInterval=null}$('#quiz-area').innerHTML='';$('#exam-area').innerHTML='';return;
  }
 });
 $('#start-test').addEventListener('click',beginTest);$('#start-exam').addEventListener('click',beginPastExam);
@@ -263,13 +295,15 @@ function renderAttemptHistory(st=state()){
  if(!history.length){container.innerHTML='<div class="panel audit-empty">A&#250;n no has realizado tests desde que se activ&#243; el historial.</div>';return}
  container.innerHTML=history.map(attempt=>{
   const when=new Date(attempt.startedAt).toLocaleString('es-ES'),answers=attempt.answers||[],right=answers.filter(item=>item.isCorrect===true).length,wrong=answers.filter(item=>item.isCorrect===false).length,ungraded=answers.filter(item=>item.isCorrect===null).length;
-  const stateLabel=attempt.completedAt?'Completado':attempt.abandonedAt?'Interrumpido':'En curso';
+  const isActive=st.activeTest?.attemptId===attempt.id,stateLabel=attempt.completedAt?'Completado':attempt.abandonedAt?'Interrumpido':'En curso';
   const detail=answers.length?answers.map((item,index)=>{
    const given=item.options?.[item.givenIndex]??'Sin respuesta',correct=item.correctIndex===null?'No disponible':item.options?.[item.correctIndex]??'No disponible';
    const label=item.year?`Examen ${item.year} &#183; pregunta ${item.number}`:`Pregunta ${index+1}${item.topicNumber?` &#183; tema ${String(item.topicNumber).padStart(2,'0')}`:''}`;
    return `<article class="audit-answer ${item.isCorrect===true?'is-correct':item.isCorrect===false?'is-wrong':'is-ungraded'}"><strong>${escapeHtml(label)}</strong><p>${escapeHtml(item.question||'Enunciado no disponible')}</p><div><span>Tu respuesta: <b>${String.fromCharCode(65+item.givenIndex)}. ${escapeHtml(given)}</b></span><span>Correcta: <b>${item.correctIndex===null?'Sin plantilla':`${String.fromCharCode(65+item.correctIndex)}. ${escapeHtml(correct)}`}</b></span></div>${item.explanation?`<small>${escapeHtml(item.explanation)}</small>`:''}</article>`;
   }).join(''):'<p class="audit-empty">No se registraron respuestas en este intento.</p>';
-  return `<details class="attempt-card panel"><summary><span><strong>${escapeHtml(attempt.mode)} &#183; ${escapeHtml(attempt.scope)}</strong><small>${escapeHtml(when)} &#183; ${stateLabel} &#183; ${answers.length}/${attempt.questionCount} respondidas</small></span><b>${right} aciertos &#183; ${wrong} fallos${ungraded?` &#183; ${ungraded} sin plantilla`:''}</b></summary><div class="attempt-answers">${detail}</div></details>`;
+  const elapsed=attempt.elapsedMs?` &#183; ${formatTestTime(attempt.elapsedMs)}`:'';
+  const score=attempt.score??right-wrong/3,scoreText=attempt.completedAt?` &#183; ${formatTestScore(score)} puntos`:'';
+  return `<article class="attempt-card panel"><details><summary><span><strong>${escapeHtml(attempt.mode)} &#183; ${escapeHtml(attempt.scope)}</strong><small>${escapeHtml(when)} &#183; ${stateLabel} &#183; ${answers.length}/${attempt.questionCount} respondidas${elapsed}</small></span><b>${right} aciertos &#183; ${wrong} fallos${ungraded?` &#183; ${ungraded} sin plantilla`:''}${scoreText}</b></summary><div class="attempt-answers">${detail}</div></details><div class="attempt-actions">${isActive?`<button class="primary-button" type="button" data-resume-history="${escapeHtml(attempt.id)}">Reanudar prueba →</button>`:''}<button class="secondary-button" type="button" data-delete-attempt="${escapeHtml(attempt.id)}">Borrar</button></div></article>`;
  }).join('');
 }
 function renderReview(){const area=$('#review-area'),s=state();renderAttemptHistory(s);if(!s.wrong.length){area.innerHTML='<div class="empty-review panel"><span>✦</span><h2>¡Todo al día!</h2><p>Las preguntas que falles aparecerán aquí para que puedas repasarlas.</p></div>';return}area.innerHTML=`<p class="review-count">${s.wrong.length} pregunta${s.wrong.length===1?'':'s'} pendiente${s.wrong.length===1?'':'s'}</p>`+s.wrong.map(q=>`<article class="review-card panel"><div class="quiz-meta"><span>${q.year?`EXAMEN ${q.year} · PREGUNTA ${q.number}`:`TEMA ${String(q.n).padStart(2,'0')}`}</span><span>REPASO PENDIENTE</span></div><h2>${q.q}</h2><p class="review-last-answer">${s.answers[q.id]!==undefined?`&#218;ltima respuesta registrada: ${String.fromCharCode(65+s.answers[q.id])}. ${escapeHtml(q.opts[s.answers[q.id]])}`:'No hay una respuesta anterior registrada.'}</p><div class="answers">${q.opts.map((a,i)=>`<button class="answer" data-review="${q.id}" data-answer="${i}">${String.fromCharCode(65+i)}. &nbsp;${a}</button>`).join('')}</div><div class="review-feedback" id="review-${q.id}"></div><details class="review-source"><summary>Ver explicación y fuente</summary><p>${q.why}</p>${questionReferences(q)}<a href="${q.source[1]}" target="_blank" rel="noopener">${q.source[0]} ↗</a></details></article>`).join('');
