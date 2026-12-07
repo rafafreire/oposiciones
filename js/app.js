@@ -158,6 +158,7 @@ const examPdf=CONFIG.examYears
  :{2018:'EXAMEN_AUXADMGVA_2018_L.pdf',2021:'EXAMEN_AUXADMGVA_2021_L.pdf',2022:'EXAMEN_AUXADMGVA_2022_L.pdf',2023:'EXAMEN_AUXADMGVA_2023_L.pdf',2026:'EXAMEN_AUXADMGVA_2026_L.pdf'};
 function questionReferences(q){const topic=q.topicNumber?`<a class="material-link" href="#tema-${String(q.topicNumber).padStart(2,'0')}" data-topic-link="${q.topicNumber}">Consultar Tema ${String(q.topicNumber).padStart(2,'0')} en el temario</a>`:'';const official=q.officialSource?`<a class="material-link" href="${q.officialSource}" target="_blank" rel="noopener">Abrir norma oficial \u2197</a>`:'';return `<div class="answer-references">${topic}${official}</div>`}
 async function beginPastExam(year=$('#exam-year').value,target='#exam-area',sizeValue=$('#exam-size').value,sourceSelector='#exam-source'){
+ if(typeof year!=='string'||!year)year=$('#exam-year')?.value||'';
  if(!confirmReplaceActiveTest())return;
  const years=String(year)==='all'?Object.keys(examPdf):[String(year)],letters=['A','B','C','D'];
  let recordsByYear;
