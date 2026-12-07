@@ -266,7 +266,7 @@ function completeCurrentTest(target,timedOut){
  const unanswered=questions.filter(question=>!Object.hasOwn(active.answers||{},question.id)).length,elapsed=Math.max(0,Date.now()-active.startedAtMs),score=session.right-session.wrong/3;
  finishTestAttempt(timedOut);
  $(target).innerHTML=`<div class="result-card panel"><span class="stat-icon ${timedOut?'yellow':'green'}">${timedOut?'◷':'✓'}</span><h2>${timedOut?'Tiempo agotado':'Test terminado'}</h2><p>Has acertado <strong>${session.right}</strong> y fallado <strong>${session.wrong}</strong> de ${questions.length} preguntas.${session.ungraded?` ${session.ungraded} no tenían respuesta en la plantilla y no se han puntuado.`:''}${unanswered?` ${unanswered} quedaron sin responder.`:''}</p><p>Puntuación del examen: <strong>${formatTestScore(score)}</strong> puntos <small>(aciertos − fallos × 1/3; las no contestadas no puntúan).</small></p><p>Tiempo empleado: <strong>${formatTestTime(elapsed)}</strong> de ${formatTestTime(active?.timeLimitMs||EXAM_DURATION_MS)}.</p><button class="primary-button" id="again-test">Hacer otro test →</button></div>`;
- $('#again-test').addEventListener('click',target==='#exam-area'?beginPastExam:beginTest);
+ $('#again-test').addEventListener('click',()=>target==='#exam-area'?beginPastExam():beginTest());
 }
 function respond(q,choice,area,target){
  const st=state(),hasKey=q.correct!==null&&q.correct!==undefined,ok=hasKey&&choice===q.correct;
@@ -300,7 +300,7 @@ document.addEventListener('click',event=>{
   const st=state(),attempt=st.testHistory?.find(item=>item.id===st.activeTest?.attemptId);if(attempt)attempt.abandonedAt=new Date().toISOString();delete st.activeTest;persist(st);activeTestAttemptId=null;activeTestRendered=false;if(examClockInterval){window.clearInterval(examClockInterval);examClockInterval=null}$('#quiz-area').innerHTML='';$('#exam-area').innerHTML='';return;
  }
 });
-$('#start-test').addEventListener('click',beginTest);$('#start-exam').addEventListener('click',beginPastExam);
+$('#start-test').addEventListener('click',beginTest);$('#start-exam').addEventListener('click',()=>beginPastExam());
 function renderAttemptHistory(st=state()){
  const container=$('#attempt-history');if(!container)return;
  const history=Array.isArray(st.testHistory)?st.testHistory:[];
