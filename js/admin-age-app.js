@@ -5,7 +5,7 @@
   let activeSyllabusBlocks = window.adminAgeBlocks;
   let selectedSyllabusYear = '2026';
   const $ = selector => document.querySelector(selector);
-  const fresh = () => ({ progress: {} });
+  const fresh = () => ({ progress: {}, activeExam: null });
   const state = () => {
     try { return { ...fresh(), ...JSON.parse(localStorage.getItem(KEY) || '{}') }; }
     catch { return fresh(); }
@@ -18,6 +18,7 @@
     document.querySelectorAll('.view').forEach(section => section.classList.remove('active-view'));
     $(`#admin-view-${name}`).classList.add('active-view');
     document.querySelectorAll('[data-admin-view]').forEach(button => button.classList.toggle('active', button.dataset.adminView === name));
+    if (name === 'test' || name === 'examenes') showResumePrompt();
     window.scrollTo({ top: 0, behavior: 'smooth' });
   }
   document.querySelectorAll('[data-admin-view]').forEach(button => button.addEventListener('click', () => showView(button.dataset.adminView)));
@@ -159,7 +160,8 @@
     }
   });
 
-  let examBank = null, currentQuestions = [], questionIndex = 0, examScore = { right: 0, wrong: 0, annulled: 0 };
+  let examBank = null, questions = [], questionIndex = 0, session = { right: 0, wrong: 0, ungraded: 0 };
+  let activeExamRendered = false, examClockInterval = null;
   const sectionNames = {
     primeraParte: 'Primera parte',
     reservaPrimeraParte: 'Reserva · primera parte',
@@ -169,6 +171,7 @@
     reservaSupuestoII: 'Reserva · supuesto II'
   };
   const modelPdf = model => `OPOSICIONES/ADMIN%20AGE/EXAMENES/ADVO_2025_${model}.pdf`;
+  const EXAM_DURATION_MS = 120 * 60 * 1000;
   const examArchive = [
     ['Examen 2018 · Modelo A', 'Examen_ADMAGE_2018A.pdf'], ['Examen 2018 · Modelo B', 'Examen_ADMAGE_2018B.pdf'],
     ['Examen 2019', 'Ejercicio_ADMAGE_2019.pdf'], ['Examen 2022', 'Examen_ADMAGE_2022.pdf'], ['Examen 2022 · ampliación', 'Examen_ADMAGE_2022_Ext.pdf'],
@@ -190,59 +193,332 @@
       examBank = await response.json();
       $('#admin-exam-source').innerHTML = `<a class="material-link" href="${modelPdf('A')}" target="_blank" rel="noopener">Cuestionario A · PDF ↗</a> <a class="material-link" href="${modelPdf('B')}" target="_blank" rel="noopener">Cuestionario B · PDF ↗</a><span>Clave cargada: provisional INAP</span>`;
       $('#admin-exam-start').disabled = false;
+      $('#admin-test-start').disabled = false;
     } catch {
       $('#admin-exam-source').textContent = 'No se pudieron cargar los cuestionarios. Abre la aplicación desde GitHub Pages o desde un servidor web.';
       $('#admin-exam-start').disabled = true;
+      $('#admin-test-start').disabled = true;
     }
+  }
+
+  const formatTestTime = milliseconds => {
+    const seconds = Math.max(0, Math.floor(milliseconds / 1000));
+    const hours = Math.floor(seconds / 3600);
+    const minutes = Math.floor(seconds % 3600 / 60);
+    const remaining = seconds % 60;
+    return [hours, minutes, remaining].map(value => String(value).padStart(2, '0')).join(':');
+  };
+  const formatTestScore = score => new Intl.NumberFormat('es-ES', { minimumFractionDigits: 2, maximumFractionDigits: 2 }).format(score);
+  const currentExam = () => state().activeExam;
+  const saveActiveExam = change => {
+    const value = state();
+    if (!value.activeExam) return;
+    Object.assign(value.activeExam, { index: questionIndex, right: session.right, wrong: session.wrong, ungraded: session.ungraded, ...change });
+    save(value);
+  };
+
+  function buildQuestions(model, section) {
+    const sections = examBank?.models?.[model]?.sections || {};
+    const records = section === 'all'
+      ? Object.values(sections).flat()
+      : sections[section] || [];
+    return records.map((question, index) => {
+      const labels = Object.keys(question.options);
+      const correctIndex = question.correct ? labels.indexOf(question.correct.toLowerCase()) : null;
+      return {
+        id: `${model}-${section}-${question.number}-${index}`,
+        model,
+        section,
+        number: question.number,
+        printedNumber: question.printedNumber,
+        sourcePage: question.sourcePage,
+        q: question.question,
+        opts: labels.map(key => question.options[key]),
+        correct: correctIndex >= 0 ? correctIndex : null,
+        correctKey: question.correct || null
+      };
+    });
+  }
+
+  function confirmReplaceActiveExam() {
+    return !currentExam() || confirm('Hay una prueba sin terminar. Si comienzas otra, la actual quedará interrumpida. ¿Quieres continuar?');
+  }
+
+  function startAdminAttempt(mode, model, section, pool, target, durationMs = EXAM_DURATION_MS) {
+    if (!confirmReplaceActiveExam()) return;
+    questions = pool;
+    questionIndex = 0;
+    session = { right: 0, wrong: 0, ungraded: 0 };
+    const value = state();
+    value.activeExam = {
+      mode,
+      model,
+      section,
+      questions,
+      index: 0,
+      target,
+      startedAtMs: Date.now(),
+      timeLimitMs: durationMs,
+      markedQuestionIds: [],
+      markedOptions: {},
+      answers: {},
+      right: 0,
+      wrong: 0,
+      ungraded: 0
+    };
+    save(value);
+    activeExamRendered = true;
+    startExamClock();
+    renderQuestion(target);
+  }
+
+  function startTest() {
+    if (!examBank) return;
+    const model = $('#admin-test-model').value;
+    const section = $('#admin-test-section').value;
+    const size = $('#admin-test-size').value;
+    const pool = buildQuestions(model, section).sort(() => Math.random() - .5);
+    const selected = pool.slice(0, size === 'all' ? pool.length : Number(size));
+    if (!selected.length) {
+      $('#admin-test-area').innerHTML = '<div class="panel">No hay preguntas disponibles para esta selección.</div>';
+      return;
+    }
+    $('#admin-test-source').innerHTML = `<span>Modelo ${model} · ${section === 'all' ? 'Todas las partes' : sectionNames[section]} · ${selected.length} preguntas · límite de 120 minutos</span>`;
+    startAdminAttempt('Test', model, section, selected, '#admin-test-area');
   }
 
   function startOfficialExam() {
     if (!examBank) return;
     const model = $('#admin-exam-model').value;
     const section = $('#admin-exam-section').value;
-    currentQuestions = examBank.models[model].sections[section] || [];
-    questionIndex = 0;
-    examScore = { right: 0, wrong: 0, annulled: 0 };
-    if (!currentQuestions.length) {
+    const durationMs = Number($('#admin-exam-duration').value) * 60 * 1000;
+    const selected = buildQuestions(model, section);
+    if (!selected.length) {
       $('#admin-exam-area').innerHTML = '<div class="panel">No hay preguntas en esta parte.</div>';
       return;
     }
-    $('#admin-exam-source').innerHTML = `<a class="material-link" href="${modelPdf(model)}" target="_blank" rel="noopener">Abrir cuestionario oficial · Modelo ${model} ↗</a><a class="material-link" href="OPOSICIONES/ADMIN%20AGE/EXAMENES/ADVO_2025_${model}_respuestas_provisionales.pdf" target="_blank" rel="noopener">Plantilla provisional ↗</a><span>${sectionNames[section]} · ${currentQuestions.length} preguntas · corrección provisional</span>`;
-    renderOfficialQuestion(model, section);
+    $('#admin-exam-source').innerHTML = `<a class="material-link" href="${modelPdf(model)}" target="_blank" rel="noopener">Abrir cuestionario oficial · Modelo ${model} ↗</a><a class="material-link" href="OPOSICIONES/ADMIN%20AGE/EXAMENES/ADVO_2025_${model}_respuestas_provisionales.pdf" target="_blank" rel="noopener">Plantilla provisional ↗</a><span>${sectionNames[section]} · ${selected.length} preguntas · corrección provisional</span>`;
+    startAdminAttempt('Examen', model, section, selected, '#admin-exam-area', durationMs);
   }
 
-  function renderOfficialQuestion(model, section) {
-    const area = $('#admin-exam-area');
-    if (questionIndex >= currentQuestions.length) {
-      const scored = examScore.right + examScore.wrong;
-      area.innerHTML = `<div class="result-card panel"><span class="stat-icon green">✓</span><h2>Parte terminada</h2><p>${examScore.right} aciertos · ${examScore.wrong} fallos${examScore.annulled ? ` · ${examScore.annulled} anuladas/sin corrección` : ''}${scored ? ` · ${Math.round(examScore.right / scored * 100)} % de acierto` : ''}</p><button class="primary-button" id="admin-exam-again">Repetir esta parte →</button></div>`;
-      $('#admin-exam-again').addEventListener('click', startOfficialExam);
+  function updateExamClock() {
+    const active = currentExam();
+    if (!active) {
+      if (examClockInterval) window.clearInterval(examClockInterval);
+      examClockInterval = null;
       return;
     }
-    const question = currentQuestions[questionIndex];
-    const labels = Object.keys(question.options);
-    const shownNumber = question.printedNumber === question.number ? question.number : `${question.number} (PDF: ${question.printedNumber})`;
-    area.innerHTML = `<div class="quiz-card panel"><div class="quiz-meta"><span>MODELO ${model} · ${escapeHtml(sectionNames[section]).toUpperCase()} · PREGUNTA ${shownNumber} / ${currentQuestions.length}</span><span>${question.correct ? 'CON CLAVE' : 'ANULADA / SIN CLAVE'}</span></div><a class="material-link" href="${modelPdf(model)}#page=${question.sourcePage || 1}" target="_blank" rel="noopener">Ver página ${question.sourcePage || 1} del cuestionario oficial ↗</a><div class="quiz-progress"><span style="width:${(questionIndex + 1) / currentQuestions.length * 100}%"></span></div><h2>${escapeHtml(question.question)}</h2><div class="answers">${labels.map((key, index) => `<button class="answer" data-official-answer="${key}"><b>${String.fromCharCode(65 + index)}</b>${escapeHtml(question.options[key])}</button>`).join('')}</div><div class="feedback-slot"></div><div class="quiz-actions"><button class="secondary-button" id="admin-exam-next" disabled>${questionIndex + 1 === currentQuestions.length ? 'Ver resultado' : 'Siguiente pregunta →'}</button></div></div>`;
-    area.querySelectorAll('[data-official-answer]').forEach(button => button.addEventListener('click', () => {
-      const selected = button.dataset.officialAnswer;
-      area.querySelectorAll('[data-official-answer]').forEach(option => {
-        option.disabled = true;
-        if (question.correct && option.dataset.officialAnswer === question.correct.toLowerCase()) option.classList.add('correct');
-        else if (option.dataset.officialAnswer === selected) option.classList.add('incorrect');
-      });
-      if (!question.correct) {
-        examScore.annulled++;
-        area.querySelector('.feedback-slot').innerHTML = '<div class="feedback">Esta pregunta no se puntúa: la plantilla provisional no contiene una respuesta válida.</div>';
-      } else {
-        const correct = selected.toLowerCase() === question.correct.toLowerCase();
-        examScore[correct ? 'right' : 'wrong']++;
-        area.querySelector('.feedback-slot').innerHTML = `<div class="feedback ${correct ? 'good' : 'bad'}"><strong>${correct ? 'Correcto' : 'Incorrecto'}</strong><p>La plantilla provisional indica la opción ${question.correct}.</p></div>`;
-      }
-      $('#admin-exam-next').disabled = false;
-    }));
-    $('#admin-exam-next').addEventListener('click', () => { questionIndex++; renderOfficialQuestion(model, section); });
+    const elapsed = Math.max(0, Date.now() - active.startedAtMs);
+    const remaining = Math.max(0, active.timeLimitMs - elapsed);
+    document.querySelectorAll('[data-admin-exam-clock]').forEach(clock => {
+      clock.querySelector('[data-clock-available]').textContent = formatTestTime(active.timeLimitMs);
+      clock.querySelector('[data-clock-elapsed]').textContent = formatTestTime(elapsed);
+      clock.querySelector('[data-clock-remaining]').textContent = formatTestTime(remaining);
+      clock.querySelector('[data-clock-correct]').textContent = session.right;
+      clock.querySelector('[data-clock-incorrect]').textContent = session.wrong;
+      clock.classList.toggle('is-overtime', remaining === 0);
+    });
+    document.querySelectorAll('[data-admin-resume-clock]').forEach(clock => {
+      clock.querySelector('[data-clock-available]').textContent = formatTestTime(active.timeLimitMs);
+      clock.querySelector('[data-clock-elapsed]').textContent = formatTestTime(elapsed);
+      clock.querySelector('[data-clock-remaining]').textContent = formatTestTime(remaining);
+    });
+    if (remaining === 0 && activeExamRendered) completeCurrentExam(true);
   }
+
+  function startExamClock() {
+    if (examClockInterval) return;
+    examClockInterval = window.setInterval(updateExamClock, 1000);
+    updateExamClock();
+  }
+
+  function showResumePrompt() {
+    const active = currentExam();
+    if (!active || activeExamRendered) return;
+    const elapsed = Math.max(0, Date.now() - active.startedAtMs);
+    const remaining = Math.max(0, active.timeLimitMs - elapsed);
+    const target = active.target === '#admin-exam-area' ? '#admin-exam-area' : '#admin-test-area';
+    $(target).innerHTML = `<div class="active-exam-resume panel"><p class="eyebrow">PRUEBA GUARDADA EN ESTE DISPOSITIVO</p><h2>Tienes una prueba en curso</h2><p>${escapeHtml(active.mode)} · Modelo ${active.model} · ${active.questions.length} preguntas.</p><p data-admin-resume-clock>Tiempo máximo: <strong data-clock-available>${formatTestTime(active.timeLimitMs)}</strong> · Transcurrido: <strong data-clock-elapsed>${formatTestTime(elapsed)}</strong> · Te queda: <strong data-clock-remaining>${formatTestTime(remaining)}</strong></p><div class="quiz-actions"><button class="primary-button" type="button" data-admin-resume>Retomar prueba →</button><button class="secondary-button" type="button" data-admin-discard>Descartar prueba</button></div></div>`;
+    startExamClock();
+  }
+
+  function resumeActiveExam() {
+    const active = currentExam();
+    if (!active) return;
+    questions = active.questions;
+    questionIndex = active.index || 0;
+    session = { right: active.right || 0, wrong: active.wrong || 0, ungraded: active.ungraded || 0 };
+    activeExamRendered = true;
+    showView(active.target === '#admin-exam-area' ? 'examenes' : 'test');
+    startExamClock();
+    renderQuestion(active.target);
+  }
+
+  function renderQuestion(target = currentExam()?.target || '#admin-test-area') {
+    const active = currentExam();
+    const area = $(target);
+    if (!active || !area) return;
+    if (Date.now() - active.startedAtMs >= active.timeLimitMs) {
+      completeCurrentExam(true);
+      return;
+    }
+    if (questionIndex >= questions.length) {
+      const pending = (active.markedQuestionIds || []).filter(id => !Object.hasOwn(active.answers || {}, id));
+      if (pending.length) {
+        area.innerHTML = `<div class="result-card panel"><span class="stat-icon yellow">↻</span><h2>Preguntas pendientes</h2><p>Tienes <strong>${pending.length}</strong> pregunta${pending.length === 1 ? '' : 's'} marcada${pending.length === 1 ? '' : 's'} para responder. Puedes volver a ellas o terminar ahora.</p><div class="quiz-actions"><button class="primary-button" type="button" data-admin-review-pending>Revisar pendientes →</button><button class="secondary-button" type="button" data-admin-finish-pending>Finalizar prueba</button></div></div>`;
+        area.querySelector('[data-admin-review-pending]').addEventListener('click', () => {
+          questionIndex = questions.findIndex(question => question.id === pending[0]);
+          saveActiveExam();
+          renderQuestion(target);
+        });
+        area.querySelector('[data-admin-finish-pending]').addEventListener('click', () => completeCurrentExam(false));
+        return;
+      }
+      completeCurrentExam(false);
+      return;
+    }
+    activeExamRendered = true;
+    saveActiveExam({ target });
+    const question = questions[questionIndex];
+    const answered = Object.hasOwn(active.answers || {}, question.id);
+    const savedChoice = active.answers?.[question.id];
+    const marked = (active.markedQuestionIds || []).includes(question.id);
+    const markedOptions = new Set((active.markedOptions?.[question.id] || []).map(Number));
+    const shownNumber = question.printedNumber === question.number ? question.number : `${question.number} (PDF: ${question.printedNumber})`;
+    area.innerHTML = `<div class="quiz-card panel"><div class="exam-clock" data-admin-exam-clock role="timer" aria-live="off"><span>Tiempo máximo: <strong data-clock-available>02:00:00</strong></span><span>Transcurrido: <strong data-clock-elapsed>00:00:00</strong></span><span>Te queda: <strong data-clock-remaining>02:00:00</strong></span><span class="clock-correct">Aciertos: <strong data-clock-correct>0</strong></span><span class="clock-incorrect">Fallos: <strong data-clock-incorrect>0</strong></span><button class="exam-finish-button" type="button" data-admin-finish>Finalizar prueba</button></div><div class="quiz-meta"><span>MODELO ${question.model} · ${escapeHtml(sectionNames[question.section] || 'Todas las partes').toUpperCase()} · PREGUNTA ${shownNumber}</span><span>${question.correctKey ? 'CON CLAVE' : 'ANULADA / SIN CLAVE'}</span></div><a class="material-link" href="${modelPdf(question.model)}#page=${question.sourcePage || 1}" target="_blank" rel="noopener">Ver página ${question.sourcePage || 1} del cuestionario oficial ↗</a><div class="quiz-progress"><span style="width:${(questionIndex + 1) / questions.length * 100}%"></span></div><h2>${escapeHtml(question.q)}</h2><p class="option-mark-hint">Marca «Recordar opción» en todas las respuestas que quieras revisar. No se puntúan hasta que elijas una como respuesta definitiva.</p><div class="answers">${question.opts.map((option, index) => `<div class="answer-row"><button class="answer" data-admin-answer="${index}" ${answered ? 'disabled' : ''}><b>${String.fromCharCode(65 + index)}</b>${escapeHtml(option)}</button><label class="answer-option-mark ${markedOptions.has(index) ? 'is-marked' : ''}"><input type="checkbox" data-admin-mark-option="${index}" ${markedOptions.has(index) ? 'checked' : ''} ${answered ? 'disabled' : ''}><span>Recordar opción</span></label></div>`).join('')}</div><div class="feedback-slot"></div><div class="quiz-actions"><button class="secondary-button" type="button" data-admin-mark-question aria-pressed="${marked}">${marked ? '✓ Marcada para después' : 'Dejar pregunta para después'}</button><button class="secondary-button" type="button" data-admin-next>${questionIndex + 1 === questions.length ? 'Ver pendientes / resultado' : 'Siguiente pregunta →'}</button></div></div>`;
+    area.querySelectorAll('[data-admin-answer]').forEach(button => button.addEventListener('click', () => respond(Number(button.dataset.adminAnswer), area, target)));
+    area.querySelectorAll('[data-admin-mark-option]').forEach(input => input.addEventListener('change', () => {
+      const value = state();
+      const test = value.activeExam;
+      if (!test || Object.hasOwn(test.answers || {}, question.id)) return;
+      test.markedOptions = test.markedOptions || {};
+      const indices = new Set(test.markedOptions[question.id] || []);
+      const option = Number(input.dataset.adminMarkOption);
+      if (input.checked) indices.add(option);
+      else indices.delete(option);
+      if (indices.size) test.markedOptions[question.id] = [...indices];
+      else delete test.markedOptions[question.id];
+      input.closest('.answer-option-mark').classList.toggle('is-marked', input.checked);
+      save(value);
+    }));
+    area.querySelector('[data-admin-mark-question]').addEventListener('click', event => {
+      const value = state();
+      const test = value.activeExam;
+      if (!test) return;
+      const ids = new Set(test.markedQuestionIds || []);
+      if (ids.has(question.id)) ids.delete(question.id);
+      else ids.add(question.id);
+      test.markedQuestionIds = [...ids];
+      save(value);
+      const isMarked = ids.has(question.id);
+      event.currentTarget.textContent = isMarked ? '✓ Marcada para después' : 'Dejar pregunta para después';
+      event.currentTarget.setAttribute('aria-pressed', String(isMarked));
+    });
+    area.querySelector('[data-admin-next]').addEventListener('click', () => {
+      const value = state();
+      const test = value.activeExam;
+      if (test && !Object.hasOwn(test.answers || {}, question.id)) {
+        const ids = new Set(test.markedQuestionIds || []);
+        ids.add(question.id);
+        test.markedQuestionIds = [...ids];
+        save(value);
+      }
+      questionIndex++;
+      saveActiveExam();
+      renderQuestion(target);
+    });
+    area.querySelector('[data-admin-finish]').addEventListener('click', () => completeCurrentExam(false));
+    if (answered) {
+      area.querySelectorAll('[data-admin-answer]').forEach((button, index) => {
+        if (question.correct !== null && index === question.correct) button.classList.add('correct');
+        else if (question.correct !== null && index === savedChoice) button.classList.add('incorrect');
+      });
+      area.querySelector('.feedback-slot').innerHTML = testFeedback(question, savedChoice);
+      area.querySelector('[data-admin-next]').disabled = false;
+    } else {
+      area.querySelector('[data-admin-next]').disabled = false;
+    }
+    updateExamClock();
+  }
+
+  function testFeedback(question, choice) {
+    if (question.correct === null) {
+      return '<div class="feedback"><strong>Pregunta sin respuesta en la plantilla</strong><p>La plantilla provisional no contiene una respuesta válida; esta pregunta no se puntúa.</p></div>';
+    }
+    const correct = choice === question.correct;
+    return `<div class="feedback ${correct ? 'good' : 'bad'}"><strong>${correct ? 'Correcto' : 'Incorrecto'}</strong><p>La plantilla provisional indica la opción ${question.correctKey}.</p><a href="${modelPdf(question.model)}#page=${question.sourcePage || 1}" target="_blank" rel="noopener">Ver página del cuestionario oficial ↗</a></div>`;
+  }
+
+  function respond(choice, area, target) {
+    const active = currentExam();
+    const question = questions[questionIndex];
+    if (!active || !question || Object.hasOwn(active.answers || {}, question.id)) return;
+    const value = state();
+    const hasKey = question.correct !== null;
+    const correct = hasKey && choice === question.correct;
+    if (!hasKey) session.ungraded++;
+    else if (correct) session.right++;
+    else session.wrong++;
+    value.activeExam.answers[question.id] = choice;
+    value.activeExam.markedQuestionIds = (value.activeExam.markedQuestionIds || []).filter(id => id !== question.id);
+    if (value.activeExam.markedOptions) delete value.activeExam.markedOptions[question.id];
+    value.activeExam.right = session.right;
+    value.activeExam.wrong = session.wrong;
+    value.activeExam.ungraded = session.ungraded;
+    save(value);
+    area.querySelectorAll('[data-admin-answer]').forEach((button, index) => {
+      button.disabled = true;
+      if (hasKey && index === question.correct) button.classList.add('correct');
+      else if (hasKey && index === choice) button.classList.add('incorrect');
+    });
+    area.querySelectorAll('[data-admin-mark-option]').forEach(input => {
+      input.disabled = true;
+      input.checked = false;
+      input.closest('.answer-option-mark').classList.remove('is-marked');
+    });
+    area.querySelector('.feedback-slot').innerHTML = testFeedback(question, choice);
+    const markButton = area.querySelector('[data-admin-mark-question]');
+    markButton.textContent = 'Dejar pregunta para después';
+    markButton.setAttribute('aria-pressed', 'false');
+    updateExamClock();
+  }
+
+  function completeCurrentExam(timedOut) {
+    const active = currentExam();
+    if (!active) return;
+    timedOut = timedOut || Date.now() - active.startedAtMs >= active.timeLimitMs;
+    const unanswered = questions.filter(question => !Object.hasOwn(active.answers || {}, question.id)).length;
+    const elapsed = Math.max(0, Date.now() - active.startedAtMs);
+    const score = session.right - session.wrong / 3;
+    const target = active.target;
+    const value = state();
+    delete value.activeExam;
+    save(value);
+    activeExamRendered = false;
+    if (examClockInterval) window.clearInterval(examClockInterval);
+    examClockInterval = null;
+    $(target).innerHTML = `<div class="result-card panel"><span class="stat-icon ${timedOut ? 'yellow' : 'green'}">${timedOut ? '◷' : '✓'}</span><h2>${timedOut ? 'Tiempo agotado' : `${active.mode} terminado`}</h2><p>Has acertado <strong>${session.right}</strong> y fallado <strong>${session.wrong}</strong> de ${questions.length} preguntas.${session.ungraded ? ` ${session.ungraded} no tenían respuesta en la plantilla y no se han puntuado.` : ''}${unanswered ? ` ${unanswered} quedaron sin responder.` : ''}</p><p>Puntuación: <strong>${formatTestScore(score)}</strong> puntos <small>(aciertos − fallos × 1/3).</small></p><p>Tiempo empleado: <strong>${formatTestTime(elapsed)}</strong> de ${formatTestTime(active.timeLimitMs)}.</p><button class="primary-button" type="button" data-admin-again>Repetir →</button></div>`;
+    $(target).querySelector('[data-admin-again]').addEventListener('click', () => {
+      if (active.mode === 'Test') startTest();
+      else startOfficialExam();
+    });
+  }
+
+  $('#admin-test-start').addEventListener('click', startTest);
   $('#admin-exam-start').addEventListener('click', startOfficialExam);
+  document.addEventListener('click', event => {
+    if (event.target.closest('[data-admin-resume]')) resumeActiveExam();
+    if (event.target.closest('[data-admin-discard]')) {
+      const value = state();
+      delete value.activeExam;
+      save(value);
+      activeExamRendered = false;
+      if (examClockInterval) window.clearInterval(examClockInterval);
+      examClockInterval = null;
+      $('#admin-test-area').innerHTML = '';
+      $('#admin-exam-area').innerHTML = '';
+    }
+  });
 
   renderFilters();
   renderTopics();
