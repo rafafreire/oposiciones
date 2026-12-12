@@ -5,12 +5,18 @@
   let activeSyllabusBlocks = window.adminAgeBlocks;
   let selectedSyllabusYear = '2026';
   const $ = selector => document.querySelector(selector);
-  const fresh = () => ({ progress: {}, activeExam: null });
+  const fresh = () => ({ progress: {}, activeExam: null, testHistory: [] });
   const state = () => {
     try { return { ...fresh(), ...JSON.parse(localStorage.getItem(KEY) || '{}') }; }
     catch { return fresh(); }
   };
-  const save = value => localStorage.setItem(KEY, JSON.stringify(value));
+  const save = value => {
+    if (value.activeExam) {
+      const attempt = value.testHistory?.find(item => item.id === value.activeExam.attemptId);
+      if (attempt) attempt.resumeData = value.activeExam;
+    }
+    localStorage.setItem(KEY, JSON.stringify(value));
+  };
   const progress = (value, n) => value.progress?.[n] || { status: 'pending', rating: 0, read: false, notes: '' };
   const escapeHtml = value => String(value).replace(/[&<>"']/g, char => ({ '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;' })[char]);
 
@@ -161,7 +167,7 @@
   });
 
   let examBank = null, questions = [], questionIndex = 0, session = { right: 0, wrong: 0, ungraded: 0 };
-  let activeExamRendered = false, examClockInterval = null;
+  let activeExamRendered = false, examClockInterval = null, activeAttemptId = null;
   const sectionNames = {
     primeraParte: 'Primera parte',
     reservaPrimeraParte: 'Reserva · primera parte',
@@ -172,6 +178,7 @@
   };
   const modelPdf = model => `OPOSICIONES/ADMIN%20AGE/EXAMENES/ADVO_2025_${model}.pdf`;
   const EXAM_DURATION_MS = 120 * 60 * 1000;
+  const MAX_TEST_HISTORY = 20;
   const examArchive = [
     ['Examen 2018 · Modelo A', 'Examen_ADMAGE_2018A.pdf'], ['Examen 2018 · Modelo B', 'Examen_ADMAGE_2018B.pdf'],
     ['Examen 2019', 'Ejercicio_ADMAGE_2019.pdf'], ['Examen 2022', 'Examen_ADMAGE_2022.pdf'], ['Examen 2022 · ampliación', 'Examen_ADMAGE_2022_Ext.pdf'],
@@ -249,8 +256,16 @@
     questions = pool;
     questionIndex = 0;
     session = { right: 0, wrong: 0, ungraded: 0 };
-    const value = state();
+    const value = state(), now = new Date().toISOString();
+    value.testHistory = Array.isArray(value.testHistory) ? value.testHistory : [];
+    const previous = value.testHistory.find(attempt => attempt.id === value.activeExam?.attemptId && !attempt.completedAt);
+    if (previous) previous.abandonedAt = now;
+    const attemptId = `${Date.now().toString(36)}-${Math.random().toString(36).slice(2, 8)}`;
+    value.testHistory.unshift({ id: attemptId, mode, scope: `Modelo ${model} · ${section === 'all' ? 'Todas las partes' : sectionNames[section]}`, startedAt: now, questionCount: questions.length, answers: [] });
+    value.testHistory = value.testHistory.slice(0, MAX_TEST_HISTORY);
+    activeAttemptId = attemptId;
     value.activeExam = {
+      attemptId,
       mode,
       model,
       section,
@@ -270,6 +285,7 @@
     activeExamRendered = true;
     startExamClock();
     renderQuestion(target);
+    renderAttemptHistory();
   }
 
   function startTest() {
@@ -283,8 +299,9 @@
       $('#admin-test-area').innerHTML = '<div class="panel">No hay preguntas disponibles para esta selección.</div>';
       return;
     }
-    $('#admin-test-source').innerHTML = `<span>Modelo ${model} · ${section === 'all' ? 'Todas las partes' : sectionNames[section]} · ${selected.length} preguntas · límite de 120 minutos</span>`;
-    startAdminAttempt('Test', model, section, selected, '#admin-test-area');
+    const durationMs = Number($('#admin-test-duration').value) * 60 * 1000;
+    $('#admin-test-source').innerHTML = `<span>Modelo ${model} · ${section === 'all' ? 'Todas las partes' : sectionNames[section]} · ${selected.length} preguntas · límite de ${Math.round(durationMs / 60000)} minutos</span>`;
+    startAdminAttempt('Test', model, section, selected, '#admin-test-area', durationMs);
   }
 
   function startOfficialExam() {
@@ -342,12 +359,26 @@
     startExamClock();
   }
 
-  function resumeActiveExam() {
-    const active = currentExam();
+  function resumeActiveExam(attemptId = null) {
+    let active = currentExam();
+    if (attemptId && active?.attemptId !== attemptId) {
+      const value = state(), attempt = value.testHistory?.find(item => item.id === attemptId);
+      if (!attempt || attempt.completedAt || !attempt.resumeData) return;
+      if (active && !confirmReplaceActiveExam()) return;
+      if (active) {
+        const previous = value.testHistory.find(item => item.id === active.attemptId);
+        if (previous) previous.abandonedAt = new Date().toISOString();
+      }
+      value.activeExam = { ...attempt.resumeData, attemptId: attempt.id };
+      delete attempt.abandonedAt;
+      save(value);
+      active = value.activeExam;
+    }
     if (!active) return;
     questions = active.questions;
     questionIndex = active.index || 0;
     session = { right: active.right || 0, wrong: active.wrong || 0, ungraded: active.ungraded || 0 };
+    activeAttemptId = active.attemptId;
     activeExamRendered = true;
     showView(active.target === '#admin-exam-area' ? 'examenes' : 'test');
     startExamClock();
@@ -465,6 +496,7 @@
     value.activeExam.right = session.right;
     value.activeExam.wrong = session.wrong;
     value.activeExam.ungraded = session.ungraded;
+    addTestAnswer(value, question, choice);
     save(value);
     area.querySelectorAll('[data-admin-answer]').forEach((button, index) => {
       button.disabled = true;
@@ -491,9 +523,7 @@
     const elapsed = Math.max(0, Date.now() - active.startedAtMs);
     const score = session.right - session.wrong / 3;
     const target = active.target;
-    const value = state();
-    delete value.activeExam;
-    save(value);
+    finishTestAttempt(timedOut);
     activeExamRendered = false;
     if (examClockInterval) window.clearInterval(examClockInterval);
     examClockInterval = null;
@@ -504,14 +534,105 @@
     });
   }
 
+  function addTestAnswer(value, question, choice) {
+    const attempt = value.testHistory?.find(item => item.id === activeAttemptId);
+    if (!attempt) return;
+    const correctIndex = question.correct === null ? null : question.correct;
+    attempt.answers.push({
+      questionId: question.id,
+      question: question.q,
+      options: question.opts,
+      givenIndex: choice,
+      correctIndex,
+      isCorrect: correctIndex === null ? null : choice === correctIndex,
+      model: question.model,
+      section: question.section,
+      number: question.number,
+      explanation: '',
+      answeredAt: new Date().toISOString()
+    });
+  }
+
+  function finishTestAttempt(timedOut = false) {
+    const value = state(), attempt = value.testHistory?.find(item => item.id === activeAttemptId);
+    if (attempt && !attempt.completedAt) {
+      attempt.completedAt = new Date().toISOString();
+      attempt.elapsedMs = Math.max(0, Date.now() - (value.activeExam?.startedAtMs || Date.now()));
+      attempt.timedOut = timedOut;
+      attempt.correct = session.right;
+      attempt.incorrect = session.wrong;
+      attempt.score = session.right - session.wrong / 3;
+      attempt.ungraded = session.ungraded;
+      delete attempt.resumeData;
+    }
+    delete value.activeExam;
+    activeAttemptId = null;
+    activeExamRendered = false;
+    if (examClockInterval) window.clearInterval(examClockInterval);
+    examClockInterval = null;
+    save(value);
+    renderAttemptHistory(value);
+  }
+
+  function renderAttemptHistory(value = state()) {
+    const container = $('#admin-attempt-history');
+    if (!container) return;
+    const history = Array.isArray(value.testHistory) ? value.testHistory : [];
+    if (!history.length) {
+      container.innerHTML = '<div class="panel audit-empty">Aún no has realizado tests desde que se activó el historial.</div>';
+      return;
+    }
+    container.innerHTML = history.map(attempt => {
+      const when = new Date(attempt.startedAt).toLocaleString('es-ES');
+      const answers = attempt.answers || [];
+      const right = attempt.correct ?? answers.filter(item => item.isCorrect === true).length;
+      const wrong = attempt.incorrect ?? answers.filter(item => item.isCorrect === false).length;
+      const ungraded = attempt.ungraded ?? answers.filter(item => item.isCorrect === null).length;
+      const isActive = value.activeExam?.attemptId === attempt.id;
+      const canResume = !attempt.completedAt && (isActive || Boolean(attempt.resumeData));
+      const stateLabel = attempt.completedAt ? 'Completado' : isActive ? 'En curso' : canResume ? 'Sin finalizar' : 'Interrumpido';
+      const detail = answers.length ? answers.map((item, index) => {
+        const given = item.options?.[item.givenIndex] ?? 'Sin respuesta';
+        const correct = item.correctIndex === null ? 'No disponible' : item.options?.[item.correctIndex] ?? 'No disponible';
+        return `<article class="audit-answer ${item.isCorrect === true ? 'is-correct' : item.isCorrect === false ? 'is-wrong' : 'is-ungraded'}"><strong>Modelo ${item.model} · pregunta ${item.number || index + 1}</strong><p>${escapeHtml(item.question || 'Enunciado no disponible')}</p><div><span>Tu respuesta: <b>${String.fromCharCode(65 + item.givenIndex)}. ${escapeHtml(given)}</b></span><span>Correcta: <b>${item.correctIndex === null ? 'Sin plantilla' : `${String.fromCharCode(65 + item.correctIndex)}. ${escapeHtml(correct)}`}</b></span></div></article>`;
+      }).join('') : '<p class="audit-empty">No se registraron respuestas en este intento.</p>';
+      const elapsed = attempt.elapsedMs ? ` · ${formatTestTime(attempt.elapsedMs)}` : '';
+      const score = attempt.score ?? right - wrong / 3;
+      return `<article class="attempt-card panel"><header class="attempt-summary"><div class="attempt-title"><strong>${escapeHtml(attempt.mode)} · ${escapeHtml(attempt.scope)}</strong><small>${escapeHtml(when)} · ${stateLabel} · ${answers.length}/${attempt.questionCount} respondidas${elapsed}</small><span class="attempt-score">${attempt.completedAt ? 'Puntuación final' : 'Puntuación provisional'}: <b>${formatTestScore(score)} puntos</b></span><span class="attempt-tally">${right} aciertos · ${wrong} fallos${ungraded ? ` · ${ungraded} sin plantilla` : ''}</span></div><div class="attempt-actions">${canResume ? `<button class="primary-button" type="button" data-admin-resume-history="${escapeHtml(attempt.id)}">Seguir respondiendo</button>` : ''}<button class="secondary-button" type="button" data-admin-delete-attempt="${escapeHtml(attempt.id)}">Eliminar</button></div></header><details class="attempt-details"><summary>Ver respuestas del intento</summary><div class="attempt-answers">${detail}</div></details></article>`;
+    }).join('');
+  }
+
   $('#admin-test-start').addEventListener('click', startTest);
   $('#admin-exam-start').addEventListener('click', startOfficialExam);
   document.addEventListener('click', event => {
-    if (event.target.closest('[data-admin-resume]')) resumeActiveExam();
-    if (event.target.closest('[data-admin-discard]')) {
+    if (event.target.closest('[data-admin-resume]')) { resumeActiveExam(); return; }
+    const resumeHistory = event.target.closest('[data-admin-resume-history]');
+    if (resumeHistory) { resumeActiveExam(resumeHistory.dataset.adminResumeHistory); return; }
+    const deleteAttempt = event.target.closest('[data-admin-delete-attempt]');
+    if (deleteAttempt) {
+      const id = deleteAttempt.dataset.adminDeleteAttempt;
+      if (!confirm('¿Quieres borrar este intento del historial?')) return;
       const value = state();
+      value.testHistory = (value.testHistory || []).filter(attempt => attempt.id !== id);
+      if (value.activeExam?.attemptId === id) {
+        delete value.activeExam;
+        activeAttemptId = null;
+        activeExamRendered = false;
+        if (examClockInterval) window.clearInterval(examClockInterval);
+        examClockInterval = null;
+        $('#admin-test-area').innerHTML = '';
+        $('#admin-exam-area').innerHTML = '';
+      }
+      save(value);
+      renderAttemptHistory(value);
+      return;
+    }
+    if (event.target.closest('[data-admin-discard]')) {
+      const value = state(), attempt = value.testHistory?.find(item => item.id === value.activeExam?.attemptId);
+      if (attempt) attempt.abandonedAt = new Date().toISOString();
       delete value.activeExam;
       save(value);
+      activeAttemptId = null;
       activeExamRendered = false;
       if (examClockInterval) window.clearInterval(examClockInterval);
       examClockInterval = null;
@@ -524,5 +645,6 @@
   renderTopics();
   renderStats();
   renderResources();
+  renderAttemptHistory();
   loadExamBank();
 })();
