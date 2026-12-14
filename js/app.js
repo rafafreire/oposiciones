@@ -128,7 +128,7 @@ function showResumePrompt(){
  });
  startExamClock();
 }
-function startTestAttempt(mode,scope,topicNumbers,target){
+function startTestAttempt(mode,scope,topicNumbers,target,timeLimitMs=EXAM_DURATION_MS){
  const st=state(),now=new Date().toISOString();st.testHistory=Array.isArray(st.testHistory)?st.testHistory:[];
  const previous=st.testHistory.find(attempt=>attempt.id===st.activeTest?.attemptId&&!attempt.completedAt);
  if(previous)previous.abandonedAt=now;
@@ -138,7 +138,7 @@ function startTestAttempt(mode,scope,topicNumbers,target){
  st.testHistory=st.testHistory.slice(0,MAX_TEST_HISTORY);st.topicProgress=st.topicProgress||{};
  topicsToCount.forEach(number=>{const progress=topicStudy(st,number);st.topicProgress[number]={...progress,testAttempts:(progress.testAttempts||0)+1,lastTestAt:now}});
  activeTestAttemptId=id;activeTestRendered=true;
- st.activeTest={attemptId:id,mode,scope,questions,index:idx,target,startedAtMs:Date.now(),timeLimitMs:EXAM_DURATION_MS,markedQuestionIds:[],answers:{},right:0,wrong:0,ungraded:0};
+ st.activeTest={attemptId:id,mode,scope,questions,index:idx,target,startedAtMs:Date.now(),timeLimitMs,markedQuestionIds:[],answers:{},right:0,wrong:0,ungraded:0};
  persist(st);renderTopics(topicFilter);startExamClock();
 }
 function addTestAnswer(st,q,choice){
@@ -185,7 +185,9 @@ async function beginPastExam(year=$('#exam-year').value,target='#exam-area',size
  const links=years.map(examYear=>`<a class="material-link" href="${encodeURI(`OPOSICIONES/AUX ADM GVA/EXAMENES/${examPdf[examYear]}`)}" target="_blank" rel="noopener">PDF examen ${examYear} ↗</a>`).join(' ');
  $(sourceSelector).innerHTML=`${links}<span>${pool.length} preguntas; ${pool.filter(question=>question.correct!==null).length} con respuesta en plantilla</span>`;
  if(!pool.length){$(target).innerHTML='<div class="empty-review panel"><h2>No hay preguntas con respuesta disponible</h2><p>Revisa los JSON de los exámenes o consulta los PDF originales.</p></div>';return}
- startTestAttempt('Examen',years.join(', '),questions.map(q=>q.topicNumber).filter(Boolean),target);
+ const durationMinutes=Number($('#exam-duration')?.value||120);
+ const timeLimitMs=Number.isFinite(durationMinutes)&&durationMinutes>0?durationMinutes*60*1000:EXAM_DURATION_MS;
+ startTestAttempt('Examen',years.join(', '),questions.map(q=>q.topicNumber).filter(Boolean),target,timeLimitMs);
  renderQuestion(target)
 }
 function resumeActiveTest(attemptId=null){
